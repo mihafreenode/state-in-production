@@ -1,0 +1,7 @@
+ok       node  v24.19.0
+ok       git  git version 2.55.0.windows.3
+ok       pdftotext  pdftotext version 26.09.0
+ok       pdftoppm  pdftoppm version 26.09.0
+ok       tesseract  tesseract v5.5.3.20260724
+ok       tesseract language slv  slv.traineddata sha256:b937632c17ce5fdf20535d25feec044da10a0c4c8234f4302d5606fd671cf60d
+ok       tesseract language eng  eng.traineddata sha256:7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2

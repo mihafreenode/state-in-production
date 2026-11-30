@@ -2,10 +2,10 @@
 
 **Raziskava o ZIURS, razvojni politiki in upravljanju sprememb v kompleksnih družbenih sistemih**
 
-> **Stanje (30. 11. 2026): zajeti so prvi primarni viri, branje se še ni začelo.**
-> Repozitorij vsebuje raziskovalno nalogo, metodo, pravila sledljivosti in 99 shranjenih
-> virov, med njimi celoten zakonodajni spis DZ. Ugotovitev še ni, zato jih ta dokument ne
-> navaja.
+> **Stanje (30. 11. 2026): zajeti so prvi primarni viri, prebrano je sprejeto besedilo zakona.**
+> Repozitorij vsebuje raziskovalno nalogo, metodo, pravila sledljivosti, 99 shranjenih
+> virov in strukturni popis vseh 63 členov sprejetega besedila. Popis pove, kaj besedilo
+> določa, ne kakšne učinke ima. Ugotovitev raziskave še ni, zato jih ta dokument ne navaja.
 
 ## Abstract (English)
 
@@ -27,8 +27,9 @@ Development of Slovenia), adopted in May 2026.
   from stored data, so the work can be rerun and audited.
 - **Output.** A Slovenian research report and public essay with infographics, each with an
   English abstract.
-- **Status.** Source capture has begun (99 sources, including the complete parliamentary
-  file); none has been read yet. The repository contains no findings.
+- **Status.** 99 sources are captured, including the complete parliamentary file. The
+  adopted text has been read and indexed article by article (what it says, not what it
+  causes). The repository contains no findings yet.
 
 ## Kaj je to
 
@@ -113,11 +114,12 @@ temveč kvečjemu sled, ki jo je treba preveriti v shranjenem dokumentu.
 | [docs/language-policy.md](docs/language-policy.md) | jezikovna politika | obstaja |
 | [AGENTS.md](AGENTS.md) | pravila dela za agente in sodelavce | obstaja |
 | [semantic-core/](semantic-core/) | pripeta metoda, samo za branje ([zapis](semantic-core.pin.md)) | obstaja |
-| [sources/](sources/) | shranjeni primarni viri in njihov seznam | 99 virov, še neprebrani |
+| [sources/](sources/) | shranjeni primarni viri in njihov seznam | 99 virov, prebran eden |
+| [evidence/](evidence/) | register dokazov: popis sprejetega besedila po členih | prva plast |
 | [data/derived/](data/derived/) | indeks zakonodajnega spisa DZ (dokumenti, priloge, glasovanja) | obstaja |
 | [tools/](tools/) | orodja za zajem virov in izpeljavo indeksa | obstaja |
+| [docs/tools.md](docs/tools.md) | seznam zunanjih orodij (Node.js, Poppler, Tesseract) in namestitev | obstaja |
 | `analysis/` | skripti za izračune in grafe | še ne |
-| `evidence/` | register dokazov | še ne |
 | `model/` | semantični model, odprta vprašanja | še ne |
 | `figures/` | infografike | še ne |
 | `report/` | rezultati A do I | še ne |

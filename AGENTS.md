@@ -78,6 +78,17 @@ These are requirements of the owner, not preferences.
 9. **History is the audit trail.** Captured sources and prompts are not rewritten;
    corrections are new commits that say what was wrong.
 
+## Tools
+
+`docs/tools.md` lists every external program the work depends on (Node.js, Git, Poppler,
+Tesseract with the `slv` and `eng` languages), how to install it, and the rules for OCR.
+`node tools/check-tools.mjs` checks an installation. Do not introduce another external
+tool, or a different build of a listed one, without adding it to both places and recording
+the version; extracted and recognised text differ between tools.
+
+OCR output is a derivation in `data/derived/`, never a source. A quotation or number taken
+from recognised text is checked against the page image before it is used.
+
 ## Language
 
 `docs/language-policy.md`. Deliverables are Slovenian with an English abstract written
