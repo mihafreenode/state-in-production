@@ -52,11 +52,31 @@ omnibus tehnike sodišče ni ugotovilo, odločilo je le o referendumu.
 
 ## Odklonilno mnenje
 
-Sodnik Starman (`usrs-u-i-106-26-odklonilno-starman`, str. 1) meni, da bi morala presoja biti
-vsebinska in funkcionalna. Če sprememba ZPIZ-2 ali ZDOsk-1 neposredno spreminja bistvene
+Sodnik Starman (`usrs-u-i-106-26-odklonilno-starman`, str. 1–2) odločitve ni podprl iz dveh
+povezanih razlogov.
+
+Prvi (str. 1): presoja bi morala biti vsebinska in funkcionalna. Če sprememba ZPIZ-2 ali ZDOsk-1 neposredno spreminja bistvene
 elemente obvezne dajatve, sodi v izjemo, ne glede na zakon, v katerega je umeščena. Enaka
 prispevna obveznost po njegovem ne more imeti različne ustavnopravne narave glede na
-umestitev. Pritrdilna mnenja še niso prebrana.
+umestitev.
+
+Drugi (str. 1–2) zadeva učinek referenduma o zakonu, ki združuje ustavno izvzete in druge vsebine.
+Tveganje take združitve po njegovem prevzame zakonodajalec; izbira zakonodajne tehnike ne sme ne
+razširiti ustavne prepovedi referenduma ne izničiti njenega učinka. Odločba to napetost prepozna, a je
+ne razreši: ne pojasni, kako je treba ustavno prepoved varovati, kadar referendum učinkuje na zakon kot
+celoto. Sodišče bi moralo jasno določiti obseg ustavne prepovedi in pravne posledice za referendum o
+zakonu kot celoti.
+
+Pritrdilna mnenja še niso prebrana.
+
+## Obseg enoletne prepovedi (64. točka)
+
+Po 25. členu ZRLI DZ eno leto po razglasitvi odločitve na referendumu ne sme sprejeti zakona, ki bi bil
+vsebinsko v nasprotju z odločitvijo volivcev. Sodišče v 64. točki (str. 23, preverjeno ob sliki strani)
+izrecno pove, da vprašanja, v kolikšnem obsegu bi bil DZ ob zavrnitvi ZIURS vezan na to omejitev, ne
+presoja. Obseg je torej odprto pravno vprašanje; nanj meri tudi drugi razlog odklonilnega mnenja.
+Prva različica primerjave arhitektur je obseg prikazala kot razrešen; popravljeno po neodvisnih pregledih
+(Codex R9, Gemini P2-1).
 
 ## Kaj to pomeni za raziskavo
 
@@ -80,4 +100,5 @@ pomeni za vprašanja naloge:
 | vprašanje | kdo ali kaj odgovori |
 | --- | --- |
 | Kaj pravijo pritrdilna ločena mnenja? | `usrs-u-i-106-26-pritrdilno-*`; branje |
+| V kolikšnem obsegu bi zavrnitev ZIURS na referendumu vezala DZ po 25. členu ZRLI? | sodišče tega ni presojalo (64. točka); odgovor bi dala šele poznejša presoja zakona, sprejetega po zavrnitvi, ali pravna stroka |
 | Kako je US obravnavalo združevanje vsebin v prejšnjih zadevah (U-I-371/22, U-I-109/24, U-I-106/25)? | odločbe, ki jih navaja ta odločba; zajem |

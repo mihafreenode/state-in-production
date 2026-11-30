@@ -289,8 +289,9 @@ Podrobno v [`../evidence/engineering-principles.md`](../evidence/engineering-pri
   časovna omejitev.
 - **Umik ni povrnitev.** Razveljavitev ne obnovi prenehanih delovnih razmerij in ne izniči
   pričakovanj in odločitev. Popis ocenjuje 8 členov kot težko povratne. Po referendumu velja še pravna
-  omejitev: zakonodajalec eno leto ne sme sprejeti zakona, ki bi bil v nasprotju z odločitvijo
-  volivcev (25. člen ZRLI, US 64. točka).
+  omejitev: zakonodajalec eno leto ne sme sprejeti zakona, ki bi bil vsebinsko v nasprotju z odločitvijo
+  volivcev (25. člen ZRLI). V kolikšnem obsegu bi ga ob zavrnitvi ZIURS vezala, sodišče ni presojalo
+  (US 64. točka).
 - **Vzročnost.** Hkratna uveljavitev več ukrepov oteži pripisovanje učinkov ne glede na to, ali so v
   enem zakonu ali v več.
 - **Preveč inkrementalnosti.** Lahko vodi v reformno paralizo, ohranjanje neučinkovitih ureditev,
