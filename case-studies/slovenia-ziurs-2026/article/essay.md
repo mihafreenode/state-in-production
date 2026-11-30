@@ -69,6 +69,12 @@ začasno znižanje DDV na energente. Zanje bi bil hiter postopek razumljiv.
 
 Hitrost sama po sebi ni napaka. Večina v Državnem zboru ima pravico hitro uresničiti svoj program. Vprašanje je, ali je hitrost potrebna za vse, kar je v zakonu, ali le za del.
 
+Zanimivo je, da tudi zagovorniki zakona ne branijo načina, kako je bil sprejet. Gospodarske organizacije,
+ki pozivajo h glasovanju zanj, priznavajo, da postopek ni bil takšen, kot bi si ga želele, in od vlade
+pričakujejo, da bo spremljala učinke in popravila, kar se ne bo obneslo. To je v inženirstvu znano kot
+spremljanje po uvedbi in popravna različica. Razlika med stranema torej ni v tem, ali je imel postopek
+pomanjkljivosti, temveč v tem, ali jih je varno popravljati po uveljavitvi.
+
 ## Napake, ki jih nihče ni iskal
 
 Pri pregledu zakona so se pokazale napake in vrzeli, ki so tipične za velike spremembe:

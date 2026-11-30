@@ -44,6 +44,11 @@ sejo odbora, mnenje Vlade na dan seje. Sindikati in interesna skupina delojemalc
 so trdili, da niso imeli priložnosti za
 sodelovanje. Predlagatelji odgovarjajo, da so sindikati razpravo zavrnili.
 
+Vlada, ki je maja opravljala tekoče posle, je zakonu nasprotovala. Nova vlada strank, ki so 21. maja
+podpisale koalicijsko pogodbo, ga je oktobra podprla. Gospodarske organizacije pozivajo h glasovanju za
+zakon, hkrati pa priznavajo, da način njegovega sprejemanja ni bil takšen, kot bi si ga želele, in
+napovedujejo predloge popravkov po referendumu.
+
 ## Koliko stane
 
 Neodvisni Fiskalni svet ocenjuje neposredni strošek za leto 2027 na okoli 1,2 milijarde EUR, kar je
