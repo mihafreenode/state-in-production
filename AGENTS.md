@@ -95,6 +95,28 @@ These are requirements of the owner, not preferences.
 9. **History is the audit trail.** Captured sources and prompts are not rewritten;
    corrections are new commits that say what was wrong.
 
+## Licensing and third-party rights
+
+`docs/licensing-policy.md` is the policy; `LICENSE` and `REUSE.toml` declare it. Original
+research content is CC BY 4.0, original software (`tools/`, `analysis/`) is MIT, archived
+sources keep their own status, and `semantic-core/` keeps its upstream Apache-2.0 licence.
+
+- **Check redistribution rights when capturing a source.** Capture the publisher's terms
+  as a source too, add a rule to `tools/rights-register.mjs`, and rerun it. Publicly
+  accessible does not mean redistributable, and a missing copyright notice grants nothing.
+  When the right is not established, capture with `--no-git` so the copy stays local.
+- **Preserve third-party licence and copyright notices.** Never strip or alter them, in
+  captured files or in the pin.
+- **Do not put our licence on what is not ours.** A new directory that holds third-party
+  material gets its own entry in `REUSE.toml`.
+- **Check licensing before anything is published or pushed to a public remote**: every
+  source is in `sources/rights.csv`, no class 3 or 4 file is about to be published
+  without the owner's decision, and the readiness section of the policy is current.
+- **AI agents are not authors or copyright holders.**
+
+As of 2026-11-30 the repository is not cleared for public publication; the policy's
+section 6 says why and what the owner has to decide.
+
 ## Tools
 
 `docs/tools.md` lists every external program the work depends on (Node.js, Git, Poppler,
@@ -126,6 +148,7 @@ pin is a deliberate change; follow "Updating the pin" in `semantic-core/docs/ado
 
 - **Operating method.** The optional `repository-method` skill in the pin has not been
   adopted. This file carries the routing and the rules above only.
-- **Licence** for this repository's own text, data and figures.
+- **What to do with the 30 sources whose redistribution right is not established**, and
+  the author name for citation. `docs/licensing-policy.md`, sections 6 and 7.
 - **The public repository URL and the LinkedIn article link.** The owner supplies them
   later; `README.md` has the placeholders.

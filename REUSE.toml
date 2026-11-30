@@ -1,0 +1,28 @@
+version = 1
+
+# Which licence covers what, by directory. Later entries override earlier ones.
+# Explained in LICENSE and docs/licensing-policy.md.
+
+[[annotations]]
+path = "**"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Miha Pirnat"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["tools/**", "analysis/**"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Miha Pirnat"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ["sources/files/**", "sources/local/**", "data/derived/ocr/**"]
+precedence = "override"
+SPDX-FileCopyrightText = "The respective publishers and authors; see sources/manifest.csv"
+SPDX-License-Identifier = "LicenseRef-ThirdParty-Sources"
+
+[[annotations]]
+path = "semantic-core/**"
+precedence = "override"
+SPDX-FileCopyrightText = "The semantic-core authors; see semantic-core.pin.md"
+SPDX-License-Identifier = "Apache-2.0"

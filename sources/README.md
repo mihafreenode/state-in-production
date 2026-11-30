@@ -33,6 +33,7 @@ Ponovno izračuna sha256 vsake datoteke in ga primerja z manifestom.
 | Državni svet | 1 | `ds-2026-izredna-25-veto` | samo novica o seji, ne gradivo |
 | Državna volilna komisija | 1 | `dvk-referendum-ziurs` | živa stran, vsebina se bo še spreminjala |
 | Kopije pri tretjih | 2 | `iusinfo-*`, `ozs-*` | glej »Dvojniki« |
+| Dokazi za pregled pravic (dodano pozneje) | 7 | `terms-*`, `pisrs-zasp-npb-36623472` | pogoji uporabe izdajateljev in besedilo ZASP; glej [`rights.csv`](rights.csv) in [`docs/licensing-policy.md`](../docs/licensing-policy.md) |
 
 ### Ključni dokumenti spisa EPA 15-X
 

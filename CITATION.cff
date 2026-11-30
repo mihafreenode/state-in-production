@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: >-
+  If you use this research, please cite it as below and name the commit or release
+  you used. Original research content is licensed CC BY 4.0 and original software
+  MIT; archived third-party sources and the pinned semantic-core tree are not covered
+  by either. See LICENSE.
+title: >-
+  Država ni development branch — Raziskava o ZIURS, razvojni politiki in upravljanju
+  sprememb v kompleksnih družbenih sistemih
+type: dataset
+authors:
+  - given-names: Miha
+    family-names: Pirnat
+abstract: >-
+  An independent, interdisciplinary study of Slovenia's Zakon o interventnih ukrepih
+  za razvoj Slovenije (ZIURS), adopted in May 2026, and of how a state should manage
+  change in a complex social system that cannot be stopped while it is reformed. The
+  law is read the way an engineer reviews a very large change set. Every source is
+  archived with its hash, every claim resolves to an evidence register, and every
+  figure is produced by a script. The research is carried out with AI agents under
+  human direction. Work in progress: the repository contains no findings yet.
+keywords:
+  - ZIURS
+  - Slovenia
+  - omnibus legislation
+  - legislative change management
+  - better regulation
+  - software engineering
+  - reproducible research
+license:
+  - CC-BY-4.0
+  - MIT

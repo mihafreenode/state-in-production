@@ -137,6 +137,28 @@ Preverjanje, da pripeta kopija ni spremenjena:
 node semantic-core/tools/check-pin.mjs
 ```
 
+## Licenca / Licence
+
+Izvirna raziskovalna vsebina je na voljo pod [CC BY 4.0](LICENSES/CC-BY-4.0.txt), izvirna
+programska koda pod [MIT](LICENSES/MIT.txt). Vsebino smete kopirati, razširjati, prevajati,
+spreminjati in uporabljati tudi komercialno, če navedete vir. Navedba vira ne pomeni, da
+avtor podpira vašo rabo ali vaše sklepe.
+
+Arhivirani viri tretjih oseb v `sources/files/` in pripeti `semantic-core/` s tem **niso**
+zajeti; ohranijo svoj pravni status. Kaj je znanega o pravici do nadaljnje objave vsakega
+vira, je v [sources/rights.csv](sources/rights.csv). Za 30 virov ta pravica še ni
+ugotovljena, zato repozitorij glede avtorskih pravic še ni pripravljen za javno objavo.
+
+Podrobnosti: [LICENSE](LICENSE), [docs/licensing-policy.md](docs/licensing-policy.md).
+Navajanje: [CITATION.cff](CITATION.cff); navedite tudi commit ali izdajo.
+
+**English.** Original research content is licensed CC BY 4.0 and original software MIT:
+copy, share, translate, adapt and reuse commercially, with attribution. Attribution does
+not imply endorsement. Archived third-party sources and the pinned `semantic-core/` are
+not covered and keep their own status; `sources/rights.csv` records what is known about
+each. For 30 sources the right to redistribute is not established, so the repository is
+not yet cleared for public release on copyright grounds.
+
 ## Povezave
 
 - Članek na LinkedInu: *bo dodano*
