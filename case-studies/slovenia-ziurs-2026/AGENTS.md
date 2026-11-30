@@ -107,9 +107,9 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   review with a response table; all 20 items addressed), `article/essay.md` (I). Two agentic
   reviews were run (evidence and synthesis); none by a lawyer, an economist or the external
   reviewers (Codex, Gemini).
-- Next, in order of value: (1) distributional analysis (assignment section 8): food VAT relief by
-  income quintile from SURS household budget data, the cap and full pension by who receives
-  them; (2) capture the coalition agreement KP26 and compare it with ZIURS (H5); (3) employer
+- Done since: distributional reading (`evidence/distribution.md`); the cap lowers pension rights
+  in a simplified comparison (`analysis/cap-pension-base.mjs`).
+- Next, in order of value: (2) capture the coalition agreement KP26 and compare it with ZIURS (H5); (3) employer
   organisations' positions (GZS, ZDS, OZS) and the proposers' referendum material; (4) OECD,
   EC, IMF and Bank of Slovenia material on Slovenia (EUR-Lex, OECD and the Venice Commission
   block automated fetching; try the browser or record as blocked); (5) Poslovnik DZ and

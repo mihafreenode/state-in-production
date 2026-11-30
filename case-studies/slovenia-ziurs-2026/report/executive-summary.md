@@ -73,6 +73,13 @@ Za kapico govorita dva argumenta:
 
 Proti govori, da je odziv domačih strokovnjakov majhen in da kapica ni omejena na prišleke.
 
+## Kdo pridobi
+
+Nižji DDV na hrano prinese gospodinjstvom z najvišjimi dohodki v evrih okoli dvakrat več kot tistim z
+najnižjimi, ker porabijo več. Glede na celotno porabo pa največ pridobijo gospodinjstva z najnižjimi
+dohodki. Kapica zadeva le zaposlene z najvišjimi plačami. Kdo bo plačal strošek, ki ga rast ne povrne,
+zakon ne določa.
+
 ## Zakaj referendum
 
 Državni zbor je referendum razglasil za nedopusten, ker zakon vsebuje davke, o katerih referendum ni

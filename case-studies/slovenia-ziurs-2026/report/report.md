@@ -237,8 +237,12 @@ vezana na posamezne ukrepe:
 Interesna skupina delodajalcev Državnega sveta podpira zakon v celoti. Glavne delodajalske
 organizacije v spisu niso zastopane.
 
-ZZZS je po amandmaju o dolgotrajni oskrbi opozoril na izpad, ki ga ocenjuje na 74 mio EUR letno. Analiza
-porazdelitve po gospodinjstvih in generacijah še ni narejena.
+ZZZS je po amandmaju o dolgotrajni oskrbi opozoril na izpad, ki ga ocenjuje na 74 mio EUR letno.
+
+Porazdelitev ([`../evidence/distribution.md`](../evidence/distribution.md)): nižji DDV na hrano po podatkih
+SURS najvišjemu dohodkovnemu kvintilu prinese v evrih okoli dvakrat več kot najnižjemu, glede na porabo pa
+največ najnižjemu. Za druge ukrepe vemo, kdo je upravičen, ne pa porazdelitve po gospodinjstvih. Kdo bo
+plačal strošek, zakon ne določa.
 
 ## 9. Odvisnosti in alternativna arhitektura
 

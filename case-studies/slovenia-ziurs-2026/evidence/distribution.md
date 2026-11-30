@@ -73,6 +73,6 @@ bo ostalo, ko bo strošek pokrit.
 ## Česa ne vemo
 
 - Porazdelitve po gospodinjstvih za druge ukrepe. Potrebni bi bili mikropodatki in mikrosimulacijski
-  model, npr. EUROMOD (UMAR in Inštitut za ekonomska raziskovanja ga uporabljata).
+  model.
 - Medgeneracijske porazdelitve dolga.
 - Kolikšen delež znižanja DDV se res prenese v cene.
