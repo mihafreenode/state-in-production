@@ -115,6 +115,23 @@ ostane primanjkljaj po SVAR na ravni statičnega učinka in se dolgoročno še p
 pomembno za vprašanje, kdo bo razliko plačal: odgovor je vgrajen v predpostavko modela, ne v
 zakon.
 
+## Srednjeročno: ZIURS in koalicijska pogodba
+
+Fiskalni svet je junija 2026 ocenil koalicijsko pogodbo za mandat 2026–2030 (KP26,
+`fs-2026-06-ocena-koalicijske-pogodbe`). ZIURS obravnava kot dodaten sloj na izhodiščnem stanju:
+- uveljavitev ZIURS bi pomenila dodatno odstopanje od zavez iz srednjeročnega fiskalno-strukturnega
+  načrta (str. 7);
+- če bi bili poleg ZIURS v enem letu uveljavljeni še finančno ovrednoteni ukrepi KP26, bi se brez
+  kompenzacijskih ukrepov primanjkljaj lahko povečal na okoli 5,5 do 6,5 % BDP, v ostrem scenariju
+  ECB do 8 % BDP (str. 10, preverjeno ob sliki). Simulacija je po navedbi Fiskalnega sveta
+  indikativna.
+
+Opomba 11 na isti strani pove, da KP26 izrecno napoveduje uvedbo socialne kapice pri 2,5-kratniku
+povprečne plače v roku enega leta. Zato je Fiskalni svet učinek kapice iz ZIURS v tej simulaciji
+izločil. Kapica v ZIURS je torej ukrep koalicijske pogodbe, uveden pred oblikovanjem vlade. Za
+hipotezo H5 to velja za en ukrep. Celotne vsebine ZIURS s koalicijsko pogodbo še nismo primerjali,
+ker pogodba ni zajeta.
+
 ## Česar nobena ocena ne zajame
 
 - prihranka države kot delodajalca pri kapici;
