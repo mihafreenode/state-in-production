@@ -1,0 +1,2 @@
+# The pinned tree is stored and checked out byte for byte; its hash depends on it.
+semantic-core/** -text
