@@ -65,3 +65,28 @@ DOCUMENTATION, which only asserts.
 committee decided X" and "an observer saw X" is carried only by our notes, not by the
 model. ZIURS is a witness for the open question the method already holds; it does not yet
 justify a change.
+
+## 3. A comparison drawn from target records cannot be marked as our conclusion
+
+**Status, 30 November 2026.** Open; not sent upstream.
+
+**Problem.** `AGENTS.md` keeps verified facts and our own analytical conclusions apart.
+In an inquiry, a proposition whose bearings are all OBSERVATION of target records has
+standing ASSERTED, and the only answer qualification the validator then accepts is
+REPORTED ("navedena, ni pa neodvisno ugotovljena"), which describes someone else's
+statement, not our comparison. INFERRED_FROM_EVIDENCE is refused because it "cannot
+change the derived grounding".
+
+**Example.** `case-studies/slovenia-ziurs-2026/model/participants-inquiry.json`,
+`P-PRAG-SPREMENJEN`: the current 40.a člen ZPIZ-2 sets the threshold in working days
+(Gazette 48/22), the adopted ZIURS deletes it and sets 30 calendar days (adopted text,
+pp. 7–8); that the new threshold is shorter is our comparison of the two. To reproduce: add
+`"qualification": "INFERRED_FROM_EVIDENCE"` to that answer claim and run
+`node tools/inquiry.mjs validate` from `semantic-core/`.
+
+**What we did.** Left the claim unqualified, as the other target propositions are, and
+said in `evidence/participants-objections.md` which part is our comparison.
+
+**Why it matters.** Every later finding that compares two legal texts (the change manifest,
+transitional gaps, contradictions) has this shape. If it recurs, it is a witness for a
+qualification that marks an analyst's comparison of target records.
