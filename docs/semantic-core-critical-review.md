@@ -1,5 +1,10 @@
 # Kritični pregled PR #1: meje zagotovil odgovora
 
+**Popravek, 30. 11. 2026:** spodnje priporočilo za sprejem je umaknjeno.
+Neodvisni pregled je našel izmišljen izvor sklepanja in izgubo kardinalnosti.
+[Naknadni popravek in preverjanje](semantic-core-followup.md) sta ločena od tega
+zgodovinskega pregleda; pripeta metoda ostaja nespremenjena.
+
 Popravljena upstream revizija je `94aab33f37da287eae7ec9e36667b32c296f3169`,
 objavljena v [PR #1](https://github.com/mihafreenode/semantic-core/pull/1).
 Priporočam sprejem popravljenega PR v opisanem obsegu strukturnega preverjanja.
