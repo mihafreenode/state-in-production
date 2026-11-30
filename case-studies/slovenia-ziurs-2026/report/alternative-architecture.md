@@ -72,7 +72,9 @@ Dva para zakonov delita, kar je v ZIURS pravno povezano. Lastna analitična pres
   delitev hoče preprečiti. Zato zaporedje: najprej 2b, nato 2a. Pogojevanje začetka uporabe 2a z
   izidom referenduma o 2b bi referendumu dalo učinek na izvzeto vsebino; to je napetost, ki jo opisuje
   odklonilno mnenje sodnika Starmana ([`../evidence/constitutional-court.md`](../evidence/constitutional-court.md)).
-  Ali je tak pogoj ustavno dopusten, ni preverjeno.
+  Ali je tak pogoj ustavno dopusten, je odprto pravno vprašanje
+  ([`../evidence/constitutional-court.md`](../evidence/constitutional-court.md), »Ali sme izvzeti zakon
+  čakati na neizvzetega«); po zajetih virih ustavnega vprašanja ne odpira le zaporedje brez pogoja.
 - **6a in 6b (zdravstvo).** Novi 53.b člen ZZDej (33. člen) in njegova prehodna določba (prvi odstavek
   60. člena, sprejeto besedilo str. 22, preverjeno ob sliki strani) gresta v 6a; novi 53.c člen (34. člen)
   in drugi odstavek 60. člena v 6b. Vez 33–34 iz popisa (oba člena urejata dodatno delo zaposlenih v
