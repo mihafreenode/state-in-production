@@ -5,7 +5,8 @@
 > **Stanje: prva različica rezultatov, pred neodvisnim pregledom.** Popis sprememb, analiza
 > odvisnosti, javnofinančne ocene, študija kapice, pregled hipotez, poročilo, povzetek in esej so
 > objavljeni kot različica 1. Niso pravno mnenje in še niso pregledani od pravnika, ekonomista ali
-> zunanjih pregledovalcev (Codex, Gemini).
+> zunanjih pregledovalcev (Codex, Gemini). Neodvisni pregled je pripravljen:
+> [`docs/reviews/ziurs-research-v1/`](../../docs/reviews/ziurs-research-v1/README.md).
 
 ## Za kaj gre
 
