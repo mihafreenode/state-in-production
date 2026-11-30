@@ -53,11 +53,13 @@ node ../../tools/ocr.mjs --scans                      # recognise scanned source
 node tools/compare-bill.mjs                           # bill against adopted text, per article
 node tools/check-references.mjs                       # the act's references to its own articles
 node tools/amendments-index.mjs                       # committee amendments; proposed wording in the adopted text
+node ../../tools/inquiry-provenance.mjs model/*-inquiry.json   # evidence capture times against the manifest
 
 # from semantic-core/ (the pin resolves paths from its own root): check and render the inquiry
 node tools/inquiry.mjs validate ../case-studies/slovenia-ziurs-2026/model/amendment-inquiry.json
 node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/amendment-inquiry.json --as markdown > ../case-studies/slovenia-ziurs-2026/data/derived/amendment-inquiry.md
 node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/government-inquiry.json --as markdown > ../case-studies/slovenia-ziurs-2026/data/derived/government-inquiry.md
+node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/participants-inquiry.json --as markdown > ../case-studies/slovenia-ziurs-2026/data/derived/participants-inquiry.md
 ```
 
 ## Status, 30 November 2026
@@ -82,7 +84,8 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/governme
   objections to the adopted text (`evidence/government-objections.md`); it records a
   potential defect in the new 145.a člen ZPIZ-2; the Gazette citation in article 45 was
   checked against the captured publication and is correct (the Government's is not).
-  Next: other participants' objections (ZZZS, ZPIZ), then the
-  change manifest with prior law.
+  `model/participants-inquiry.json` does the same for ZZZS and the ZPIZ council
+  (`evidence/participants-objections.md`). Next: the remaining participants (National
+  Council, Fiscal Council, interest groups), then the change manifest with prior law.
 - No conclusions of the research yet, no deliverables.
 - The referendum on the act is called for 6 December 2026.

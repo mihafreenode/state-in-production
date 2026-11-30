@@ -122,4 +122,5 @@ Stavek, ki ga je Vlada označila za jezikovno neustreznega, je v spremenjeni obl
   drugih členih ZZDej in ZDIUPZ.
 - **Fiskalne ocene:** ocen Vlade nismo preverjali. Ocena izpada prihodkov je Vladina
   trditev, ne naša ugotovitev.
-- **Drugi udeleženci:** pripombe ZZZS, ZPIZ in drugih še niso izsledene.
+- **Drugi udeleženci:** pripombe ZZZS in Sveta ZPIZ so v
+  [ločenem povzetku](participants-objections.md); drugih še niso izsledene.
