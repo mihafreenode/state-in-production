@@ -7,7 +7,7 @@ natančno to, kar je vrnil strežnik, in se ne urejajo.
 Captured primary sources. Each has a row in `manifest.csv`. Files under `files/` are the
 bytes the server returned and are never edited.
 
-**Stanje 30. 11. 2026.** 157 virov. Ta stran jih razvršča po tem, kako jih imenuje izdajatelj, in ne
+**Stanje 30. 11. 2026.** 169 virov. Ta stran jih razvršča po tem, kako jih imenuje izdajatelj, in ne
 povzema, kaj pravijo; to je v registru dokazov ([`../evidence/`](../evidence/)). (Prva različica te
 strani je opisovala stanje ob prvem zajemu, ko vsebina še ni bila prebrana; posodobljeno po neodvisnem
 pregledu Gemini, P2-6.)
@@ -15,7 +15,7 @@ pregledu Gemini, P2-6.)
 ## Javni in zasebni korpus
 
 V repozitoriju (`files/`) so samo viri, za katere je pravica do nadaljnje objave
-ugotovljena z razumno gotovostjo: 111 od 157. Preostalih 46 (med njimi stališča tretjih oseb v
+ugotovljena z razumno gotovostjo: 114 od 169. Preostalih 55 (med njimi stališča tretjih oseb v
 spisu DZ, gradiva in strani Državnega sveta, druge spletne strani, neuradna prečiščena besedila iz PISRS,
 Nomotehnične smernice, koalicijska pogodba in novinarsko poročilo) je v zasebni lokalni mapi `local/`,
 ki je git ne sledi.
@@ -42,7 +42,10 @@ Ponovno izračuna sha256 vsake datoteke in ga primerja z manifestom.
 
 Ob prvem zajemu 99 virov, 35 MB; pozneje dodanih 8 pravnih virov za pregled pravic in 2 objavi Uradnega lista za preverbo sklica (skupaj 109); nato 2 številki Uradnega lista in prečiščeno besedilo ZPIZ-2 za veljavni 40.a člen ter pogoji uporabe PISRS (skupaj 113); nato gradiva 25. izredne seje Državnega sveta, odločba US U-I-106/26 z ločenimi mnenji in Nomotehnične smernice (skupaj 127); nato analize Fiskalnega sveta, statistični podatki SURS in Eurostat,
 poročilo UMAR, literatura, objave Uradnega lista o povprečni stopnji, mnenje nove vlade, koalicijska
-pogodba, novinarsko poročilo in Poslovnik DZ (skupaj 157).
+pogodba, novinarsko poročilo in Poslovnik DZ (skupaj 157); nato dokumenti evropskega semestra, ocene OECD,
+IMF in Banke Slovenije, osnutek proračunskega načrta za 2027 in pogoji uporabe (skupaj 169). Štirje viri
+razreda 1 ali 2 (dokumenti Komisije in Sveta 2026, poročilo OECD) so zajeti kot zasebni in tam ostanejo,
+ker jih ni mogoče premakniti brez novega zajema; po pravicah bi smeli biti javni.
 
 | sklop | št. | id | opomba |
 | --- | --- | --- | --- |
@@ -139,7 +142,7 @@ Glede na seznam v raziskovalni nalogi, 3. poglavje. Nič od tega še ni bilo isk
 | koalicijska pogodba | zajeto (`kp26-koalicijska-pogodba`, kopija na gov.si, zasebni korpus) |
 | referendumska gradiva kampanje | ni zajeto; stališče gospodarskih organizacij le iz novinarskega poročila (`news-rtv-799103-delodajalci`) |
 | analize neodvisnih ekonomistov in pravnikov | ni zajeto |
-| UMAR, OECD, Evropska komisija, Eurostat, SURS, Banka Slovenije, IMF | UMAR, Eurostat in SURS zajeti; OECD, Evropska komisija, Banka Slovenije in IMF ne |
+| UMAR, OECD, Evropska komisija, Eurostat, SURS, Banka Slovenije, IMF | vsi zajeti; OECD, IMF in pogoji Sveta EU prek brskalnika (`--from-file`); jesenski sveženj Komisije 2026 ne |
 | podatki o porazdelitvi plač (SURS, FURS) | SURS zajet (`surs-0782584s`, `surs-0711359s`); FURS ne |
 | sodna praksa US o omnibusnih in interventnih zakonih | zajeta odločba U-I-106/26 z ločenimi mnenji; prejšnje odločbe, ki jih navaja, ne |
 | inženirska literatura | delno: Google (pregled kode, SRE), DORA, Herzig in Zeller 2013; Sadowski in sod. 2018 ni zajet (ni neposredne povezave na PDF) |
