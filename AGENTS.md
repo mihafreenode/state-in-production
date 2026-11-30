@@ -99,3 +99,18 @@ solves it, with tests (`node --test "tools/*.test.mjs"`) and its limits written 
 
 The owner decides scope, direction, publication and anything irreversible. Do not
 describe the repository as legally cleared, and do not present work in progress as findings.
+
+Within those limits, research runs autonomously (`prompts/2026-11-30-standing-authorization.md`):
+work toward the assignment's final products in a loop of find, capture, verify, analyse,
+record, validate, commit, push, and continue. Do not ask whether to continue, fetch, rerun
+OCR, investigate or push; the answer is yes. Escalate only what the owner must decide
+(scope, an uncovered methodological or rights question, anything irreversible or costly,
+access, conflicting instructions, readiness for independent review), and keep working on
+whatever does not depend on it. Factual and analytical questions are not the owner's to
+decide. Keep the next steps and open questions in the case study's status so a new session
+can resume.
+
+Occasionally, after a substantial topic or before a consequential conclusion or synthesis,
+run a proportionate adversarial review, from a fresh context where practical, that looks for
+contrary evidence and lost uncertainty (`prompts/2026-11-30-periodic-adversarial-review.md`).
+Record what it finds and correct what it disproves.

@@ -12,5 +12,7 @@ Decisions that concern one case study are in that case study's `prompts/` direct
 | `2026-11-30-visitor-first-documentation.md` | 2026-11-30 | `7d988c763504e25d8e4ace049c917225539e76f2ba753d4ca00268b3875fdd79` |
 | `2026-11-30-working-principles.md` | 2026-11-30 | `9662c02dba41a252ebcf57b7b7997d6277417b5c5a1b229e455d74ca449a2d5b` |
 | `2026-11-30-reusable-legislative-review-tools.md` | 2026-11-30 | `f2cfd1349cac1d30054fee08dabc48efae43aa1783384da0d290edc4ce3c541e` |
+| `2026-11-30-standing-authorization.md` | 2026-11-30 | `c8b898310c7b4bf0846391d6175cb59b316574a37147f3537145fe0a1f83362f` |
+| `2026-11-30-periodic-adversarial-review.md` | 2026-11-30 | `9f7c69e11f091d4d7bb5c8569efe1fa7f226ba095b9d1328b3224370a5abe433` |
 
 Hashes are of the files with LF line endings, which `.gitattributes` enforces.
