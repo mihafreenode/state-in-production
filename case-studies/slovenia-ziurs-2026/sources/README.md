@@ -129,4 +129,5 @@ Glede na seznam v raziskovalni nalogi, 3. poglavje. Nič od tega še ni bilo isk
 | UMAR, OECD, Evropska komisija, Eurostat, SURS, Banka Slovenije, IMF | ni zajeto |
 | podatki o porazdelitvi plač (SURS, FURS) | ni zajeto |
 | sodna praksa US o omnibusnih in interventnih zakonih | ni zajeto |
-| inženirska in primerjalnopravna literatura | ni zajeto |
+| inženirska literatura | delno: Google (pregled kode, SRE), DORA, Herzig in Zeller 2013; Sadowski in sod. 2018 ni zajet (ni neposredne povezave na PDF) |
+| primerjalnopravna literatura o kakovosti zakonodaje | delno: ReNDej, sporočilo Komisije COM(2021) 219. Beneška komisija (Rule of Law Checklist), OECD (Priporočilo 2012) in EUR-Lex so 30. 11. 2026 avtomatiziran prenos zavrnili (zaščita pred roboti); zajem je mogoč ročno ali prek brskalnika |
