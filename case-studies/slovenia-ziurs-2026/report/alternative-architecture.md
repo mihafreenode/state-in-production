@@ -26,7 +26,10 @@ vsebine) in [`../evidence/fiscal-estimates.md`](../evidence/fiscal-estimates.md)
 
 ## Načela razdelitve
 
-1. **Pravno povezano gre skupaj.** Sklop iz analize odvisnosti se ne deli.
+1. **Pravno povezano gre skupaj.** Sklop iz analize odvisnosti se ne deli. Izjema je, kadar načelo 2
+   zahteva razcep sklopa. Tedaj se sklop deli usklajeno: prehodna določba gre z določbo, ki jo ureja, in
+   vez med zakonoma ter posledice zamude ali zavrnitve enega od njiju so zapisane (spodaj, »Usklajena
+   delitev«).
 2. **Izvzeto od neizvzetega.** Vsebine, o katerih referendum po Ustavi ni dopusten (davki in
    prispevki po presoji Ustavnega sodišča), so v zakonih brez drugih vsebin. Volivec ima tako
    referendum o tistem, o čemer ga sme imeti, in samo o tem.
@@ -34,7 +37,9 @@ vsebine) in [`../evidence/fiscal-estimates.md`](../evidence/fiscal-estimates.md)
    oceno javnofinančnih posledic, lahko pa so ločeni zakoni.
 4. **Začasno ločeno od trajnega.** Interventni zakon zajema le ukrepe z rokom in izhodom.
 5. **Zunanje odvisnosti v istem zakonu.** Kjer ukrep zahteva usklajene spremembe zakonov, ki jih
-   ZIURS ni spremenil, gredo te spremembe v isti zakon. Primer je kapica in osnove za pravice.
+   ZIURS ni spremenil, gredo te spremembe v isti zakon. Kadar načelo 2 to prepreči, ker bi izvzeto
+   vsebino združilo z neizvzeto, gredo v ločen zakon, ki mora veljati pred izvzetim ali hkrati z njim
+   (primer: kapica in osnove za pravice, zakona 2a in 2b).
 
 ## Predlagani zakoni
 
@@ -46,8 +51,8 @@ vsebine) in [`../evidence/fiscal-estimates.md`](../evidence/fiscal-estimates.md)
 | 3 | novela ZPIZ-2 in ZDR-1: delo po izpolnitvi pogojev za pokojnino | sklop 3 (15–20, 24, 53, 56) | dopusten | – | pokojninska blagajna |
 | 4 | novela ZPIZ-2 in ZDOsk-1: samozaposleni in dolgotrajna oskrba | sklop 4 (21–23, 54, 55) | dopusten (po presoji US) | – | pokojninska blagajna, blagajna DO |
 | 5 | novela ZDDV-1: DDV na osnovna živila | sklop 5 (25, 26, 57–59) | izvzet | – | proračun (DDV) |
-| 6a | novela ZZDej: odprava ugotovljene protiustavnosti | 33. člen | izvzet (četrta alineja, US 53. točka) | – | zdravstvena blagajna |
-| 6b | novela ZZDej in ZDIUPZ: druge spremembe zdravstvene dejavnosti | sklopi 6–11 brez 33. člena (27–32, 34–36, 47, 60, 61) | dopusten | – | zdravstvena blagajna |
+| 6a | novela ZZDej: odprava ugotovljene protiustavnosti | 33. člen in prvi odstavek 60. člena (prehodna določba za soglasja po 53.b ZZDej) | izvzet (četrta alineja, US 53. točka) | – | zdravstvena blagajna |
+| 6b | novela ZZDej in ZDIUPZ: druge spremembe zdravstvene dejavnosti | sklopi 6–11 brez 33. člena in prvega odstavka 60. člena (27–32, 34–36, 47, drugi odstavek 60, 61) | dopusten | – | zdravstvena blagajna |
 | 7 | novela ZZVZZ: regresni zahtevki | sklop 12 (37, 38, 62) | dopusten | – | zdravstvena blagajna |
 | 8 | interventni zakon: DDV na energente | sklop 13 (39–41) | izvzet | – | proračun (DDV) |
 | 9 | interventni zakon: začasna ureditev gostinstva in kratkotrajnega najema | sklop 14 (42–46) | dopusten | – | – |
@@ -56,6 +61,28 @@ Zakoni 2a, 3 in 4 posegajo v pokojninsko blagajno, zakoni 2a, 6a, 6b in 7 v zdra
 delijo blagajno, je smiselno sprejeti ob skupni oceni Fiskalnega sveta ali ministrstva za finance,
 čeprav so ločeni. Zakona 8 in 9
 sta začasna. Ostali so trajni in sistemski.
+
+## Usklajena delitev
+
+Dva para zakonov delita, kar je v ZIURS pravno povezano. Lastna analitična presoja:
+
+- **2a in 2b (kapica in osnove za pravice).** Kapica brez usklajenih osnov za pravice je po ZPS in Vladi
+  neizvedljiva. Zakon 2b mora zato veljati pred 2a ali hkrati z njim. Če bi zakon 2a začel veljati brez
+  2b, ker bi bil 2b na referendumu zadržan ali zavrnjen, bi nastalo prav neusklajeno stanje, ki ga
+  delitev hoče preprečiti. Zato zaporedje: najprej 2b, nato 2a. Pogojevanje začetka uporabe 2a z
+  izidom referenduma o 2b bi referendumu dalo učinek na izvzeto vsebino; to je napetost, ki jo opisuje
+  odklonilno mnenje sodnika Starmana ([`../evidence/constitutional-court.md`](../evidence/constitutional-court.md)).
+  Ali je tak pogoj ustavno dopusten, ni preverjeno.
+- **6a in 6b (zdravstvo).** Novi 53.b člen ZZDej (33. člen) in njegova prehodna določba (prvi odstavek
+  60. člena, sprejeto besedilo str. 22, preverjeno ob sliki strani) gresta v 6a; novi 53.c člen (34. člen)
+  in drugi odstavek 60. člena v 6b. Vez 33–34 iz popisa (oba člena urejata dodatno delo zaposlenih v
+  javnih zavodih, soglasja in podjemne pogodbe) postane vez med zakonoma. V besedilni plasti
+  sprejetega besedila (str. 12–15) se nova člena drug na drugega ne sklicujeta, zato lahko 6a pravno
+  velja brez 6b; če bi bil 6b zavrnjen, bi ostal v veljavi dosedanji 53.c
+  člen ob novem 53.b. Ali je ta kombinacija vsebinsko usklajena, mora presoditi predlagatelj.
+
+Prva različica je obe delitvi izvedla brez tega opisa in 60. člen v celoti uvrstila v 6b (neodvisna
+pregleda Codex R4 in Gemini P2-2).
 
 ## Zaporedje in hkratnost
 
