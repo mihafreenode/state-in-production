@@ -2,9 +2,10 @@
 
 **Slovenija, ZIURS 2026.** Prva študija primera projekta [State in Production](../../README.md).
 
-> **Stanje: raziskava poteka.** Viri so zbrani, sprejeto besedilo je popisano po členih,
-> primerjan je s prvotnim predlogom in spremembe so izsledene do amandmajev. Sklepov
-> raziskave še ni; poročilo in članek še nista objavljena.
+> **Stanje: prva različica rezultatov, pred neodvisnim pregledom.** Popis sprememb, analiza
+> odvisnosti, javnofinančne ocene, študija kapice, pregled hipotez, poročilo, povzetek in esej so
+> objavljeni kot različica 1. Niso pravno mnenje in še niso pregledani od pravnika, ekonomista ali
+> zunanjih pregledovalcev (Codex, Gemini).
 
 ## Za kaj gre
 

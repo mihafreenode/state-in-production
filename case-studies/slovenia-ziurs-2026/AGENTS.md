@@ -100,5 +100,10 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   the limits of the engineering analogy, the report (A), summary (B), critical review (H)
   and article (I). Still open: the four unreconciled index notes in the manifest, OECD/EC/IMF
   sources, the literature on high-skill mobility for the cap.
-- No conclusions of the research yet, no deliverables.
+- Deliverables, version 1: `report/report.md` (A), `report/executive-summary.md` (B),
+  `evidence/change-manifest.md` (C), the evidence register in `evidence/` (D),
+  `report/hypothesis-review.md` (E), `evidence/dependencies.md` (F),
+  `report/alternative-architecture.md` (G), `article/essay.md` (I). The critical review (H) is
+  being written by a fresh-context reviewer. None is reviewed by a lawyer, an economist or the
+  external reviewers yet.
 - The referendum on the act is called for 6 December 2026.
