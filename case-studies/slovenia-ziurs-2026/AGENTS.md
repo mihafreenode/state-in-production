@@ -52,6 +52,7 @@ node ../../tools/check-articles.mjs sources/files/dz-15x-2839512cd88e-1.pdf evid
 node ../../tools/ocr.mjs --scans                      # recognise scanned sources
 node tools/compare-bill.mjs                           # bill against adopted text, per article
 node tools/check-references.mjs                       # the act's references to its own articles
+node tools/amendments-index.mjs                       # committee amendments; proposed wording in the adopted text
 ```
 
 ## Status, 30 November 2026
@@ -65,6 +66,8 @@ node tools/check-references.mjs                       # the act's references to 
   the adopted text structurally (59 articles became 63) and says where they differ.
   `evidence/ziurs-changes-in-procedure.csv` records what changed in each differing
   article (18 substantive changes). `evidence/structural-integrity.md` holds the
-  reference check. Next: trace each change to its amendment and stated reason.
+  reference check. `evidence/amendment-provenance.md` is a first mechanical pass over the committee
+  amendments. Next: link each substantive change to its amendment, the committee
+  decision and the stated reason, as an inquiry record.
 - No findings, no model, no deliverables.
 - The referendum on the act is called for 6 December 2026.

@@ -65,6 +65,22 @@ reading), **C** reusable reasoning procedure, **D** human expert judgment.
 - **Would need.** A list of dated provisions with their trigger, compared with a supplied
   or hypothetical entry-into-force date.
 
+## 4. Is the wording an amendment proposed in the adopted text? — built, case-specific
+
+- **Problem.** Tracing 18 substantive changes to their amendments by reading 31 pages of
+  amendments against 23 pages of adopted text.
+- **Kind.** B. Whether a quoted passage occurs verbatim in another text is mechanical.
+  Whether that amendment is the origin, and whether it was adopted, is not.
+- **What exists.** `amendments-index.mjs` in the ZIURS case study
+  ([reading](../case-studies/slovenia-ziurs-2026/evidence/amendment-provenance.md)).
+- **What the research showed.** It separated proposers sharply on the first run. It also
+  misreads: 12 of 92 entries have no recognised proposer, and an amendment that replaces
+  a whole article containing nested quotation marks is only partly captured, which shows
+  as "not found". A miss is therefore not evidence of rejection.
+- **Would make it trustworthy.** Parsing nested quotations; joining with the committee
+  report and the recorded votes for the actual decision. No tests yet; it stays in the
+  case study until it has them.
+
 ## What is not here
 
 Dependency graphs, regression scenarios, fiscal consistency checks and review coverage

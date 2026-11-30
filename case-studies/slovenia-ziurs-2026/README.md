@@ -44,6 +44,7 @@ politične odločitve. Celotna naloga je shranjena dobesedno:
 | Poročilo, povzetek, članek | še ni |
 | [Popis sprejetega besedila po členih](evidence/README.md) | 63 členov: kaj vsak določa, katero določbo spreminja in od kdaj velja |
 | [Primerjava predloga in sprejetega besedila](evidence/bill-vs-adopted.md) | predlog je imel 59 členov, sprejeti zakon 63; popisanih je 18 vsebinskih sprememb med postopkom |
+| [Od kod sprejeto besedilo](evidence/amendment-provenance.md) | prvi, strojni korak: 92 amandmajev v odboru, vloženih 6. in 7. maja 2026; katero predlagano besedilo je v zakonu |
 | [Strukturna celovitost besedila](evidence/structural-integrity.md) | strojno preverjeni notranji sklici; ena potrjena redakcijska napaka (sklic v 41. členu) |
 | [Zbrani viri](sources/README.md) | 107 virov, med njimi celoten zakonodajni spis Državnega zbora |
 
