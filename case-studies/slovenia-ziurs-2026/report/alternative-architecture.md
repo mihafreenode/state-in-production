@@ -2,7 +2,8 @@
 
 **English abstract.** How the same political goals could have been organised as smaller, self-contained
 acts, without slowing them down. The proposal starts from the 14 legally linked clusters of the change
-manifest and groups them into nine acts. Its organising principles:
+manifest and groups them into eleven acts (revised after the critical review, which found that two
+proposed acts again mixed referendum-exempt and non-exempt content). Its organising principles:
 - separate legal fields;
 - separate referendum-exempt from non-exempt content, which the Constitutional Court called a simple
   drafting task;
@@ -40,16 +41,18 @@ vsebine) in [`../evidence/fiscal-estimates.md`](../evidence/fiscal-estimates.md)
 | # | zakon (delovni naslov) | sklopi in členi ZIURS | referendum | zunanje odvisnosti, ki jih je treba vključiti | fiskalna vez |
 | --- | --- | --- | --- | --- | --- |
 | 1 | novela ZDoh-2 in ZPZR: normiranci, najem | sklop 1 (2–13, 48–51) | izvzet (davki) | – | proračun |
-| 2 | novela ZPSV: najvišja osnova za prispevke | sklop 2 (14, 52) | izvzet (prispevki) | osnove za pravice v ZPIZ-2, ZZVZZ, ZSDP-1, ZUTD (ZPS, Vlada) | pokojninska in zdravstvena blagajna |
+| 2a | novela ZPSV: najvišja osnova za prispevke | sklop 2 (14, 52) | izvzet (prispevki) | – | pokojninska in zdravstvena blagajna |
+| 2b | usklajene spremembe osnov za pravice (ZPIZ-2, ZZVZZ, ZSDP-1, ZUTD), isti dan kot 2a | ni v ZIURS; zunanje odvisnosti kapice (ZPS, Vlada) | dopusten | sam je ta odvisnost | iste blagajne |
 | 3 | novela ZPIZ-2 in ZDR-1: delo po izpolnitvi pogojev za pokojnino | sklop 3 (15–20, 24, 53, 56) | dopusten | – | pokojninska blagajna |
 | 4 | novela ZPIZ-2 in ZDOsk-1: samozaposleni in dolgotrajna oskrba | sklop 4 (21–23, 54, 55) | dopusten (po presoji US) | – | pokojninska blagajna, blagajna DO |
 | 5 | novela ZDDV-1: DDV na osnovna živila | sklop 5 (25, 26, 57–59) | izvzet | – | proračun (DDV) |
-| 6 | novela ZZDej in ZDIUPZ: zdravstvena dejavnost | sklopi 6–11 (27–36, 47, 60, 61) | dopusten, razen 33. člena | – | zdravstvena blagajna |
+| 6a | novela ZZDej: odprava ugotovljene protiustavnosti | 33. člen | izvzet (četrta alineja, US 53. točka) | – | zdravstvena blagajna |
+| 6b | novela ZZDej in ZDIUPZ: druge spremembe zdravstvene dejavnosti | sklopi 6–11 brez 33. člena (27–32, 34–36, 47, 60, 61) | dopusten | – | zdravstvena blagajna |
 | 7 | novela ZZVZZ: regresni zahtevki | sklop 12 (37, 38, 62) | dopusten | – | zdravstvena blagajna |
 | 8 | interventni zakon: DDV na energente | sklop 13 (39–41) | izvzet | – | proračun (DDV) |
 | 9 | interventni zakon: začasna ureditev gostinstva in kratkotrajnega najema | sklop 14 (42–46) | dopusten | – | – |
 
-Zakoni 2, 3 in 4 posegajo v pokojninsko blagajno, zakoni 2, 6 in 7 v zdravstveno. Zakone, ki si
+Zakoni 2a, 3 in 4 posegajo v pokojninsko blagajno, zakoni 2a, 6a, 6b in 7 v zdravstveno. Zakone, ki si
 delijo blagajno, je smiselno sprejeti ob skupni oceni Fiskalnega sveta ali ministrstva za finance,
 čeprav so ločeni. Zakona 8 in 9
 sta začasna. Ostali so trajni in sistemski.
@@ -59,20 +62,20 @@ sta začasna. Ostali so trajni in sistemski.
 Lastna analitična presoja na podlagi popisa:
 - **Isti dan je mogoče.** Zakoni 1, 5 in 8 nimajo medsebojnih ali zunanjih odvisnosti in bi lahko
   šli skozi isto sejo kot ZIURS, z istim dnem uveljavitve.
-- **Najprej usklajevanje.** Zakon 2 zahteva usklajene spremembe pravil o osnovah za pravice. Brez
+- **Najprej usklajevanje.** Zakon 2a zahteva usklajene spremembe pravil o osnovah za pravice (zakon 2b). Brez
   njih je po ZPS in Vladi neizvedljiv. To je razlog za več časa, ne za omnibus.
 - **Socialni dialog.** Zakona 3 in 4 posegata v pokojninski sistem in delovna razmerja, ki ju
   obravnava Ekonomsko-socialni svet. Tam je časovno najzahtevnejši korak socialni dialog. Ali bi ta
   potekal, je politično vprašanje; zakonodajna arhitektura ga ne nadomesti.
-- **Zdravstvo.** Zakon 6 popravlja nedavno reformo (ZZDej-N, 2025). Prehodne roke je treba
+- **Zdravstvo.** Zakona 6a in 6b popravljata nedavno reformo (ZZDej-N, 2025). Prehodne roke je treba
   uskladiti z datumi te reforme, ki so po popisu deloma že potekli.
 
 ## Primerjava arhitektur
 
 | arhitektura | koristi | stroški in tveganja | kdaj je primerna |
 | --- | --- | --- | --- |
-| **en omnibus zakon (dejansko stanje)** | en postopek, en politični dogovor, ena seja; omogoča pakete kompromisov | volivec in poslanec odločata o celoti; referendum o izvzetih vsebinah skupaj z drugimi; napake se lahko skrijejo v obsegu; težje pripisovanje odgovornosti za posamezen ukrep | ko so deli res pravno ali operativno neločljivi, ali ko je paket pogoj političnega dogovora in to izrecno povemo |
-| **vzporedni sistemski zakoni** (tabela zgoraj) | granularno glasovanje; ločeni referendumi; jasna odgovornost; vsak zakon dobi svojo obrazložitev in oceno | več dokumentov in mnenj ZPS; tveganje, da se politični paket razpade, ko so glasovanja ločena | ko so deli ločljivi in ko je politični dogovor dovolj trden, da prenese ločena glasovanja |
+| **en omnibus zakon (dejansko stanje)** | en postopek, en politični dogovor, ena seja; omogoča pakete kompromisov; ob zavrnitvi na referendumu enoletna prepoved velja za vse vsebine hkrati (25. člen ZRLI, US 64. točka) | volivec in poslanec odločata o celoti; referendum o izvzetih vsebinah skupaj z drugimi; napake se lahko skrijejo v obsegu; težje pripisovanje odgovornosti za posamezen ukrep | ko so deli res pravno ali operativno neločljivi, ali ko je paket pogoj političnega dogovora in to izrecno povemo |
+| **vzporedni sistemski zakoni** (tabela zgoraj) | granularno glasovanje; ločeni referendumi, a po zavrnitvi velja enoletna prepoved le za zavrnjeno vsebino (25. člen ZRLI, US 64. točka); jasna odgovornost; vsak zakon dobi svojo obrazložitev in oceno | več dokumentov in mnenj ZPS; tveganje, da se politični paket razpade, ko so glasovanja ločena | ko so deli ločljivi in ko je politični dogovor dovolj trden, da prenese ločena glasovanja |
 | **postopno zaporedje** | čas za učenje med koraki, spremljanje učinkov prvih ukrepov | počasneje; izguba političnega momenta; tveganje, da se kasnejši koraki ne zgodijo | ko so učinki negotovi in ko so na voljo kazalniki za spremljanje |
 | **sistemski zakoni in ozek interventni zakon** | nujni in začasni ukrepi (DDV na energente) gredo hitro, sistemske spremembe v redne postopke | dve hitrosti; interventni zakon se lahko spet razširi | ko obstaja dokazana časovna nujnost za del ukrepov; pri ZIURS po popisu le za začasne ukrepe |
 

@@ -205,9 +205,11 @@ Podrobno v [`../evidence/cap-study.md`](../evidence/cap-study.md). Oktobra 2025 
 Kdo je večina upravičencev, brez individualnih podatkov ni mogoče reči. Prag je nominalen, zato se
 krog upravičencev z rastjo plač širi.
 
-Dva argumenta zagovornikov imata oporo:
-- pokojninske pravice so že omejene z najvišjo pokojninsko osnovo (5.159,12 EUR), zato kapica zmanjša
-  prispevke nad točko, kjer pravice ne rastejo več;
+Argumenta zagovornikov:
+- pokojninske pravice so omejene z najvišjo pokojninsko osnovo (5.159,12 EUR). Ta je izražena v neto
+  vrednosti: osnove se po 30. členu ZPIZ-2 zmanjšajo za davke in prispevke po povprečni stopnji.
+  Ali je bruto plača 7.500 EUR nad mejo, kjer pravice ne rastejo več, je odvisno od te stopnje, ki
+  je ne poznamo. Če ni, bi kapica znižala tudi pravice. Odprto;
 - empirična literatura kaže, da se tuji visoko plačani močno odzivajo na davke. Za domače je odziv
   majhen, kapica pa ni omejena na prišleke.
 
@@ -236,7 +238,9 @@ Podrobno v [`../evidence/dependencies.md`](../evidence/dependencies.md) (rezulta
 parov le skupne blagajne in cilji. Najbolj povezan sklop je polna pokojnina ob delu skupaj s
 prenehanjem pogodbe po 119.a ZDR-1.
 
-Alternativa: devet manjših zakonov, ki bi lahko šli skozi isto sejo:
+Alternativa: enajst manjših zakonov. Trije (dohodnina, DDV na živila, DDV na energente) bi lahko šli
+skozi isto sejo kot ZIURS; drugi zahtevajo usklajevanje ali socialni dialog. Ločljivost temelji na
+pregledu 30 od 91 parov sklopov in ne pomeni samozadostnosti. Načela:
 - izvzete vsebine posebej;
 - skupna fiskalna presoja za zakone na isti blagajni;
 - ozek interventni zakon le za začasne ukrepe.
@@ -290,7 +294,8 @@ paket. Ta raziskava jih uporablja za način sprejemanja, ne za vsebino ukrepov.
 
 **Za zakon:**
 - obremenitev dela je visoka, tudi pri visokih plačah (UMAR);
-- nad najvišjo pokojninsko osnovo prispevki ne kupujejo pravic;
+- po navedbi Vlade visoko plačani vplačajo več, kot dobijo v pravicah (najvišja pokojninska osnova);
+  ali kapica pri 7.500 EUR zadene prav ta del, je odprto;
 - tuji visoko plačani se odzivajo na davke;
 - starejši zapuščajo trg dela zgodaj (UMAR);
 - po navedbi predlagateljev je zakon nujen odziv na poslabšanje gospodarskega položaja, odhajanje
@@ -298,12 +303,16 @@ paket. Ta raziskava jih uporablja za način sprejemanja, ne za vsebino ukrepov.
 - izbira tehnike je v polju presoje zakonodajalca (US).
 
 **Proti zakonu:**
-- noben model Fiskalnega sveta ne pokaže samofinanciranja, dolg naraste;
-- razbremenitev ni financirana tako, kot priporoča UMAR;
-- večina tipičnih razvojnih inženirjev je pod pragom kapice;
-- sindikati, ZZZS, Svet ZPIZ, Vlada in ZPS so opozorili na tveganja, večina ni upoštevana;
-- postopek je bil po trajanju primerljiv z nujnim, socialni dialog ni bil izveden;
-- Ustavno sodišče je ugotovilo ogrožanje pravice do referenduma.
+- noben model Fiskalnega sveta ne pokaže samofinanciranja, dolg naraste (rezultat modelov);
+- razbremenitev ni financirana tako, kot priporoča UMAR (strokovna ocena UMAR);
+- tipični razvojni inženirji so pod pragom kapice (podatki SURS);
+- sindikati, ZZZS, Svet ZPIZ, Vlada in ZPS so opozorili na tveganja. Od petih izsledenih pripomb ZPS so
+  bile tri upoštevane, ena delno, ena ne; ZZZS je bil upoštevan pri dveh predlogih;
+- po navedbi sindikatov in Interesne skupine delojemalcev socialni dialog ni bil omogočen;
+  predlagatelji navajajo, da so ga sindikati zavrnili (oboje navedbe);
+- postopek je bil po trajanju bližje nujnim kot rednim (majhen vzorec);
+- Ustavno sodišče je ugotovilo, da je sklep Državnega zbora o nedopustnosti referenduma ogrozil
+  pravico do referenduma (61. točka), potem ko je zakonodajalec združil izvzete in neizvzete vsebine.
 
 Pri vsakem argumentu so predpostavke in dokazi v navedenih dokumentih. Strokovno utemeljene argumente
 ločujemo od političnih navedb: navedbe strank in deležnikov so označene kot navedbe.

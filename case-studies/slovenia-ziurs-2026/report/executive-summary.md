@@ -63,7 +63,8 @@ ne zadeva tipične plače:
 - pri direktorjih in kontrolorjih zračnega prometa več kot polovica.
 
 Za kapico govorita dva argumenta:
-- prispevki nad določeno plačo že zdaj ne povečujejo pokojnine;
+- pokojnina je že zdaj omejena navzgor, zato prispevki nad določeno plačo ne povečujejo pokojnine;
+  ali je ta meja pod 7.500 EUR ali nad njo, ni ugotovljeno;
 - tuji visoko plačani strokovnjaki se po raziskavah močno odzivajo na davke.
 
 Proti govori, da je odziv domačih strokovnjakov majhen in da kapica ni omejena na prišleke.
@@ -80,10 +81,12 @@ decembra 2026, glasuje se o celotnem zakonu.
 
 - **Zakon ni enota.** Njegovih 63 členov se razdeli na 14 sklopov, ki pravno ne potrebujejo drug
   drugega. Povezujejo jih skupni javni denar in politični cilji. Isti cilji bi bili dosegljivi z
-  devetimi manjšimi zakoni, sprejetimi na isti seji, kar bi omogočilo ločeno odločanje.
-- **Pri hitrem in obsežnem zakonu se napake lažje skrijejo.** Raziskava je našla roke, ki jih je
-  prehitel referendum, vrzeli pri upokojencih, ki delajo, in redakcijske napake. Podobne napake se
-  lahko zgodijo tudi pri manjših zakonih, pri obsežnih pa jih je težje opaziti.
+  več manjšimi zakoni. Nekatere bi lahko sprejeli na isti seji, druge šele po uskladitvi z zakoni o
+  socialnih zavarovanjih ali po socialnem dialogu. To bi omogočilo ločeno odločanje. Ugotovitev
+  temelji na pregledu dela povezav in jo mora potrditi pravnik.
+- **V zakonu so napake in vrzeli.** Raziskava je našla roke, ki jih je prehitel referendum, vrzeli
+  pri upokojencih, ki delajo, in redakcijske napake. Ali so posledica obsega in hitrosti, ni
+  dokazano: drugih zakonov nismo pregledali enako natančno.
 - **Programsko inženirstvo pomaga, a le deloma.** Ločevanje sprememb, disciplina pri nujnih
   spremembah in spremljanje učinkov so prenosljivi. Država pa ni program: zakona ni mogoče preizkusiti
   na delu ljudi in razveljavitev ne povrne prenehanih zaposlitev.

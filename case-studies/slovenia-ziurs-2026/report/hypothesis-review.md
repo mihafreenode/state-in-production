@@ -107,8 +107,9 @@ elektrotehnike in elektronike, razvijalcih programske opreme in sistemskih anali
   argument zagovornikov.
 - Prag je nominalen. Z rastjo plač se bo krog upravičencev širil; Fiskalni svet za leto 2027
   ocenjuje skoraj 22 tisoč upravičencev.
-- Nad najvišjo pokojninsko osnovo (5.159,12 EUR) prispevki ne povečujejo pravic. Kapica ta del
-  zmanjša, kar je mogoč argument ekvivalence.
+- Nad najvišjo pokojninsko osnovo (5.159,12 EUR, neto vrednost) prispevki ne povečujejo pravic. Ali
+  kapica pri 7.500 EUR bruto zmanjša le ta del ali tudi pravice, je odvisno od povprečne stopnje
+  davkov in prispevkov iz 30. člena ZPIZ-2 in je odprto.
 
 **Negotovost.**
 - Števila upravičencev po poklicih ni. Kdo je večina upravičencev, ni ugotovljeno.
@@ -141,7 +142,8 @@ kapico, za ostalo neugotovljeno.
 - morebitno neskladje v ZDOsk-1 in mogočo napako v 145.a členu ZPIZ-2;
 - zastarel sklic v 41. členu in redakcijske spremembe po glasovanju.
 
-Ustavno sodišče je ugotovilo, da je združitev vsebin ogrozila pravico do referenduma
+Ustavno sodišče je ugotovilo, da je sklep o nedopustnosti referenduma ogrozil pravico do
+referenduma; dilemo je pripisalo združitvi izvzetih in neizvzetih vsebin
 ([`constitutional-court.md`](../evidence/constitutional-court.md)). Sedem členov ima visoko
 zahtevnost izvedbe.
 

@@ -16,8 +16,9 @@ benefit directly. It does not tell us who most beneficiaries are, because SURS p
 distributions within occupations, not head counts above the threshold.
 
 Two points cut the other way. Pension rights are already capped: the maximum pension base was
-EUR 5,159.12 from March 2026. High earners pay contributions on income that earns them no
-further pension. The Government calls this solidarity; the cap's supporters can call it a
+EUR 5,159.12 from March 2026, a net-equivalent amount. Whether the EUR 7,500 gross cap removes only
+contributions that earn no further pension, or also reduces rights, depends on the average tax and
+contribution rate used to convert gross to net, which we have not captured. The Government calls this solidarity; the cap's supporters can call it a
 mismatch between contributions and benefits. And the empirical literature finds that top
 earners' location responds strongly to taxes for foreigners, with elasticities around 1 or
 higher, but weakly for domestic workers. The cap is not targeted at newcomers.
@@ -53,8 +54,11 @@ Iz tega izhajata dve branji istega dejstva, ki ju ta študija ne razreši:
   delo visoko usposobljenih. Kapica pri 7.500 EUR bi ta del zmanjšala, pravic pa ne bi
   zmanjšala, če je bruto plača 7.500 EUR že nad mejo, ki določa najvišjo pokojninsko osnovo.
 
-Odprto je, kako ZPIZ-2 iz bruto plač izračuna pokojninsko osnovo. Zato ni preverjeno, ali je
-bruto plača 7.500 EUR res nad mejo, ki jo določa najvišja osnova 5.159,12 EUR. Odvisno je tudi
+Po 30. členu ZPIZ-2 v besedilu ZPIZ-2O (`ul-2025-90-zpiz2o`) se osnove za izračun pokojninske osnove
+zmanjšajo za davke in prispevke po povprečni stopnji, ki jo določi minister. Najvišja pokojninska
+osnova je torej neto vrednost. Kapica pravic ne zniža le, če je 7.500 EUR × (1 − povprečna stopnja)
+vsaj 5.159,12 EUR. Povprečne stopnje nismo zajeli, zato je odprto, ali kapica znižuje pravice.
+(Popravek po kritičnem pregledu: prejšnja različica je ekvivalenco predstavila kot verjetno.) Odvisno je tudi
 od tega, kako sta urejena nadomestila iz zdravstvenega zavarovanja in zavarovanja za brezposelnost.
 ZPS je opozorila, da pravila o osnovah v teh zakonih niso usklajena s kapico
 ([`change-manifest.md`](change-manifest.md), vrstica 14).

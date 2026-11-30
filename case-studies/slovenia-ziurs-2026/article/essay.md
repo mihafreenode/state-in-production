@@ -114,7 +114,9 @@ Novo bi bilo, da veljajo enako za vsakega predlagatelja in vsako vlado:
 7. Roki v zakonih, ki so lahko predmet referenduma, se štejejo od uveljavitve, ne od koledarskega
    datuma.
 
-Več manjših zakonov ni nujno počasnejše. Lahko gredo skozi isto sejo in začnejo veljati isti dan.
+Več manjših zakonov ni nujno počasnejše. Tisti, ki ne potrebujejo usklajevanja, lahko gredo skozi
+isto sejo in začnejo veljati isti dan. Drugi zahtevajo več časa, vendar zaradi vsebine, ne zaradi
+ločitve.
 Razlika je v tem, da vsakega lahko preberemo, o vsakem lahko odločimo posebej in za vsakega vemo,
 kdo zanj odgovarja.
 
