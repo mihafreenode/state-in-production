@@ -1,0 +1,35 @@
+measure,component,articles_adopted,estimator,object,year,basis,value,unit,source,locator,kind,note
+normiranci,polni s.p.,"2., 3.",predlagatelji,predlog,letno,statično,24,mio EUR,dz-15x-232cf9f433bc-1,str. 18,model result,
+normiranci,popoldanski s.p.,"2., 3.",predlagatelji,predlog,letno,statično,35,mio EUR,dz-15x-232cf9f433bc-1,str. 18,model result,
+normiranci,,"2., 3.",Vlada,predlog,letno,statično,60–100,mio EUR,dz-15x-59cf07104085-2,str. 7,model result,"»več kot 67« ob nespremenjenem številu zavezancev; razpon upošteva rast števila"
+normiranci,,"2., 3.",Fiskalni svet,sprejeto besedilo,2027,statično,79,mio EUR,fs-2026-09-analiza-ziurs,"str. 4, Tabela 1.1",model result,
+najem,,4.,predlagatelji,predlog,letno,statično,30,mio EUR,dz-15x-232cf9f433bc-1,str. 18,model result,
+najem,,4.,Vlada,predlog,letno,statično,30,mio EUR,dz-15x-59cf07104085-2,str. 7,model result,
+najem,,4.,Fiskalni svet,sprejeto besedilo,2027,statično,40,mio EUR,fs-2026-09-analiza-ziurs,"str. 4, Tabela 1.1",model result,brez 5 % stopnje za določene skupine (ni podatkov)
+kapica,,14.,predlagatelji,predlog,letno,statično,55.7,mio EUR,dz-15x-232cf9f433bc-1,str. 18,model result,
+kapica,,14.,Vlada,predlog,letno,statično,146,mio EUR,dz-15x-59cf07104085-2,str. 18,model result,"neto: ZPIZ −106, ZZZS −67, proračun +27 (dohodnina); podatki odmere 2023; 1,2 % zavezancev s plačo"
+kapica,,14.,Fiskalni svet,sprejeto besedilo,2027,statično,265,mio EUR,fs-2026-09-analiza-ziurs,"str. 4, Tabela 1.1; str. 5–6",model result,"primerljivo z ocenama ZPIZ in ZZZS; brez prihranka države kot delodajalca (okoli 2 tisoč zaposlenih nad pragom); upravičencev okoli 22 tisoč v 2027"
+polna pokojnina ob delu,,19.,predlagatelji,predlog,letno,statično,0,mio EUR,dz-15x-232cf9f433bc-1,str. 18,model result,ukrep v oceni ni naveden; ocena pravi: »nima drugih finančnih posledic«
+polna pokojnina ob delu,,19.,Fiskalni svet,sprejeto besedilo,2027,statično,257,mio EUR,fs-2026-09-analiza-ziurs,"str. 4, Tabela 1.1; str. 6",model result,skoraj enako oceni ZPIZ; odvisno od števila oseb in 24. člena (prenehanje pogodbe)
+mikro s.p.,,21.,predlagatelji,predlog,letno,statično,90,mio EUR,dz-15x-232cf9f433bc-1,str. 18,model result,
+mikro s.p.,,21.,Vlada,predlog,letno,statično,70,mio EUR,dz-15x-59cf07104085-2,str. 27,model result,okoli 22.000 zavezancev
+mikro s.p.,,21.,Fiskalni svet,sprejeto besedilo,2027,statično,132,mio EUR,fs-2026-09-analiza-ziurs,"str. 4, Tabela 1.1; str. 6",model result,"okoli 26 tisoč oseb (ZZZS: 22 tisoč); ukrep največ 24 mesecev"
+dolgotrajna oskrba,,"22., 23.",predlagatelji,predlog,letno,statično,65,mio EUR,dz-15x-232cf9f433bc-1,str. 18,model result,predlog: ukinitev za postranski poklic in za upokojence
+dolgotrajna oskrba,postranski poklic,"22., 23.",Vlada,predlog,letno,statično,6.3,mio EUR,dz-15x-59cf07104085-2,str. 30,model result,ocena ZZZS
+dolgotrajna oskrba,upokojenci,"22., 23.",Vlada,predlog,letno,statično,70,mio EUR,dz-15x-59cf07104085-2,str. 30,model result,"prispevek upokojencev v blagajni dolgotrajne oskrbe; po predlogu bi ga plačeval ZPIZ, zato Vlada to opiše kot prenos bremena, ne kot izpad"
+dolgotrajna oskrba,,"22., 23.",Fiskalni svet,sprejeto besedilo,2027,statično,81,mio EUR,fs-2026-09-analiza-ziurs,"str. 4, Tabela 1.1; str. 6",model result,sprejeto besedilo prispevek od pokojnin ukine (amandma k 22. členu)
+DDV hrana,,"25., 26.",predlagatelji,predlog,letno,statično,100,mio EUR,dz-15x-232cf9f433bc-1,str. 18,model result,
+DDV hrana,,"25., 26.",Vlada,predlog,letno,statično,do 100,mio EUR,dz-15x-59cf07104085-2,str. 37,model result,"Vlada se z oceno predlagateljev »lahko strinja«; razbremenitev potrošnika okoli 3 EUR na mesec"
+DDV hrana,,"25., 26.",Fiskalni svet,sprejeto besedilo,2027,statično,159,mio EUR,fs-2026-09-analiza-ziurs,"str. 4, Tabela 1.1; str. 7",model result,predpostavlja popoln prenos v cene
+DDV energenti,,40.,predlagatelji,predlog,9 mesecev,statično,172,mio EUR,dz-15x-232cf9f433bc-1,str. 18,model result,začasno
+DDV energenti,,40.,Vlada,predlog,9 mesecev,statično,130,mio EUR,dz-15x-59cf07104085-2,str. 38,model result,
+DDV energenti,,40.,Fiskalni svet,sprejeto besedilo,2027,statično,183,mio EUR,fs-2026-09-analiza-ziurs,"str. 4, Tabela 1.1",model result,enkraten učinek za 9 mesecev
+skupaj,,,predlagatelji,predlog,letno,statično,571.7,mio EUR,dz-15x-232cf9f433bc-1,str. 18,model result,"v letu 2026 284; po izteku DDV na energente okoli 399,7"
+skupaj,,,Fiskalni svet,sprejeto besedilo,2027,statično,1195,mio EUR,fs-2026-09-analiza-ziurs,"str. 4, Tabela 1.1",model result,"1,48 % BDP; vključuje začasne ukrepe, ni trajni letni strošek"
+primanjkljaj prvo leto,,,Fiskalni svet,sprejeto besedilo,1. leto,dinamično (multiplikatorji),0.7–1.4,% BDP,fs-2026-09-analiza-ziurs,str. 10,model result,glede na scenarij brez ukrepov
+primanjkljaj po 10 letih,,,Fiskalni svet,sprejeto besedilo,10. leto,dinamično (multiplikatorji),0.3–1.0,% BDP,fs-2026-09-analiza-ziurs,str. 10,model result,
+primanjkljaj prvo leto,,,Fiskalni svet,sprejeto besedilo,1. leto,dinamično (modela SVAR in QUEST),0.8–1.2,% BDP,fs-2026-09-analiza-ziurs,str. 10,model result,ob reakcijski funkciji fiskalne politike
+primanjkljaj po 10 letih,,,Fiskalni svet,sprejeto besedilo,10. leto,dinamično (modela SVAR in QUEST),0.2–1.1,% BDP,fs-2026-09-analiza-ziurs,str. 10,model result,ob reakcijski funkciji; brez nje se po SVAR primanjkljaj dolgoročno še poglobi
+dolg po 10 letih,,,Fiskalni svet,sprejeto besedilo,10. leto,dinamično (multiplikatorji),8,o. t. BDP,fs-2026-09-analiza-ziurs,"str. 3, 10",model result,»dobrih 8 o. t.« v povprečju ocen; najnižja ocena modelov »slabi 2 o. t.«
+BDP po 10 letih,,,Fiskalni svet,sprejeto besedilo,10. leto,dinamično (multiplikatorji),0.9 (0.2–1.6),% realnega BDP,fs-2026-09-analiza-ziurs,str. 10,model result,brez ocene Neck et al. (2021) z negativnim učinkom
+multiplikator za samofinanciranje,,,Fiskalni svet,sprejeto besedilo,,dinamično,nad 2,multiplikator,fs-2026-09-analiza-ziurs,"str. 9 (prag), str. 8 (povprečja)",model result,uporabljena povprečja: kratkoročno 0,4 in dolgoročno 0,8; za Slovenijo 0,3 in 0,4

@@ -89,7 +89,9 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   from the Gazette (current 40.a člen ZPIZ-2: working days; ZIURS deletes it and sets
   calendar days). `evidence/timeline.md` reconstructs the procedure from filing to referendum
   (`tools/timeline.mjs`); the National Council materials are captured and in it.
-  Next: the Fiscal Council and interest groups, the Constitutional Court decision
+  `evidence/fiscal-estimates.md` lines up the static estimates of the proposers, the
+  Government and the Fiscal Council (`tools/fiscal-compare.mjs`) and the Council's
+  dynamic results. Next: interest groups, the Constitutional Court decision
   U-I-106/26, then the change manifest with prior law.
 - No conclusions of the research yet, no deliverables.
 - The referendum on the act is called for 6 December 2026.
