@@ -49,7 +49,7 @@ politične odločitve. Celotna naloga je shranjena dobesedno:
 | [Pripombe ZZZS in Sveta ZPIZ](evidence/participants-objections.md) | upoštevana sta dva predloga ZZZS (ustavitev pokojnine ob daljši bolniški, podatki ZPIZ delodajalcu); ZZZS je po amandmaju o dolgotrajni oskrbi opozoril na izpad, ki ga ocenjuje na 74 milijonov evrov letno; vsi trije ukrepi, ki jim je nasprotoval Svet ZPIZ, so v zakonu |
 | [Amandmaji v odboru, strojno](evidence/amendment-provenance.md) | 92 amandmajev, vloženih 6. in 7. maja 2026 |
 | [Strukturna celovitost besedila](evidence/structural-integrity.md) | strojno preverjeni notranji sklici; ena potrjena redakcijska napaka (sklic v 41. členu) |
-| [Zbrani viri](sources/README.md) | 109 virov, med njimi celoten zakonodajni spis Državnega zbora |
+| [Zbrani viri](sources/README.md) | 113 virov, med njimi celoten zakonodajni spis Državnega zbora |
 
 Popis pove, kaj v zakonu piše. O učinkih še ne pove ničesar.
 

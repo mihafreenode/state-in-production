@@ -9,8 +9,11 @@ names ZZZS:
 - payment of the full pension stops during long sick leave;
 - employers may obtain retirement data from ZPIZ.
 
-The threshold differs. ZZZS proposed 30 working days, which it described as the current rule,
-and the act sets 30 calendar days. Everything else ZZZS asked for was not taken up: deleting
+The threshold differs. ZZZS proposed 30 working days and described that as the current rule.
+It is: the current rule is in article 40.a(3) of ZPIZ-2, not in 39.a as first assumed, and the
+official consolidated text was checked. The act deletes 40.a and sets 30 calendar days for the
+new full payment. Our own reading, not a defect, is that the threshold becomes shorter; the
+amendment rationale does not mention the change of unit. Everything else ZZZS asked for was not taken up: deleting
 the contribution cap, the reduced minimum base and the limit on its recovery claims, and the
 5 % VAT rate for medical devices.
 
@@ -59,11 +62,34 @@ Ali je bilo opozorilo pred glasovanjem obravnavano in kako je izpad pokrit, ni u
 Predlog ZZZS, da se plačilo po podjemnih pogodbah v javnih zavodih omeji na urno postavko
 za nadurno delo (str. 6–7), v zapisu ni posebej izsleden.
 
-**Prag v delovnih ali koledarskih dneh.** To je opažanje, ne napaka. ZZZS pravi, da se po
-veljavni ureditvi pokojnina ne izplačuje nad 30 delovnih dni. Obrazložitev amandmaja pravi,
-da se »tako kot v veljavnem sistemu« določi ustavitev, in prag opredeli v koledarskih dneh.
-Ali se ureditvi za delno in polno izplačilo zdaj razlikujeta, pove veljavni 39.a člen ZPIZ-2,
-ki še ni zajet (`Q-BOLNISKA-PRAG`).
+**Prag v delovnih ali koledarskih dneh.** ZZZS pravi, da se po veljavni ureditvi pokojnina
+ne izplačuje nad 30 delovnih dni. Obrazložitev amandmaja k 19. členu pravi, da se »tako kot
+v veljavnem sistemu dela pokojnine v višini 40 % ali 20 %« določi ustavitev, in prag opredeli
+v koledarskih dneh (`dz-15x-37343fba1187-1`, str. 5, preverjeno ob sliki). Vprašanje je razrešeno
+(`Q-BOLNISKA-PRAG`):
+
+1. **Veljavna ureditev (preverjeno dejstvo).** Prag ni v 39.a členu, kot je predvidevala
+   prvotna sled, temveč v tretjem odstavku 40.a člena ZPIZ-2. Izplačilo dela pokojnine in
+   sorazmernih delov po 40. in 116. členu se ustavi pri zadržanosti z dela, »daljše od 30
+   delovnih dni«. Kot tedenska delovna obveznost se šteje pet delovnih dni, od ponedeljka do
+   petka (`P-40A-DELOVNI`). Vir je uradno prečiščeno besedilo ZPIZ-2-UPB18, Uradni list RS,
+   št. 48/2022, str. 2801 (`ul-2022-48-zpiz2-upb18`). Odstavek je uvedel ZPIZ-2G in se
+   uporablja od 1. 5. 2020 (prav tam, str. 2891 in 2893). ZPIZ-2O (`ul-2025-90-zpiz2o`,
+   str. 10208) je v 40.a členu spremenil le sedmi in osmi odstavek (`P-40A-UPORABA`).
+   Neuradno prečiščeno besedilo NPB 27 v PISRS ima tretji odstavek enak; zajeto je v zasebni
+   korpus (`pisrs-zpiz2-npb-400298307`).
+2. **Sprejeto besedilo (preverjeno dejstvo).** ZIURS 39.a in 40.a člen črta (16. in 18. člen,
+   str. 7) in v novem 115.a členu prag za izplačilo 100 % pokojnine določi v koledarskih dneh
+   (str. 8, `P-ZIURS-CRTA-40A`). Obe ureditvi torej ne bosta veljali hkrati; ena nadomesti
+   drugo.
+3. **Naš sklep (analitični sklep, ne dejstvo iz vira).** ZZZS je veljavno ureditev opisal
+   pravilno. Ker se prag z delovnih dni spremeni v koledarske, je novi prag krajši
+   (`P-PRAG-SPREMENJEN`). Obrazložitev amandmaja ohranitev ureditve »kot v veljavnem
+   sistemu« omenja, spremembe enote pa ne.
+
+To ni ugotovljena napaka. Obrazložitev izbiro koledarskih dni utemeljuje s pristojnostjo
+imenovanega zdravnika po ZZVZZ. Ali je bila sprememba enote nameravana, iz spisa ni razvidno.
+Zakonodajalec je sicer lahko izbral drugačen prag.
 
 ## Svet ZPIZ
 
@@ -84,7 +110,6 @@ iskanja po naslovih in avtorjih, zato analiza lahko obstaja zunaj spisa (`Q-ANAL
 
 | | vprašanje | kdo lahko odgovori |
 | --- | --- | --- |
-| `Q-BOLNISKA-PRAG` | Delovni ali koledarski dnevi v veljavnem 39.a členu ZPIZ-2? | prečiščeno besedilo ZPIZ-2; ZPIZ |
 | `Q-ANALIZA-ZPIZ` | Ali sta analiza ZPIZ in izračun IER nastala in kdaj? | ZPIZ, ministrstvo za delo, IER |
 | `Q-DOSK-KRITJE` | Je bil izpad pri dolgotrajni oskrbi obravnavan pred glasovanjem in kako je pokrit? | magnetogram seje DZ; ministrstvo za finance, ZZZS |
 
@@ -92,3 +117,8 @@ iskanja po naslovih in avtorjih, zato analiza lahko obstaja zunaj spisa (`Q-ANAL
 
 Pripombe drugih udeležencev (Državni svet, Fiskalni svet, interesna združenja) še niso
 izsledene.
+
+Sled za seznam sprememb s prejšnjim pravom: 15. člen sprejetega besedila med predpisi, ki
+spreminjajo ZPIZ-2, navaja »109/24 – ZMEPIZ-1«. Uradni list RS, št. 109/2024, objavlja
+ZMEPIZ-1B. Navedba PISRS za ZPIZ-2 te objave ne navaja, prav tako ne uvod NPB 27. Uradni
+list 109/2024 še ni zajet; ali ZMEPIZ-1B spreminja ZPIZ-2, ni preverjeno.

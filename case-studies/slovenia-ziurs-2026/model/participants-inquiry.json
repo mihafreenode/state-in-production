@@ -4,7 +4,7 @@
   "parties": {
     "ASKER": ["owner"],
     "KNOWLEDGE": [],
-    "TARGET": ["dz"]
+    "TARGET": ["dz", "ul", "pisrs"]
   },
   "model": {
     "concepts": [
@@ -15,6 +15,7 @@
       { "id": "Amandma", "name": "Amandma k predlogu", "kind": "ACTION" },
       { "id": "Kapica", "name": "Najvišja osnova za prispevke, novi 6.a člen ZPSV", "kind": "RULE" },
       { "id": "ZPIZ115a", "name": "Izplačilo 100 % pokojnine ob delu, novi 115.a člen ZPIZ-2", "kind": "RULE" },
+      { "id": "ZPIZ40a", "name": "Omejitev izplačevanja dela pokojnine, veljavni 40.a člen ZPIZ-2", "kind": "RULE" },
       { "id": "ZDR119a", "name": "Prenehanje pogodbe o zaposlitvi po novem 119.a členu ZDR-1", "kind": "RULE" },
       { "id": "ZPIZ145a", "name": "Najnižja osnova za samozaposlene in kmete, novi 145.a člen ZPIZ-2", "kind": "RULE" },
       { "id": "DOskPokojnine", "name": "Prispevek za dolgotrajno oskrbo od pokojnin", "kind": "RULE" },
@@ -29,6 +30,10 @@
       { "id": "P-ZZZS-BOLNISKA", "kind": "STATEMENT", "statement": "ZZZS je predlagal, da se pri izplačilu polne pokojnine ob delu pokojnina ne izplačuje v primeru začasne zadržanosti od dela »nad 30 delovnih dni«, kot to velja že zdaj.", "about": ["ZZZS", "ZPIZ115a"] },
       { "id": "P-115A-BOLNISKA", "kind": "STATEMENT", "statement": "Sprejeti 115.a člen ZPIZ-2 določa, da se izplačilo 100 % pokojnine ne izplačuje pri začasni zadržanosti z dela, »daljše od 30 koledarskih dni«; obrazložitev amandmaja k 19. členu prag utemeljuje s prehodom pristojnosti na imenovanega zdravnika po ZZVZZ in ZZZS ne navaja.", "about": ["ZPIZ115a", "SprejetoBesedilo", "Amandma"] },
       { "id": "P-BOLNISKA-PRAG", "kind": "STATEMENT", "statement": "ZZZS je prag predlagal v delovnih dneh in ga opisal kot veljavno ureditev, sprejeto besedilo pa ga določa v koledarskih dneh.", "about": ["ZPIZ115a", "ZZZS", "SprejetoBesedilo"] },
+      { "id": "P-40A-DELOVNI", "kind": "STATEMENT", "statement": "Veljavni tretji odstavek 40.a člena ZPIZ-2 določa, da se izplačilo dela pokojnine, sorazmerni del zneska po tretjem odstavku 40. člena in sorazmerni del zneska po četrtem odstavku 116. člena ne izplačujejo, če zavarovanec ne dela zaradi začasne zadržanosti z dela, »daljše od 30 delovnih dni«, pri čemer se kot tedenska delovna obveznost šteje pet delovnih dni v tednu, od ponedeljka do petka.", "about": ["ZPIZ40a"] },
+      { "id": "P-40A-UPORABA", "kind": "STATEMENT", "statement": "Tretji odstavek novega 40.a člena je določil ZPIZ-2G (Uradni list RS, št. 75/19) in se uporablja od 1. maja 2020; ZPIZ-2O (Uradni list RS, št. 90/25) je v 40.a členu spremenil le sedmi odstavek in črtal drugi stavek osmega odstavka.", "about": ["ZPIZ40a"] },
+      { "id": "P-ZIURS-CRTA-40A", "kind": "STATEMENT", "statement": "Sprejeto besedilo s 16. členom črta 39.a člen ZPIZ-2, z 18. členom črta 40.a člen ZPIZ-2, z 19. členom pa doda novi 115.a člen, ki prag začasne zadržanosti z dela za izplačilo 100 % pokojnine določa v koledarskih dneh.", "about": ["ZPIZ40a", "ZPIZ115a", "SprejetoBesedilo"] },
+      { "id": "P-PRAG-SPREMENJEN", "kind": "STATEMENT", "statement": "Veljavni ZPIZ-2 prag za izplačilo dela pokojnine določa v 30 delovnih dneh, kot navaja ZZZS; sprejeto besedilo to ureditev odpravi in za izplačilo 100 % pokojnine določi prag 30 koledarskih dni, ki je krajši.", "about": ["ZPIZ40a", "ZPIZ115a", "SprejetoBesedilo"] },
       { "id": "P-ZZZS-119A", "kind": "STATEMENT", "statement": "ZZZS je pri 119.a členu ZDR-1 predlagal črtanje obveznosti delodajalca, da utemelji nestrinjanje, in sodnega varstva, predlagal obvezen zdravstveni pregled pred nadaljevanjem dela in opozoril, da podatke o izpolnjevanju pogojev za upokojitev ima le ZPIZ.", "about": ["ZZZS", "ZDR119a"] },
       { "id": "P-119A-PODATKI", "kind": "STATEMENT", "statement": "Sprejeti 119.a člen ZDR-1 delodajalcu dovoljuje pridobiti podatke iz zbirk ZPIZ; obveznost navesti utemeljene razloge in sodno varstvo sta ostala, zdravstveni pregled pa ni določen.", "about": ["ZDR119a", "SprejetoBesedilo"] },
       { "id": "P-ZZZS-145A", "kind": "STATEMENT", "statement": "ZZZS je predlagal črtanje znižane najnižje osnove za samozaposlene in kmete (145.a člen ZPIZ-2).", "about": ["ZZZS", "ZPIZ145a"] },
@@ -52,7 +57,11 @@
       { "id": "E-AMANDMA-19", "kind": "OBSERVATION", "anchor": "dz/Amendment/dz-15x-37343fba1187-1-k19", "revision": "dz-15x-37343fba1187-1", "provenance": { "source": "dz/Document/dz-15x-37343fba1187-1", "method": "EXTRACTED", "capturedAt": "2026-11-30T09:00:08Z" }, "excerpt": "Str. 5, preverjeno ob sliki strani, obrazložitev k 19. členu: »Daljša bolniška odsotnost je opredeljena v trajanju več kot 30 koledarskih dni, saj je to tudi obdobje, ko v okviru ZZVZZ pristojnost za odločanje o bolniški odsotnosti preide z izbranega osebnega zdravnika na imenovanega zdravnika.«" },
       { "id": "E-SPREJETO", "kind": "OBSERVATION", "anchor": "dz/Act/dz-15x-2839512cd88e-1", "revision": "dz-15x-2839512cd88e-1", "provenance": { "source": "dz/Document/dz-15x-2839512cd88e-1", "method": "EXTRACTED", "capturedAt": "2026-11-30T09:00:49Z" }, "excerpt": "Sprejeto besedilo, besedilna plast: str. 8, preverjeno ob sliki: 115.a(6) »daljše od 30 koledarskih dni«; str. 9, preverjeno ob sliki: 145.a(1) »največ« in (4) »samo enkrat za obdobje 24 mesecev«; str. 10, 22. člen; str. 10–11, 119.a(2) podatki iz zbirk ZPIZ, (4) utemeljeni razlogi, (5) sodno varstvo; str. 11, 25. in 26. člen (Priloga I točki (1) in (12), Priloga IV točki (3) in (4)); str. 15, preverjeno ob sliki: 37. člen (»hude«) in 38. člen (87. člen ZZVZZ)." },
       { "id": "E-PRIMERJAVA", "kind": "OBSERVATION", "anchor": "dz/Comparison/bill-adopted", "revision": "dz-15x-2839512cd88e-1", "provenance": { "source": "dz/Document/dz-15x-2839512cd88e-1", "method": "EXTRACTED", "capturedAt": "2026-11-30T09:00:49Z" }, "excerpt": "Primerjava predloga in sprejetega besedila po členih (evidence/ziurs-changes-in-procedure.csv, tools/compare-bill.mjs): 14. člen (kapica) brez razlik; 19. člen razširjen na deset odstavkov; 21. člen dodana beseda »največ« in četrti odstavek; 24. člen dodano pridobivanje podatkov iz zbirk ZPIZ." },
-      { "id": "E-ISKANJE-SPIS", "kind": "SEARCH", "anchor": "dz/Search/epa-15x-zpiz-analysis", "revision": "dz-opendata-pz-20261130", "provenance": { "source": "dz/Document/dz-opendata-pz-20261130", "method": "EXTRACTED", "capturedAt": "2026-11-30T08:58:58Z" }, "excerpt": "V seznamu prilog spisa iskanje po naslovu in avtorju za »pokojninsko«, »analiz« in »ekonomska raziskovanja«: edini dokument ZPIZ je seznanitev s sklepom z dne 7. 5. 2026 (dz-15x-5958d2d880f9-1 in -2); dokumenta Inštituta za ekonomska raziskovanja ni.", "enumeration": { "set": "seznam 86 prilog zakonodajnega spisa EPA 15-X (data/derived/dz-epa-0015-x-attachments.csv, izpeljan iz odprtih podatkov DZ z dne 30. 11. 2026)", "by": "TEXT" } }
+      { "id": "E-ISKANJE-SPIS", "kind": "SEARCH", "anchor": "dz/Search/epa-15x-zpiz-analysis", "revision": "dz-opendata-pz-20261130", "provenance": { "source": "dz/Document/dz-opendata-pz-20261130", "method": "EXTRACTED", "capturedAt": "2026-11-30T08:58:58Z" }, "excerpt": "V seznamu prilog spisa iskanje po naslovu in avtorju za »pokojninsko«, »analiz« in »ekonomska raziskovanja«: edini dokument ZPIZ je seznanitev s sklepom z dne 7. 5. 2026 (dz-15x-5958d2d880f9-1 in -2); dokumenta Inštituta za ekonomska raziskovanja ni.", "enumeration": { "set": "seznam 86 prilog zakonodajnega spisa EPA 15-X (data/derived/dz-epa-0015-x-attachments.csv, izpeljan iz odprtih podatkov DZ z dne 30. 11. 2026)", "by": "TEXT" } },
+      { "id": "E-UL-UPB18", "kind": "OBSERVATION", "anchor": "ul/Gazette/ul-2022-48-zpiz2-upb18", "revision": "ul-2022-48-zpiz2-upb18", "provenance": { "source": "ul/Document/ul-2022-48-zpiz2-upb18", "method": "EXTRACTED", "capturedAt": "2026-11-30T14:24:50Z" }, "excerpt": "Uradni list RS, št. 48/2022, ZPIZ-2-UPB18. Str. 2801 (str. 65 datoteke), preverjeno ob sliki: 40.a člen, tretji odstavek, »daljše od 30 delovnih dni« in »več kot 30 delovnih dni, pri čemer se kot tedenska delovna obveznost šteje pet delovnih dni v tednu, od ponedeljka do petka«. Str. 2891 (str. 155 datoteke), preverjeno ob sliki: »Zakon o spremembah in dopolnitvah Zakona o pokojninskem in invalidskem zavarovanju – ZPIZ-2G (Uradni list RS, št. 75/19) vsebuje naslednje prehodne in končne določbe«. Str. 2893 (str. 157 datoteke), preverjeno ob sliki: 140. člen, »Tretji in sedmi odstavek novega 40.a člena zakona se začneta uporabljati 1. maja 2020.«" },
+      { "id": "E-UL-ZPIZ2O", "kind": "OBSERVATION", "anchor": "ul/Gazette/ul-2025-90-zpiz2o", "revision": "ul-2025-90-zpiz2o", "provenance": { "source": "ul/Document/ul-2025-90-zpiz2o", "method": "EXTRACTED", "capturedAt": "2026-11-30T14:25:12Z" }, "excerpt": "Uradni list RS, št. 90/2025, ZPIZ-2O, str. 10208 (str. 10 datoteke), preverjeno ob sliki: 28. člen, »V 40.a členu se sedmi odstavek spremeni tako, da se glasi« in »V osmem odstavku se drugi stavek črta.«; drugih sprememb 40.a člena v besedilni plasti številke ni." },
+      { "id": "E-NPB27", "kind": "OBSERVATION", "anchor": "pisrs/Consolidation/pisrs-zpiz2-npb-400298307", "revision": "pisrs-zpiz2-npb-400298307", "provenance": { "source": "pisrs/Document/pisrs-zpiz2-npb-400298307", "method": "EXTRACTED", "capturedAt": "2026-11-30T14:26:46Z" }, "excerpt": "Neuradno prečiščeno besedilo ZPIZ-2, NPB 27 (PISRS, zasebni korpus): uvod našteva predpise do ZPIZ-2O (Uradni list RS, št. 90/25); 40.a člen, tretji odstavek, se glasi enako kot v ZPIZ-2-UPB18 (»daljše od 30 delovnih dni«). Neuradni delovni pripomoček; prečiščenje ne našteva 109/24 – ZMEPIZ-1, ki ga navaja 15. člen sprejetega besedila." },
+      { "id": "E-SPREJETO-CRTANJE", "kind": "OBSERVATION", "anchor": "dz/Act/dz-15x-2839512cd88e-1-str7", "revision": "dz-15x-2839512cd88e-1", "provenance": { "source": "dz/Document/dz-15x-2839512cd88e-1", "method": "EXTRACTED", "capturedAt": "2026-11-30T09:00:49Z" }, "excerpt": "Sprejeto besedilo, str. 7, preverjeno ob sliki: 16. člen »39.a člen se črta.«; 18. člen »40.a člen se črta.«; 19. člen »Za 115. členom se doda nov 115.a člen«; 15. člen navaja ZPIZ-2 »(Uradni list RS, št. 48/22 – uradno prečiščeno besedilo, 40/23 – ZČmIS-1, 78/23 – ZORR, 84/23 – ZDOsk-1, 125/23 – odl. US, 133/23, 109/24 – ZMEPIZ-1 in 90/25)«." }
     ],
     "bearings": [
       { "evidence": "E-ZZZS", "proposition": "P-ZZZS-NASPROTUJE", "stance": "SUPPORTS", "note": "Str. 1–2 in 9." },
@@ -63,6 +72,16 @@
       { "evidence": "E-AMANDMA-19", "proposition": "P-115A-BOLNISKA", "stance": "SUPPORTS" },
       { "evidence": "E-ZZZS", "proposition": "P-BOLNISKA-PRAG", "stance": "SUPPORTS" },
       { "evidence": "E-SPREJETO", "proposition": "P-BOLNISKA-PRAG", "stance": "SUPPORTS" },
+      { "evidence": "E-UL-UPB18", "proposition": "P-40A-DELOVNI", "stance": "SUPPORTS", "note": "Uradno prečiščeno besedilo, str. 2801, slika." },
+      { "evidence": "E-UL-ZPIZ2O", "proposition": "P-40A-DELOVNI", "stance": "SUPPORTS", "note": "ZPIZ-2O tretjega odstavka ne spremeni." },
+      { "evidence": "E-NPB27", "proposition": "P-40A-DELOVNI", "stance": "SUPPORTS", "note": "Neuradno prečiščenje; potrjuje, da tudi drugi predpisi po UPB18 tretjega odstavka niso spremenili." },
+      { "evidence": "E-UL-UPB18", "proposition": "P-40A-UPORABA", "stance": "SUPPORTS", "note": "Str. 2891 in 2893, slika." },
+      { "evidence": "E-UL-ZPIZ2O", "proposition": "P-40A-UPORABA", "stance": "SUPPORTS", "note": "Str. 10208, slika." },
+      { "evidence": "E-SPREJETO-CRTANJE", "proposition": "P-ZIURS-CRTA-40A", "stance": "SUPPORTS", "note": "Str. 7, slika." },
+      { "evidence": "E-SPREJETO", "proposition": "P-ZIURS-CRTA-40A", "stance": "SUPPORTS", "note": "115.a(6), str. 8, slika." },
+      { "evidence": "E-UL-UPB18", "proposition": "P-PRAG-SPREMENJEN", "stance": "SUPPORTS" },
+      { "evidence": "E-SPREJETO-CRTANJE", "proposition": "P-PRAG-SPREMENJEN", "stance": "SUPPORTS" },
+      { "evidence": "E-SPREJETO", "proposition": "P-PRAG-SPREMENJEN", "stance": "SUPPORTS" },
       { "evidence": "E-ZZZS", "proposition": "P-ZZZS-119A", "stance": "SUPPORTS", "note": "Str. 5–6." },
       { "evidence": "E-SPREJETO", "proposition": "P-119A-PODATKI", "stance": "SUPPORTS" },
       { "evidence": "E-PRIMERJAVA", "proposition": "P-119A-PODATKI", "stance": "SUPPORTS" },
@@ -85,6 +104,7 @@
   "scopes": {
     "P-ZZZS-NASPROTUJE": "TARGET", "P-ZZZS-KAPICA": "TARGET", "P-KAPICA-ENAKA": "TARGET",
     "P-ZZZS-BOLNISKA": "TARGET", "P-115A-BOLNISKA": "TARGET", "P-BOLNISKA-PRAG": "TARGET",
+    "P-40A-DELOVNI": "TARGET", "P-40A-UPORABA": "TARGET", "P-ZIURS-CRTA-40A": "TARGET", "P-PRAG-SPREMENJEN": "TARGET",
     "P-ZZZS-119A": "TARGET", "P-119A-PODATKI": "TARGET",
     "P-ZZZS-145A": "TARGET", "P-145A-OSTAL": "TARGET",
     "P-ZZZS-PRIPOMOCKI": "TARGET", "P-PRIPOMOCKI-NI": "TARGET",
@@ -93,7 +113,7 @@
     "P-ZPIZ-NASPROTUJE": "TARGET", "P-ZPIZ-ANALIZA": "TARGET", "P-ZPIZ-OSTALO": "TARGET", "P-NI-ANALIZE-V-SPISU": "TARGET"
   },
   "questions": [
-    { "id": "Q-BOLNISKA-PRAG", "text": "Ali veljavni ZPIZ-2 pri izplačilu dela pokojnine prag začasne zadržanosti od dela določa v delovnih dneh, kot navaja ZZZS, ali v koledarskih, kot ga za 100 % izplačilo določa sprejeti 115.a člen, in ali sta ureditvi zato različni?", "about": ["ZPIZ115a", "P-BOLNISKA-PRAG"], "settledBy": "veljavno besedilo 39.a člena ZPIZ-2 (zajem prečiščenega besedila); ZPIZ", "exposedBy": ["E-ZZZS", "E-SPREJETO", "E-AMANDMA-19"] },
+    { "id": "Q-BOLNISKA-PRAG", "text": "Ali veljavni ZPIZ-2 pri izplačilu dela pokojnine prag začasne zadržanosti od dela določa v delovnih dneh, kot navaja ZZZS, ali v koledarskih, kot ga za 100 % izplačilo določa sprejeti 115.a člen, in ali sta ureditvi zato različni?", "about": ["ZPIZ115a", "P-BOLNISKA-PRAG"], "settledBy": "veljavno besedilo 39.a člena ZPIZ-2 (zajem prečiščenega besedila); ZPIZ", "exposedBy": ["E-ZZZS", "E-SPREJETO", "E-AMANDMA-19"], "answeredBy": "P-PRAG-SPREMENJEN" },
     { "id": "Q-ANALIZA-ZPIZ", "text": "Ali sta analiza ZPIZ s scenariji in izračun Inštituta za ekonomska raziskovanja nastala, in ali sta bila na voljo pred glasovanjem 11. 5. 2026?", "about": ["AnalizaZPIZ", "P-ZPIZ-ANALIZA", "P-NI-ANALIZE-V-SPISU"], "settledBy": "ZPIZ, ministrstvo za delo, Inštitut za ekonomska raziskovanja (zahteva za informacije javnega značaja)", "exposedBy": ["E-ZPIZ", "E-ISKANJE-SPIS"] },
     { "id": "Q-DOSK-KRITJE", "text": "Ali je bil izpad prispevkov upokojencev za dolgotrajno oskrbo, na katerega je ZZZS opozoril 8. 5. 2026, pred glasovanjem 11. 5. 2026 obravnavan, in kako je pokrit po 58. členu ZDOsk-1?", "about": ["DOskPokojnine", "P-ZZZS-DOSK-IZPAD"], "settledBy": "magnetogram seje DZ 11. 5. 2026; ministrstvo za finance in ZZZS (proračun in finančni načrt OZDO)", "exposedBy": ["E-ZZZS-DODATNO"] }
   ],
@@ -101,7 +121,7 @@
     { "id": "V-MNENJA", "purpose": "EVIDENCE", "for": "P-ZZZS-NASPROTUJE", "text": "Preberi celotno mnenje ZZZS, dodatno mnenje in sklep Sveta ZPIZ; navedbe preveri ob slikah strani." },
     { "id": "V-SLEDENJE", "purpose": "EVIDENCE", "for": "P-115A-BOLNISKA", "text": "Za vsak predlog primerjaj predlog, amandma z obrazložitvijo in sprejeto besedilo (evidence/ziurs-changes-in-procedure.csv); navedbe preveri ob slikah strani." },
     { "id": "V-ISKANJE", "purpose": "EVIDENCE", "for": "P-NI-ANALIZE-V-SPISU", "text": "Preišči seznam prilog spisa EPA 15-X po naslovih in avtorjih." },
-    { "id": "V-PRAG", "purpose": "SETTLE", "for": "Q-BOLNISKA-PRAG", "text": "Zajemi veljavno prečiščeno besedilo ZPIZ-2 (PISRS) in preberi prag v 39.a členu." },
+    { "id": "V-PRAG", "purpose": "SETTLE", "for": "Q-BOLNISKA-PRAG", "text": "Zajemi veljavno prečiščeno besedilo ZPIZ-2 (PISRS) in preberi prag v 39.a členu. Izvedeno: prag ni v 39.a, temveč v tretjem odstavku 40.a člena; prebran v uradnem prečiščenem besedilu ZPIZ-2-UPB18 in v poznejši spremembi ZPIZ-2O, z neuradnim NPB 27 kot kontrolo, ter primerjan s sprejetim besedilom (16., 18. in 19. člen)." },
     { "id": "V-ANALIZA", "purpose": "SETTLE", "for": "Q-ANALIZA-ZPIZ", "text": "Poišči objavo analize na spletni strani ZPIZ in IER; sicer vprašaj ZPIZ." }
   ],
   "yields": [
@@ -110,7 +130,11 @@
     { "procedure": "V-MNENJA", "evidence": "E-ZPIZ" },
     { "procedure": "V-SLEDENJE", "evidence": "E-AMANDMA-19" },
     { "procedure": "V-SLEDENJE", "evidence": "E-SPREJETO" },
-    { "procedure": "V-ISKANJE", "evidence": "E-ISKANJE-SPIS" }
+    { "procedure": "V-ISKANJE", "evidence": "E-ISKANJE-SPIS" },
+    { "procedure": "V-PRAG", "evidence": "E-UL-UPB18" },
+    { "procedure": "V-PRAG", "evidence": "E-UL-ZPIZ2O" },
+    { "procedure": "V-PRAG", "evidence": "E-NPB27" },
+    { "procedure": "V-PRAG", "evidence": "E-SPREJETO-CRTANJE" }
   ],
   "answer": [
     { "proposition": "P-ZZZS-NASPROTUJE" },
@@ -122,6 +146,10 @@
     { "proposition": "P-ZZZS-BOLNISKA" },
     { "proposition": "P-115A-BOLNISKA" },
     { "proposition": "P-BOLNISKA-PRAG" },
+    { "proposition": "P-40A-DELOVNI" },
+    { "proposition": "P-40A-UPORABA" },
+    { "proposition": "P-ZIURS-CRTA-40A" },
+    { "proposition": "P-PRAG-SPREMENJEN" },
     { "proposition": "P-ZZZS-119A" },
     { "proposition": "P-119A-PODATKI" },
     { "proposition": "P-ZZZS-KAPICA" },
