@@ -15,7 +15,7 @@ proposers' claim (it relieves lower incomes) hold, each by a different measure. 
 the assumptions; the indices are a scenario, not measured incidence.
 
 For the other measures we can say who is eligible, not how much each household gains:
-- the cap reaches the top 1.34 % of employees by pay;
+- the cap reaches the top 1.34–1.37 % of employees by pay, and other contribution payers above it;
 - the full pension while working reaches those meeting the full retirement conditions who keep
   working;
 - the tax changes reach the lump-sum self-employed and landlords;
@@ -58,7 +58,7 @@ progresiven. Indeksi so scenarij, ne izmerjena incidenca (neodvisni pregled Code
 
 | ukrep | kdo je upravičen | kaj vemo o porazdelitvi |
 | --- | --- | --- |
-| razvojna kapica | zavezanci za prispevke po ZPSV z osnovo nad 7.500 EUR; med zaposlenimi oktobra 2025 okoli 1,34 % | korist je izključno v vrhu porazdelitve plač; kapica seže pod mejo pravic in lahko zniža tudi pokojninsko osnovo, odvisno od zavarovalne zgodovine ([`cap-study.md`](cap-study.md)) |
+| razvojna kapica | zavezanci za prispevke po ZPSV z osnovo nad 7.500 EUR; med zaposlenimi oktobra 2025 1,34–1,37 % | korist je izključno v vrhu porazdelitve plač; kapica seže pod mejo pravic in lahko zniža tudi pokojninsko osnovo, odvisno od zavarovalne zgodovine ([`cap-study.md`](cap-study.md)) |
 | polna pokojnina ob delu | kdor izpolni pogoje po 27. členu ZPIZ-2 (40 let dobe brez dokupa in 60 let) in dela naprej | porazdelitve po dohodku nismo našli; Fiskalni svet ocenjuje strošek na 257 mio EUR |
 | prenehanje pogodbe po samem zakonu | delavci s pogodbo o zaposlitvi ob izpolnitvi pogojev | prizadene starejše delavce, ki delodajalcu ne predlagajo nadaljevanja ali jim ta ne ugodi |
 | normiranci in najem | samostojni podjetniki z normiranimi odhodki, najemodajalci | porazdelitve po dohodku nismo našli |

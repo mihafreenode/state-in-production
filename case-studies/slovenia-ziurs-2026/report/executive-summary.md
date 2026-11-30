@@ -62,7 +62,7 @@ z veliko negotovostjo, ne napoved.
 
 ## Koga doseže kapica
 
-Oktobra 2025 je več kot 7.500 EUR bruto zaslužilo 1,34 % zaposlenih. V večini poklicev kapica
+Oktobra 2025 je več kot 7.500 EUR bruto zaslužilo 1,34–1,37 % zaposlenih. V večini poklicev kapica
 ne zadeva tipične plače:
 - tipičen inženir ali razvijalec programske opreme zasluži okoli 3.200 do 3.700 EUR, prag doseže
   manj kot desetina;

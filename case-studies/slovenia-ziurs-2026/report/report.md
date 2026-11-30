@@ -206,7 +206,7 @@ visoko plačanih.
 ## 7. Razvojna kapica
 
 Podrobno v [`../evidence/cap-study.md`](../evidence/cap-study.md). Oktobra 2025 je nad pragom zaslužilo
-1,34 % zaposlenih. Kje leži prag:
+1,34–1,37 % zaposlenih. Kje leži prag:
 - pri tipičnih inženirjih, razvijalcih in analitikih med 90. in 99. percentilom skupine, pri 2,0- do
   2,4-kratniku mediane;
 - pri zdravnikih in pilotih med mediano in zgornjim kvartilom;

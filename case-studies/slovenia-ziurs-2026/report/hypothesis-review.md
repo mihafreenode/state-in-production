@@ -103,7 +103,7 @@ strošku, ki je nismo naredili. (Prva različica je H3 označila kot podprto; ne
 
 ## H4: razvojna kapica slabo cilja tipične inženirske in raziskovalne kadre
 
-**Za.** Oktobra 2025 je nad 7.500 EUR zaslužilo 1,34 % zaposlenih. Pri inženirjih strojništva,
+**Za.** Oktobra 2025 je nad 7.500 EUR zaslužilo 1,34–1,37 % zaposlenih. Pri inženirjih strojništva,
 elektrotehnike in elektronike, razvijalcih programske opreme in sistemskih analitikih je prag med
 90. in 99. percentilom skupine, pri 2,0- do 2,4-kratniku mediane
 ([`cap-study.md`](../evidence/cap-study.md)).

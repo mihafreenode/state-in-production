@@ -1,8 +1,8 @@
 # Razvojna kapica: koga zajame prag 7.500 EUR
 
 **English abstract.** The adopted act caps the base for all social contributions at EUR 7,500
-gross a month (new article 6.a ZPSV). In October 2025, 1.34 % of employees earned more than
-that. Where the threshold falls in each occupation's pay distribution:
+gross a month (new article 6.a ZPSV). In October 2025, between 1.34 % and 1.37 % of employees earned more
+than that (the threshold cuts one 50 EUR pay class). Where the threshold falls in each occupation's pay distribution:
 - mechanical, electrical and electronics engineers, software developers and systems analysts:
   between the 90th and 99th percentile, so 1–10 % of each group earn above it; their medians are
   EUR 3,200 to 3,700;
@@ -89,7 +89,7 @@ ZPS je opozorila, da pravila o osnovah v teh zakonih niso usklajena s kapico
 
 | skupina poklicev (SKP-08) | mediana | 90. percentil | 99. percentil | delež nad pragom |
 | --- | ---: | ---: | ---: | --- |
-| vsi zaposleni | 2.139 | 4.142 | 8.120 | 1,34 % (iz porazdelitve) |
+| vsi zaposleni | 2.139 | 4.142 | 8.120 | 1,34–1,37 % (iz porazdelitve; spodnja meja so celi razredi po 50 EUR nad pragom, zgornja doda razred, ki ga prag seka; `cap-share-above.csv`) |
 | 2144 inženirji strojništva | 3.211 | 5.328 | 9.342 | 1–10 % |
 | 2151 inženirji elektrotehnike | 3.389 | 5.923 | 10.266 | 1–10 % |
 | 2152 inženirji elektronike | 3.696 | 6.122 | 10.605 | 1–10 % |

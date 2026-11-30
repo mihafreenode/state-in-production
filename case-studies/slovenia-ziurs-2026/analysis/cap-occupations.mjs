@@ -15,7 +15,8 @@
  * Limits written into the output: October pay of employees, not annual income; a monthly
  * cap compares to a monthly gross, so one-off payments above the cap in a single month are
  * not visible; percentiles are SURS's, nothing is interpolated except the share above the
- * threshold, which counts only whole 50 EUR classes whose lower bound is at or above it.
+ * threshold, which counts only whole 50 EUR classes whose lower bound is at or above it
+ * (lower bound); adding the class the threshold cuts gives an upper bound.
  */
 
 import { readFileSync, writeFileSync } from "node:fs";
@@ -60,7 +61,8 @@ for (const m of mids) {
   if (lower >= THRESHOLD) share += p;
   else if (lower + 50 > THRESHOLD) straddling = { m, p };
 }
-writeFileSync("data/derived/cap-share-above.csv", ["month,threshold,share_whole_classes_above_pct,straddling_class_midpoint,straddling_class_pct", [distMonth, THRESHOLD, share.toFixed(2), straddling?.m ?? "", straddling?.p ?? ""].join(",")].join("\n") + "\n");
+const upper = share + (straddling?.p ?? 0);
+writeFileSync("data/derived/cap-share-above.csv", ["month,threshold,share_whole_classes_above_pct,straddling_class_midpoint,straddling_class_pct,share_upper_bound_pct", [distMonth, THRESHOLD, share.toFixed(2), straddling?.m ?? "", straddling?.p ?? "", upper.toFixed(2)].join(",")].join("\n") + "\n");
 
 console.log(`${month}: delež zaposlenih v razredih nad ${THRESHOLD} EUR: ${share.toFixed(2)} % (razred ${straddling?.m} s ${straddling?.p} % prag seka)`);
 const NAMED = ["SKUPAJ", "1120", "11", "12", "13", "1330", "2", "2144", "2151", "2152", "2511", "2512", "2514", "2519", "25", "2120", "211", "221", "2211", "2212", "2221", "24", "3"];
