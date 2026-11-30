@@ -115,7 +115,9 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
 - Poslovnik DZ read (`evidence/timeline.md`): impact assessment and public-participation account are
   required only in Government bills (art. 115(4)).
 - Independent review of candidate 54679d6 prepared in `docs/reviews/ziurs-research-v1/` (brief and
-  identical prompt for Codex and Gemini; each writes only to its own subfolder). Respond to each
-  finding in separate commits. Still open meanwhile: OECD, EC, IMF and Bank of Slovenia material;
-  the proposers' referendum material.
+  identical prompt for Codex and Gemini; each writes only to its own subfolder). Both reviews are in;
+  all 21 findings held and were corrected in commits 1605c94 to 815b764, with a response table in
+  `docs/reviews/ziurs-research-v1/response.md` (including what was not done). Still open: OECD, EC,
+  IMF and Bank of Slovenia material; the proposers' referendum material; a wider review of links
+  between clusters; whether conditioning law 2a on 2b is constitutionally admissible.
 - The referendum on the act is called for 6 December 2026.
