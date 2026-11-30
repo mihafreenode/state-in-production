@@ -1,0 +1,4 @@
+name,value,unit,source,locator,note
+cap_gross,7500,EUR mesečno bruto,dz-15x-2839512cd88e-1,"14. člen (novi 6.a člen ZPSV), str. 7, preverjeno ob sliki",najvišja osnova za prispevke
+max_pension_base,5159.12,EUR mesečno,dz-15x-59cf07104085-2,"str. 18, preverjeno ob sliki",najvišja pokojninska osnova od 1. 3. 2026 (navedba Vlade)
+average_tax_rate,36.83,%,ul-2026-85-povprecna-stopnja-2025,"str. 1, besedilna plast",povprečna stopnja davka in prispevkov od plač za leto 2025 (30. člen ZPIZ-2)

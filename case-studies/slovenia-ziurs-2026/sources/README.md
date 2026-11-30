@@ -114,6 +114,7 @@ Vrstice manifesta se ne spreminjajo. Napake v naslovih zato popravljamo tukaj:
 | id | napaka | pravilno |
 | --- | --- | --- |
 | `usrs-u-i-106-26-odklonilno-starman` | naslov pravi »sodnice mag. Starman« | odklonilno ločeno mnenje sodnika mag. Marka Starmana (odločba, str. 23) |
+| `ul-2026-1093-povprecna-stopnja` | naslov pravi »povprečna letna stopnja davka in prispevkov … predvidoma« | objava 1093/2026 so valorizacijski količniki za preračun osnov iz prejšnjih let na raven povprečne plače za leto 2025 (35. člen ZPIZ-2), z dne 30. 6. 2026 |
 
 ## Česa še ni
 

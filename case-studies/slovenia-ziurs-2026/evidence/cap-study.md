@@ -16,9 +16,10 @@ benefit directly. It does not tell us who most beneficiaries are, because SURS p
 distributions within occupations, not head counts above the threshold.
 
 Two points cut the other way. Pension rights are already capped: the maximum pension base was
-EUR 5,159.12 from March 2026, a net-equivalent amount. Whether the EUR 7,500 gross cap removes only
-contributions that earn no further pension, or also reduces rights, depends on the average tax and
-contribution rate used to convert gross to net, which we have not captured. The Government calls this solidarity; the cap's supporters can call it a
+EUR 5,159.12 from March 2026, a net-equivalent amount. At the average tax and contribution rate
+for 2025 (36.83 %), EUR 7,500 gross converts to about EUR 4,738, below the maximum base. A simplified
+monthly comparison therefore shows that the cap would lower the pension base of everyone it covers;
+the equivalence argument holds only above about EUR 8,167 gross. The Government calls this solidarity; the cap's supporters can call it a
 mismatch between contributions and benefits. And the empirical literature finds that top
 earners' location responds strongly to taxes for foreigners, with elasticities around 1 or
 higher, but weakly for domestic workers. The cap is not targeted at newcomers.
@@ -56,8 +57,13 @@ Iz tega izhajata dve branji istega dejstva, ki ju ta študija ne razreši:
 
 Po 30. členu ZPIZ-2 v besedilu ZPIZ-2O (`ul-2025-90-zpiz2o`) se osnove za izračun pokojninske osnove
 zmanjšajo za davke in prispevke po povprečni stopnji, ki jo določi minister. Najvišja pokojninska
-osnova je torej neto vrednost. Kapica pravic ne zniža le, če je 7.500 EUR × (1 − povprečna stopnja)
-vsaj 5.159,12 EUR. Povprečne stopnje nismo zajeli, zato je odprto, ali kapica znižuje pravice.
+osnova je torej neto vrednost. Poenostavljen mesečni izračun ([`../analysis/cap-pension-base.mjs`](../analysis/cap-pension-base.mjs), vhodi v [`cap-pension-inputs.csv`](cap-pension-inputs.csv)):
+ob povprečni stopnji davka in prispevkov za leto 2025 (36,83 %, Uradni list RS, 85/2026) je kapica
+7.500 EUR preračunano okoli 4.738 EUR, najvišja pokojninska osnova pa 5.159,12 EUR. Ta se doseže šele pri
+bruto plači okoli 8.167 EUR. Kapica bi torej znižala pokojninsko osnovo vseh, ki jih zajame, in
+prispevki med 7.500 in okoli 8.167 EUR bruto danes pravice še povečujejo. Poenostavitve: en mesec namesto
+povprečja najboljših 40 let, stopnja za leto 2025 ob osnovi iz leta 2026, brez valorizacije. Izračun pove,
+ali kapica seže pod mejo pravic, ne pa, za koliko bi se znižala posamezna pokojnina.
 (Popravek po kritičnem pregledu: prejšnja različica je ekvivalenco predstavila kot verjetno.) Odvisno je tudi
 od tega, kako sta urejena nadomestila iz zdravstvenega zavarovanja in zavarovanja za brezposelnost.
 ZPS je opozorila, da pravila o osnovah v teh zakonih niso usklajena s kapico

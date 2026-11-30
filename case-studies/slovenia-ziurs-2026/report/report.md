@@ -217,8 +217,9 @@ krog upravičencev z rastjo plač širi.
 Argumenta zagovornikov:
 - pokojninske pravice so omejene z najvišjo pokojninsko osnovo (5.159,12 EUR). Ta je izražena v neto
   vrednosti: osnove se po 30. členu ZPIZ-2 zmanjšajo za davke in prispevke po povprečni stopnji.
-  Ali je bruto plača 7.500 EUR nad mejo, kjer pravice ne rastejo več, je odvisno od te stopnje, ki
-  je ne poznamo. Če ni, bi kapica znižala tudi pravice. Odprto;
+  Ob stopnji za leto 2025 (36,83 %) je kapica preračunano okoli 4.738 EUR, pod najvišjo osnovo;
+  kapica bi po poenostavljenem izračunu znižala pokojninsko osnovo vseh, ki jih zajame. Argument
+  ekvivalence velja šele nad okoli 8.167 EUR bruto ([`../evidence/cap-study.md`](../evidence/cap-study.md));
 - študije o nogometaših, izumiteljih in danski shemi za priseljence kažejo, da se tuji visoko
   plačani močno odzivajo na davke na dohodek; za prispevke in za Slovenijo dokazov nimamo. Za domače je odziv
   majhen, kapica pa ni omejena na prišleke.
@@ -308,7 +309,7 @@ paket. Ta raziskava jih uporablja za način sprejemanja, ne za vsebino ukrepov.
 **Za zakon:**
 - obremenitev dela je visoka, tudi pri visokih plačah (UMAR);
 - po navedbi Vlade visoko plačani vplačajo več, kot dobijo v pravicah (najvišja pokojninska osnova);
-  ali kapica pri 7.500 EUR zadene prav ta del, je odprto;
+  to velja nad okoli 8.167 EUR bruto, kapica pa seže nižje in bi znižala tudi pravice;
 - tuji visoko plačani se odzivajo na davke;
 - starejši zapuščajo trg dela zgodaj (UMAR);
 - po navedbi predlagateljev je zakon nujen odziv na poslabšanje gospodarskega položaja, odhajanje

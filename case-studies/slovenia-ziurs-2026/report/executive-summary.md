@@ -65,8 +65,9 @@ ne zadeva tipične plače:
 - pri direktorjih in kontrolorjih zračnega prometa več kot polovica.
 
 Za kapico govorita dva argumenta:
-- pokojnina je že zdaj omejena navzgor, zato prispevki nad določeno plačo ne povečujejo pokojnine;
-  ali je ta meja pod 7.500 EUR ali nad njo, ni ugotovljeno;
+- pokojnina je že zdaj omejena navzgor, zato prispevki nad okoli 8.200 EUR bruto ne povečujejo
+  pokojnine. Kapica pri 7.500 EUR pa je nižja, zato bi po poenostavljenem izračunu znižala tudi
+  pokojninsko osnovo tistih, ki jih zajame;
 - raziskave o tujih nogometaših, izumiteljih in visoko plačanih priseljencih na Danskem kažejo, da se
   tujci močno odzivajo na davke na dohodek; za prispevke in za Slovenijo tega ne vemo.
 
