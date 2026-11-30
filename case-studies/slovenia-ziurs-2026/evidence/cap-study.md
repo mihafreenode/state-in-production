@@ -40,8 +40,11 @@ sklepi; slednji so označeni.
 
 ## Pravna ureditev in razmerje do pokojninskih pravic
 
-Novi 6.a člen ZPSV (14. člen ZIURS) določa najvišjo mesečno osnovo za vse prispevke za socialno
-varnost in za vse zavezance, 7.500 EUR. Znesek je nominalen. Fiskalni svet ocenjuje, da je ob
+Novi 6.a člen ZPSV (14. člen ZIURS) določa najvišjo mesečno osnovo za prispevke za socialno varnost
+»za vse zavezance in za vse prispevke po tem zakonu«, 7.500 EUR (sprejeto besedilo, str. 7). Zajeti so
+torej prispevki po ZPSV; prispevek za dolgotrajno oskrbo ureja ZDOsk-1, ki ga po ZPS kapica ne zajame. Ali
+ga doseže posredno prek osnov po ZZVZZ, je odprto pravno vprašanje (`dependency-review.csv`, par 14–23).
+Zavezanci niso le zaposleni; podatki SURS spodaj pa zajemajo le plače zaposlenih. Znesek je nominalen. Fiskalni svet ocenjuje, da je ob
 napovedani povprečni plači za leto 2027 prag približno 2,6-kratnik povprečne plače in da bo
 upravičencev skoraj 22 tisoč ([`fiscal-estimates.md`](fiscal-estimates.md)). Z rastjo plač se
 krog upravičencev širi. Ta študija meri položaj praga oktobra 2025; leta 2027 bo prag nižje v
@@ -173,7 +176,8 @@ To so navedbe predlagateljev; s tujimi uradnimi viri jih nismo preverili. Kapice
 sosednjih državah obstajajo, kar je najmočnejši primerjalni argument zagovornikov. Dve razliki pa
 predlog sam pove ali pokaže:
 - avstrijska meja se vsako leto usklajuje z rastjo plač, kapica v ZIURS pa je nominalna;
-- na Češkem zdravstveno zavarovanje ni omejeno, ZIURS pa omeji vse prispevke.
+- na Češkem zdravstveno zavarovanje ni omejeno, ZIURS pa omeji vse prispevke po ZPSV, tudi
+  zdravstvenega.
 
 Ali so v teh državah omejene tudi pravice iz zavarovanj in kako je meja povezana z njimi, predlog ne
 pove.

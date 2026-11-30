@@ -84,7 +84,7 @@ rezultat C naloge. Glavne vsebine po sklopih:
 | sklop | kaj spremeni | narava |
 | --- | --- | --- |
 | dohodnina (ZDoh-2, ZPZR) | višji pragovi in nove stopnje normiranih odhodkov; nižja dohodnina od najema | trajno |
-| prispevki (ZPSV) | najvišja mesečna osnova za vse prispevke 7.500 EUR | trajno |
+| prispevki (ZPSV) | najvišja mesečna osnova za vse zavezance in vse prispevke po ZPSV 7.500 EUR | trajno |
 | pokojnine in delo (ZPIZ-2, ZDR-1) | dvojni status in 100 % pokojnina ob delu po izpolnitvi pogojev; pogodba o zaposlitvi preneha po samem zakonu, z možnostjo nadaljevanja | trajno |
 | samozaposleni in dolgotrajna oskrba (ZPIZ-2, ZDOsk-1) | znižana osnova za nizke prihodke za največ 24 mesecev; ukinitev prispevka za DO od pokojnin in za postranski poklic | trajno |
 | DDV (ZDDV-1) | osnovna živila ter semena, sadike in gnojila preidejo na nižjo stopnjo (Priloga IV) | trajno |
