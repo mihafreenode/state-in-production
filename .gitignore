@@ -3,5 +3,6 @@ site/
 *.log
 .DS_Store
 paths.local.md
-sources/local/
-data/local/
+# private corpus: sources without an established redistribution right, and text derived from them
+**/sources/local/
+**/data/local/

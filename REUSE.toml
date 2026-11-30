@@ -10,15 +10,15 @@ SPDX-FileCopyrightText = "2026 Miha Pirnat"
 SPDX-License-Identifier = "CC-BY-4.0"
 
 [[annotations]]
-path = ["tools/**", "analysis/**"]
+path = ["tools/**", "case-studies/*/tools/**", "case-studies/*/analysis/**"]
 precedence = "override"
 SPDX-FileCopyrightText = "2026 Miha Pirnat"
 SPDX-License-Identifier = "MIT"
 
 [[annotations]]
-path = ["sources/files/**", "data/derived/ocr/**"]
+path = ["case-studies/*/sources/files/**", "case-studies/*/data/derived/ocr/**"]
 precedence = "override"
-SPDX-FileCopyrightText = "The respective publishers and authors; see sources/manifest.csv"
+SPDX-FileCopyrightText = "The respective publishers and authors; see the case study's sources/manifest.csv"
 SPDX-License-Identifier = "LicenseRef-ThirdParty-Sources"
 
 [[annotations]]

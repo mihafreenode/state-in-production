@@ -22,7 +22,7 @@ Manifest v stolpcu `path` navaja pot ob zajemu; ali je vir javen, pove `rights.c
 Manjkajoče vire pridobi in preveri:
 
 ```powershell
-node tools/capture-source.mjs --fetch-missing
+node ../../tools/capture-source.mjs --fetch-missing
 ```
 
 Datoteko obdrži samo, če se njen sha256 ujema z zapisanim.
@@ -30,7 +30,7 @@ Datoteko obdrži samo, če se njen sha256 ujema z zapisanim.
 ## Preverjanje / Verification
 
 ```powershell
-node tools/capture-source.mjs --verify
+node ../../tools/capture-source.mjs --verify
 ```
 
 Ponovno izračuna sha256 vsake datoteke in ga primerja z manifestom.
@@ -49,7 +49,7 @@ Ob prvem zajemu 99 virov, 35 MB; pozneje dodanih 8 pravnih virov za pregled prav
 | Državni svet | 1 | `ds-2026-izredna-25-veto` | samo novica o seji, ne gradivo |
 | Državna volilna komisija | 1 | `dvk-referendum-ziurs` | živa stran, vsebina se bo še spreminjala |
 | Kopije pri tretjih | 2 | `iusinfo-*`, `ozs-*` | glej »Dvojniki« |
-| Dokazi za pregled pravic (dodano pozneje) | 8 | `terms-*`, `pisrs-zasp-*`, `pisrs-zdijz-*` | pogoji uporabe izdajateljev ter besedili ZASP in ZDIJZ; glej [`rights.csv`](rights.csv) in [`docs/licensing-policy.md`](../docs/licensing-policy.md) |
+| Dokazi za pregled pravic (dodano pozneje) | 8 | `terms-*`, `pisrs-zasp-*`, `pisrs-zdijz-*` | pogoji uporabe izdajateljev ter besedili ZASP in ZDIJZ; glej [`rights.csv`](rights.csv) in [`docs/licensing-policy.md`](../../../docs/licensing-policy.md) |
 
 ### Ključni dokumenti spisa EPA 15-X
 
@@ -76,7 +76,7 @@ KGZS, Skupnosti socialnih zavodov, Slovenskega tehnološkega foruma in drugih.
 
 ### Indeks spisa
 
-`tools/dz-file-index.mjs` iz posnetka odprtih podatkov izpelje tri tabele v `data/derived/`:
+`../../tools/dz-file-index.mjs` iz posnetka odprtih podatkov izpelje tri tabele v `data/derived/`:
 
 - `dz-epa-0015-x-documents.csv`: 243 zapisov spisa (mapa, 6 obravnav, 236 dokumentov), od
   tega 125 amandmajev;

@@ -25,7 +25,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { locate, privateIds } from "./lib-env.mjs";
 
-const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const ROOT = process.cwd(); // run from a case-study directory
 const MANIFEST = path.join(ROOT, "sources", "manifest.csv");
 const COLUMNS = ["id", "title", "publisher", "document_date", "kind", "url", "final_url", "retrieved_utc", "http_status", "content_type", "bytes", "sha256", "path", "in_git", "limitations"];
 

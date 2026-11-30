@@ -35,7 +35,7 @@ function parseCsv(text) {
   return body.map((r) => Object.fromEntries(header.map((h, i) => [h, r[i] ?? ""])));
 }
 
-const manifestPath = path.join(HERE, "..", "sources", "manifest.csv");
+const manifestPath = path.join("sources", "manifest.csv");
 const have = new Set(existsSync(manifestPath) ? parseCsv(readFileSync(manifestPath, "utf8")).map((r) => r.id) : []);
 const failed = [];
 let captured = 0;

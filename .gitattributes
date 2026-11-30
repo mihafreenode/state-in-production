@@ -6,5 +6,5 @@
 semantic-core/** -text
 
 # Archived sources and raw data are evidence: never converted.
-sources/** -text
-data/raw/** -text
+case-studies/*/sources/** -text
+case-studies/*/data/raw/** -text

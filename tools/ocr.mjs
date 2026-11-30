@@ -54,7 +54,7 @@ const recognise = (png) => new Promise((resolve, reject) => {
 mkdirSync(OUT, { recursive: true });
 for (const id of ids) {
   const pdf = manifest.get(id);
-  if (!pdf) { console.error(`ocr: ${id} is not a PDF in the manifest.`); process.exitCode = 1; continue; }
+  if (!pdf) { console.error(`ocr: ${id} is not a PDF in the manifest, or its file is not on this machine (run capture-source.mjs --fetch-missing).`); process.exitCode = 1; continue; }
   const target = `${outFor(id)}/${id}.txt`;
   mkdirSync(outFor(id), { recursive: true });
   if (existsSync(target)) continue;

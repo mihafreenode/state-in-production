@@ -1,5 +1,5 @@
-Država ni development branch
-Raziskava o ZIURS, razvojni politiki in upravljanju sprememb v kompleksnih družbenih sistemih
+State in Production
+https://github.com/mihafreenode/state-in-production
 
 This file explains which licence covers what. It is not itself a licence text; the
 texts are in LICENSES/. The machine-readable version of this scheme is REUSE.toml.
@@ -13,14 +13,15 @@ Details, attribution and the audit of third-party sources: docs/licensing-policy
 
 2. Original software: MIT (SPDX: MIT)
    Text: LICENSES/MIT.txt
-   Covers the scripts and tooling in tools/ and analysis/.
+   Covers the scripts and tooling in tools/ and in each case study's tools/ and
+   analysis/.
    Copyright (c) 2026 Miha Pirnat
 
 3. Third-party material: not licensed by this project
    Notice: LICENSES/LicenseRef-ThirdParty-Sources.txt
-   Covers the archived sources in sources/files/ and the text recognised from them
-   in data/derived/ocr/. Each keeps the copyright status and
-   reuse terms it had. sources/rights.csv records, source by source, what is known
+   Covers the archived sources in each case study's sources/files/ and the text
+   recognised from them in its data/derived/ocr/. Each keeps the copyright status and
+   reuse terms it had. The case study's sources/rights.csv records, source by source, what is known
    about redistribution. Nothing in this repository grants rights in that material.
 
 4. The pinned method: Apache License 2.0 (SPDX: Apache-2.0)

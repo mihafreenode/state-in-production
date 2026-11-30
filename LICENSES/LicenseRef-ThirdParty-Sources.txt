@@ -7,8 +7,8 @@ that the research can be checked, and text recognised from those copies.
 Each file keeps the copyright status and the reuse terms it had at its origin. This
 project grants no rights in them and makes no claim that they may be redistributed,
 adapted or reused. Where the project has established something about a file's
-redistribution status, it is recorded, with the evidence, in sources/rights.csv and
+redistribution status, it is recorded, with the evidence, in the case study's sources/rights.csv and
 explained in docs/licensing-policy.md.
 
 For the origin of each file (publisher, URL, retrieval time, sha256) see
-sources/manifest.csv.
+the case study's sources/manifest.csv.

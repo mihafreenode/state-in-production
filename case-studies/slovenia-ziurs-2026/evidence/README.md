@@ -39,7 +39,7 @@ objavljeno v Uradnem listu, še ni ugotovljeno.
 ### Preverjanje
 
 ```powershell
-node tools/check-articles.mjs sources/files/dz-15x-2839512cd88e-1.pdf evidence/ziurs-adopted-articles.csv data/derived/ziurs-adopted-article-pages.csv
+node ../../tools/check-articles.mjs sources/files/dz-15x-2839512cd88e-1.pdf evidence/ziurs-adopted-articles.csv data/derived/ziurs-adopted-article-pages.csv
 ```
 
 Skript iz PDF izlušči naslove členov in ne uspe, če tabela nima natanko ene vrstice za
