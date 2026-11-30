@@ -103,13 +103,15 @@ ugotovljena napaka; vsaka je opažanje, ki ga mora potrditi pristojni organ ali 
 
 ## Še neusklajeno
 
-Agenti so opozorili na naslednja neskladja s prejšnjimi popisi. Glavni agent jih še ni preveril:
-- 27. člen je v popisu sprememb `technical`, amandma pa je črtal drugi odstavek predloga;
-- pri 34. členu opis ne omenja razširitve na zdravstvene sodelavce;
-- pri 41. členu kazalo poenostavi tri razpone glob v enega;
-- pri 61. členu kazalo navaja stran naslova, ne besedila.
-
-Pred uporabo v poročilu jih je treba preveriti ob sliki.
+Agenti so opozorili na štiri neskladja s prejšnjimi popisi:
+- **41. člen:** kazalo je poenostavilo tri razpone glob za odgovorne osebe v enega. Popravljeno v
+  `ziurs-adopted-articles.csv` (sprejeto besedilo, str. 17).
+- **61. člen:** preslikava strani (`data/derived/ziurs-adopted-article-pages.csv`) navaja stran z
+  naslovom člena, besedilo je na naslednji strani. To je lastnost orodja, ne napaka vsebine.
+- **27. člen:** v popisu sprememb je `technical`, amandma pa je črtal drugi odstavek predloga.
+  Ali je to vsebinska sprememba, je vprašanje razlage; ostaja odprto.
+- **34. člen:** opis spremembe ne omenja razširitve na zdravstvene sodelavce. Ostaja kot dopolnitev
+  opisa.
 
 ## Odprto
 
