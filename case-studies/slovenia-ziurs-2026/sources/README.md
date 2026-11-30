@@ -14,8 +14,9 @@ nobene trditve. Ta stran zato ne povzema, kaj dokumenti pravijo.
 ## Javni in zasebni korpus
 
 V repozitoriju (`files/`) so samo viri, za katere je pravica do nadaljnje objave
-ugotovljena z razumno gotovostjo: 87 od 113. Preostalih 26 (stališča tretjih oseb v spisu
-DZ, pet spletnih strani in neuradno prečiščeno besedilo ZPIZ-2 iz PISRS) je v zasebni lokalni mapi `local/`, ki je git ne sledi.
+ugotovljena z razumno gotovostjo: 92 od 127. Preostalih 35 (stališča tretjih oseb v spisu
+DZ, gradiva in strani Državnega sveta, druge spletne strani, neuradno prečiščeno besedilo
+ZPIZ-2 iz PISRS in Nomotehnične smernice) je v zasebni lokalni mapi `local/`, ki je git ne sledi.
 Zanje repozitorij hrani vrstico manifesta in vrstico v [`rights.csv`](rights.csv).
 Manifest v stolpcu `path` navaja pot ob zajemu; ali je vir javen, pove `rights.csv`.
 
@@ -37,7 +38,7 @@ Ponovno izračuna sha256 vsake datoteke in ga primerja z manifestom.
 
 ## Kaj je zajeto
 
-Ob prvem zajemu 99 virov, 35 MB; pozneje dodanih 8 pravnih virov za pregled pravic in 2 objavi Uradnega lista za preverbo sklica (skupaj 109); nato 2 številki Uradnega lista in prečiščeno besedilo ZPIZ-2 za veljavni 40.a člen ter pogoji uporabe PISRS (skupaj 113).
+Ob prvem zajemu 99 virov, 35 MB; pozneje dodanih 8 pravnih virov za pregled pravic in 2 objavi Uradnega lista za preverbo sklica (skupaj 109); nato 2 številki Uradnega lista in prečiščeno besedilo ZPIZ-2 za veljavni 40.a člen ter pogoji uporabe PISRS (skupaj 113); nato gradiva 25. izredne seje Državnega sveta, odločba US U-I-106/26 z ločenimi mnenji in Nomotehnične smernice (skupaj 127).
 
 | sklop | št. | id | opomba |
 | --- | --- | --- | --- |
@@ -45,9 +46,10 @@ Ob prvem zajemu 99 virov, 35 MB; pozneje dodanih 8 pravnih virov za pregled prav
 | Zakonodajni spis ZIURS, EPA 15-X: vse priloge | 86 | `dz-15x-*` | seznam v [`data/derived/dz-epa-0015-x-attachments.csv`](../data/derived/dz-epa-0015-x-attachments.csv) |
 | Uradni list RS | 6 | `ul-*` | sklep o nedopustnosti referenduma; odlok o razpisu referenduma; uredba o občinah z visokim tveganjem (321/2026) in ZPZR-A (32/2026), za preverbo sklica v 45. členu; celotni številki 48/2022 (ZPIZ-2-UPB18) in 90/2025 (ZPIZ-2O), za veljavni 40.a člen ZPIZ-2 |
 | PISRS, prečiščeno besedilo | 1 | `pisrs-zpiz2-npb-400298307` | ZPIZ-2, NPB 27, neuradno; zasebno, ker pogoji uporabe PISRS (8. točka) odpirajo vprašanje pravic |
-| Ustavno sodišče | 1 | `usrs-u-i-106-26` | stran z odločbo |
+| Ustavno sodišče | 6 | `usrs-u-i-106-26*` | stran z odločbo; odločba v PDF in štiri ločena mnenja |
 | Fiskalni svet | 5 | `fs-2026-*` | analiza ZIURS (september 2026), ocena koalicijske pogodbe (junij 2026), dva govora, stran objave |
-| Državni svet | 1 | `ds-2026-izredna-25-veto` | samo novica o seji, ne gradivo |
+| Državni svet | 9 | `ds-2026-*` | novica o seji (dva zajema; ob drugem je izdajatelj stregel druge bajte), stran in gradiva 25. izredne seje (predlog veta, poročilo komisije, predlog zahteve, stališče delodajalcev, glasovanje), poziv Združenja sobodajalcev |
+| Služba Vlade za zakonodajo | 1 | `svz-nomotehnicne-smernice-2018` | Nomotehnične smernice; zasebno, pogoji uporabe niso prebrani |
 | Državna volilna komisija | 1 | `dvk-referendum-ziurs` | živa stran, vsebina se bo še spreminjala |
 | Kopije pri tretjih | 2 | `iusinfo-*`, `ozs-*` | glej »Dvojniki« |
 | Dokazi za pregled pravic (dodano pozneje) | 9 | `terms-*`, `pisrs-zasp-*`, `pisrs-zdijz-*` | pogoji uporabe izdajateljev (od 30. 11. 2026 tudi PISRS) ter besedili ZASP in ZDIJZ; glej [`rights.csv`](rights.csv) in [`docs/licensing-policy.md`](../../../docs/licensing-policy.md) |
@@ -114,8 +116,9 @@ Glede na seznam v raziskovalni nalogi, 3. poglavje. Nič od tega še ni bilo isk
 | --- | --- |
 | objava zakona v Uradnem listu | ni ugotovljeno, ali je bil zakon objavljen; odprti podatki DZ objave ne navajajo |
 | zapis predpisa v PISRS (ZAKO9444) | ni zajeto, stran se naloži s skriptom |
-| odločba US U-I-106/26 kot PDF, ločena mnenja | zajeta samo stran v HTML |
-| gradiva Državnega sveta (predlog veta, mnenja komisij) | zajeta samo novica |
+| gradiva Državnega sveta: vabilo in odpoved skupne seje komisij 7. 5. 2026 | ni zajeto |
+| Poslovnik DZ (roki rednega postopka) | ni zajeto |
+| zapisniki Ekonomsko-socialnega sveta, april–maj 2026 | ni zajeto |
 | magnetogrami sej Skupnega odbora in DZ | ni zajeto |
 | spis odloka o razpisu referenduma (EPA 341-X) | ni zajeto; ni v izvozu predlogov zakonov |
 | mnenja posameznih ministrstev | v spisu je samo mnenje Vlade |
