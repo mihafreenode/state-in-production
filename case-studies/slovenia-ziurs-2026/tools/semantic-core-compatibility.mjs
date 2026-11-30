@@ -34,7 +34,14 @@ const probeId = 'P-INTEGRATION-UNSUPPORTED';
 assert(!original.scopes[probeId]);
 const statement = 'Pristojnost za vse redakcijske spremembe po glasovanju je ugotovljena.';
 const controlled = `Za trditev »${statement}« ni ugotovljeno, da drži.`;
-const configured = { ...original, language: { canonical: 'sl', presentation: 'sl' } };
+const configuredAuthored = { ...original, language: { canonical: 'sl', presentation: 'sl' } };
+// Strict mode does not certify the original free paraphrases. Keep the source
+// untouched and explicitly project each answer from its canonical proposition.
+const configured = { ...configuredAuthored, answer: original.answer.map(({ proposition }) => {
+  const canonical = original.model.propositions.find(p => p.id === proposition);
+  assert.equal(canonical?.kind, 'STATEMENT', 'This integration projection expects the actual inquiry’s statement propositions');
+  return { proposition, text: canonical.statement };
+}) };
 const probe = {
   ...configured,
   model: { ...original.model, propositions: [...original.model.propositions, {
@@ -47,13 +54,15 @@ const probe = {
     settledBy: 'pristojna služba DZ z veljavno postopkovno podlago; vprašanje je dodano izključno za preizkus',
   }],
 };
-const qualified = { ...probe, answer: [...original.answer, { proposition: probeId, text: controlled }] };
+const qualified = { ...probe, answer: [...configured.answer, { proposition: probeId, text: controlled }] };
 const variants = {
+  'configured-authored': configuredAuthored,
   configured,
   qualified,
-  structured: { ...probe, answer: [...original.answer, { proposition: probeId, qualification: 'NOT_ESTABLISHED' }] },
-  unqualified: { ...probe, answer: [...original.answer, { proposition: probeId, text: statement }] },
-  negated: { ...probe, answer: [...original.answer, { proposition: probeId, text: `Ni res, da ${controlled}` }] },
+  structured: { ...probe, answer: [...configured.answer, { proposition: probeId, qualification: 'NOT_ESTABLISHED' }] },
+  unqualified: { ...probe, answer: [...configured.answer, { proposition: probeId, text: statement }] },
+  negated: { ...probe, answer: [...configured.answer, { proposition: probeId, text: `Ni res, da ${controlled}` }] },
+  strengthened: { ...configured, answer: [{ proposition: original.answer[0].proposition, text: original.answer[0].text + ' Vsi nadaljnji postopki so zato dokazano pravilni.' }] },
   mixed: { ...qualified, language: { canonical: 'sl', presentation: 'en' } },
 };
 for (const [name, value] of Object.entries(variants)) writeFileSync(path.join(output, `${name}.json`), JSON.stringify(value, null, 2) + '\n');
@@ -70,6 +79,7 @@ function run(which, command, name, expected, format) {
 }
 run('baseline', 'validate', 'original', 0);
 run('candidate', 'validate', 'original', 0);
+assert.match(run('candidate', 'validate', 'configured-authored', 1), /exact canonical proposition/);
 run('candidate', 'validate', 'configured', 0);
 assert.match(run('baseline', 'validate', 'qualified', 1), /as a fact/);
 assert.match(run('candidate', 'validate', 'qualified', 0), /[1-9]\d* inference/);
@@ -77,6 +87,7 @@ run('candidate', 'validate', 'structured', 0);
 assert.match(run('candidate', 'validate', 'unqualified', 1), /as a fact/);
 assert.match(run('candidate', 'validate', 'negated', 1), /as a fact/);
 run('candidate', 'validate', 'mixed', 0);
+assert.match(run('candidate', 'validate', 'strengthened', 1), /exact canonical proposition/);
 for (const name of ['configured', 'qualified']) {
   for (const format of ['markdown', 'html']) {
     const content = run('candidate', 'render', name, 0, format);
@@ -86,14 +97,19 @@ for (const name of ['configured', 'qualified']) {
     for (const q of original.questions) assert(content.includes(q.id));
     for (const p of original.procedures) assert(content.includes(p.id));
     for (const claim of original.answer) assert(content.includes(claim.proposition));
-    if (name === 'qualified') assert(content.includes(controlled));
+    if (name === 'qualified') {
+      assert(content.includes(`Kanonična trditev: ${statement}`));
+      assert(content.includes('Opredelitev: Ni ugotovljeno, da trditev drži.'));
+    }
+    assert(content.includes('Trditev je navedena, ni pa neodvisno ugotovljena.'));
+    assert(content.includes('Izpeljano iz omejenega pregleda, ne neodvisno preverjeno.'));
     if (format === 'html') assert(content.includes('<html lang="sl">'));
     writeFileSync(path.join(output, `${name}.${format === 'markdown' ? 'md' : 'html'}`), content);
   }
 }
 assert.equal(run('candidate', 'render', 'qualified', 0, 'markdown'), readFileSync(path.join(output, 'qualified.md'), 'utf8'));
 const mixed = run('candidate', 'render', 'mixed', 0, 'markdown');
-assert(mixed.includes('# Inquiry') && mixed.includes(statement) && mixed.includes('It is not established that'));
+assert(mixed.includes('# Inquiry') && mixed.includes(statement) && mixed.includes('It is not established that the proposition holds.'));
 writeFileSync(path.join(output, 'mixed.md'), mixed);
 assert.equal(sha(readFileSync(source)), originalHash);
 assert.equal(execFileSync(process.execPath, [path.join(ROOT, 'semantic-core/tools/check-pin.mjs')], { encoding: 'utf8' }), pinBefore);
@@ -103,6 +119,7 @@ const report = {
   node: process.version, purpose: 'Compatibility test only; no case-study proposition is re-evaluated.',
   pinCheck: pinBefore.trim(), originalEvidenceUnchanged: true,
   originalCounts: { propositions: original.model.propositions.length, evidence: original.model.evidence.length, answer: original.answer.length },
+  answerProjection: { mode: 'Canonical propositions, with separately derived qualifications; original free paraphrases are not certified.', propositions: configured.answer.map(a => a.proposition) },
   probe: { id: probeId, statement, qualification: controlled, evidenceAdded: false }, results,
 };
 writeFileSync(path.join(output, 'results.json'), JSON.stringify(report, null, 2) + '\n');

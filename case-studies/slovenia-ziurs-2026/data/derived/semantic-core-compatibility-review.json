@@ -1,0 +1,169 @@
+{
+  "baselineCommit": "e9f9881b75b4b66f02143c8c47d7c2001bc1322c",
+  "candidateCommit": "94aab33f37da287eae7ec9e36667b32c296f3169",
+  "input": "model/amendment-inquiry.json",
+  "inputSha256": "f5da9742a22d0998734e892378d75e69b1e57cea59276653376c376e287f270d",
+  "node": "v24.19.0",
+  "purpose": "Compatibility test only; no case-study proposition is re-evaluated.",
+  "pinCheck": "check-pin: the pinned tree is the recorded tree (sha256:a4e293c2a6ed2818c155b01a887ca2c59642a8067b5c4fac6697c96a5745a036).",
+  "originalEvidenceUnchanged": true,
+  "originalCounts": {
+    "propositions": 26,
+    "evidence": 15,
+    "answer": 16
+  },
+  "answerProjection": {
+    "mode": "Canonical propositions, with separately derived qualifications; original free paraphrases are not certified.",
+    "propositions": [
+      "P-IZVOR-18",
+      "P-ODBOR-SPREJEL",
+      "P-ODBOR-GLASOVANJE",
+      "P-ROKI",
+      "P-SEJA-DZ",
+      "P-OBRAZLOZITVE-ZPS",
+      "P-ZPS-NA-ODBORU",
+      "P-96-CRTANO",
+      "P-ZIVILA-RAZSIRJENO",
+      "P-108-CRTANO",
+      "P-132-VELJA",
+      "P-ZGOS-AMANDMA",
+      "P-ZGOS-JEDRO",
+      "P-KAPICA-NESPREMENJENA",
+      "P-ENERGENTI-LAHKO",
+      "P-NI-GLASOVANO"
+    ]
+  },
+  "probe": {
+    "id": "P-INTEGRATION-UNSUPPORTED",
+    "statement": "Pristojnost za vse redakcijske spremembe po glasovanju je ugotovljena.",
+    "qualification": "Za trditev »Pristojnost za vse redakcijske spremembe po glasovanju je ugotovljena.« ni ugotovljeno, da drži.",
+    "evidenceAdded": false
+  },
+  "results": [
+    {
+      "checkout": "baseline",
+      "command": "validate",
+      "input": "original.json",
+      "exit": 0,
+      "outputSha256": "1c98c42562ec1fdcc274b5533cfe60ac659eba99b211b7895d79a1dadae504e0"
+    },
+    {
+      "checkout": "candidate",
+      "command": "validate",
+      "input": "original.json",
+      "exit": 0,
+      "outputSha256": "1c98c42562ec1fdcc274b5533cfe60ac659eba99b211b7895d79a1dadae504e0"
+    },
+    {
+      "checkout": "candidate",
+      "command": "validate",
+      "input": "configured-authored.json",
+      "exit": 1,
+      "outputSha256": "8cd3228529fc2cd51909a60cb7dc225ef66dc81b1840edf02d716989f14efe02"
+    },
+    {
+      "checkout": "candidate",
+      "command": "validate",
+      "input": "configured.json",
+      "exit": 0,
+      "outputSha256": "1c98c42562ec1fdcc274b5533cfe60ac659eba99b211b7895d79a1dadae504e0"
+    },
+    {
+      "checkout": "baseline",
+      "command": "validate",
+      "input": "qualified.json",
+      "exit": 1,
+      "outputSha256": "cbee5d93bed7726c1365a1fd5ee500cec4669fb3993fabfd9a10d5c156d2ce84"
+    },
+    {
+      "checkout": "candidate",
+      "command": "validate",
+      "input": "qualified.json",
+      "exit": 0,
+      "outputSha256": "c8d438e243f499581c266a2500d15772cc5faec6956c8cad015d6018f281c0a8"
+    },
+    {
+      "checkout": "candidate",
+      "command": "validate",
+      "input": "structured.json",
+      "exit": 0,
+      "outputSha256": "c8d438e243f499581c266a2500d15772cc5faec6956c8cad015d6018f281c0a8"
+    },
+    {
+      "checkout": "candidate",
+      "command": "validate",
+      "input": "unqualified.json",
+      "exit": 1,
+      "outputSha256": "69ed50c4de567bedc29d29b94bae43bf4980a80e99a30c9c8db5a11b015b1119"
+    },
+    {
+      "checkout": "candidate",
+      "command": "validate",
+      "input": "negated.json",
+      "exit": 1,
+      "outputSha256": "112cf80019d796583663a99eb8a89f738f47508b92650a9631cee4550d43f453"
+    },
+    {
+      "checkout": "candidate",
+      "command": "validate",
+      "input": "mixed.json",
+      "exit": 0,
+      "outputSha256": "c8d438e243f499581c266a2500d15772cc5faec6956c8cad015d6018f281c0a8"
+    },
+    {
+      "checkout": "candidate",
+      "command": "validate",
+      "input": "strengthened.json",
+      "exit": 1,
+      "outputSha256": "8cd3228529fc2cd51909a60cb7dc225ef66dc81b1840edf02d716989f14efe02"
+    },
+    {
+      "checkout": "candidate",
+      "command": "render",
+      "input": "configured.json",
+      "format": "markdown",
+      "exit": 0,
+      "outputSha256": "5f49fc274f87de52be102865c1c92dcb3b6df20a072e963256c850571ed5b680"
+    },
+    {
+      "checkout": "candidate",
+      "command": "render",
+      "input": "configured.json",
+      "format": "html",
+      "exit": 0,
+      "outputSha256": "619c2fa5fb3ab4ab33f783fbc7eeb1c01882b01ebb63865354ea53342d4c3aab"
+    },
+    {
+      "checkout": "candidate",
+      "command": "render",
+      "input": "qualified.json",
+      "format": "markdown",
+      "exit": 0,
+      "outputSha256": "b6cce13b118dfb3199075f391aa66fbcbffb0cf77221bf088ca6fd38f974446d"
+    },
+    {
+      "checkout": "candidate",
+      "command": "render",
+      "input": "qualified.json",
+      "format": "html",
+      "exit": 0,
+      "outputSha256": "db800662d6362c4932dc1e2d611bb6200df00400e9e49cb6d3c563b6b7217023"
+    },
+    {
+      "checkout": "candidate",
+      "command": "render",
+      "input": "qualified.json",
+      "format": "markdown",
+      "exit": 0,
+      "outputSha256": "b6cce13b118dfb3199075f391aa66fbcbffb0cf77221bf088ca6fd38f974446d"
+    },
+    {
+      "checkout": "candidate",
+      "command": "render",
+      "input": "mixed.json",
+      "format": "markdown",
+      "exit": 0,
+      "outputSha256": "18e281b7d8a4198d9dcf5eeabeaf07932ee2bc256641c240ca6e097554388cd5"
+    }
+  ]
+}

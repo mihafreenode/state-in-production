@@ -1,5 +1,10 @@
 # Večjezična poizvedba: kandidat za pregled, 30. november 2026
 
+**Poznejši pregled:** ta zapis opisuje začetni kandidat `87fe25e`.
+[Kritični pregled in ponovljena integracija](semantic-core-critical-review.md)
+opisujeta popravek `94aab33`, nove zavrnitve prostih parafraz in ločen prikaz
+trditve ter kvalifikacije. Za trenutno priporočilo velja poznejši zapis.
+
 Kandidat je pripravljen v [upstream PR #1](https://github.com/mihafreenode/semantic-core/pull/1).
 Preizkus dejanske poizvedbe ZIURS je uspel. Pripeta metoda, izvirna poizvedba in
 izvirni dokazi so ostali nespremenjeni. To je preverjanje združljivosti programske

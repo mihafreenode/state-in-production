@@ -59,3 +59,10 @@ controlled, language-aware qualification tied to derived standing. Both findings
 have neutral upstream witnesses; conferred standing remains open. The original
 findings above, pinned method, inquiry and evidence are preserved. Adoption awaits
 owner review.
+
+The [critical PR review](semantic-core-critical-review.md) additionally reproduces
+the older free-answer entailment gap and acceptance exemption. The corrected
+candidate binds strict answer wording to canonical propositions, preserves
+qualification after acceptance, and separates qualification from proposition
+wording. General semantic entailment and conferred standing remain outside its
+guarantees; no pinned or case-study evidence bytes were changed.
