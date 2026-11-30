@@ -57,6 +57,7 @@ node tools/amendments-index.mjs                       # committee amendments; pr
 # from semantic-core/ (the pin resolves paths from its own root): check and render the inquiry
 node tools/inquiry.mjs validate ../case-studies/slovenia-ziurs-2026/model/amendment-inquiry.json
 node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/amendment-inquiry.json --as markdown > ../case-studies/slovenia-ziurs-2026/data/derived/amendment-inquiry.md
+node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/government-inquiry.json --as markdown > ../case-studies/slovenia-ziurs-2026/data/derived/government-inquiry.md
 ```
 
 ## Status, 30 November 2026
@@ -77,7 +78,11 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/amendmen
   Service objections followed to the adopted text; `evidence/amendment-tracing.md`
   summarises it. The inquiry declares `language: sl/sl`, so every answer sentence is a
   canonical proposition or a controlled qualification of one; paraphrases belong in
-  `evidence/`, not in the answer. Next: the Government's and other participants' objections, then the
+  `evidence/`, not in the answer. `model/government-inquiry.json` follows the Government's
+  objections to the adopted text (`evidence/government-objections.md`); it records a
+  potential defect in the new 145.a člen ZPIZ-2 and a Gazette citation that disagrees with
+  the Government's. Next: other participants' objections (ZZZS, ZPIZ), the Gazette
+  publication of the decree cited in article 45, then the
   change manifest with prior law.
 - No conclusions of the research yet, no deliverables.
 - The referendum on the act is called for 6 December 2026.

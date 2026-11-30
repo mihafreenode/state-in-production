@@ -45,6 +45,7 @@ politične odločitve. Celotna naloga je shranjena dobesedno:
 | [Popis sprejetega besedila po členih](evidence/README.md) | 63 členov: kaj vsak določa, katero določbo spreminja in od kdaj velja |
 | [Primerjava predloga in sprejetega besedila](evidence/bill-vs-adopted.md) | predlog je imel 59 členov, sprejeti zakon 63; popisanih je 18 vsebinskih sprememb med postopkom |
 | [Od predloga do zakona: kdo je kaj spremenil in zakaj](evidence/amendment-tracing.md) | vseh 18 vsebinskih sprememb izvira iz amandmajev, 16 od PS NSi, SLS, FOKUS; katere pripombe Zakonodajno-pravne službe so bile upoštevane in katere ne |
+| [Pripombe Vlade](evidence/government-objections.md) | Vlada je predlogu nasprotovala; večina ugovorov ni upoštevana, štiri spremembe gredo v smeri ugovora brez sklica nanj; mogoča napaka v osnovi za samozaposlene in kmete (145.a člen ZPIZ-2) in neskladna navedba Uradnega lista |
 | [Amandmaji v odboru, strojno](evidence/amendment-provenance.md) | 92 amandmajev, vloženih 6. in 7. maja 2026 |
 | [Strukturna celovitost besedila](evidence/structural-integrity.md) | strojno preverjeni notranji sklici; ena potrjena redakcijska napaka (sklic v 41. členu) |
 | [Zbrani viri](sources/README.md) | 107 virov, med njimi celoten zakonodajni spis Državnega zbora |

@@ -1,0 +1,331 @@
+# Poizvedba
+
+*Kaj je bilo razumljeno, sklepano, ugotovljeno in puščeno odprto; nato odgovor z dokazno podlago*
+
+Kaj je Vlada v mnenju z dne 7. 5. 2026 ugovarjala predlogu ZIURS, katere ugovore so amandmaji upoštevali in s kakšno obrazložitvijo, kateri so ostali neupoštevani, in ali so pri tem v sprejetem besedilu nastale nove nejasnosti?
+
+> Podlage: SPRAŠEVALEC, zgolj navedba spraševalca; ZNANJE, pomen na področju iz Semantic Core brez dokazov predmeta obravnave; PREDMET, dokazi iz korpusa ali predloženega gradiva; SKLEPANJE, brez dokazne povezave; NERAZREŠENO, nasprotni dokazi ali stran odprtega nesoglasja. Dokazni statusi iz rekonstrukcije so: IZKAZANO, NAVEDENO V VIRU, IZPELJANO, ZATRJEVANO, NAKAZANO, NEPODPRTO, Z NASPROTNIMI DOKAZI.
+
+> Ta dokument ne podaja dokončne presoje. Znanje ugotavlja pomen izraza ali pričakovanje vira, nikoli ravnanja predmeta obravnave; odsotnost dokazov je odprto vprašanje, ne ugotovitev; sklepi, ki zahtevajo strokovno presojo, ostajajo v pristojnosti osebe, za katero je bila poizvedba pripravljena.
+
+## Kaj je bilo razumljeno
+
+Vse trditve poizvedbe z dokaznim statusom in izvorom dokazov. Dokazni status se izpelje iz dokaznih povezav in se ne vpisuje; podlaga se izpelje iz statusa in pripadnosti dokazov. PODROČJE pomeni pomen izraza ali pričakovanje vira; PREDMET pomeni vsebino tega korpusa ali delovanje obravnavane organizacije.
+
+| oznaka | obseg | trditev | dokazni status | podlaga | podpirajo |
+| --- | --- | --- | --- | --- | --- |
+| `P-119A-SPREJETO` | PREDMET | Sprejeti 119.a člen ZDR-1 ohranja prenehanje pogodbe o zaposlitvi po samem zakonu, vezano na pogoje iz tretjega ali četrtega odstavka 27. člena ZPIZ-2; možnost nadaljevanja »za določen ali nedoločen čas« iz predloga je črtana. | IZKAZANO | PREDMET | PREDMET |
+| `P-145A-AMANDMA` | PREDMET | Amandma k 21. členu je za besedo »določi« dodal besedo »največ« in črtal besedilo »v Republiki Sloveniji, veljavne v tekočem davčnem letu, preračunane na mesec«; v obrazložitvi navaja, da zadošča dikcija »v višini 45 % minimalne plače«, in kot zgled navaja osnovo 666,85 eura. | IZKAZANO | PREDMET | PREDMET |
+| `P-145A-KMETJE-ODZIV` | PREDMET | Obrazložitev amandmaja k 21. členu z besedo »največ« odgovarja na težavo, na katero je opozorila Vlada (zvišanje prispevkov kmetom, zavarovanim za ožji obseg pravic), z enakimi sklici na 407. člen ZPIZ-2 in 7. člen prehodnih in končnih določb ZPIZ-2A, a z drugimi zneski in brez navedbe Vlade. | IZKAZANO | PREDMET | PREDMET |
+| `P-145A-PREDLOG` | PREDMET | Predlog je v novem 145.a členu ZPIZ-2 določal zavarovalno osnovo »v višini 45 % minimalne letne plače v Republiki Sloveniji, veljavne v tekočem davčnem letu, preračunane na mesec«. | IZKAZANO | PREDMET | PREDMET |
+| `P-145A-RAZLIKA` | PREDMET | Obrazložitev amandmaja k 21. členu izhaja iz dikcije »v višini 45 % minimalne plače« in mesečne osnove, sprejeto besedilo pa se sklicuje na minimalno letno plačo in preračuna na mesec ne vsebuje več. | IZKAZANO | PREDMET | PREDMET |
+| `P-145A-SPREJETO` | PREDMET | Sprejeti 145.a člen ZPIZ-2 določa, da se zavarovalna osnova »določi največ v višini 45 % minimalne letne plače«. | IZKAZANO | PREDMET | PREDMET |
+| `P-53C-LASTNI` | PREDMET | Sprejeti 53.c člen ZZDej določa, da pogoji za podjemno pogodbo z drugim zdravstvenim delavcem oziroma sodelavcem veljajo tudi za lastne zaposlene; obrazložitev amandmaja to utemeljuje z ohranjanjem varovalk. | IZKAZANO | PREDMET | PREDMET |
+| `P-DOSK-SPREJETO` | PREDMET | Sprejeti 22. člen določa, da se od pokojnin prispevek za dolgotrajno oskrbo ne obračunava in ne plačuje ter da ZPIZ nima obveznosti obračunavanja, odtegovanja ali poročanja o tem prispevku; obrazložitev amandmaja navaja, da se prispevek ne plačuje iz sredstev ZPIZ. | IZKAZANO | PREDMET | PREDMET |
+| `P-ENERGENTI-POOBLASTILO` | PREDMET | Sprejeti 40. člen uporabo znižane stopnje DDV za energente prepušča sklepu Vlade za enkratno obdobje največ 9 mesecev; obrazložitev amandmaja to utemeljuje z nepredvidljivostjo trga in cen energentov. | IZKAZANO | PREDMET | PREDMET |
+| `P-KAPICA-ENAKA` | PREDMET | Člen o kapici (novi 6.a člen ZPSV) je v sprejetem besedilu enak kot v predlogu. | IZKAZANO | PREDMET | PREDMET |
+| `P-NAJEM-OSTALO` | PREDMET | Sprejeti 4. člen ohranja stopnji 15 % in 5 % ter vezavo 5-odstotne stopnje na 114. člen ZDoh-2; v primerjavi s predlogom je spremenjen le pogoj glede stanovanjske hiše. | IZKAZANO | PREDMET | PREDMET |
+| `P-NAMENOMA-SPREJETO` | PREDMET | Sprejeti 38. člen v prvem odstavku 87. člena ZZVZZ namen veže na ravnanje delodajalca, novi drugi odstavek pa se konča s stavkom »Če je povzročena škoda nastala namenoma, jo v celoti povrne delodajalec.« | IZKAZANO | PREDMET | PREDMET |
+| `P-NI-SKLICA` | PREDMET | Obrazložitve amandmajev PS NSi, SLS, FOKUS in njihovih sprememb z dne 7. 5. 2026 se na mnenje Vlade ne sklicujejo; kadar se sklicujejo na mnenje, je to mnenje ZPS. | IZPELJANO | PREDMET | PREDMET |
+| `P-NORMIRANCI-AMANDMA` | PREDMET | Amandma k 2. členu je novemu 48. členu ZDoh-2 dodal štirinajsti odstavek, po katerem se pet mesecev zavarovanja šteje za izpolnjenih pri najmanj 41 % minimalnega letnega sklada ur, z obrazložitvijo, ki se sklicuje na mnenje ZPS in na odločbo U-I-43/24-17. | IZKAZANO | PREDMET | PREDMET |
+| `P-SLADKOR-OSTAL` | PREDMET | Sprejeti 25. in 26. člen ohranjata »beli sladkor« na seznamu živil s posebno nižjo stopnjo DDV. | IZKAZANO | PREDMET | PREDMET |
+| `P-UREDBA-32` | PREDMET | Vlada v mnenju navaja Uredbo o metodologiji za določitev občin z visokim tveganjem negativnih vplivov kratkotrajnega najema za leti 2027 in 2028 kot objavljeno v »Uradni list RS, št. 32/26«. | IZKAZANO | PREDMET | PREDMET |
+| `P-UREDBA-321` | PREDMET | Sprejeti 45. člen in amandma k 42. členu navajata isto uredbo kot objavljeno v »Uradni list RS, št. 321/26«. | IZKAZANO | PREDMET | PREDMET |
+| `P-VLADA-119A` | PREDMET | Vlada je ocenila, da bi prenehanje pogodbe o zaposlitvi po samem zakonu zaradi izpolnitve pogojev za starostno pokojnino nasprotovalo Konvenciji MOD št. 158, spremenjeni Evropski socialni listini in ZDR-1, in da je predlagano nadaljevanje delovnega razmerja za določen čas v neskladju s 54. in 55. členom ZDR-1. | IZKAZANO | PREDMET | PREDMET |
+| `P-VLADA-145A-KMETJE` | PREDMET | Vlada je opozorila, da bi se kmetom, ki so zavarovani za ožji obseg pravic (407. člen ZPIZ-2 in 7. člen prehodnih in končnih določb ZPIZ-2A), z osnovo v višini 45 % minimalne plače mesečni prispevki zvišali. | IZKAZANO | PREDMET | PREDMET |
+| `P-VLADA-145A-MESEC` | PREDMET | Vlada je zapisala, da je osnova, vezana na 45 % minimalne letne plače, veljavne v tekočem davčnem letu, preračunane na mesec, nejasna in neizvedljiva, ker se minimalna plača vedno določa za tekoči mesec in se za prispevke nikoli ne izračunava iz letnega zneska. | IZKAZANO | PREDMET | PREDMET |
+| `P-VLADA-53C` | PREDMET | Vlada je med varovalkami, ki jih opušča novi 53.c člen ZZDej, navedla, da je sklepanje podjemnih pogodb z lastnimi zaposlenimi manj regulirano. | IZKAZANO | PREDMET | PREDMET |
+| `P-VLADA-DOSK` | PREDMET | Vlada je ocenila, da predlog pri upokojencih spreminja le zavezanca za prispevek za dolgotrajno oskrbo, tako da bi ZPIZ za upokojenca plačeval dva prispevka, s čimer se breme prenaša na državni proračun. | IZKAZANO | PREDMET | PREDMET |
+| `P-VLADA-ENERGENTI` | PREDMET | Vlada je zapisala, da je ukrep znižanja DDV za energente smiselno uporabiti ciljno, začasno in pogojno, praviloma šele ob bistvenem in dolgoročnem poslabšanju razmer, in ukrepa v tistem trenutku ni podprla. | IZKAZANO | PREDMET | PREDMET |
+| `P-VLADA-KAPICA` | PREDMET | Vlada je predlagani obliki razvojne kapice nasprotovala, med drugim zaradi podnormiranosti, težav z izvedljivostjo, vpliva na finančno vzdržnost socialnih zavarovanj in sistemsko neustrezne umestitve v ZPSV. | IZKAZANO | PREDMET | PREDMET |
+| `P-VLADA-NA-ODBORU` | PREDMET | Po poročilu odbora so pisno mnenje Vlade na seji odbora dodatno predstavili minister za finance, ministrica za kmetijstvo, gozdarstvo in prehrano ter državni sekretarji in državna sekretarka. | IZKAZANO | PREDMET | PREDMET |
+| `P-VLADA-NAJEM` | PREDMET | Vlada je znižanje stopnje dohodnine od najemnin na 15 % in 5-odstotno stopnjo za oddajo družinam z otrokom in mladim do 30. leta ocenila kot neprimerna, neučinkovita in ustavnopravno sporna. | IZKAZANO | PREDMET | PREDMET |
+| `P-VLADA-NAMENOMA` | PREDMET | Vlada je opozorila, da je dikcija »če povzročena škoda ni nastala namenoma« neustrezna, ker se namen lahko nanaša le na ravnanje povzročitelja, ne na škodo. | IZKAZANO | PREDMET | PREDMET |
+| `P-VLADA-NE-PODPIRA` | PREDMET | Vlada je v mnenju z dne 7. 5. 2026 zapisala, da predloga ZIURS ne podpira in da ni primeren za nadaljnjo obravnavo. | IZKAZANO | PREDMET | PREDMET |
+| `P-VLADA-SLADKOR` | PREDMET | Vlada je opozorila, da znižanje stopnje DDV na sladkor ni skladno s prizadevanji zdravstvene stroke niti s prakso drugih držav, ki so uvedle takšne ukrepe. | IZKAZANO | PREDMET | PREDMET |
+| `P-VLADA-U-I-43` | PREDMET | Vlada je opozorila, da predlagana določba o obveznem zavarovanju na podlagi samozaposlitve neprekinjeno za polni delovni čas pet mesecev ne dosega ustavnega standarda iz odločbe Ustavnega sodišča U-I-43/24-17. | IZKAZANO | PREDMET | PREDMET |
+| `P-VLADA-ZGOS` | PREDMET | Vlada je začasni neuporabi ZGos-1 nasprotovala zaradi pravne in poslovne negotovosti, izgube pravne podlage za že sprejete občinske akte in zamude pri izvajanju Uredbe (EU) 2024/1028. | IZKAZANO | PREDMET | PREDMET |
+
+Pojmi, na katere se nanašajo trditve:
+
+- Amandma k predlogu (Amandma)
+- Znižana stopnja DDV za energente (DDVEnergenti)
+- Posebna nižja stopnja DDV za osnovna živila (DDVZivila)
+- Prispevek za dolgotrajno oskrbo od pokojnin (DOskPokojnine)
+- Najvišja osnova za prispevke, novi 6.a člen ZPSV (Kapica)
+- Mnenje Vlade o predlogu ZIURS z dne 7. 5. 2026 (MnenjeVlade)
+- Dohodnina od oddajanja premoženja v najem (Najemnine)
+- Normirani odhodki, novi 48. člen ZDoh-2 (Normiranci)
+- Matično delovno telo DZ (Odbor)
+- Predlog ZIURS z dne 10. 4. 2026 (Predlog)
+- Poslanska skupina NSi, SLS, FOKUS (PSNSi)
+- Sprejeto besedilo ZIURS z dne 11. 5. 2026 (SprejetoBesedilo)
+- Uredba o metodologiji za določitev občin z visokim tveganjem negativnih vplivov kratkotrajnega najema za leti 2027 in 2028 (UredbaSTR)
+- Vlada Republike Slovenije, ki opravlja tekoče posle (Vlada)
+- Prenehanje pogodbe o zaposlitvi po novem 119.a členu ZDR-1 (ZDR119a)
+- Začasna neuporaba ZGos-1 (ZGos1)
+- Najnižja osnova za samozaposlene in kmete, novi 145.a člen ZPIZ-2 (ZPIZ145a)
+- Zakonodajno-pravna služba DZ (ZPS)
+- Podjemne pogodbe, novi 53.c člen ZZDej (ZZDej53c)
+- Regresni zahtevek ZZZS do delodajalca, 87. člen ZZVZZ (ZZVZZ87)
+
+## Kaj ostaja negotovo
+
+- `Q-145A` Kolikšna je zavarovalna osnova po sprejetem 145.a členu ZPIZ-2: 45 % mesečne minimalne plače, kot izhaja iz obrazložitve amandmaja, ali največ 45 % minimalne letne plače, kot se glasi besedilo, in kaj pomeni beseda »največ« pri osnovi, ki je sicer odvisna od dobička?
+  - o: ZPIZ145a, P-145A-RAZLIKA
+  - kdo ali kaj lahko razreši vprašanje: ZPIZ in FURS (način izvajanja), ministrstvo, pristojno za delo; dokončno sodišče
+  - razkrito z: E-AMANDMA-21, E-SPREJETO, E-VLADA
+- `Q-UREDBA` V kateri številki Uradnega lista RS je objavljena Uredba o metodologiji za določitev občin z visokim tveganjem negativnih vplivov kratkotrajnega najema za leti 2027 in 2028: 32/26, kot navaja Vlada, ali 321/26, kot navaja sprejeti 45. člen?
+  - o: UredbaSTR, P-UREDBA-32, P-UREDBA-321
+  - kdo ali kaj lahko razreši vprašanje: Uradni list RS (zajem objave uredbe)
+  - razkrito z: E-VLADA, E-SPREJETO
+- `Q-119A-MOD` Ali je prenehanje pogodbe o zaposlitvi po samem zakonu ob izpolnitvi pogojev za starostno pokojnino po sprejetem 119.a členu ZDR-1 skladno s 4. členom Konvencije MOD št. 158, 24. členom spremenjene Evropske socialne listine ter z Ustavo?
+  - o: ZDR119a, P-VLADA-119A, P-119A-SPREJETO
+  - kdo ali kaj lahko razreši vprašanje: strokovnjak za delovno in ustavno pravo; dokončno Ustavno sodišče
+  - razkrito z: E-VLADA, E-SPREJETO
+- `Q-NAMENOMA` Ali stavek »Če je povzročena škoda nastala namenoma« v 87. členu ZZVZZ pomeni isto kot namerna opustitev iz prvega odstavka, ali odpira drugačno razlago?
+  - o: ZZVZZ87, P-NAMENOMA-SPREJETO
+  - kdo ali kaj lahko razreši vprašanje: strokovnjak za odškodninsko pravo; sodna praksa
+  - razkrito z: E-VLADA, E-SPREJETO
+
+## Kako smo iskali odgovore
+
+Vsak postopek (iskanje ali preverjanje) ima namen in navedbo, čemu služi. Postopek, ki ni našel ničesar, vrne zapis ISKANJE z opredelitvijo pregledanega nabora. Postopek ni več aktualen, ko je njegovo vprašanje odgovorjeno ali ko dokazi nasprotujejo preverjani razlagi.
+
+| oznaka | namen | za | postopek | pridobljeno | stanje |
+| --- | --- | --- | --- | --- | --- |
+| `V-MNENJE` | PRIDOBI DOKAZE | trditev P-VLADA-NE-PODPIRA | Preberi celotno mnenje Vlade (51 strani, besedilna plast UTF-8), izpiši ugovore po zakonih s stranmi in navedbe, ki se citirajo, preveri ob slikah strani. | E-VLADA | aktualno |
+| `V-SLEDENJE` | PRIDOBI DOKAZE | trditev P-145A-RAZLIKA | Za vsak ugovor primerjaj besedilo predloga, amandmaja z obrazložitvijo in sprejetega besedila (evidence/ziurs-changes-in-procedure.csv); navedbe preveri ob slikah strani. | E-AMANDMA-21, E-SPREJETO | aktualno |
+| `V-ISKANJE` | PRIDOBI DOKAZE | trditev P-NI-SKLICA | Preišči prepoznano besedilo vseh amandmajev PS NSi, SLS, FOKUS in njihovih sprememb za »vlad« in »mnenj«. | E-ISKANJE-VLADA | aktualno |
+| `V-UREDBA` | RAZREŠI | vprašanje Q-UREDBA | Zajemi objavo uredbe v Uradnem listu RS in pravila objavljanja ter primerjaj številko z navedbo v 45. členu. | nič zabeleženega | aktualno |
+| `V-145A` | RAZREŠI | vprašanje Q-145A | Zajemi navodila ZPIZ ali FURS za izvajanje 145.a člena ZPIZ-2 od 1. 7. 2026 ali vprašaj ZPIZ, kako osnovo določa. | nič zabeleženega | aktualno |
+
+## Kaj je bilo ugotovljeno
+
+Dokazi po pripadnosti. Gradivo spraševalca je njegova navedba; znanje določa pomen na področju; le gradivo predmeta obravnave lahko ugotavlja dejstva o njem.
+
+### Izvor: SPRAŠEVALEC
+
+Vloge: owner.
+
+- Nič ni zabeleženo za: SPRAŠEVALEC.
+
+### Izvor: ZNANJE
+
+Nobena sistemska vloga ni pripisana: ZNANJE.
+
+- Nič ni zabeleženo za: ZNANJE.
+
+### Izvor: PREDMET
+
+Vloge: dz.
+
+- `E-AMANDMA-21` OPAZOVANJE dz/Amendment/dz-15x-37343fba1187-1-k21 @ dz-15x-37343fba1187-1 -- Str. 6, preverjeno ob sliki strani: »V 21. členu se v novem 145.a členu v prvem odstavku za besedo »določi« doda beseda »največ«. Besedilo »v Republiki Sloveniji, veljavne v tekočem davčnem letu, preračunane na mesec« se črta.« Obrazložitev: kmetje po 407. členu ZPIZ-2 in 7. členu prehodnih in končnih določb ZPIZ-2A; »bi plačevali prispevke od osnove v višini 666,85 eurov«; »se črta, saj zadošča dikcija »v višini 45 % minimalne plače««.
+  - izvor: dz/Document/dz-15x-37343fba1187-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:08.000Z
+- `E-AMANDMAJI` OPAZOVANJE dz/Amendment/dz-15x-37343fba1187-1 @ dz-15x-37343fba1187-1 -- Amandmaji PS NSi, SLS, FOKUS z obrazložitvami, prepoznano besedilo: k 2. členu nov štirinajsti odstavek, »sledi mnenju ZPS k 8. členu ter odločitvi Ustavnega sodišča RS, št. U-I-43/24-17«; k 22. členu »da se ta prispevek ne plačuje iz sredstev ZPIZ«; k 32. členu pogoji za lastne zaposlene, »S tem se ohranjajo varovalke«; k 37. členu pooblastilo Vladi zaradi nepredvidljivosti trga in cen energentov; k 42. členu »(Uradni list RS, št. 321/26)«.
+  - izvor: dz/Document/dz-15x-37343fba1187-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:08.000Z
+- `E-ISKANJE-VLADA` ISKANJE dz/Search/amendment-rationales-government @ dz-15x-37343fba1187-1 [pregledano: prepoznano besedilo amandmajev PS NSi, SLS, FOKUS z obrazložitvami (dz-15x-37343fba1187-1) in sprememb amandmajev z dne 7. 5. 2026 (dz-15x-006b1ead298d-1, dz-15x-06a84c61aae7-1, dz-15x-94f47eb7c618-1), po načinu BESEDILO] -- Iskanje »vlad« in »mnenj« v prepoznanem besedilu: vse omembe mnenja se nanašajo na mnenje ZPS; Vlada se pojavi le kot nosilka pooblastila pri energentih, kot zgled pooblastila pri RTV prispevku in kot izdajateljica uredbe pri ZGos-1.
+  - izvor: dz/Document/dz-15x-37343fba1187-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:08.000Z
+- `E-POROCILO` OPAZOVANJE dz/Report/dz-15x-e49ceb539fc7-1-p3 @ dz-15x-e49ceb539fc7-1 -- Poročilo odbora, prepoznano besedilo: »Pisno mnenje Vlade, ki opravlja tekoče posle, so dodatno predstavili prisotna minister za finance in ministrica za kmetijstvo, gozdarstvo in prehrano ter državni sekretarji in državna sekretarka.«
+  - izvor: dz/Document/dz-15x-e49ceb539fc7-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:47.000Z
+- `E-PREDLOG` OPAZOVANJE dz/Bill/dz-15x-232cf9f433bc-1-p39-40 @ dz-15x-232cf9f433bc-1 -- Predlog, preverjeno ob slikah strani: str. 39, 145.a(1) »… določi v višini 45 % minimalne letne plače v Republiki Sloveniji, veljavne v tekočem davčnem letu, preračunane na mesec.«; str. 40, 119.a(2) nadaljevanje delovnega razmerja »za določen ali nedoločen čas«.
+  - izvor: dz/Document/dz-15x-232cf9f433bc-1; način IZLUŠČENO; zajeto 2026-11-30T08:59:20.000Z
+- `E-PRIMERJAVA` OPAZOVANJE dz/Comparison/bill-adopted @ dz-15x-2839512cd88e-1 -- Primerjava predloga in sprejetega besedila po členih (evidence/ziurs-changes-in-procedure.csv, tools/compare-bill.mjs): 14. člen (kapica) brez razlik; pri 4. členu je spremenjen le pogoj glede stanovanjske hiše, stopnji nespremenjeni; pri 24. členu črtano nadaljevanje »za določen ali nedoločen čas« (slika str. 40 predloga).
+  - izvor: dz/Document/dz-15x-2839512cd88e-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:49.000Z
+- `E-SPREJETO` OPAZOVANJE dz/Act/dz-15x-2839512cd88e-1 @ dz-15x-2839512cd88e-1 -- Sprejeto besedilo, besedilna plast: str. 5, 4. člen (15 %, 5 %, 114. člen ZDoh-2); str. 9, preverjeno ob sliki: 145.a(1) »določi največ v višini 45 % minimalne letne plače«; str. 10, 22. člen (od pokojnin se prispevek ne obračunava in ne plačuje); str. 10–11, 119.a(1) po tretjem ali četrtem odstavku 27. člena ZPIZ-2; str. 11, 25. člen »beli sladkor«; str. 14, 53.c (pogoji veljajo tudi za lastne zaposlene); str. 15, preverjeno ob sliki: »Če je povzročena škoda nastala namenoma, jo v celoti povrne delodajalec.«; str. 16, 40. člen »lahko Vlada … s sklepom«; str. 18, preverjeno ob sliki: 45. člen »(Uradni list RS, št. 321/26)«.
+  - izvor: dz/Document/dz-15x-2839512cd88e-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:49.000Z
+- `E-VLADA` OPAZOVANJE dz/Opinion/dz-15x-59cf07104085-2 @ dz-15x-59cf07104085-2 -- Mnenje Vlade, 7. 5. 2026, 51 strani, besedilna plast dokumenta iz urejevalnika besedil: str. 11 (U-I-43/24-17), 12–14 (najemnine; str. 14, preverjena ob sliki: »Vlada oba ukrepa ocenjuje za neprimerna, neučinkovita in ustavnopravno sporna«), 15–18 (kapica), 18–22 in 30–34 (dvojni status, 119.a ZDR-1, Konvencija MOD št. 158, MESL, 54. in 55. člen ZDR-1), 22–29 (145.a ZPIZ-2; str. 27 in 28 preverjeni ob sliki), 29–30 (ZDOsk-1), 34–37 (DDV na živila, sladkor), 37–39 (DDV za energente), 39–44 (ZZDej, str. 43 lastni zaposleni), 44–46 (ZZVZZ; str. 46, preverjena ob sliki: »Dikcija »če povzročena škoda ni nastala namenoma« je neustrezna«), 47–51 (ZGos-1; str. 48 preverjena ob sliki: »Uradni list RS, št. 32/26«); str. 51, preverjena ob sliki: predloga »ne podpira in meni, da ni primeren za nadaljnjo obravnavo«.
+  - izvor: dz/Document/dz-15x-59cf07104085-2; način IZLUŠČENO; zajeto 2026-11-30T09:00:16.000Z
+
+## Kje si dokazi nasprotujejo
+
+- Nobeno nesoglasje ni zabeleženo.
+
+## Odgovor z dokazno podlago
+
+Odgovori ponovijo kanonične trditve, njihove izpeljane opredelitve pa so prikazane ločeno. Preverjena sta sklic in besedilo, ne resničnost, pomensko sledenje ali veljavnost vzročne razlage.
+
+- `P-VLADA-NE-PODPIRA` Kanonična trditev: Vlada je v mnenju z dne 7. 5. 2026 zapisala, da predloga ZIURS ne podpira in da ni primeren za nadaljnjo obravnavo.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-VLADA
+  - prebrano pri dz
+- `P-VLADA-NA-ODBORU` Kanonična trditev: Po poročilu odbora so pisno mnenje Vlade na seji odbora dodatno predstavili minister za finance, ministrica za kmetijstvo, gozdarstvo in prehrano ter državni sekretarji in državna sekretarka.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-POROCILO
+  - prebrano pri dz
+- `P-NI-SKLICA` Kanonična trditev: Obrazložitve amandmajev PS NSi, SLS, FOKUS in njihovih sprememb z dne 7. 5. 2026 se na mnenje Vlade ne sklicujejo; kadar se sklicujejo na mnenje, je to mnenje ZPS.
+  - Opredelitev: Izpeljano iz omejenega pregleda, ne neodvisno preverjeno.
+  - IZPELJANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - pregledano: E-ISKANJE-VLADA
+  - prebrano pri dz
+- `P-VLADA-145A-MESEC` Kanonična trditev: Vlada je zapisala, da je osnova, vezana na 45 % minimalne letne plače, veljavne v tekočem davčnem letu, preračunane na mesec, nejasna in neizvedljiva, ker se minimalna plača vedno določa za tekoči mesec in se za prispevke nikoli ne izračunava iz letnega zneska.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-VLADA
+  - prebrano pri dz
+- `P-VLADA-145A-KMETJE` Kanonična trditev: Vlada je opozorila, da bi se kmetom, ki so zavarovani za ožji obseg pravic (407. člen ZPIZ-2 in 7. člen prehodnih in končnih določb ZPIZ-2A), z osnovo v višini 45 % minimalne plače mesečni prispevki zvišali.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-VLADA
+  - prebrano pri dz
+- `P-145A-PREDLOG` Kanonična trditev: Predlog je v novem 145.a členu ZPIZ-2 določal zavarovalno osnovo »v višini 45 % minimalne letne plače v Republiki Sloveniji, veljavne v tekočem davčnem letu, preračunane na mesec«.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-PREDLOG
+  - prebrano pri dz
+- `P-145A-AMANDMA` Kanonična trditev: Amandma k 21. členu je za besedo »določi« dodal besedo »največ« in črtal besedilo »v Republiki Sloveniji, veljavne v tekočem davčnem letu, preračunane na mesec«; v obrazložitvi navaja, da zadošča dikcija »v višini 45 % minimalne plače«, in kot zgled navaja osnovo 666,85 eura.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-AMANDMA-21
+  - prebrano pri dz
+- `P-145A-SPREJETO` Kanonična trditev: Sprejeti 145.a člen ZPIZ-2 določa, da se zavarovalna osnova »določi največ v višini 45 % minimalne letne plače«.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-SPREJETO
+  - prebrano pri dz
+- `P-145A-RAZLIKA` Kanonična trditev: Obrazložitev amandmaja k 21. členu izhaja iz dikcije »v višini 45 % minimalne plače« in mesečne osnove, sprejeto besedilo pa se sklicuje na minimalno letno plačo in preračuna na mesec ne vsebuje več.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-AMANDMA-21, E-SPREJETO
+  - prebrano pri dz
+- `P-145A-KMETJE-ODZIV` Kanonična trditev: Obrazložitev amandmaja k 21. členu z besedo »največ« odgovarja na težavo, na katero je opozorila Vlada (zvišanje prispevkov kmetom, zavarovanim za ožji obseg pravic), z enakimi sklici na 407. člen ZPIZ-2 in 7. člen prehodnih in končnih določb ZPIZ-2A, a z drugimi zneski in brez navedbe Vlade.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-AMANDMA-21, E-VLADA
+  - prebrano pri dz
+- `P-VLADA-U-I-43` Kanonična trditev: Vlada je opozorila, da predlagana določba o obveznem zavarovanju na podlagi samozaposlitve neprekinjeno za polni delovni čas pet mesecev ne dosega ustavnega standarda iz odločbe Ustavnega sodišča U-I-43/24-17.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-VLADA
+  - prebrano pri dz
+- `P-NORMIRANCI-AMANDMA` Kanonična trditev: Amandma k 2. členu je novemu 48. členu ZDoh-2 dodal štirinajsti odstavek, po katerem se pet mesecev zavarovanja šteje za izpolnjenih pri najmanj 41 % minimalnega letnega sklada ur, z obrazložitvijo, ki se sklicuje na mnenje ZPS in na odločbo U-I-43/24-17.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-AMANDMAJI
+  - prebrano pri dz
+- `P-VLADA-119A` Kanonična trditev: Vlada je ocenila, da bi prenehanje pogodbe o zaposlitvi po samem zakonu zaradi izpolnitve pogojev za starostno pokojnino nasprotovalo Konvenciji MOD št. 158, spremenjeni Evropski socialni listini in ZDR-1, in da je predlagano nadaljevanje delovnega razmerja za določen čas v neskladju s 54. in 55. členom ZDR-1.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-VLADA
+  - prebrano pri dz
+- `P-119A-SPREJETO` Kanonična trditev: Sprejeti 119.a člen ZDR-1 ohranja prenehanje pogodbe o zaposlitvi po samem zakonu, vezano na pogoje iz tretjega ali četrtega odstavka 27. člena ZPIZ-2; možnost nadaljevanja »za določen ali nedoločen čas« iz predloga je črtana.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-PREDLOG, E-SPREJETO
+  - prebrano pri dz
+- `P-VLADA-DOSK` Kanonična trditev: Vlada je ocenila, da predlog pri upokojencih spreminja le zavezanca za prispevek za dolgotrajno oskrbo, tako da bi ZPIZ za upokojenca plačeval dva prispevka, s čimer se breme prenaša na državni proračun.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-VLADA
+  - prebrano pri dz
+- `P-DOSK-SPREJETO` Kanonična trditev: Sprejeti 22. člen določa, da se od pokojnin prispevek za dolgotrajno oskrbo ne obračunava in ne plačuje ter da ZPIZ nima obveznosti obračunavanja, odtegovanja ali poročanja o tem prispevku; obrazložitev amandmaja navaja, da se prispevek ne plačuje iz sredstev ZPIZ.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-AMANDMAJI, E-SPREJETO
+  - prebrano pri dz
+- `P-VLADA-ENERGENTI` Kanonična trditev: Vlada je zapisala, da je ukrep znižanja DDV za energente smiselno uporabiti ciljno, začasno in pogojno, praviloma šele ob bistvenem in dolgoročnem poslabšanju razmer, in ukrepa v tistem trenutku ni podprla.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-VLADA
+  - prebrano pri dz
+- `P-ENERGENTI-POOBLASTILO` Kanonična trditev: Sprejeti 40. člen uporabo znižane stopnje DDV za energente prepušča sklepu Vlade za enkratno obdobje največ 9 mesecev; obrazložitev amandmaja to utemeljuje z nepredvidljivostjo trga in cen energentov.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-AMANDMAJI, E-SPREJETO
+  - prebrano pri dz
+- `P-VLADA-53C` Kanonična trditev: Vlada je med varovalkami, ki jih opušča novi 53.c člen ZZDej, navedla, da je sklepanje podjemnih pogodb z lastnimi zaposlenimi manj regulirano.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-VLADA
+  - prebrano pri dz
+- `P-53C-LASTNI` Kanonična trditev: Sprejeti 53.c člen ZZDej določa, da pogoji za podjemno pogodbo z drugim zdravstvenim delavcem oziroma sodelavcem veljajo tudi za lastne zaposlene; obrazložitev amandmaja to utemeljuje z ohranjanjem varovalk.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-AMANDMAJI, E-SPREJETO
+  - prebrano pri dz
+- `P-VLADA-NAMENOMA` Kanonična trditev: Vlada je opozorila, da je dikcija »če povzročena škoda ni nastala namenoma« neustrezna, ker se namen lahko nanaša le na ravnanje povzročitelja, ne na škodo.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-VLADA
+  - prebrano pri dz
+- `P-NAMENOMA-SPREJETO` Kanonična trditev: Sprejeti 38. člen v prvem odstavku 87. člena ZZVZZ namen veže na ravnanje delodajalca, novi drugi odstavek pa se konča s stavkom »Če je povzročena škoda nastala namenoma, jo v celoti povrne delodajalec.«
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-SPREJETO
+  - prebrano pri dz
+- `P-VLADA-NAJEM` Kanonična trditev: Vlada je znižanje stopnje dohodnine od najemnin na 15 % in 5-odstotno stopnjo za oddajo družinam z otrokom in mladim do 30. leta ocenila kot neprimerna, neučinkovita in ustavnopravno sporna.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-VLADA
+  - prebrano pri dz
+- `P-NAJEM-OSTALO` Kanonična trditev: Sprejeti 4. člen ohranja stopnji 15 % in 5 % ter vezavo 5-odstotne stopnje na 114. člen ZDoh-2; v primerjavi s predlogom je spremenjen le pogoj glede stanovanjske hiše.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-PRIMERJAVA, E-SPREJETO
+  - prebrano pri dz
+- `P-VLADA-KAPICA` Kanonična trditev: Vlada je predlagani obliki razvojne kapice nasprotovala, med drugim zaradi podnormiranosti, težav z izvedljivostjo, vpliva na finančno vzdržnost socialnih zavarovanj in sistemsko neustrezne umestitve v ZPSV.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-VLADA
+  - prebrano pri dz
+- `P-KAPICA-ENAKA` Kanonična trditev: Člen o kapici (novi 6.a člen ZPSV) je v sprejetem besedilu enak kot v predlogu.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-PRIMERJAVA
+  - prebrano pri dz
+- `P-VLADA-SLADKOR` Kanonična trditev: Vlada je opozorila, da znižanje stopnje DDV na sladkor ni skladno s prizadevanji zdravstvene stroke niti s prakso drugih držav, ki so uvedle takšne ukrepe.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-VLADA
+  - prebrano pri dz
+- `P-SLADKOR-OSTAL` Kanonična trditev: Sprejeti 25. in 26. člen ohranjata »beli sladkor« na seznamu živil s posebno nižjo stopnjo DDV.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-SPREJETO
+  - prebrano pri dz
+- `P-VLADA-ZGOS` Kanonična trditev: Vlada je začasni neuporabi ZGos-1 nasprotovala zaradi pravne in poslovne negotovosti, izgube pravne podlage za že sprejete občinske akte in zamude pri izvajanju Uredbe (EU) 2024/1028.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-VLADA
+  - prebrano pri dz
+- `P-UREDBA-32` Kanonična trditev: Vlada v mnenju navaja Uredbo o metodologiji za določitev občin z visokim tveganjem negativnih vplivov kratkotrajnega najema za leti 2027 in 2028 kot objavljeno v »Uradni list RS, št. 32/26«.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-VLADA
+  - prebrano pri dz
+- `P-UREDBA-321` Kanonična trditev: Sprejeti 45. člen in amandma k 42. členu navajata isto uredbo kot objavljeno v »Uradni list RS, št. 321/26«.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-AMANDMAJI, E-SPREJETO
+  - prebrano pri dz
+
+Ni ugotovljeno in je tako tudi navedeno:
+
+- Kolikšna je zavarovalna osnova po sprejetem 145.a členu ZPIZ-2: 45 % mesečne minimalne plače, kot izhaja iz obrazložitve amandmaja, ali največ 45 % minimalne letne plače, kot se glasi besedilo, in kaj pomeni beseda »največ« pri osnovi, ki je sicer odvisna od dobička? (ZPIZ in FURS (način izvajanja), ministrstvo, pristojno za delo; dokončno sodišče)
+- V kateri številki Uradnega lista RS je objavljena Uredba o metodologiji za določitev občin z visokim tveganjem negativnih vplivov kratkotrajnega najema za leti 2027 in 2028: 32/26, kot navaja Vlada, ali 321/26, kot navaja sprejeti 45. člen? (Uradni list RS (zajem objave uredbe))
+- Ali je prenehanje pogodbe o zaposlitvi po samem zakonu ob izpolnitvi pogojev za starostno pokojnino po sprejetem 119.a členu ZDR-1 skladno s 4. členom Konvencije MOD št. 158, 24. členom spremenjene Evropske socialne listine ter z Ustavo? (strokovnjak za delovno in ustavno pravo; dokončno Ustavno sodišče)
+- Ali stavek »Če je povzročena škoda nastala namenoma« v 87. členu ZZVZZ pomeni isto kot namerna opustitev iz prvega odstavka, ali odpira drugačno razlago? (strokovnjak za odškodninsko pravo; sodna praksa)
+
+## Sledljivost
+
+Izjava v odgovoru, trditev, ki jo izraža, njena podlaga, pripadajoči dokazi z izvorom in dovoljenim sklepom, postopek pridobitve dokazov ter vprašanje, ki mu je postopek služil. Sled je mogoče brati nazaj od vsakega stavka odgovora.
+
+| izjava | opredelitev | trditev | podlaga | dokazi | prek | za vprašanje |
+| --- | --- | --- | --- | --- | --- | --- |
+| Kanonična trditev: Vlada je v mnenju z dne 7. 5. 2026 zapisala, da predloga ZIURS ne podpira in da ni primeren za nadaljnjo obravnavo. |  | `P-VLADA-NE-PODPIRA` | PREDMET | E-VLADA (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Po poročilu odbora so pisno mnenje Vlade na seji odbora dodatno predstavili minister za finance, ministrica za kmetijstvo, gozdarstvo in prehrano ter državni sekretarji in državna sekretarka. |  | `P-VLADA-NA-ODBORU` | PREDMET | E-POROCILO (PREDMET, OPAZOVANJE, izkazuje) |  |  |
+| Kanonična trditev: Obrazložitve amandmajev PS NSi, SLS, FOKUS in njihovih sprememb z dne 7. 5. 2026 se na mnenje Vlade ne sklicujejo; kadar se sklicujejo na mnenje, je to mnenje ZPS. | Izpeljano iz omejenega pregleda, ne neodvisno preverjeno. | `P-NI-SKLICA` | PREDMET | E-ISKANJE-VLADA (PREDMET, ISKANJE, pregledano) | V-ISKANJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Vlada je zapisala, da je osnova, vezana na 45 % minimalne letne plače, veljavne v tekočem davčnem letu, preračunane na mesec, nejasna in neizvedljiva, ker se minimalna plača vedno določa za tekoči mesec in se za prispevke nikoli ne izračunava iz letnega zneska. |  | `P-VLADA-145A-MESEC` | PREDMET | E-VLADA (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Vlada je opozorila, da bi se kmetom, ki so zavarovani za ožji obseg pravic (407. člen ZPIZ-2 in 7. člen prehodnih in končnih določb ZPIZ-2A), z osnovo v višini 45 % minimalne plače mesečni prispevki zvišali. |  | `P-VLADA-145A-KMETJE` | PREDMET | E-VLADA (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Predlog je v novem 145.a členu ZPIZ-2 določal zavarovalno osnovo »v višini 45 % minimalne letne plače v Republiki Sloveniji, veljavne v tekočem davčnem letu, preračunane na mesec«. |  | `P-145A-PREDLOG` | PREDMET | E-PREDLOG (PREDMET, OPAZOVANJE, izkazuje) |  |  |
+| Kanonična trditev: Amandma k 21. členu je za besedo »določi« dodal besedo »največ« in črtal besedilo »v Republiki Sloveniji, veljavne v tekočem davčnem letu, preračunane na mesec«; v obrazložitvi navaja, da zadošča dikcija »v višini 45 % minimalne plače«, in kot zgled navaja osnovo 666,85 eura. |  | `P-145A-AMANDMA` | PREDMET | E-AMANDMA-21 (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Sprejeti 145.a člen ZPIZ-2 določa, da se zavarovalna osnova »določi največ v višini 45 % minimalne letne plače«. |  | `P-145A-SPREJETO` | PREDMET | E-SPREJETO (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Obrazložitev amandmaja k 21. členu izhaja iz dikcije »v višini 45 % minimalne plače« in mesečne osnove, sprejeto besedilo pa se sklicuje na minimalno letno plačo in preračuna na mesec ne vsebuje več. |  | `P-145A-RAZLIKA` | PREDMET | E-AMANDMA-21 (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Obrazložitev amandmaja k 21. členu izhaja iz dikcije »v višini 45 % minimalne plače« in mesečne osnove, sprejeto besedilo pa se sklicuje na minimalno letno plačo in preračuna na mesec ne vsebuje več. |  | `P-145A-RAZLIKA` | PREDMET | E-SPREJETO (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Obrazložitev amandmaja k 21. členu z besedo »največ« odgovarja na težavo, na katero je opozorila Vlada (zvišanje prispevkov kmetom, zavarovanim za ožji obseg pravic), z enakimi sklici na 407. člen ZPIZ-2 in 7. člen prehodnih in končnih določb ZPIZ-2A, a z drugimi zneski in brez navedbe Vlade. |  | `P-145A-KMETJE-ODZIV` | PREDMET | E-VLADA (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Obrazložitev amandmaja k 21. členu z besedo »največ« odgovarja na težavo, na katero je opozorila Vlada (zvišanje prispevkov kmetom, zavarovanim za ožji obseg pravic), z enakimi sklici na 407. člen ZPIZ-2 in 7. člen prehodnih in končnih določb ZPIZ-2A, a z drugimi zneski in brez navedbe Vlade. |  | `P-145A-KMETJE-ODZIV` | PREDMET | E-AMANDMA-21 (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Vlada je opozorila, da predlagana določba o obveznem zavarovanju na podlagi samozaposlitve neprekinjeno za polni delovni čas pet mesecev ne dosega ustavnega standarda iz odločbe Ustavnega sodišča U-I-43/24-17. |  | `P-VLADA-U-I-43` | PREDMET | E-VLADA (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Amandma k 2. členu je novemu 48. členu ZDoh-2 dodal štirinajsti odstavek, po katerem se pet mesecev zavarovanja šteje za izpolnjenih pri najmanj 41 % minimalnega letnega sklada ur, z obrazložitvijo, ki se sklicuje na mnenje ZPS in na odločbo U-I-43/24-17. |  | `P-NORMIRANCI-AMANDMA` | PREDMET | E-AMANDMAJI (PREDMET, OPAZOVANJE, izkazuje) |  |  |
+| Kanonična trditev: Vlada je ocenila, da bi prenehanje pogodbe o zaposlitvi po samem zakonu zaradi izpolnitve pogojev za starostno pokojnino nasprotovalo Konvenciji MOD št. 158, spremenjeni Evropski socialni listini in ZDR-1, in da je predlagano nadaljevanje delovnega razmerja za določen čas v neskladju s 54. in 55. členom ZDR-1. |  | `P-VLADA-119A` | PREDMET | E-VLADA (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Sprejeti 119.a člen ZDR-1 ohranja prenehanje pogodbe o zaposlitvi po samem zakonu, vezano na pogoje iz tretjega ali četrtega odstavka 27. člena ZPIZ-2; možnost nadaljevanja »za določen ali nedoločen čas« iz predloga je črtana. |  | `P-119A-SPREJETO` | PREDMET | E-PREDLOG (PREDMET, OPAZOVANJE, izkazuje) |  |  |
+| Kanonična trditev: Sprejeti 119.a člen ZDR-1 ohranja prenehanje pogodbe o zaposlitvi po samem zakonu, vezano na pogoje iz tretjega ali četrtega odstavka 27. člena ZPIZ-2; možnost nadaljevanja »za določen ali nedoločen čas« iz predloga je črtana. |  | `P-119A-SPREJETO` | PREDMET | E-SPREJETO (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Vlada je ocenila, da predlog pri upokojencih spreminja le zavezanca za prispevek za dolgotrajno oskrbo, tako da bi ZPIZ za upokojenca plačeval dva prispevka, s čimer se breme prenaša na državni proračun. |  | `P-VLADA-DOSK` | PREDMET | E-VLADA (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Sprejeti 22. člen določa, da se od pokojnin prispevek za dolgotrajno oskrbo ne obračunava in ne plačuje ter da ZPIZ nima obveznosti obračunavanja, odtegovanja ali poročanja o tem prispevku; obrazložitev amandmaja navaja, da se prispevek ne plačuje iz sredstev ZPIZ. |  | `P-DOSK-SPREJETO` | PREDMET | E-SPREJETO (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Sprejeti 22. člen določa, da se od pokojnin prispevek za dolgotrajno oskrbo ne obračunava in ne plačuje ter da ZPIZ nima obveznosti obračunavanja, odtegovanja ali poročanja o tem prispevku; obrazložitev amandmaja navaja, da se prispevek ne plačuje iz sredstev ZPIZ. |  | `P-DOSK-SPREJETO` | PREDMET | E-AMANDMAJI (PREDMET, OPAZOVANJE, izkazuje) |  |  |
+| Kanonična trditev: Vlada je zapisala, da je ukrep znižanja DDV za energente smiselno uporabiti ciljno, začasno in pogojno, praviloma šele ob bistvenem in dolgoročnem poslabšanju razmer, in ukrepa v tistem trenutku ni podprla. |  | `P-VLADA-ENERGENTI` | PREDMET | E-VLADA (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Sprejeti 40. člen uporabo znižane stopnje DDV za energente prepušča sklepu Vlade za enkratno obdobje največ 9 mesecev; obrazložitev amandmaja to utemeljuje z nepredvidljivostjo trga in cen energentov. |  | `P-ENERGENTI-POOBLASTILO` | PREDMET | E-SPREJETO (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Sprejeti 40. člen uporabo znižane stopnje DDV za energente prepušča sklepu Vlade za enkratno obdobje največ 9 mesecev; obrazložitev amandmaja to utemeljuje z nepredvidljivostjo trga in cen energentov. |  | `P-ENERGENTI-POOBLASTILO` | PREDMET | E-AMANDMAJI (PREDMET, OPAZOVANJE, izkazuje) |  |  |
+| Kanonična trditev: Vlada je med varovalkami, ki jih opušča novi 53.c člen ZZDej, navedla, da je sklepanje podjemnih pogodb z lastnimi zaposlenimi manj regulirano. |  | `P-VLADA-53C` | PREDMET | E-VLADA (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Sprejeti 53.c člen ZZDej določa, da pogoji za podjemno pogodbo z drugim zdravstvenim delavcem oziroma sodelavcem veljajo tudi za lastne zaposlene; obrazložitev amandmaja to utemeljuje z ohranjanjem varovalk. |  | `P-53C-LASTNI` | PREDMET | E-SPREJETO (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Sprejeti 53.c člen ZZDej določa, da pogoji za podjemno pogodbo z drugim zdravstvenim delavcem oziroma sodelavcem veljajo tudi za lastne zaposlene; obrazložitev amandmaja to utemeljuje z ohranjanjem varovalk. |  | `P-53C-LASTNI` | PREDMET | E-AMANDMAJI (PREDMET, OPAZOVANJE, izkazuje) |  |  |
+| Kanonična trditev: Vlada je opozorila, da je dikcija »če povzročena škoda ni nastala namenoma« neustrezna, ker se namen lahko nanaša le na ravnanje povzročitelja, ne na škodo. |  | `P-VLADA-NAMENOMA` | PREDMET | E-VLADA (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Sprejeti 38. člen v prvem odstavku 87. člena ZZVZZ namen veže na ravnanje delodajalca, novi drugi odstavek pa se konča s stavkom »Če je povzročena škoda nastala namenoma, jo v celoti povrne delodajalec.« |  | `P-NAMENOMA-SPREJETO` | PREDMET | E-SPREJETO (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Vlada je znižanje stopnje dohodnine od najemnin na 15 % in 5-odstotno stopnjo za oddajo družinam z otrokom in mladim do 30. leta ocenila kot neprimerna, neučinkovita in ustavnopravno sporna. |  | `P-VLADA-NAJEM` | PREDMET | E-VLADA (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Sprejeti 4. člen ohranja stopnji 15 % in 5 % ter vezavo 5-odstotne stopnje na 114. člen ZDoh-2; v primerjavi s predlogom je spremenjen le pogoj glede stanovanjske hiše. |  | `P-NAJEM-OSTALO` | PREDMET | E-SPREJETO (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Sprejeti 4. člen ohranja stopnji 15 % in 5 % ter vezavo 5-odstotne stopnje na 114. člen ZDoh-2; v primerjavi s predlogom je spremenjen le pogoj glede stanovanjske hiše. |  | `P-NAJEM-OSTALO` | PREDMET | E-PRIMERJAVA (PREDMET, OPAZOVANJE, izkazuje) |  |  |
+| Kanonična trditev: Vlada je predlagani obliki razvojne kapice nasprotovala, med drugim zaradi podnormiranosti, težav z izvedljivostjo, vpliva na finančno vzdržnost socialnih zavarovanj in sistemsko neustrezne umestitve v ZPSV. |  | `P-VLADA-KAPICA` | PREDMET | E-VLADA (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Člen o kapici (novi 6.a člen ZPSV) je v sprejetem besedilu enak kot v predlogu. |  | `P-KAPICA-ENAKA` | PREDMET | E-PRIMERJAVA (PREDMET, OPAZOVANJE, izkazuje) |  |  |
+| Kanonična trditev: Vlada je opozorila, da znižanje stopnje DDV na sladkor ni skladno s prizadevanji zdravstvene stroke niti s prakso drugih držav, ki so uvedle takšne ukrepe. |  | `P-VLADA-SLADKOR` | PREDMET | E-VLADA (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Sprejeti 25. in 26. člen ohranjata »beli sladkor« na seznamu živil s posebno nižjo stopnjo DDV. |  | `P-SLADKOR-OSTAL` | PREDMET | E-SPREJETO (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Vlada je začasni neuporabi ZGos-1 nasprotovala zaradi pravne in poslovne negotovosti, izgube pravne podlage za že sprejete občinske akte in zamude pri izvajanju Uredbe (EU) 2024/1028. |  | `P-VLADA-ZGOS` | PREDMET | E-VLADA (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Vlada v mnenju navaja Uredbo o metodologiji za določitev občin z visokim tveganjem negativnih vplivov kratkotrajnega najema za leti 2027 in 2028 kot objavljeno v »Uradni list RS, št. 32/26«. |  | `P-UREDBA-32` | PREDMET | E-VLADA (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Sprejeti 45. člen in amandma k 42. členu navajata isto uredbo kot objavljeno v »Uradni list RS, št. 321/26«. |  | `P-UREDBA-321` | PREDMET | E-SPREJETO (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Sprejeti 45. člen in amandma k 42. členu navajata isto uredbo kot objavljeno v »Uradni list RS, št. 321/26«. |  | `P-UREDBA-321` | PREDMET | E-AMANDMAJI (PREDMET, OPAZOVANJE, izkazuje) |  |  |
+
+---
+
+Ustvarjeno iz zapisa poizvedbe z orodjem semantic-core. Če se ta stran in zapis razlikujeta, velja zapis; stran je treba znova ustvariti.
+
+Ustvarjeno iz modela `sha256:454314c84f8529677fa9ad098141693fc2d3506e6b00824be152e6f6cc2bf8ec` z orodjem nepripeto drevo semantic-core.

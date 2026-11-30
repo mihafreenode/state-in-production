@@ -109,7 +109,8 @@ pripravil, na kateri podlagi in ali jih je kdo pregledal, ni ugotovljeno (`Q-RED
 
 ## Česa še ni
 
-- Pripombe Vlade, ZZZS, ZPIZ in drugih udeležencev še niso izsledene do besedila.
+- Pripombe ZZZS, ZPIZ in drugih udeležencev še niso izsledene do besedila. Pripombe Vlade
+  so v [ločenem povzetku](government-objections.md).
 - Od 18 vsebinskih sprememb jih je pet povezanih s konkretno pripombo ZPS; za ostale je
   znan le izvor (amandma in predlagatelj), ne pa, ali odgovarjajo na kakšno pripombo.
 - Magnetogrami sej niso zajeti.

@@ -1,0 +1,121 @@
+# Pripombe Vlade: kaj je ostalo, kaj se je spremenilo in kaj je nastalo na novo
+
+**English abstract.** The Government's opinion of 7 May 2026 (51 pages) opposed the ZIURS bill as
+a whole and judged it unfit for further consideration; ministers presented it again at the
+committee session. No amendment rationale names the Government's opinion, whereas many
+cite the Legislative Service. Most of the Government's objections are not reflected in the
+adopted text: the rental-income rates, the contribution cap, the ex lege termination of
+employment at pension age, sugar on the reduced-VAT list, and the suspension of the
+hospitality act all remain. Four changes run in the direction of a specific Government
+objection without citing it:
+- the energy VAT cut became a Government decision;
+- the new rule on service contracts now applies to a provider's own employees;
+- fixed-term continuation was removed from the termination rule;
+- the amendment to the minimum contribution base for the self-employed and farmers
+  repeats the Government's argument about farmers insured for narrower rights, with the
+  same legal references.
+
+That last amendment also produced a potential defect. Its rationale assumes a base of 45 %
+of the *monthly* minimum wage and gives an example of EUR 666.85. The adopted text says "at
+most 45 % of the *annual* minimum wage" and no longer converts to a month. Two further
+discrepancies are recorded. The Government and the adopted act cite the same decree under
+different Official Gazette numbers (32/26 and 321/26). And the phrase "damage caused
+intentionally", which the Government called linguistically wrong, survives in the adopted
+text. The four open questions name who could settle them.
+
+Stanje: 30. 11. 2026. Vse spodaj je zapisano v [zapisu preiskave](../model/government-inquiry.json),
+ki ga preveri orodje semantic-core (stroga slovenska jezikovna politika); izrisan dokument
+z dokazi in sledjo je [`data/derived/government-inquiry.md`](../data/derived/government-inquiry.md).
+Vir je mnenje Vlade `dz-15x-59cf07104085-2` (besedilna plast izvirnega dokumenta); vsak
+spodaj naveden citat je preverjen ob sliki strani.
+
+## Kaj je ugotovljeno
+
+**Mnenje kot celota.** Vlada predloga »ne podpira in meni, da ni primeren za nadaljnjo
+obravnavo« (str. 51, `P-VLADA-NE-PODPIRA`). Na seji odbora so pisno mnenje dodatno
+predstavili ministra in državni sekretarji (`P-VLADA-NA-ODBORU`).
+
+**Obrazložitve amandmajev mnenja Vlade ne omenjajo.** Kjer se sklicujejo na mnenje, je to
+mnenje ZPS. To je izpeljano iz iskanja po prepoznanem besedilu amandmajev in njihovih
+sprememb; napaka prepoznave bi lahko skrila kakšno omembo (`P-NI-SKLICA`).
+
+## Ugovori Vlade in sprejeto besedilo
+
+| ugovor Vlade (stran mnenja) | sprejeto besedilo | oznake |
+| --- | --- | --- |
+| pet mesecev zavarovanja ne dosega standarda odločbe U-I-43/24 (11) | dodan štirinajsti odstavek 48. člena ZDoh-2; obrazložitev navaja ZPS in odločbo, ne Vlade | `P-VLADA-U-I-43`, `P-NORMIRANCI-AMANDMA` |
+| stopnji 15 % in 5 % za najemnine so neprimerne, neučinkovite in ustavnopravno sporne (14) | ostali sta, tudi vezava na 114. člen ZDoh-2 | `P-VLADA-NAJEM`, `P-NAJEM-OSTALO` |
+| kapica: podnormirana, neizvedljiva, sistemsko napačno umeščena (18) | člen je enak kot v predlogu | `P-VLADA-KAPICA`, `P-KAPICA-ENAKA` |
+| prenehanje pogodbe po samem zakonu nasprotuje Konvenciji MOD št. 158 in MESL; nadaljevanje za določen čas nasprotuje ZDR-1 (31–33) | prenehanje po samem zakonu je ostalo; nadaljevanje »za določen ali nedoločen čas« je črtano | `P-VLADA-119A`, `P-119A-SPREJETO` |
+| osnova 45 % minimalne letne plače, preračunane na mesec, je nejasna in neizvedljiva; kmetom z ožjim obsegom pravic bi se prispevki zvišali (27–28) | dodana beseda »največ«, črtano »preračunane na mesec«; glej spodaj | `P-VLADA-145A-MESEC`, `P-VLADA-145A-KMETJE`, `P-145A-*` |
+| prispevek za dolgotrajno oskrbo: predlog le prenese plačilo na ZPIZ in breme na proračun (30) | od pokojnin se prispevek ne obračunava in ne plačuje, ZPIZ nima obveznosti | `P-VLADA-DOSK`, `P-DOSK-SPREJETO` |
+| sladkor ne sodi na seznam živil z nižjo stopnjo (37) | »beli sladkor« je ostal | `P-VLADA-SLADKOR`, `P-SLADKOR-OSTAL` |
+| DDV za energente le ciljno, začasno in pogojno (38–39) | uporaba je prepuščena sklepu Vlade, največ 9 mesecev; obrazložitev navaja nepredvidljivost trga | `P-VLADA-ENERGENTI`, `P-ENERGENTI-POOBLASTILO` |
+| podjemne pogodbe z lastnimi zaposlenimi so manj regulirane (43) | pogoji za podjemne pogodbe veljajo tudi za lastne zaposlene; obrazložitev: »ohranjajo varovalke« | `P-VLADA-53C`, `P-53C-LASTNI` |
+| dikcija »če povzročena škoda ni nastala namenoma« je jezikovno neustrezna (46) | prvi odstavek namen veže na ravnanje, drugi pa se konča s »Če je povzročena škoda nastala namenoma« | `P-VLADA-NAMENOMA`, `P-NAMENOMA-SPREJETO` |
+| začasna neuporaba ZGos-1 povzroča negotovost in zamuja izvajanje uredbe EU (47–51) | neuporaba je ostala | `P-VLADA-ZGOS` |
+
+Tabela ni popolna. Ugovori o fiskalnih posledicah, o zavezah iz načrta za okrevanje in
+odpornost, o dvojnem statusu v ZPIZ-2 in o drugih členih ZZDej niso izsledeni posamično.
+Za te člene popis sprememb ne kaže vsebinske razlike, ki bi jih lahko povezala z ugovorom.
+
+»Ostalo« pomeni, da se besedilo v tej točki ni spremenilo. »V smeri ugovora« pomeni le,
+da sprememba ustreza vsebini ugovora. Ne pomeni, da je ugovor razrešen, in ne, da je
+sprememba nastala zaradi Vlade; obrazložitve se nanjo ne sklicujejo.
+
+## Nove nejasnosti v sprejetem besedilu
+
+### Najnižja osnova za samozaposlene in kmete (145.a člen ZPIZ-2)
+
+- **Predlog** (str. 39, slika): »… določi v višini 45 % minimalne letne plače v Republiki
+  Sloveniji, veljavne v tekočem davčnem letu, preračunane na mesec«.
+- **Vlada** (str. 27, slika): ta vezava je nejasna in neizvedljiva, ker se minimalna plača
+  določa za vsak mesec. Na str. 28 dodaja, da bi se nekaterim kmetom prispevki zvišali.
+- **Amandmaja k 21. členu** (str. 6, slika):
+  - **Besedilo:** doda »največ« in črta »v Republiki Sloveniji, veljavne v tekočem davčnem
+    letu, preračunane na mesec«.
+  - **Obrazložitev o kmetih:** isti argument kot Vlada, z enakimi sklici, a z drugimi
+    zneski (`P-145A-KMETJE-ODZIV`).
+  - **Obrazložitev o črtanju:** besedilo se črta, »saj zadošča dikcija »v višini 45 %
+    minimalne plače««. Kot zgled navaja osnovo 666,85 eura.
+- **Sprejeto besedilo** (str. 9, slika): »določi največ v višini 45 % minimalne letne
+  plače«.
+
+**Opažanje** (`P-145A-RAZLIKA`): obrazložitev opisuje mesečno osnovo in besedilo brez
+besede »letne«. Sprejeto besedilo pa se sklicuje na minimalno letno plačo in preračuna na
+mesec ne vsebuje več.
+
+**Mogoča napaka, ne potrjena:** če besedilo beremo dobesedno, določa najvišjo osnovo,
+vezano na letni znesek. Kako jo bosta uporabljala ZPIZ in FURS, in ali ukrep deluje, kot ga
+opisuje obrazložitev, ni ugotovljeno (`Q-145A`). Člen se uporablja od 1. 7. 2026 (54. člen).
+
+### Uredba o občinah z visokim tveganjem
+
+- **Vlada** (str. 48, slika) jo navaja z »Uradni list RS, št. 32/26«.
+- **Sprejeti 45. člen** (str. 18, slika) jo navaja s »št. 321/26«, enako kot amandma k 42. členu.
+
+Eno od obeh navedb je napačno. Kateri, se ugotovi z zajemom objave v Uradnem listu
+(`Q-UREDBA`). Če je napačna navedba v zakonu, gre za napačen sklic v veljavnem predpisu.
+
+### Regresni zahtevek ZZVZZ
+
+Stavek, ki ga je Vlada označila za jezikovno neustreznega, je v spremenjeni obliki ostal
+(str. 15, slika). Ali to vpliva na razlago, je pravno vprašanje (`Q-NAMENOMA`).
+
+## Odprta vprašanja
+
+| | vprašanje | kdo lahko odgovori |
+| --- | --- | --- |
+| `Q-145A` | Kolikšna je osnova po 145.a členu ZPIZ-2 in kaj pomeni »največ«? | ZPIZ, FURS, ministrstvo za delo; sodišče |
+| `Q-UREDBA` | 32/26 ali 321/26? | Uradni list RS |
+| `Q-119A-MOD` | Je prenehanje po samem zakonu skladno s Konvencijo MOD št. 158, MESL in Ustavo? | delovno in ustavno pravo; Ustavno sodišče |
+| `Q-NAMENOMA` | Kako razlagati »škoda nastala namenoma« v 87. členu ZZVZZ? | odškodninsko pravo; sodna praksa |
+
+## Česa še ni
+
+- **Neizsledeni ugovori Vlade:** posamično niso izsledeni ugovori o dvojnem statusu,
+  normiranih odhodkih na splošno, prispevku za dolgotrajno oskrbo pri popoldanskem s.p. in
+  drugih členih ZZDej in ZDIUPZ.
+- **Fiskalne ocene:** ocen Vlade nismo preverjali. Ocena izpada prihodkov je Vladina
+  trditev, ne naša ugotovitev.
+- **Drugi udeleženci:** pripombe ZZZS, ZPIZ in drugih še niso izsledene.
