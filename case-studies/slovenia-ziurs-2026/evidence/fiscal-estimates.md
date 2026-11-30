@@ -17,7 +17,10 @@ percentage points of GDP higher after ten years; full self-financing would need 
 above 2. The European Commission, in the Council's recommendation of July 2026, puts the cost of the
 measures adopted on 11 May 2026 at 0.5 to 1.0 % of GDP in 2026, mostly not temporary; it does
 not name ZIURS. The new government's draft budgetary plan for 2027 does not mention ZIURS and its
-projections do not include it. All figures are model results of their authors, not facts. The table lines them up
+projections do not include it. In November 2026 the new government's Ministry of Finance put the
+annual effect at EUR 647 million (0.8 % of GDP), below the Fiscal Council on every measure; its own
+table nets static costs against some second-round revenue. All figures are model results of their
+authors, not facts. The table lines them up
 but does not reconcile them.
 
 Stanje: 30. 11. 2026. Vsaka številka je v [`fiscal-estimates.csv`](fiscal-estimates.csv) z virom in
@@ -32,6 +35,7 @@ v [`data/derived/fiscal-comparison.csv`](../data/derived/fiscal-comparison.csv).
 | Vlada | predlog zakona | letno, po ukrepih | mnenje Vlade, 7. 5. 2026 |
 | Fiskalni svet | sprejeto besedilo (63 členov) | 2027 | analiza, september 2026, Tabela 1.1 |
 | Evropska komisija | ukrepi, sprejeti 11. 5. 2026 (ZIURS ni imenovan) | 2026 | priporočilo Sveta, 3. 7. 2026, uvodna izjava 11 |
+| Ministrstvo za finance (nova vlada) | sprejeto besedilo | letno | ocena, november 2026 (`mf-2026-11-ocena-ucinkov-ziurs`) |
 
 Predlog in sprejeto besedilo nista isti predmet. Primer: sprejeto besedilo prispevek za
 dolgotrajno oskrbo od pokojnin ukine, predlog pa je plačilo le prenesel na ZPIZ
@@ -171,6 +175,32 @@ na projekcije za 2027, ostali v veljavi ali bodo sprejeti v začetku leta 2027 (
 projekcije nove vlade, ki je ZIURS podprla, njegovih učinkov ne vsebujejo. Pojasnila, zakaj, v dokumentu
 ni. Verjetna razlaga je, da zakon do referenduma ni uveljavljen; to ni preverjeno.
 
+**Ministrstvo za finance, november 2026.** Nova vlada je 2. 11. 2026 objavila oceno javnofinančnih
+učinkov sprejetega besedila (`mf-2026-11-ocena-ucinkov-ziurs`, zasebni korpus, str. 1, preverjeno ob
+sliki strani). Bruto učinki po ukrepih so v primerjalni tabeli (stolpec »Ministrstvo za finance (nova
+vlada)«, [`../data/derived/fiscal-comparison.csv`](../data/derived/fiscal-comparison.csv)); pri vsakem
+ukrepu so nižji od ocene Fiskalnega sveta. Vsota bruto učinkov ukrepov, ki jo izračuna skript, je 766
+mio EUR. Ministrstvo kot »letni učinek na javne finance« navaja 647 mio EUR (0,8 % BDP); tabela temu
+znesku prišteje vrstice o višjih prihodkih zaradi višje potrošnje in o dohodnini pri kapici. Oceno z
+dinamičnimi učinki za prvo leto navaja kot 0,78 do 0,88 % BDP, srednja 0,83 %.
+
+V novici istega dne (`mf-2026-11-02-novica-sircelj`) minister 647 mio EUR imenuje oceno »po
+dinamični metodi«, statično pa 848 mio EUR. Navaja tudi, da je IMF učinek ocenil na 0,85 % BDP, Fiskalni
+svet pa na 1,1 % BDP, in da bo proračun pokril izpad pokojninske blagajne, ocenjen na 369 mio EUR.
+Ministrstvo je 6. 11. pojasnilo, da se primanjkljaj državnega proračuna med junijem in oktobrom 2026
+nominalno ni povečal (`mf-2026-11-06-pojasnilo`); ZIURS takrat še ni veljal.
+
+Lastni sklepi:
+- Statična ocena 848 mio EUR se ne ujema z vsoto ukrepov v objavljeni tabeli (766 mio EUR); kako je
+  izračunana, ni pojasnjeno.
+- Ocena IMF z 0,85 % BDP v zajetih virih ni. Zajeto poročilo IMF (januar 2026) je pred ZIURS.
+- Fiskalni svet ocenjuje statični učinek na 1,48 % BDP v letu 2027 in dinamični učinek v prvem letu na
+  0,7 do 1,4 % BDP (z modeli SVAR in QUEST 0,8 do 1,2 %). Navedba »1,1 % BDP« je znotraj teh razponov,
+  a ni številka iz analize Fiskalnega sveta.
+- Pojasnilo o izvrševanju proračuna v letu 2026 ne pove ničesar o učinku zakona, ki še ne velja.
+- Ocena nove vlade, ki zakon podpira, je nižja od ocen Fiskalnega sveta in Komisije in višja od ocene
+  predlagateljev. Razlike po ukrepih so v tabeli; največji sta pri kapici in DDV na energente. Viri razlik niso pojasnjeni.
+
 ## Česar nobena ocena ne zajame
 
 - prihranka države kot delodajalca pri kapici;
@@ -186,7 +216,7 @@ ni. Verjetna razlaga je, da zakon do referenduma ni uveljavljen; to ni preverjen
 | --- | --- |
 | Kako so predlagatelji izračunali 55,7 mio EUR za kapico? | predlagatelji; izračun ni v spisu |
 | Kakšni sta oceni ZPIZ in ZZZS, na kateri se sklicuje Fiskalni svet? | ZPIZ, ZZZS (odgovor Fiskalnemu svetu po ZFisP-1) |
-| Ali je Ministrstvo za finance pripravilo samostojno oceno sprejetega besedila? | Ministrstvo za finance |
+| Kako je Ministrstvo za finance prišlo do statične ocene 848 mio EUR, ki jo navaja novica z dne 2. 11. 2026, in na kateri dokument IMF se opira navedba o 0,85 % BDP? | Ministrstvo za finance |
 | Zakaj osnutek proračunskega načrta za 2027 ne vsebuje učinkov ZIURS, in kako bi se projekcije spremenile, če bi bil zakon na referendumu potrjen? | Ministrstvo za finance |
 | Ali je Komisija v jesenskem svežnju 2026 predlagala postopek v zvezi s čezmernim primanjkljajem za Slovenijo? | Evropska komisija, Svet EU (jesenski sveženj 2026) |
 | Koliko bi kapica znižala stroške dela v sektorju država? | portal plač; Ministrstvo za javno upravo |

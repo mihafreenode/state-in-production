@@ -15,7 +15,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { parseCsv } from "../../../tools/lib-env.mjs";
 
 const rows = parseCsv(readFileSync("evidence/fiscal-estimates.csv", "utf8")).filter((r) => r.basis === "statično" && r.unit === "mio EUR");
-const ESTIMATORS = ["predlagatelji", "Vlada", "Fiskalni svet"];
+const ESTIMATORS = ["predlagatelji", "Vlada", "Fiskalni svet", "Ministrstvo za finance (nova vlada)"];
 const measures = [...new Set(rows.map((r) => r.measure))];
 const numeric = (v) => /^\d+(\.\d+)?$/.test(v);
 
@@ -34,5 +34,12 @@ for (const m of measures) {
   const ratio = numeric(p) && numeric(f) && Number(p) > 0 ? (Number(f) / Number(p)).toFixed(1) : "";
   out.push([m, ...values, ratio].map((v) => (/[",]/.test(v) ? `"${v}"` : v)).join(","));
 }
+// Sum of the single-number measure rows per estimator (the "skupaj" row is the estimator's own
+// total and is left out); empty if any measure cell is a range or missing.
+const sums = ESTIMATORS.map((e) => {
+  const cells = measures.filter((m) => m !== "skupaj").map((m) => cell(m, e));
+  return cells.every(numeric) ? String(Math.round(cells.reduce((acc, v) => acc + Number(v), 0) * 10) / 10) : "";
+});
+out.push(["vsota ukrepov", ...sums, ""].join(","));
 writeFileSync("data/derived/fiscal-comparison.csv", out.join("\n") + "\n");
 console.log(out.join("\n"));

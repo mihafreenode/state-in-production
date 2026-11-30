@@ -164,6 +164,10 @@ Podrobno v [`../evidence/fiscal-estimates.md`](../evidence/fiscal-estimates.md).
 - predlagatelji: okoli 572 mio EUR letno, za predlog;
 - Fiskalni svet: 1.195 mio EUR v letu 2027 (1,48 % BDP) za sprejeto besedilo, vključno z začasnimi
   ukrepi.
+- Ministrstvo za finance nove vlade (november 2026): 647 mio EUR letno (0,8 % BDP); vsota bruto učinkov
+  ukrepov v njegovi tabeli je 766 mio EUR, pri vsakem ukrepu manj kot pri Fiskalnem svetu. Navedba
+  ministra o statični oceni 848 mio EUR in o oceni IMF z 0,85 % BDP v objavljenih virih nima podlage, ki
+  bi jo lahko preverili.
 
 Razliko pojasnjujeta predvsem polna pokojnina ob delu, ki je predlagatelji niso ocenili (257 mio EUR),
 in kapica (55,7 / 146 / 265 mio EUR pri predlagateljih, Vladi in Fiskalnem svetu).
