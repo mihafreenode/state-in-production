@@ -1,0 +1,387 @@
+# Država ni development branch: ZIURS in upravljanje sprememb v delujočem sistemu
+
+Raziskovalno poročilo (rezultat A), različica 1, 30. 11. 2026.
+
+**English abstract.** Slovenia's Act on Intervention Measures for the Development of Slovenia (ZIURS) was
+adopted on 11 May 2026, 31 days after it was filed as a bill by a group of MPs while the outgoing
+government acted in a caretaker capacity. A referendum is called for 6 December 2026.
+
+What the act does: 63 articles amend ten acts and add three temporary measures. Their main content is
+a cap on the base for social contributions, a full pension for those who keep working after
+qualifying for retirement together with the end of employment by law at that point, lower taxes for
+lump-sum self-employed and rental income, a reduced contribution base for low-income self-employed and
+farmers, the abolition of the long-term care contribution on pensions, lower VAT on food and,
+temporarily, energy, changes to the 2025 health reform, and the suspension of a new catering act.
+
+What the research finds:
+- **Structure.** The articles form 14 legally linked clusters. Between them, as far as an independent
+  review examined, there are only shared funds and shared goals.
+- **Constitutional Court.** It held that the act mixed referendum-exempt tax content with non-exempt
+  content that is neither negligible nor subordinate. It said separating them would have been a
+  simple drafting task, while recognising that the legislative technique is in principle the
+  legislature's choice.
+- **Public finances.** The Fiscal Council estimates a direct cost of EUR 1.2 billion in 2027
+  (1.48 % of GDP). Growth recovers about a quarter in the short run and about half over ten years in
+  its average simulations, with wide model uncertainty.
+- **The cap.** It sits between the 90th and 99th percentile of pay for typical engineers and
+  developers, and below the median for chief executives.
+- **Pace of procedure.** The procedure took about as long as urgent-procedure bills.
+- **Defects.** Several defects and transitional gaps were found, some caused by the referendum delay.
+
+The engineering lens helps on decision granularity, emergency change and monitoring. It helps less on
+testing and rollback, which have weak legal analogues. The report does not recommend a referendum
+vote.
+
+## Kazalo
+
+1. [Namen, metoda in omejitve](#1-namen-metoda-in-omejitve)
+2. [Kaj ZIURS spreminja](#2-kaj-ziurs-spreminja)
+3. [Postopek in časovnica](#3-postopek-in-časovnica)
+4. [Pravni in ustavni vidik](#4-pravni-in-ustavni-vidik)
+5. [Javne finance](#5-javne-finance)
+6. [Razvojni vidik](#6-razvojni-vidik)
+7. [Razvojna kapica](#7-razvojna-kapica)
+8. [Prizadeti in interesi](#8-prizadeti-in-interesi)
+9. [Odvisnosti in alternativna arhitektura](#9-odvisnosti-in-alternativna-arhitektura)
+10. [Programsko inženirstvo kot referenčni model in njegove meje](#10-programsko-inženirstvo-kot-referenčni-model-in-njegove-meje)
+11. [Demokratična granularnost in precedens](#11-demokratična-granularnost-in-precedens)
+12. [Najmočnejši argumenti obeh strani](#12-najmočnejši-argumenti-obeh-strani)
+13. [Hipoteze](#13-hipoteze)
+14. [Okvir za upravljanje zakonodajnih sprememb](#14-okvir-za-upravljanje-zakonodajnih-sprememb)
+15. [Odgovori na zaključna vprašanja](#15-odgovori-na-zaključna-vprašanja)
+16. [Omejitve in kritični pregled](#16-omejitve-in-kritični-pregled)
+
+## 1. Namen, metoda in omejitve
+
+Raziskava sprašuje, kaj ZIURS spreminja in kaj nam način njegovega sprejetja pove o upravljanju
+sprememb v državi, ki med reformo ne sme prenehati delovati. Naloga je shranjena dobesedno
+([`../prompts/2026-11-30-initial-research-prompt.md`](../prompts/2026-11-30-initial-research-prompt.md)).
+
+**Metoda.** Vsak vir je zajet z zgoščeno vrednostjo ([`../sources/README.md`](../sources/README.md)). Vsaka
+številka izvira iz vira, na katerega kaže dokument v `evidence/`, ali iz skripta. Navedki in številke
+iz skeniranih dokumentov so preverjeni ob sliki strani. Trditve so razvrščene na preverjena dejstva,
+pravne interpretacije, empirične ugotovitve, rezultate modelov, strokovna mnenja, lastne analitične
+sklepe in odprta vprašanja. Del dela so opravili agenti po skupnih navodilih, ugotovitve pa je
+preveril neodvisni pregled ([`../evidence/reviews/2026-11-30-adversarial-review.md`](../evidence/reviews/2026-11-30-adversarial-review.md)).
+
+**Omejitve.** Raziskavo izvajajo AI agenti brez pravnega in ekonomskega strokovnega pregleda človeka.
+Viri so večinoma uradni dokumenti in javni podatki. Manjkajo:
+- koalicijska pogodba;
+- stališča delodajalskih organizacij;
+- gradivo zagovornikov za referendum;
+- viri OECD, Evropske komisije, IMF in Banke Slovenije;
+- Poslovnik DZ;
+- analiza porazdelitve po gospodinjstvih.
+
+Sklepi so zato omejeni na to, kar zajeti viri podpirajo.
+
+## 2. Kaj ZIURS spreminja
+
+Popis vseh 63 členov je v [`../evidence/change-manifest.md`](../evidence/change-manifest.md) in je
+rezultat C naloge. Glavne vsebine po sklopih:
+
+| sklop | kaj spremeni | narava |
+| --- | --- | --- |
+| dohodnina (ZDoh-2, ZPZR) | višji pragovi in nove stopnje normiranih odhodkov; nižja dohodnina od najema | trajno |
+| prispevki (ZPSV) | najvišja mesečna osnova za vse prispevke 7.500 EUR | trajno |
+| pokojnine in delo (ZPIZ-2, ZDR-1) | dvojni status in 100 % pokojnina ob delu po izpolnitvi pogojev; pogodba o zaposlitvi preneha po samem zakonu, z možnostjo nadaljevanja | trajno |
+| samozaposleni in dolgotrajna oskrba (ZPIZ-2, ZDOsk-1) | znižana osnova za nizke prihodke za največ 24 mesecev; ukinitev prispevka za DO od pokojnin in za postranski poklic | trajno |
+| DDV (ZDDV-1) | osnovna živila ter semena, sadike in gnojila preidejo na nižjo stopnjo (Priloga IV) | trajno |
+| zdravstvo (ZZDej, ZDIUPZ) | delna odprava novele ZZDej-N iz leta 2025, več možnosti za zasebne izvajalce in pogodbe | trajno, s prehodnimi roki |
+| regresni zahtevki (ZZVZZ) | omejitev zahtevkov ZZZS do delodajalcev na namen in hudo malomarnost | trajno |
+| DDV na energente | Vlada lahko s sklepom za enkratno obdobje največ 9 mesecev določi 9,5 % za elektriko, plin, daljinsko ogrevanje in les | začasno, po odločitvi Vlade |
+| gostinstvo (ZGos-1) | začasna neuporaba novega zakona in ponovna uporaba starega do 31. 12. 2026 | začasno |
+
+Med postopkom se je spremenilo 19 vsebinskih določb. Vse so prišle z amandmaji, večina od PS NSi,
+SLS, FOKUS ([`../evidence/amendment-tracing.md`](../evidence/amendment-tracing.md)).
+
+Popis je odkril tudi pomanjkljivosti. Vse so lastna analitična presoja, ki jo mora potrditi pristojni
+organ:
+- datumi, ki jih je prehitel referendum, npr. kapica od 1. 7. 2026 in roki za normirance;
+- vrzeli za uživalce starostne in vdovske pokojnine, ki delajo, in za dosedanje prejemnike delne
+  pokojnine;
+- morebitno neskladje v ZDOsk-1;
+- mogoča napaka v 145.a členu ZPIZ-2 (mesečna proti letni minimalni plači);
+- zastarel sklic v 41. členu.
+
+## 3. Postopek in časovnica
+
+Podrobno v [`../evidence/timeline.md`](../evidence/timeline.md). Predlog je bil vložen 10. 4. 2026 po
+rednem postopku. Splošna razprava je bila 29. 4., seja matičnega odbora 7. 5. ob 9. uri, druga in
+tretja obravnava pa 11. 5. 2026. Od vložitve do sprejetja je minilo 31 dni, od splošne razprave 12.
+
+V 10. mandatu je bil po rednem postopku sprejet še en zakon, ki je potreboval 149 dni. Štirje zakoni
+po nujnem postopku so potrebovali mediano 28 dni. Po hitrosti je bil ZIURS bližje nujnim postopkom;
+vzorec je majhen.
+
+Ob seji odbora sta bili mnenji ZPS in Vlade stari dan oziroma nekaj ur. Odbor je zavrnil predlog za
+javno predstavitev mnenj in omejil razpravo. Po navedbi Interesne skupine delojemalcev je bila zaradi
+sklica odbora odpovedana skupna seja komisij Državnega sveta s 30 vabljenimi. Predlagatelji pa
+navajajo, da so sindikati obravnavo zavrnili v Ekonomsko-socialnem svetu. Nobena od obeh navedb ni
+preverjena.
+
+Državni svet veta ni sprejel (14 ZA, 21 PROTI). Državni zbor je razglasil referendum za nedopusten,
+Ustavno sodišče je to odločitev odpravilo, referendum je 6. 12. 2026.
+
+## 4. Pravni in ustavni vidik
+
+Ustavno sodišče (U-I-106/26, 7 : 1) je ugotovilo
+([`../evidence/constitutional-court.md`](../evidence/constitutional-court.md)):
+- davčni deli zakona so izvzeti iz referenduma;
+- deli o pokojninah, dolgotrajni oskrbi, delovnih razmerjih in zdravstvu niso izvzeti in niso
+  podrejeni pretežni vsebini;
+- zakonodajalec je bil na neustreznost omnibus tehnike dvakrat opozorjen, ločitev pa bi bila
+  preprosta.
+
+Hkrati je sodišče ponovilo dve načeli:
+- spreminjanje več zakonov z enim mora biti posebej utemeljena izjema, npr. zaradi istovrstnosti ali
+  neločljive povezanosti;
+- izbira tehnike je načeloma v polju presoje zakonodajalca.
+
+Odklonilno mnenje meni, da bi morala biti presoja vsebinska.
+
+Zakonodajno-pravna služba je opozorila:
+- zakon kljub oznaki interventni ni interventne narave;
+- kapica brez usklajenih sprememb zakonov o socialnih zavarovanjih ni izvedljiva.
+
+Vlada je zakonu nasprotovala, tudi z ustavnimi in mednarodnimi ugovori zoper prenehanje pogodbe o
+zaposlitvi po samem zakonu ([`../evidence/government-objections.md`](../evidence/government-objections.md)).
+Ta vprašanja ostajajo odprta, dokončno o njih odloči sodišče.
+
+Resolucija o normativni dejavnosti priporoča sodelovanje javnosti praviloma 30 do 60 dni. Izjeme so
+mogoče, npr. pri nujnih postopkih. Ali velja za predloge poslancev, je odprto.
+
+## 5. Javne finance
+
+Podrobno v [`../evidence/fiscal-estimates.md`](../evidence/fiscal-estimates.md). Statične ocene:
+- predlagatelji: okoli 572 mio EUR letno, za predlog;
+- Fiskalni svet: 1.195 mio EUR v letu 2027 (1,48 % BDP) za sprejeto besedilo, vključno z začasnimi
+  ukrepi.
+
+Razliko pojasnjujeta predvsem polna pokojnina ob delu, ki je predlagatelji niso ocenili (257 mio EUR),
+in kapica (55,7 / 146 / 265 mio EUR pri predlagateljih, Vladi in Fiskalnem svetu).
+
+V simulacijah Fiskalnega sveta povratni učinki rasti nikoli ne pokrijejo celotnega stroška: v
+povprečju okoli četrtino kratkoročno in okoli polovico v desetih letih. Dolg je po desetih letih v
+povprečju višji za dobrih 8 o. t. BDP. Pri višjih multiplikatorjih iz literature bi se povrnilo več,
+samofinanciranja pa ne bi bilo, ker bi za to potrebovali multiplikator nad 2. Skupaj z ovrednotenimi
+ukrepi koalicijske pogodbe bi se primanjkljaj lahko povečal na okoli 5,5 do 6,5 % BDP.
+
+Scenariji naloge (optimistični, srednji, pesimistični) so v tem poročilu zato predstavljeni kot
+razpon obstoječih modelov Fiskalnega sveta, ne kot lastna simulacija. Ta bi ustvarila navidezno
+natančnost.
+
+## 6. Razvojni vidik
+
+Izhodišče je Poročilo o razvoju 2026 UMAR ([`../evidence/development-baseline.md`](../evidence/development-baseline.md)).
+Glavni strukturni izzivi po UMAR:
+- nizka produktivnost (86 % povprečja EU);
+- zaostanek pri naložbah v neopredmetena sredstva;
+- pomanjkanje kadrov in staranje;
+- naraščajoči izdatki za staranje v sistemu, ki se financira iz prispevkov;
+- slabšanje institucionalne konkurenčnost in predvidljivosti.
+
+ZIURS gre v smer UMAR-jevih priporočil pri nižjih prispevkih na delo in spodbudah za delo starejših.
+Proti njim pa gre:
+- pri načinu financiranja razbremenitve (UMAR priporoča nadomestitev z davki na potrošnjo in
+  premoženje, ZIURS pa znižuje DDV);
+- pri ožanju davčnih osnov;
+- pri odpravi omejitev kratkoročnega oddajanja;
+- pri neciljanih energetskih ukrepih.
+
+Lastni sklep: največji ukrepi ZIURS so prerazporeditev in povečanje razpoložljivega dohodka. Le deloma
+naslavljajo vzroke nizke produktivnosti; nekateri bi lahko spodbudili ponudbo dela starejših in
+visoko plačanih.
+
+## 7. Razvojna kapica
+
+Podrobno v [`../evidence/cap-study.md`](../evidence/cap-study.md). Oktobra 2025 je nad pragom zaslužilo
+1,34 % zaposlenih. Kje leži prag:
+- pri tipičnih inženirjih, razvijalcih in analitikih med 90. in 99. percentilom skupine, pri 2,0- do
+  2,4-kratniku mediane;
+- pri zdravnikih in pilotih med mediano in zgornjim kvartilom;
+- pri direktorjih in kontrolorjih zračnega prometa pod mediano.
+
+Kdo je večina upravičencev, brez individualnih podatkov ni mogoče reči. Prag je nominalen, zato se
+krog upravičencev z rastjo plač širi.
+
+Dva argumenta zagovornikov imata oporo:
+- pokojninske pravice so že omejene z najvišjo pokojninsko osnovo (5.159,12 EUR), zato kapica zmanjša
+  prispevke nad točko, kjer pravice ne rastejo več;
+- empirična literatura kaže, da se tuji visoko plačani močno odzivajo na davke. Za domače je odziv
+  majhen, kapica pa ni omejena na prišleke.
+
+## 8. Prizadeti in interesi
+
+Register stališč je v [`../evidence/stakeholder-positions.md`](../evidence/stakeholder-positions.md),
+stališči ZZZS in Sveta ZPIZ pa v [`../evidence/participants-objections.md`](../evidence/participants-objections.md).
+Med dokumenti v zakonodajnem spisu sindikati nasprotujejo večini ukrepov in postopku. Podpora je
+vezana na posamezne ukrepe:
+- tehnološki forum podpira kapico;
+- zdravniške organizacije podpirajo spremembe ZZDej;
+- KGZS podpira kmetijske ukrepe.
+
+Interesna skupina delodajalcev Državnega sveta podpira zakon v celoti. Glavne delodajalske
+organizacije v spisu niso zastopane.
+
+ZZZS je po amandmaju o dolgotrajni oskrbi opozoril na izpad, ki ga ocenjuje na 74 mio EUR letno. Analiza
+porazdelitve po gospodinjstvih in generacijah še ni narejena.
+
+## 9. Odvisnosti in alternativna arhitektura
+
+Podrobno v [`../evidence/dependencies.md`](../evidence/dependencies.md) (rezultat F) in
+[`alternative-architecture.md`](alternative-architecture.md) (rezultat G).
+
+63 členov tvori 14 sklopov, povezanih s pravnimi odvisnostmi. Med njimi so po neodvisnem pregledu 30
+parov le skupne blagajne in cilji. Najbolj povezan sklop je polna pokojnina ob delu skupaj s
+prenehanjem pogodbe po 119.a ZDR-1.
+
+Alternativa: devet manjših zakonov, ki bi lahko šli skozi isto sejo:
+- izvzete vsebine posebej;
+- skupna fiskalna presoja za zakone na isti blagajni;
+- ozek interventni zakon le za začasne ukrepe.
+
+Ključni pogoj, ki ga arhitektura ne nadomesti, sta socialni dialog in usklajenost z zakoni o
+socialnih zavarovanjih.
+
+## 10. Programsko inženirstvo kot referenčni model in njegove meje
+
+Podrobno v [`../evidence/engineering-principles.md`](../evidence/engineering-principles.md).
+
+**Kaj je prenosljivo.**
+- Ločevanje sprememb zaradi granularnosti odločitve.
+- Disciplina nujnih sprememb: majhne, upravičene z resnično nujnostjo, naknadno pregledane.
+- Vnaprej določena merila uspeha in spremljanje.
+- Zavedanje, da je velik del napak posledica sprememb v delujočem sistemu (Googlova izkušnja, ne
+  raziskava).
+
+**Kje se analogija poruši** (naloga, 13. poglavje):
+- **Demokratična legitimnost in kompromis.** Zakon ni tehnični popravek, temveč dogovor med
+  interesi. Paket je lahko pogoj kompromisa.
+- **Ni testnega okolja in kanarčka.** Zakon velja za vse. Delni preizkus na podskupini prebivalstva
+  trči ob načelo enakega obravnavanja. Nadomestki so pilotni projekti, prehodna obdobja in časovna
+  omejitev.
+- **Umik ni povrnitev.** Razveljavitev ne obnovi prenehanih delovnih razmerij in ne izniči
+  pričakovanj in odločitev. Popis ocenjuje 8 členov kot težko povratne.
+- **Vzročnost.** Hkratna uveljavitev več ukrepov oteži pripisovanje učinkov ne glede na to, ali so v
+  enem zakonu ali v več.
+- **Preveč inkrementalnosti.** Lahko vodi v reformno paralizo, ohranjanje neučinkovitih ureditev,
+  izgubo političnega momenta in nezmožnost svežnjev kompromisov. Velika atomska sprememba je
+  upravičena, kjer so deli res neločljivi. Pri ZIURS to velja znotraj sklopov, ne med njimi.
+
+## 11. Demokratična granularnost in precedens
+
+Referendum o ZIURS je mogoč le o celotnem besedilu (US, 59. točka). Volivec, ki podpira nižji DDV na
+hrano in nasprotuje prenehanju pogodbe po samem zakonu, mora izbrati eno odločitev za oba. Register
+stališč kaže, da imajo tudi organizirani interesi takšne večdimenzionalne preference.
+
+V parlamentu so amandmaji mogoči člen za členom, na referendumu ne. Zato je izguba granularnosti
+predvsem problem končne odločitve in referenduma. Iz izida referenduma ne bo mogoče razbrati, ali so
+volivci zavrnili vsebino, postopek ali vlado.
+
+Precedens: Ustavno sodišče je postavilo merilo, da mora biti omnibus utemeljena izjema. UMAR navaja,
+da se je delež zakonov po nujnem postopku pred ZIURS zmanjševal. Ali bo ZIURS postal vzorec, še ni
+mogoče oceniti.
+
+Merilo politične simetrije: isti standardi bi morali veljati ne glede na to, katera stran predlaga
+paket. Ta raziskava jih uporablja za način sprejemanja, ne za vsebino ukrepov.
+
+## 12. Najmočnejši argumenti obeh strani
+
+**Za zakon:**
+- obremenitev dela je visoka, tudi pri visokih plačah (UMAR);
+- nad najvišjo pokojninsko osnovo prispevki ne kupujejo pravic;
+- tuji visoko plačani se odzivajo na davke;
+- starejši zapuščajo trg dela zgodaj (UMAR);
+- po navedbi predlagateljev je zakon nujen odziv na poslabšanje gospodarskega položaja, odhajanje
+  podjetij in kadrov ter težave v zdravstvu (poročilo odbora, str. 4);
+- izbira tehnike je v polju presoje zakonodajalca (US).
+
+**Proti zakonu:**
+- noben model Fiskalnega sveta ne pokaže samofinanciranja, dolg naraste;
+- razbremenitev ni financirana tako, kot priporoča UMAR;
+- večina tipičnih razvojnih inženirjev je pod pragom kapice;
+- sindikati, ZZZS, Svet ZPIZ, Vlada in ZPS so opozorili na tveganja, večina ni upoštevana;
+- postopek je bil po trajanju primerljiv z nujnim, socialni dialog ni bil izveden;
+- Ustavno sodišče je ugotovilo ogrožanje pravice do referenduma.
+
+Pri vsakem argumentu so predpostavke in dokazi v navedenih dokumentih. Strokovno utemeljene argumente
+ločujemo od političnih navedb: navedbe strank in deležnikov so označene kot navedbe.
+
+## 13. Hipoteze
+
+Pregled je v [`hypothesis-review.md`](hypothesis-review.md) (rezultat E). Na kratko:
+
+| hipoteza | ocena |
+| --- | --- |
+| H2, H4, H6, H7 | večinoma podprte, z mejami |
+| H1, H3 | podprti z rezultati modelov, z veliko negotovostjo |
+| H10 | podprta kot strokovna ocena |
+| H5 | podprta za kapico |
+| H8 | še ni preizkusljiva |
+| H9 | konceptualna |
+
+## 14. Okvir za upravljanje zakonodajnih sprememb
+
+Delovni naslov naloge je »production-grade legislative change management«. Večina elementov že
+obstaja v slovenskih in evropskih pravilih. Resolucija o normativni dejavnosti zahteva:
+- opredelitev problema in ciljev;
+- presojo posledic;
+- sodelovanje javnosti;
+- preverjanje izvajanja.
+
+Sporočilo Komisije o boljši pripravi predpisov (COM(2021) 219) zajema presojo učinkov in naknadno
+vrednotenje. Novi niso elementi, temveč njihova zavezujočnost in enaka uporaba za vse predlagatelje.
+Predlog, ki izhaja iz te študije, je politično nevtralen in velja za vse vlade:
+
+1. **Omejitev obsega.** Zakon, ki spreminja več zakonov, mora v obrazložitvi pokazati, zakaj so deli
+   neločljivi (merilo US iz 59. točke). Izvzete vsebine se ločijo od neizvzetih.
+2. **Odvisnosti.** Obrazložitev vsebuje popis sprememb s prejšnjo in novo ureditvijo ter seznam
+   zunanjih odvisnosti.
+3. **Fiskalna sledljivost.** Ocena za vse ukrepe, za isto leto in z navedenimi predpostavkami. Ocena
+   neodvisne institucije pred glasovanjem, ne po njem.
+4. **Čas za presojo.** Minimalen čas med zadnjo spremembo amandmajev in glasovanjem odbora ter za
+   mnenja Vlade, ZPS in Državnega sveta, ne glede na predlagatelja.
+5. **Interventna varovalka.** Interventni zakon vsebuje le začasne ukrepe z rokom, izhodom in
+   naknadnim pregledom.
+6. **Spremljanje.** Merljivi kazalniki uspeha in obvezno naknadno vrednotenje za trajne ukrepe z
+   velikim javnofinančnim učinkom.
+7. **Prehodne določbe, odporne na zamik.** Datumi začetka uporabe, vezani na uveljavitev, ne na
+   koledarski datum, kadar je referendum mogoč.
+
+## 15. Odgovori na zaključna vprašanja
+
+1. **Kaj ZIURS dejansko spreminja?** 63 členov v desetih zakonih in tri začasne ukrepe (2. poglavje
+   in popis).
+2. **Katere razvojne probleme naslavlja?** Obremenitev dela in nizko delovno aktivnost starejših
+   delno. Produktivnost in naložbe malo (6. poglavje).
+3. **Kateri učinki so empirično podprti?** Statični stroški so ocenjeni. Dinamični učinki so le
+   modelni in negotovi. Odziv tujih visoko plačanih na davke je empirično podprt, za ZIURS
+   neposredno ne.
+4. **So ukrepi dovolj povezani za en paket?** Pravno ne, politično morda (9. poglavje).
+5. **Kateri zahtevajo interventno obravnavo?** Po popisu kvečjemu začasni ukrepi. Ali je za DDV na
+   energente obstajala nujnost, ni presojeno.
+6. **Kakšne posledice ima način sprejemanja?** Manj časa za presojo, spor o referendumu, prehiteni
+   roki, izguba granularnosti odločitve (3., 4. in 11. poglavje).
+7. **Katera inženirska načela so prenosljiva?** Ločevanje, disciplina nujnih sprememb in spremljanje
+   (10. poglavje).
+8. **Kje se analogija poruši?** Testiranje, umik, vzročnost in demokratični kompromis (10. poglavje).
+9. **Kako izboljšati brez paralize?** Vzporedni manjši zakoni z istim dnem uveljavitve in skupno
+   fiskalno presojo (9. in 14. poglavje).
+10. **Kakšna merila za vse vlade?** Okvir iz 14. poglavja, uporabljen simetrično.
+
+## 16. Omejitve in kritični pregled
+
+Neodvisni adversarialni pregled je našel tri resne napake. Vse so popravljene in zapisane z
+odzivom ([`../evidence/reviews/2026-11-30-adversarial-review.md`](../evidence/reviews/2026-11-30-adversarial-review.md)):
+- neupoštevano najvišjo pokojninsko osnovo;
+- nepodprt sklep o upravičencih kapice;
+- tavtološko formulacijo ločljivosti.
+
+Ostajajo omejitve:
+- presoje odvisnosti, izvedljivosti in povratnosti so analitične;
+- manjkajo nekateri viri (1. poglavje);
+- vzorec za primerjavo trajanja postopka je majhen;
+- vse ugotovitve o učinkih so ocene, ne opazovanja.
+
+Neodvisni pregled po Codexu in Geminiju ter pregled pravnika in ekonomista sta naslednja koraka.
