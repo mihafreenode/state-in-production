@@ -4,6 +4,9 @@
  *   node tools/capture-source.mjs --id <id> --url <url> --title <t> --publisher <p>
  *        [--date <document date>] [--kind <kind>] [--ext <ext>] [--note <limitations>]
  *        [--no-git]     keep the captured file out of git (copyrighted material)
+ *        [--from-file <path>]  record bytes saved from a web browser instead of downloading;
+ *                              for publishers that refuse automated download. --fetch-missing
+ *                              cannot restore such a file for the same reason.
  *
  *   node tools/capture-source.mjs --verify      re-hash every captured file against the manifest
  *   node tools/capture-source.mjs --fetch-missing   download every file that is in the manifest but
@@ -108,10 +111,23 @@ for (const required of ["id", "url", "title", "publisher"]) {
 if (!/^[a-z0-9][a-z0-9-]*$/.test(opt.id)) { console.error("capture-source: id must be lowercase ASCII letters, digits and hyphens."); process.exit(2); }
 if (readManifest().some((row) => row.id === opt.id)) { console.error(`capture-source: id ${opt.id} is already in the manifest. Ids are never reused.`); process.exit(2); }
 
-const response = await fetch(opt.url, { redirect: "follow", headers: UA });
-const body = Buffer.from(await response.arrayBuffer());
-const contentType = (response.headers.get("content-type") ?? "").split(";")[0].trim().toLowerCase();
-if (!response.ok) { console.error(`capture-source: ${opt.url} answered HTTP ${response.status}; nothing recorded.`); process.exit(1); }
+// --from-file records bytes a person saved from a web browser, for publishers that refuse
+// automated download. The tool then never sees the HTTP response: status and final URL stay
+// empty, the content type comes from the extension, and the limitation is written into the row.
+const fromFile = typeof opt["from-file"] === "string";
+const BROWSER_NOTE = "Saved through a web browser because the publisher refused automated download; the HTTP response was not observed by this tool and retrieved_utc is the time of recording.";
+let response, body, contentType;
+if (fromFile) {
+  body = readFileSync(opt["from-file"]);
+  const ext = typeof opt.ext === "string" ? opt.ext : path.extname(opt["from-file"]).slice(1).toLowerCase();
+  contentType = Object.keys(EXTENSIONS).find((type) => EXTENSIONS[type] === ext) ?? "";
+  response = { url: opt.url, status: "" };
+} else {
+  response = await fetch(opt.url, { redirect: "follow", headers: UA });
+  body = Buffer.from(await response.arrayBuffer());
+  contentType = (response.headers.get("content-type") ?? "").split(";")[0].trim().toLowerCase();
+  if (!response.ok) { console.error(`capture-source: ${opt.url} answered HTTP ${response.status}; nothing recorded.`); process.exit(1); }
+}
 
 const ext = typeof opt.ext === "string" ? opt.ext : EXTENSIONS[contentType] ?? (body.subarray(0, 5).toString("latin1") === "%PDF-" ? "pdf" : "bin");
 const inGit = opt["no-git"] !== true;
@@ -124,7 +140,7 @@ const row = {
   url: opt.url, final_url: response.url === opt.url ? "" : response.url,
   retrieved_utc: new Date().toISOString().replace(/\.\d{3}Z$/, "Z"), http_status: response.status,
   content_type: contentType, bytes: body.length, sha256: sha256(body), path: relative, in_git: inGit ? "yes" : "no",
-  limitations: opt.note ?? "",
+  limitations: [fromFile ? BROWSER_NOTE : "", opt.note ?? ""].filter(Boolean).join(" "),
 };
 if (!existsSync(MANIFEST)) writeFileSync(MANIFEST, COLUMNS.join(",") + "\n");
 appendFileSync(MANIFEST, COLUMNS.map((c) => csv(row[c])).join(",") + "\n");

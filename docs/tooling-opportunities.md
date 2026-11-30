@@ -129,7 +129,21 @@ reading), **C** reusable reasoning procedure, **D** human expert judgment.
 - **Limits.** No KEYS (sparse) tables, no TIMEVAL syntax, no language variants; it stops
   on KEYS.
 
+## 9. Sources that refuse automated download — built, shared
+
+- **Problem.** The assignment requires IMF, OECD and Council of the EU material. On
+  30 November 2026 their servers answered `capture-source.mjs` with HTTP 403, while a person
+  in a browser could open the same documents.
+- **What exists.** `capture-source.mjs --from-file <path>` records the bytes a person saved
+  from a browser: same id rules, hash and manifest row; HTTP status and final URL stay empty,
+  and the row's limitations say the response was not observed. Tested in
+  `tools/capture-source.test.mjs`.
+- **Limits.** Nothing proves the saved bytes are what the server sent; the hash only fixes
+  them from the moment of recording. `--fetch-missing` cannot restore such a file either.
+
 ## What is not here
 
-Dependency graphs, regression scenarios, fiscal consistency checks and review coverage
-have not come up in the research yet. They get an entry when they do.
+Regression scenarios and fiscal consistency checks have not come up in the research yet.
+Dependency graphs and review coverage were built inside the ZIURS case study
+(`analysis/dependency-graph.mjs`, `analysis/dependency-review-coverage.mjs`). They get a
+shared entry when another case needs them.
