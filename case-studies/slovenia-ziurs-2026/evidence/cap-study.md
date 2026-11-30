@@ -18,8 +18,11 @@ distributions within occupations, not head counts above the threshold.
 Two points cut the other way. Pension rights are already capped: the maximum pension base was
 EUR 5,159.12 from March 2026, a net-equivalent amount. At the average tax and contribution rate
 for 2025 (36.83 %), EUR 7,500 gross converts to about EUR 4,738, below the maximum base. A simplified
-monthly comparison therefore shows that the cap would lower the pension base of everyone it covers;
-the equivalence argument holds only above about EUR 8,167 gross. The Government calls this solidarity; the cap's supporters can call it a
+monthly comparison therefore shows that the cap lies below the point (about EUR 8,167 gross) above
+which contributions buy no further pension, so it cannot be said to remove only contributions that
+buy nothing. Whether a given person's pension base would fall depends on their insurance history,
+because the base averages many years, and on how the cap would carry into the pension act, which the
+Legislative Service called unclear. The Government calls this solidarity; the cap's supporters can call it a
 mismatch between contributions and benefits. And the empirical literature finds that top
 earners' location responds strongly to taxes for foreigners, with elasticities around 1 or
 higher, but weakly for domestic workers. The cap is not targeted at newcomers.
@@ -60,10 +63,20 @@ zmanjšajo za davke in prispevke po povprečni stopnji, ki jo določi minister. 
 osnova je torej neto vrednost. Poenostavljen mesečni izračun ([`../analysis/cap-pension-base.mjs`](../analysis/cap-pension-base.mjs), vhodi v [`cap-pension-inputs.csv`](cap-pension-inputs.csv)):
 ob povprečni stopnji davka in prispevkov za leto 2025 (36,83 %, Uradni list RS, 85/2026) je kapica
 7.500 EUR preračunano okoli 4.738 EUR, najvišja pokojninska osnova pa 5.159,12 EUR. Ta se doseže šele pri
-bruto plači okoli 8.167 EUR. Kapica bi torej znižala pokojninsko osnovo vseh, ki jih zajame, in
-prispevki med 7.500 in okoli 8.167 EUR bruto danes pravice še povečujejo. Poenostavitve: en mesec namesto
-povprečja najboljših 40 let, stopnja za leto 2025 ob osnovi iz leta 2026, brez valorizacije. Izračun pove,
-ali kapica seže pod mejo pravic, ne pa, za koliko bi se znižala posamezna pokojnina.
+bruto plači okoli 8.167 EUR. Kapica torej seže pod mejo, nad katero prispevki ne povečujejo več pravic:
+ni mogoče trditi, da odvzame le prispevke brez dodatnih pravic.
+
+Ali in za koliko bi se znižala pokojninska osnova posameznika, iz tega ne sledi. Pokojninska osnova je
+povprečje več let: v letih 2026 in 2027 najugodnejših zaporednih 24 let, nato postopno več do 40; pri
+28 in več letih se izloči eno do pet najmanj ugodnih let; osnove iz leta, v katerem zavarovanec
+uveljavlja pokojnino, se ne upoštevajo (30. člen ZPIZ-2 v besedilu ZPIZ-2O, tretji, šesti, sedmi in
+osmi odstavek, `ul-2025-90-zpiz2o`, str. 10203–10204, preverjeno ob sliki strani). Leto s kapico, ki ni
+v izbranem obdobju ali je izločeno, osnove ne zniža. Poleg tega ZIURS spreminja le ZPSV, ne ZPIZ-2;
+ZPS opozarja, da »ni jasno, kako bi se najvišja osnova upoštevala pri oblikovanju pokojninske osnove ter posledično pri odmeri pravic« (`dz-15x-20aa4c2676bd-1`, str. 9). Poenostavitve izračuna: en mesec namesto večletnega povprečja, stopnja za leto 2025 ob osnovi iz
+leta 2026, brez valorizacije; 8.167 EUR zato ni osebni prag pravic. Izračun pove, da kapica seže pod
+mejo pravic, ne pa, komu in za koliko bi se znižala pokojnina. (Popravek po neodvisnih pregledih, Codex
+R1 in Gemini P2-3: prejšnja različica je trdila, da bi kapica znižala pokojninsko osnovo vseh, ki jih
+zajame.)
 (Popravek po kritičnem pregledu: prejšnja različica je ekvivalenco predstavila kot verjetno.) Odvisno je tudi
 od tega, kako sta urejena nadomestila iz zdravstvenega zavarovanja in zavarovanja za brezposelnost.
 ZPS je opozorila, da pravila o osnovah v teh zakonih niso usklajena s kapico
@@ -179,5 +192,5 @@ pokojninsko osnovo, je vrednostno vprašanje solidarnosti in ga podatki ne razre
 | --- | --- |
 | Koliko upravičencev je v posameznem poklicu in dejavnosti? | FURS, SURS (individualni podatki), Fiskalni svet |
 | Kako se razbremenitev razdeli med delodajalca in delavca? | empirična literatura o incidenci prispevkov; podatki po uveljavitvi |
-| Pri kateri bruto plači se doseže najvišja pokojninska osnova (5.159,12 EUR)? | ZPIZ-2 (izračun osnove), ZPIZ |
+| Ali in za koliko bi kapica znižala pokojninsko osnovo posameznika (zavarovalna zgodovina, prehodna pravila, valorizacija, razmerje med ZPSV in ZPIZ-2)? | ZPIZ (individualni podatki), ZPS, zakonodajalec |
 | Ali bi kapica znižala nadomestila iz zdravstvenega zavarovanja in zavarovanja za brezposelnost? | ZZVZZ, ZUTD; ZZZS, Zavod za zaposlovanje |

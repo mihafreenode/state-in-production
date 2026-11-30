@@ -22,7 +22,8 @@ Several findings favour the proposers:
 - the direction of some measures matches IMAD's recommendations;
 - foreign high earners respond strongly to taxes;
 - pension rights are already capped, so contributions above about EUR 8,167 gross buy no further
-  pension (although the cap, at EUR 7,500, would also lower the pension base of those it covers);
+  pension (although the cap, at EUR 7,500, lies below that point and can lower the pension base,
+  depending on the person's insurance history and on how the cap carries into the pension act);
 - the Constitutional Court accepts that the choice of legislative technique is within the
   legislature's discretion.
 
@@ -109,8 +110,9 @@ elektrotehnike in elektronike, razvijalcih programske opreme in sistemskih anali
 - Prag je nominalen. Z rastjo plač se bo krog upravičencev širil; Fiskalni svet za leto 2027
   ocenjuje skoraj 22 tisoč upravičencev.
 - Nad najvišjo pokojninsko osnovo prispevki ne povečujejo pravic, vendar to velja šele nad okoli
-  8.167 EUR bruto (poenostavljen izračun ob stopnji 36,83 %). Kapica pri 7.500 EUR bi zato znižala tudi
-  pokojninsko osnovo; argument ekvivalence velja le deloma.
+  8.167 EUR bruto (poenostavljen izračun ob stopnji 36,83 %). Kapica pri 7.500 EUR seže nižje in lahko
+  zniža tudi pokojninsko osnovo, odvisno od zavarovalne zgodovine in nejasnega prenosa v ZPIZ-2 (ZPS);
+  argument ekvivalence velja le deloma.
 
 **Negotovost.**
 - Števila upravičencev po poklicih ni. Kdo je večina upravičencev, ni ugotovljeno.

@@ -222,8 +222,10 @@ Argumenta zagovornikov:
 - pokojninske pravice so omejene z najvišjo pokojninsko osnovo (5.159,12 EUR). Ta je izražena v neto
   vrednosti: osnove se po 30. členu ZPIZ-2 zmanjšajo za davke in prispevke po povprečni stopnji.
   Ob stopnji za leto 2025 (36,83 %) je kapica preračunano okoli 4.738 EUR, pod najvišjo osnovo;
-  kapica bi po poenostavljenem izračunu znižala pokojninsko osnovo vseh, ki jih zajame. Argument
-  ekvivalence velja šele nad okoli 8.167 EUR bruto ([`../evidence/cap-study.md`](../evidence/cap-study.md));
+  kapica torej seže pod mejo, nad katero prispevki ne povečujejo več pravic, ki je po poenostavljenem
+  mesečnem izračunu okoli 8.167 EUR bruto. Ali bi se znižala pokojninska osnova posameznika, je odvisno od
+  njegove zavarovalne zgodovine (večletno povprečje) in od tega, kako bi se kapica iz ZPSV prenesla v
+  ZPIZ-2, kar je po ZPS nejasno ([`../evidence/cap-study.md`](../evidence/cap-study.md));
 - študije o nogometaših, izumiteljih in danski shemi za priseljence kažejo, da se tuji visoko
   plačani močno odzivajo na davke na dohodek; za prispevke in za Slovenijo dokazov nimamo. Za domače je odziv
   majhen, kapica pa ni omejena na prišleke.
@@ -320,7 +322,8 @@ paket. Ta raziskava jih uporablja za način sprejemanja, ne za vsebino ukrepov.
 **Za zakon:**
 - obremenitev dela je visoka, tudi pri visokih plačah (UMAR);
 - po navedbi Vlade visoko plačani vplačajo več, kot dobijo v pravicah (najvišja pokojninska osnova);
-  to velja nad okoli 8.167 EUR bruto, kapica pa seže nižje in bi znižala tudi pravice;
+  to velja po poenostavljenem izračunu šele nad okoli 8.167 EUR bruto, kapica pa seže nižje, zato lahko
+  zniža tudi pravice, odvisno od zavarovalne zgodovine in nejasnega prenosa v ZPIZ-2;
 - tuji visoko plačani se odzivajo na davke;
 - starejši zapuščajo trg dela zgodaj (UMAR);
 - po navedbi predlagateljev je zakon nujen odziv na poslabšanje gospodarskega položaja, odhajanje

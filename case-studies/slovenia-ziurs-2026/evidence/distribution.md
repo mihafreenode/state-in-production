@@ -55,7 +55,7 @@ v evrih regresiven, glede na porabo progresiven. Kateri pogled je pomembnejši, 
 
 | ukrep | kdo je upravičen | kaj vemo o porazdelitvi |
 | --- | --- | --- |
-| razvojna kapica | zaposleni s plačo nad 7.500 EUR bruto, oktobra 2025 1,34 % zaposlenih | korist je izključno v vrhu porazdelitve plač; po poenostavljenem izračunu se jim zniža tudi pokojninska osnova ([`cap-study.md`](cap-study.md)) |
+| razvojna kapica | zaposleni s plačo nad 7.500 EUR bruto, oktobra 2025 1,34 % zaposlenih | korist je izključno v vrhu porazdelitve plač; kapica seže pod mejo pravic in lahko zniža tudi pokojninsko osnovo, odvisno od zavarovalne zgodovine ([`cap-study.md`](cap-study.md)) |
 | polna pokojnina ob delu | kdor izpolni pogoje po 27. členu ZPIZ-2 (40 let dobe brez dokupa in 60 let) in dela naprej | porazdelitve po dohodku nismo našli; Fiskalni svet ocenjuje strošek na 257 mio EUR |
 | prenehanje pogodbe po samem zakonu | delavci s pogodbo o zaposlitvi ob izpolnitvi pogojev | prizadene starejše delavce, ki delodajalcu ne predlagajo nadaljevanja ali jim ta ne ugodi |
 | normiranci in najem | samostojni podjetniki z normiranimi odhodki, najemodajalci | porazdelitve po dohodku nismo našli |

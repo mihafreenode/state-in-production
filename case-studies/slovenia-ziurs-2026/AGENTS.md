@@ -107,8 +107,8 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   review with a response table; all 20 items addressed), `article/essay.md` (I). Two agentic
   reviews were run (evidence and synthesis); none by a lawyer, an economist or the external
   reviewers (Codex, Gemini).
-- Done since version 1: distributional reading (`evidence/distribution.md`); the cap lowers
-  pension rights in a simplified comparison (`analysis/cap-pension-base.mjs`); coalition agreement
+- Done since version 1: distributional reading (`evidence/distribution.md`); the cap lies below the point where contributions stop buying
+  pension rights, in a simplified comparison (`analysis/cap-pension-base.mjs`); coalition agreement
   compared (`evidence/coalition-agreement.md`); the new government's support and the employer
   organisations' position recorded (`evidence/government-objections.md`,
   `evidence/stakeholder-positions.md`).

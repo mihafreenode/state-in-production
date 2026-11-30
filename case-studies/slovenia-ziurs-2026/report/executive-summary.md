@@ -71,8 +71,9 @@ ne zadeva tipične plače:
 
 Za kapico govorita dva argumenta:
 - pokojnina je že zdaj omejena navzgor, zato prispevki nad okoli 8.200 EUR bruto ne povečujejo
-  pokojnine. Kapica pri 7.500 EUR pa je nižja, zato bi po poenostavljenem izračunu znižala tudi
-  pokojninsko osnovo tistih, ki jih zajame;
+  pokojnine. Kapica pri 7.500 EUR pa je nižja, zato lahko zniža tudi pokojninsko
+  osnovo, odvisno od zavarovalne zgodovine in od tega, kako bi se prenesla v pokojninski zakon, kar je
+  po Zakonodajno-pravni službi nejasno;
 - raziskave o tujih nogometaših, izumiteljih in visoko plačanih priseljencih na Danskem kažejo, da se
   tujci močno odzivajo na davke na dohodek; za prispevke in za Slovenijo tega ne vemo.
 

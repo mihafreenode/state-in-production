@@ -141,9 +141,9 @@ podpisi). Nova vlada je 14. 10. 2026 dala mnenje k predlogu odloka o razpisu ref
   letne ali mesečne.
 
 To so trditve nove vlade, ne ugotovitve raziskave. Dve se srečata z našimi ugotovitvami:
-- Da zakon »ne znižuje nobene pokojnine«, velja za pokojnine, ki se že izplačujejo. Po poenostavljenem
-  izračunu bi kapica znižala pokojninsko osnovo tistih, ki jih zajame, za prihodnje pravice
-  ([`cap-study.md`](cap-study.md)).
+- Da zakon »ne znižuje nobene pokojnine«, velja za pokojnine, ki se že izplačujejo. Kapica seže pod mejo,
+  nad katero prispevki ne povečujejo pravic, zato lahko zniža pokojninsko osnovo za prihodnje pravice,
+  odvisno od zavarovalne zgodovine in prenosa v ZPIZ-2 ([`cap-study.md`](cap-study.md)).
 - Opis osnove za samozaposlene kot 45 % minimalne plače se ujema z obrazložitvijo amandmaja, ne pa z
   besedilom sprejetega 145.a člena, ki govori o letni minimalni plači (`Q-145A`).
 
