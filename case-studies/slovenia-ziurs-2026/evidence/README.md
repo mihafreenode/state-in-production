@@ -13,6 +13,7 @@ not been compared.
 | datoteka | vsebina | vrsta trditev |
 | --- | --- | --- |
 | [`ziurs-adopted-articles.csv`](ziurs-adopted-articles.csv) | strukturni popis sprejetega besedila, vrstica na člen | preverjeno dejstvo: kaj piše v besedilu |
+| [`bill-vs-adopted.md`](bill-vs-adopted.md) | strukturna primerjava predloga in sprejetega besedila | dejstva o obeh besedilih; lastni sklepi so označeni |
 
 Vir vseh vrstic: `dz-15x-2839512cd88e-1`, »Besedilo zakona poslano Državnemu svetu«, DZ,
 datum dokumenta 12. 5. 2026, številka 002-01/26-6/, EPA 15-X. Mesto v viru je člen; stran
@@ -69,6 +70,8 @@ primerjano z drugimi dokumenti, zato so zapisana kot odprta vprašanja, ne kot u
    oklepaju navaja »37. člen«. 37. člen ZIURS spreminja 86. člen ZZVZZ; znižano stopnjo
    DDV ureja 40. člen. Ali gre za napako pri preštevilčenju ali za sklic na drug predpis,
    ni ugotovljeno. Preveriti v dopolnjenem predlogu zakona in pregledih amandmajev.
+   **Dopolnjeno 30. 11. 2026:** v predlogu je znižano stopnjo urejal 37. člen in sklic
+   je bil takrat pravilen; glej [`bill-vs-adopted.md`](bill-vs-adopted.md), 4. točka.
 2. **Koledarski datumi in zamik uveljavitve.** Zakon začne veljati dan po objavi
    (63. člen), več določb pa je vezanih na datume v letu 2026: uporaba 6.a člena ZPSV in
    145.a člena ZPIZ-2 od 1. 7. 2026 (52. in 54. člen), rok 30. 6. 2026 z nadomestnim rokom
@@ -91,7 +94,8 @@ primerjano z drugimi dokumenti, zato so zapisana kot odprta vprašanja, ne kot u
 - **Prejšnja ureditev** za vsako spremenjeno določbo. Zahteva veljavna besedila desetih
   zakonov, ki še niso zajeta.
 - **Deklarirani namen** ukrepov. Je v obrazložitvi predloga zakona.
-- **Primerjava s prvotnim predlogom.** Predlog (`dz-15x-232cf9f433bc-1`, 97 strani) in
+- **Vsebinska primerjava s prvotnim predlogom.** Strukturna je narejena
+  ([`bill-vs-adopted.md`](bill-vs-adopted.md)). Predlog (`dz-15x-232cf9f433bc-1`, 97 strani) in
   poročilo Skupnega odbora z dopolnjenim predlogom (`dz-15x-e49ceb539fc7-1`, 30 strani)
   sta skenirana brez besedilne plasti; orodja za OCR na tem računalniku ni. Tabela
   [`data/derived/source-text-layer.csv`](../data/derived/source-text-layer.csv) kaže, da

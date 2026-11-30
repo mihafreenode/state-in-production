@@ -40,7 +40,7 @@ Create a directory when there is something to put in it.
 | `analysis/`, `figures/` | scripts and the charts they generate |
 | `report/`, `article/` | deliverables A to I; the public article |
 
-Case-specific scripts go in `tools/` here; none exists yet, the shared ones suffice.
+Case-specific scripts are in `tools/` here.
 
 ## Commands
 
@@ -50,6 +50,7 @@ node ../../tools/capture-source.mjs --fetch-missing   # obtain the private sourc
 node ../../tools/rights-register.mjs --apply          # reclassify after capturing
 node ../../tools/check-articles.mjs sources/files/dz-15x-2839512cd88e-1.pdf evidence/ziurs-adopted-articles.csv data/derived/ziurs-adopted-article-pages.csv
 node ../../tools/ocr.mjs --scans                      # recognise scanned sources
+node tools/compare-bill.mjs                           # bill against adopted text, per article
 ```
 
 ## Status, 30 November 2026
@@ -59,7 +60,9 @@ node ../../tools/ocr.mjs --scans                      # recognise scanned source
   lists what is still missing.
 - The adopted text is indexed article by article in `evidence/`. Its README lists five
   observations to verify.
-- Scanned documents are recognised; the original bill has not yet been compared with the
-  adopted text. That comparison is the next task.
+- Scanned documents are recognised. `evidence/bill-vs-adopted.md` compares the bill with
+  the adopted text structurally (59 articles became 63) and says where they differ.
+  Next: read the differing articles in pairs, then trace each change to its amendment
+  and stated reason, as an inquiry record.
 - No findings, no model, no deliverables.
 - The referendum on the act is called for 6 December 2026.

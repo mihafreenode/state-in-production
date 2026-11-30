@@ -2,8 +2,9 @@
 
 **Slovenija, ZIURS 2026.** Prva študija primera projekta [State in Production](../../README.md).
 
-> **Stanje: raziskava poteka.** Viri so zbrani, sprejeto besedilo zakona je popisano po
-> členih. Ugotovitev še ni; poročilo in članek še nista objavljena.
+> **Stanje: raziskava poteka.** Viri so zbrani, sprejeto besedilo je popisano po členih,
+> začeta je primerjava s prvotnim predlogom. Sklepov raziskave še ni; poročilo in članek
+> še nista objavljena.
 
 ## Za kaj gre
 
@@ -39,9 +40,10 @@ politične odločitve. Celotna naloga je shranjena dobesedno:
 
 | | stanje |
 | --- | --- |
-| Ugotovitve | še ni |
+| Sklepi raziskave | še ni |
 | Poročilo, povzetek, članek | še ni |
 | [Popis sprejetega besedila po členih](evidence/README.md) | 63 členov: kaj vsak določa, katero določbo spreminja in od kdaj velja |
+| [Primerjava predloga in sprejetega besedila](evidence/bill-vs-adopted.md) | prvi korak: predlog je imel 59 členov, sprejeti zakon 63; kje se besedili razlikujeta |
 | [Zbrani viri](sources/README.md) | 107 virov, med njimi celoten zakonodajni spis Državnega zbora |
 
 Popis pove, kaj v zakonu piše. O učinkih še ne pove ničesar.

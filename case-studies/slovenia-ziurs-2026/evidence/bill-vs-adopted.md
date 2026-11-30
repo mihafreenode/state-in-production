@@ -1,0 +1,104 @@
+# Predlog in sprejeto besedilo: strukturna primerjava
+
+**English abstract.** First step of the legislative "code review": the bill filed on
+10 April 2026 against the text adopted on 11 May 2026. The bill has 59 articles, the
+adopted text 63. Four articles were added during the procedure; the other 59 keep their
+order. A word-level similarity score per article pair shows where the texts differ and is
+used only to decide what to read next. One difference is established here: a penalty
+provision still cites "article 37" although the provision it refers to became article 40.
+What changed inside each article, which amendment changed it and why are not yet
+established.
+
+Stanje: 30. 11. 2026. To je prvi korak primerjave. Pove, **kje** se besedili razlikujeta,
+ne še, **kaj** se je spremenilo in **zakaj**.
+
+## Vira
+
+| | vir | oblika |
+| --- | --- | --- |
+| predlog zakona, 10. 4. 2026 | `dz-15x-232cf9f433bc-1` | sken, 97 strani; členi na straneh 32 do 50 |
+| sprejeto besedilo, 11. 5. 2026 | `dz-15x-2839512cd88e-1` | besedilna plast, 23 strani |
+
+Besedilo predloga je prepoznano z OCR (`data/derived/ocr/`), zato vsebuje napake
+prepoznave. Kar je spodaj označeno kot preverjeno ob sliki strani, sem prebral na
+izvirnem skenu.
+
+## Ugotovljeno
+
+1. **Predlog ima 59 členov, sprejeto besedilo 63.** *Preverjeno dejstvo.* Naslovi členov
+   1 do 59 so v prepoznanem besedilu predloga najdeni po vrsti; skript se ustavi, če
+   kateri manjka. Za sprejeto besedilo isto preveri `check-articles.mjs`.
+
+2. **Med postopkom so bili dodani štirje členi.** *Preverjeno dejstvo o besedilih; kdo in
+   zakaj jih je dodal, še ni ugotovljeno.*
+
+   | sprejeti člen | vsebina | v predlogu |
+   | --- | --- | --- |
+   | 28. | ZZDej, 3.a člen: črta se tretja alineja petega odstavka | ni |
+   | 31. | ZZDej, 42. člen: črta se četrti odstavek | ni |
+   | 36. | ZDIUPZ: črta se 32. člen | ni |
+   | 47. | tretji začasni ukrep: podaljšanje rokov iz ZZDej-N | ni |
+
+   Predlog v 1. členu našteva dva začasna ukrepa (»se določata«, stran 32), sprejeto
+   besedilo tri (»se določajo«). Obrazložitev členov v predlogu (strani 51 do 66) navaja
+   za vsak člen spremenjeno določbo in teh štirih ne vsebuje.
+
+3. **Preostalih 59 členov si sledi v istem vrstnem redu.** *Lastni analitični sklep,
+   preverljiv.* Vsak sprejeti člen razen štirih dodanih je uparjen s členom predloga na
+   istem mestu. Pravilnost uparitve kaže ujemanje besedil: 22 parov se ujema v 97 % besed
+   ali več, pri nobenem paru besedili nista nepovezani.
+
+4. **Sklic v kazenski določbi ni bil popravljen po preštevilčenju.** *Preverjeno dejstvo
+   o obeh besedilih; da gre za posledico preštevilčenja, je lasten sklep.*
+   - V predlogu 37. člen ureja znižano stopnjo DDV za energente, 38. člen pa v prvem
+     odstavku kaznuje obračun DDV »po nepravilni stopnji (37. člen)«. Stran 45,
+     preverjeno ob sliki strani.
+   - V sprejetem besedilu sta ti določbi 40. in 41. člen. 41. člen še vedno navaja
+     »(37. člen)«, 37. člen sprejetega besedila pa spreminja 86. člen ZZVZZ (stran 16
+     oziroma 15 sprejetega besedila).
+   - Kakšen pravni učinek ima tak sklic, je pravno vprašanje, na katero ta zapis ne
+     odgovarja.
+
+## Kje se besedili razlikujeta
+
+Tabela [`data/derived/ziurs-bill-vs-adopted.csv`](../data/derived/ziurs-bill-vs-adopted.csv)
+ima za vsak sprejeti člen uparjeni člen predloga, strani, število besed in delež ujemanja.
+Izpelje jo `node tools/compare-bill.mjs`.
+
+| oznaka | št. členov | pomen |
+| --- | --- | --- |
+| `same` | 22 | ujemanje 0,97 ali več |
+| `edited` | 23 | ujemanje od 0,80 do 0,97 |
+| `rewritten` | 14 | ujemanje pod 0,80 |
+| `added` | 4 | člena v predlogu ni |
+
+Delež ujemanja je merilo, **kaj prebrati najprej**, ne ugotovitev o spremembi:
+
+- Pri kratkih členih (nekaj besed) ena napaka prepoznave zniža delež pod prag. Oznaka
+  `edited` pri členih z manj kot 30 besedami zato sama ne pomeni spremembe.
+- Oznaka `rewritten` z veliko razliko v dolžini je zanesljivejši znak. Največje razlike:
+  19. člen (novi 115.a člen ZPIZ-2: 74 besed v predlogu, 472 v sprejetem besedilu),
+  53. člen (51 in 193), 30. člen (16 in 65), 58. člen (22 in 68), 22. člen (24 in 63).
+
+En primer vsebinske razlike, viden že v prepoznanem besedilu in **še ne preverjen ob sliki
+strani**: predlog v 37. členu določa znižano stopnjo DDV za energente za obdobje »od
+1. julija 2026 do vključno 31. marca 2027« (stran 44), sprejeti 40. člen pa določa, da
+jo za enkratno obdobje največ devetih mesecev lahko s sklepom uvede Vlada.
+
+## Česa ta korak ne pove
+
+- **Kaj se je spremenilo** v 37 členih, ki niso označeni `same`. Treba jih je prebrati v
+  paru, člen za členom.
+- **Kateri amandma** je spremembo vnesel in **kakšna je bila njegova obrazložitev**.
+  Viri so v spisu: pregledi amandmajev, poročilo Skupnega odbora z dopolnjenim predlogom,
+  uskladitveni amandma, zapisi glasovanj.
+- **Katere pripombe** Zakonodajno-pravne službe, Vlade in drugih so bile upoštevane.
+- **Vmesno stanje**: dopolnjen predlog zakona kot besedilo med predlogom in sprejetim
+  zakonom še ni vključen v primerjavo.
+
+## Metodološka opomba
+
+Ta korak je narejen kot register dokazov z izpeljano tabelo. Zapisa preiskave po metodi
+semantic-core (trditve, dokazi, njihova teža, odprta vprašanja v obliki, ki jo preverja
+njegovo orodje) še ni. Smiseln postane v naslednjem koraku, kjer je treba ločiti, kaj
+amandma trdi, kaj besedilo dokazuje in kaj je naš sklep.
