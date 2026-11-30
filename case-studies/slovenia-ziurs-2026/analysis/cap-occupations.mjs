@@ -36,8 +36,16 @@ for (const group of occ.dims.find((d) => d.name === "SKUPINA POKLICEV").values) 
   const code = group.startsWith("Skupina poklicev") ? "SKUPAJ" : group.split(" ")[0];
   const name = code === "SKUPAJ" ? group : group.slice(code.length + 1);
   const v = MEASURES.map((m) => occ.get({ MESEC: month, "SKUPINA POKLICEV": group, SPOL: "Spol - SKUPAJ", "PLAČA": "Bruto", MERITVE: m }));
-  const [, , , , q3, p90, p99] = v;
-  const position = p99 === null ? "ni podatka" : p99 < THRESHOLD ? "nad 99. percentilom" : p90 !== null && p90 < THRESHOLD ? "med 90. in 99. percentilom" : q3 !== null && q3 < THRESHOLD ? "med zgornjim kvartilom in 90. percentilom" : "pod zgornjim kvartilom";
+  const [, , , median, q3, p90, p99] = v;
+  // Where the threshold falls, from the percentiles SURS publishes (a missing one is skipped, never assumed).
+  const T = THRESHOLD, has = (x) => x !== null && x !== undefined;
+  const position = has(median) && median >= T ? "pod mediano (nad pragom več kot 50 %)"
+    : has(q3) && q3 >= T ? "med mediano in zgornjim kvartilom (25–50 %)"
+    : has(p90) && p90 >= T ? "med zgornjim kvartilom in 90. percentilom (10–25 %)"
+    : has(p99) && p99 >= T ? "med 90. in 99. percentilom (1–10 %)"
+    : has(p99) ? "nad 99. percentilom (pod 1 %)"
+    : has(p90) ? "nad 90. percentilom, 99. ni objavljen (pod 10 %)"
+    : "ni podatka";
   byCode.set(code, { name, v, position });
   rows.push([code, code === "SKUPAJ" ? 0 : code.length, name, ...v, v[3] ? (THRESHOLD / v[3]).toFixed(2) : "", position].map(csv).join(","));
 }
