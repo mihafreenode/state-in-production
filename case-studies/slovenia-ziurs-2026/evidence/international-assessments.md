@@ -1,0 +1,88 @@
+# Ocene mednarodnih in domačih institucij
+
+**English abstract.** The assignment asks for OECD, European Commission, IMF and Bank of Slovenia
+material. This register records what each says about ZIURS or about the policies its measures touch.
+
+Three of them address the act after its adoption:
+- The Council's recommendation of July 2026, on a Commission proposal, puts the cost of the measures
+  adopted on 11 May 2026 at 0.5 to 1.0 % of GDP in 2026, mostly not temporary.
+- The OECD Economic Survey of June 2026 calls the package expansionary, says it adds to the fiscal
+  risk, and calls its VAT cuts temporary, although the food cut in the act is permanent.
+- The Bank of Slovenia leaves the act out of its projections, as does the new government's 2027
+  draft budgetary plan.
+
+The IMF report predates the act; its advice is a baseline.
+
+The four international bodies share one line of advice:
+- reduce the high tax on labour;
+- finance that with broader VAT and personal income tax bases and with property tax;
+- narrow the reduced VAT rates.
+
+ZIURS follows the first part only for the top of the pay scale (the cap). It goes against the second
+and third: it adds a reduced VAT rate and offsets nothing. The OECD also finds regulatory impact
+assessment weak in Slovenia. Its indicator covers only laws initiated by the executive, which are 83 %
+of primary laws, so members' bills such as ZIURS fall outside it. That matches what the Rules of
+Procedure show.
+
+Each body's statements are its expert opinion or model result. Comparing them with ZIURS is our own
+conclusion.
+
+Stanje: 30. 11. 2026. Viri so v manifestu; vsi navedki so preverjeni ob slikah strani. Viri IMF, OECD in
+pogoji Sveta EU so bili zajeti prek brskalnika, ker strežniki avtomatiziran prenos zavrnejo
+(`capture-source.mjs --from-file`; vrstica manifesta to navaja). Pogoji uporabe IMF so bili prebrani, a
+ne zajeti, ker spletno mesto ne dovoli prenosa iz strani.
+
+## Kdo je kaj rekel o ZIURS
+
+| ustanova | dokument | kaj pravi | vrsta trditve |
+| --- | --- | --- | --- |
+| Svet EU na predlog Komisije | priporočilo Sloveniji, 3. 7. 2026 (`eu-council-2026-slovenia-csr`, str. 7, uvodna izjava 11; predlog `eu-com-2026-224-slovenia-csr-proposal`, str. 6) | ukrepi, ki jih je DZ sprejel 11. 5. 2026, povečujejo primanjkljaj; Komisija jih ocenjuje na 0,5–1,0 % BDP v letu 2026; večina ni začasnih; v napovedi niso upoštevani | rezultat modela Komisije; da gre za ZIURS, je lasten sklep ([`fiscal-estimates.md`](fiscal-estimates.md)) |
+| OECD | Economic Survey of Slovenia 2026, 16. 6. 2026 (`oecd-economic-survey-slovenia-2026`, tiskana str. 29, str. 31 PDF) | »paket ukrepov, ki ga je parlament izglasoval maja«, vključuje začasna znižanja DDV za energijo in osnovna živila, znižanje davka na najemnine ter znižanje pokojninskih prispevkov in prispevkov za dolgotrajno oskrbo za nekatere zavezance; nadaljevanje ekspanzivne politike v 2027 bi poslabšalo javne finance; učinek na proračun 2026 je zaradi političnih in pravnih izzivov negotov | strokovna ocena |
+| Banka Slovenije | Pregled makroekonomskih gibanj z napovedmi, junij 2026 (`bs-2026-06-pregled-z-napovedmi`, str. 29 in 46) | tveganja za javne finance so se povečala, na novo zaradi morebitne uveljavitve ZIURS; ukrepi zmanjšujejo prihodke, nevtralizacije »(še) ni«; v napovedih ZIURS ni upoštevan, ker je izvajanje negotovo zaradi referenduma; ukrepi bi lahko spodbujali rast, a povečali primanjkljaj in stroške financiranja; po opombi 67 bi po ocenah Fiskalnega sveta in Komisije ZIURS lahko zvišal primanjkljaj za okoli odstotno točko BDP | strokovna ocena; opomba 67 povzema druge ustanove |
+| Banka Slovenije | Pregled makroekonomskih gibanj, september 2026 (`bs-2026-09-pregled`, str. 5 in 56) | uveljavitev ZIURS ostaja negotova in bi po Fiskalnem svetu poslabšala saldo; opis ukrepov in postopka referenduma | strokovna ocena |
+| Ministrstvo za finance (nova vlada) | osnutek proračunskega načrta 2027, oktober 2026 (`mf-draft-budgetary-plan-2027`, str. 15 PDF) | ZIURS ne omenja; med diskrecijskimi ukrepi ga ni | dejstvo o dokumentu ([`fiscal-estimates.md`](fiscal-estimates.md)) |
+| IMF | 2025 Article IV, Country Report 26/15, januar 2026 (`imf-cr-26-15-slovenia-article-iv-2025`) | ZIURS ne obravnava (pred predlogom) | – |
+
+Banka Slovenije je izdala dve datoteki junijskega pregleda (16. in 19. 6. 2026); obe sta zajeti, navedki
+so iz poznejše. Ali se razlikujeta v kakšnem navedenem mestu, ni preverjeno.
+
+**Opažanje.** OECD znižanje DDV za osnovna živila opiše kot začasno. V ZIURS je znižanje za osnovna
+živila trajno (25. in 26. člen, popis sprememb), začasno je le znižanje za energente (39. in 40. člen).
+Ali gre za napako v poročilu ali za drugačno branje, iz vira ni razvidno.
+
+## Kaj priporočajo za politike, ki se jih ZIURS dotika
+
+| priporočilo | OECD (2026) | Komisija in Svet (2026) | IMF (januar 2026) | ZIURS |
+| --- | --- | --- | --- | --- |
+| znižati obremenitev dela | da: nadalje znižati socialne prispevke (str. 13 tiskana, 15 PDF) | obremenitev dela je visoka in je strukturno tveganje (uvodna izjava 19, str. 11) | da: prostor za znižanje davčnega klina na delo (odst. 16, str. 13 tiskana, 18 PDF) | delno: kapica zniža prispevke le nad 7.500 EUR; znižana osnova za samozaposlene z nizkimi prihodki |
+| financirati to z drugimi davki | da: višji davki na potrošnjo in na nepremičnine | preusmeritev k virom, ki bolj spodbujajo rast; davek na nepremičnine (uvodna izjava 19; priporočilo 1, str. 22) | da: širše osnove DDV in dohodnine, davek na nepremičnine | ne: ZIURS izpada ne nadomesti |
+| znižane stopnje DDV | poenostaviti stopnje DDV | – | zožiti 22 dobrin in storitev z znižano stopnjo (priloga V, str. 50 tiskana, 55 PDF) | nasprotno: nova znižana stopnja 5 % za osnovna živila |
+| ukrepi zaradi cen energije | – | začasni in usmerjeni (priporočilo 1, str. 22) | – | začasni, ne usmerjeni |
+| obdavčitev normirancev | – | – | nadzor normirancev po tveganju (odst. 16) | višji pragi za vstop v normirano obdavčitev |
+| presoja posledic predpisov | šibka v praksi; kazalnik zajema le zakone, ki jih predlaga izvršilna oblast (83 % zakonov); en organ za nadzor kakovosti z možnostjo zavrnitve (str. 104–106 tiskana, 106–108 PDF) | poenostaviti predpise, izboljšati regulativna orodja (priporočilo 3) | – | predlog poslancev brez presoje posledic, kar Poslovnik dopušča ([`timeline.md`](timeline.md)) |
+
+Zadnji stolpec je lasten sklep na podlagi popisa sprememb ([`change-manifest.md`](change-manifest.md)).
+
+## Kaj iz tega sledi
+
+Lastni sklepi:
+- **Fiskalno.** Vse ustanove, ki so ZIURS obravnavale, ga štejejo za ukrep, ki povečuje primanjkljaj
+  brez nadomestnih virov. Velikost ocenjujejo različno in za različna leta. Nobena ne trdi, da bi se
+  ukrepi sami financirali. To podpira ožjo ugotovitev pri H3 ([`../report/hypothesis-review.md`](../report/hypothesis-review.md)).
+- **Smer ukrepov.** Mednarodne ustanove priporočajo nižjo obremenitev dela, a financirano z drugimi
+  davki. ZIURS gre v smer prvega dela le za ozko skupino, drugemu delu pa nasprotuje: znižuje DDV in
+  izpada ne nadomesti. To je isti vzorec kot pri UMAR ([`development-baseline.md`](development-baseline.md)).
+  Zagovornik bi lahko odgovoril, da je razbremenitev dela sama po sebi cilj in da se financiranje lahko
+  uredi pozneje; tega v virih ni.
+- **Postopek.** Ugotovitev OECD, da kazalnik presoje posledic zajema le vladne predloge, potrjuje z
+  druge strani, kar kaže Poslovnik DZ: zakoni, ki jih ne predlaga izvršilna oblast, med
+  njimi zakoni poslancev, so zunaj sistema presoje posledic. To je del H10.
+- **Projekcije brez ZIURS.** Banka Slovenije, Komisija in nova vlada so svoje projekcije pripravile brez
+  učinkov ZIURS. Če bo zakon na referendumu potrjen, bodo projekcije vseh treh treba popraviti.
+
+## Česa ne vemo
+
+- Ali je Komisija v jesenskem svežnju 2026 predlagala postopek v zvezi s čezmernim primanjkljajem in
+  kako je ocenila osnutek proračunskega načrta za 2027.
+- Ali je IMF po maju 2026 o ZIURS kaj objavil; misija za leto 2026 v iskanju ni bila najdena.
+- Ali se junijski datoteki Banke Slovenije razlikujeta.

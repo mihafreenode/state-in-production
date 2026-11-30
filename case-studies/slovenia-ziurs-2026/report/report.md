@@ -67,7 +67,7 @@ pregledal agentni adversarialni pregled dokazov ([`../evidence/reviews/2026-11-3
 
 **Omejitve.** Raziskavo izvajajo AI agenti brez pravnega in ekonomskega strokovnega pregleda človeka.
 Viri so večinoma uradni dokumenti in javni podatki. Stanje dokazov:
-- ni zajeto: gradivo zagovornikov za referendum; viri OECD, Evropske komisije, IMF in Banke Slovenije;
+- ni zajeto: gradivo zagovornikov za referendum; jesenski sveženj Komisije 2026; morebitne poznejše objave IMF;
 - zajeto in uporabljeno z omejitvami: koalicijska pogodba (primerjava po ključnih besedah); Poslovnik DZ
   (neuradno prečiščeno besedilo); stališče delodajalskih organizacij (le iz novinarskega poročila);
 - analizirano le delno: porazdelitev (scenarij za DDV na hrano; za druge ukrepe le, kdo je upravičen),
@@ -177,6 +177,14 @@ ZIURS: skupaj z ovrednotenimi ukrepi koalicijske pogodbe bi se primanjkljaj lahk
 5,5 do 6,5 % BDP. Primerjave alternativnih ukrepov pri enakem strošku (naloga, 6. poglavje) nismo
 naredili.
 
+Druge ustanove ([`../evidence/international-assessments.md`](../evidence/international-assessments.md)):
+- Komisija ocenjuje strošek ukrepov, ki jih je DZ sprejel 11. 5. 2026, na 0,5–1,0 % BDP v letu 2026;
+  večina ni začasnih (priporočilo Sveta, julij 2026). ZIURS ni imenovan; da gre zanj, je lasten sklep.
+- OECD (junij 2026) in Banka Slovenije (junij in september 2026) zakon štejeta za dodatno tveganje za
+  javne finance; Banka Slovenije pravi, da nevtralizacijskih ukrepov »(še) ni«.
+- Projekcije Komisije, Banke Slovenije in osnutek proračunskega načrta nove vlade za 2027 učinkov ZIURS
+  ne vsebujejo.
+
 Scenariji naloge (optimistični, srednji, pesimistični) so v tem poročilu zato predstavljeni kot
 razpon obstoječih modelov Fiskalnega sveta, ne kot lastna simulacija. Ta bi ustvarila navidezno
 natančnost.
@@ -198,6 +206,10 @@ Proti njim pa gre:
 - pri ožanju davčnih osnov;
 - pri odpravi omejitev kratkoročnega oddajanja;
 - pri neciljanih energetskih ukrepih.
+
+Enako sliko dajo OECD, Komisija s Svetom in IMF ([`../evidence/international-assessments.md`](../evidence/international-assessments.md)): vsi priporočajo nižjo obremenitev dela,
+financirano s širšimi osnovami DDV in dohodnine ter z davkom na nepremičnine, in zožitev znižanih
+stopenj DDV. ZIURS sledi prvemu delu le za ozko skupino, drugima nasprotuje (lastni sklep).
 
 Lastni sklep: največji ukrepi ZIURS so prerazporeditev in povečanje razpoložljivega dohodka. Le deloma
 naslavljajo vzroke nizke produktivnosti; nekateri bi lahko spodbudili ponudbo dela starejših in

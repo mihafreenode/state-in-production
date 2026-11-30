@@ -14,7 +14,10 @@ The cap's threshold is nominal, so the number of beneficiaries grows with wages,
 to about 22 thousand. The Fiscal Council's dynamic simulations recover about a quarter of the
 cost in the short run and about half after ten years. Debt is on average just over 8
 percentage points of GDP higher after ten years; full self-financing would need a multiplier
-above 2. All figures are model results of their authors, not facts. The table lines them up
+above 2. The European Commission, in the Council's recommendation of July 2026, puts the cost of the
+measures adopted on 11 May 2026 at 0.5 to 1.0 % of GDP in 2026, mostly not temporary; it does
+not name ZIURS. The new government's draft budgetary plan for 2027 does not mention ZIURS and its
+projections do not include it. All figures are model results of their authors, not facts. The table lines them up
 but does not reconcile them.
 
 Stanje: 30. 11. 2026. Vsaka številka je v [`fiscal-estimates.csv`](fiscal-estimates.csv) z virom in
@@ -28,6 +31,7 @@ v [`data/derived/fiscal-comparison.csv`](../data/derived/fiscal-comparison.csv).
 | predlagatelji | predlog zakona (59 členov) | »letno«, posebej 2026 | predlog, str. 18 |
 | Vlada | predlog zakona | letno, po ukrepih | mnenje Vlade, 7. 5. 2026 |
 | Fiskalni svet | sprejeto besedilo (63 členov) | 2027 | analiza, september 2026, Tabela 1.1 |
+| Evropska komisija | ukrepi, sprejeti 11. 5. 2026 (ZIURS ni imenovan) | 2026 | priporočilo Sveta, 3. 7. 2026, uvodna izjava 11 |
 
 Predlog in sprejeto besedilo nista isti predmet. Primer: sprejeto besedilo prispevek za
 dolgotrajno oskrbo od pokojnin ukine, predlog pa je plačilo le prenesel na ZPIZ
@@ -131,6 +135,42 @@ povprečne plače v roku enega leta. Zato je Fiskalni svet učinek kapice iz ZIU
 izločil. Kapica v ZIURS je torej ukrep koalicijske pogodbe, uveden pred oblikovanjem vlade. Celotno
 primerjavo ZIURS s koalicijsko pogodbo vsebuje [`coalition-agreement.md`](coalition-agreement.md).
 
+## Evropska komisija, Svet EU in Ministrstvo za finance
+
+**Evropska komisija.** Svet je 3. 7. 2026 sprejel priporočilo za Slovenijo (`eu-council-2026-slovenia-csr`,
+zasebni korpus; enako besedilo je v predlogu Komisije z dne 4. 6. 2026, `eu-com-2026-224-slovenia-csr-proposal`,
+str. 6). V uvodni izjavi 11 (str. 7, preverjeno ob sliki strani) navaja, da je DZ 11. 5. 2026, po presečnem
+datumu pomladanske napovedi, sprejel dodatne ukrepe, ki povečujejo primanjkljaj, s področij dohodnine,
+socialnih prispevkov, davkov na proizvode in socialnih transferjev. Komisija ocenjuje njihov proračunski
+strošek na 0,5 do 1,0 % BDP v letu 2026. Večina ukrepov po njeni oceni ni začasnih in bi primanjkljaj
+povečala v letu 2026 in pozneje. Ker sta obseg in sprejetje negotova, jih v izračunih ne upošteva.
+
+ZIURS v priporočilu ni imenovan. Da gre zanj, je lasten sklep: je edini zakon tega mandata, sprejet 11. 5.
+2026 ([`../data/derived/procedure-durations.csv`](../data/derived/procedure-durations.csv)), področja pa
+se ujemajo z njegovimi ukrepi. Ocena Komisije velja za leto 2026, ocena Fiskalnega sveta (1,48 % BDP) za
+leto 2027 in vključuje začasne ukrepe. Ker se razlikujeta po letu in metodi, ju ne primerjamo neposredno.
+
+Svet hkrati ugotavlja, da neto izdatki Slovenije v letu 2026 po projekciji presegajo priporočeno rast in da
+merilo primanjkljaja ni izpolnjeno. Postopka v zvezi s čezmernim primanjkljajem Komisija zaradi
+nacionalne odstopne klavzule za obrambne izdatke takrat ni predlagala. Opozarja pa, da ga brez
+pravočasnih korektivnih ukrepov jeseni lahko predlaga (str. 9–10, uvodni izjavi 17 in 18). Izjava 18 se pri negotovosti sklicuje na »recital 12«, ki je v besedilu Sveta izjava o naravnanosti politike; v predlogu Komisije ima številko 12 izjava o ukrepih z dne 11. 5. Da je sklic ostal iz predloga, je lasten sklep. Priporočilo 1
+(str. 22) zahteva nadzor nad neto izdatki, preusmeritev davčnih prihodkov k virom, ki bolj spodbujajo
+rast, in da so ukrepi zaradi cen energije začasni in usmerjeni k ranljivim gospodinjstvom ali
+energetsko intenzivnim podjetjem.
+
+Primerjava z ZIURS je lasten sklep. Znižanje DDV na energente je začasno, ni pa usmerjeno: velja za vse
+porabnike. Znižanje prispevkov s kapico deloma sledi ugotovitvi, da Slovenija močno obremenjuje delo
+(uvodna izjava 19, str. 11). Hkrati pa zmanjša prihodke, Komisija pa predlaga drugačne vire, predvsem
+davke na nepremičnine. Ali je bil postopek jeseni 2026 začet, ni preverjeno.
+
+**Ministrstvo za finance.** Nova vlada je oktobra 2026 predložila osnutek proračunskega načrta za 2027
+(`mf-draft-budgetary-plan-2027`, zasebni korpus). Dokument ZIURS ne omenja. V tabeli diskrecijskih
+ukrepov na prihodkovni strani njegovih ukrepov ni (Tabela 2, tiskana str. 13, str. 15 PDF, preverjeno
+ob sliki strani). Dokument pove, da pričakuje, da bodo vsi ukrepi in zakonodajni predlogi, ki vplivajo
+na projekcije za 2027, ostali v veljavi ali bodo sprejeti v začetku leta 2027 (str. 13). Lasten sklep:
+projekcije nove vlade, ki je ZIURS podprla, njegovih učinkov ne vsebujejo. Pojasnila, zakaj, v dokumentu
+ni. Verjetna razlaga je, da zakon do referenduma ni uveljavljen; to ni preverjeno.
+
 ## Česar nobena ocena ne zajame
 
 - prihranka države kot delodajalca pri kapici;
@@ -147,4 +187,6 @@ primerjavo ZIURS s koalicijsko pogodbo vsebuje [`coalition-agreement.md`](coalit
 | Kako so predlagatelji izračunali 55,7 mio EUR za kapico? | predlagatelji; izračun ni v spisu |
 | Kakšni sta oceni ZPIZ in ZZZS, na kateri se sklicuje Fiskalni svet? | ZPIZ, ZZZS (odgovor Fiskalnemu svetu po ZFisP-1) |
 | Ali je Ministrstvo za finance pripravilo samostojno oceno sprejetega besedila? | Ministrstvo za finance |
+| Zakaj osnutek proračunskega načrta za 2027 ne vsebuje učinkov ZIURS, in kako bi se projekcije spremenile, če bi bil zakon na referendumu potrjen? | Ministrstvo za finance |
+| Ali je Komisija v jesenskem svežnju 2026 predlagala postopek v zvezi s čezmernim primanjkljajem za Slovenijo? | Evropska komisija, Svet EU (jesenski sveženj 2026) |
 | Koliko bi kapica znižala stroške dela v sektorju država? | portal plač; Ministrstvo za javno upravo |

@@ -84,5 +84,6 @@ Lastna analitična presoja: primerjava ukrepov z UMAR-jevo diagnozo, ne ocena u�
 - Poročilo ne obravnava ZIURS, zato primerjava ne pove, kako bi UMAR ocenil zakon.
 - Poročilo nima analize odseljevanja Slovencev zaradi davkov. Za glavni argument zagovornikov
   kapice manjkajo dokazi o mobilnosti visoko usposobljenih ([`cap-study.md`](cap-study.md)).
-- Drugi viri, ki jih zahteva naloga (OECD, Evropska komisija, IMF, Banka Slovenije), še niso
-  zajeti.
+- Druge vire, ki jih zahteva naloga (OECD, Evropska komisija, IMF, Banka Slovenije), povzema
+  [`international-assessments.md`](international-assessments.md). Njihova priporočila za davke se z
+  UMAR-jevimi ujemajo.

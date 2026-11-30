@@ -88,6 +88,9 @@ drugih povezav med sklopi, je preverjeno le delno. Kot politični paket je lahko
   v povprečju višji za dobrih 8 o. t. BDP.
 - Skupaj z ovrednotenimi ukrepi koalicijske pogodbe bi se primanjkljaj lahko povečal na okoli 5,5
   do 6,5 % BDP ([`fiscal-estimates.md`](../evidence/fiscal-estimates.md)).
+- Komisija ocenjuje strošek ukrepov, sprejetih 11. 5. 2026, na 0,5–1,0 % BDP v letu 2026, večinoma
+  trajno; Banka Slovenije in OECD jih štejeta za tveganje za javne finance
+  ([`international-assessments.md`](../evidence/international-assessments.md)).
 
 **Proti.**
 - Statični znesek vključuje začasne ukrepe (DDV na energente) in ni trajni letni strošek.
@@ -225,7 +228,11 @@ odločijo pa o njej.
 navajajo predvidljivost. Priporoča predvidljiv regulativni in davčni okvir
 ([`development-baseline.md`](../evidence/development-baseline.md)).
 
-**Proti.** To je ocena strokovne institucije in rezultat anket, ne vzročni dokaz o vplivu na razvoj.
+OECD ugotavlja, da je presoja posledic predpisov v Sloveniji v praksi šibka, da omejena uporaba
+presoje ustvarja regulativno negotovost in slabi naložbe podjetij, in da njen kazalnik zajema le zakone,
+ki jih predlaga izvršilna oblast ([`international-assessments.md`](../evidence/international-assessments.md)).
+
+**Proti.** To so ocene strokovnih institucij in rezultati anket, ne vzročni dokaz o vplivu na razvoj.
 
 **Negotovost.** Lastni sklep: podprto kot strokovna ocena; vzročnost ni dokazana.
 
@@ -234,6 +241,6 @@ navajajo predvidljivost. Priporoča predvidljiv regulativni in davčni okvir
 - Material zagovornikov za referendum; primerjava s koalicijsko pogodbo je le po ključnih besedah (H5).
 - Neposredni viri delodajalskih organizacij (zdaj le novinarsko poročilo) in stališča ekonomistov,
   naklonjenih davčnim razbremenitvam.
-- Viri OECD, Evropske komisije, IMF in Banke Slovenije (H1, H3).
+- Jesenski sveženj Komisije 2026 in morebitne poznejše objave IMF (H3); viri OECD, Komisije, IMF in Banke Slovenije so zajeti.
 - Celovita analiza porazdelitve učinkov po gospodinjstvih; narejen je le scenarij za DDV na hrano (H9).
 - Primerjava z drugimi omnibus zakoni (H6, H8).
