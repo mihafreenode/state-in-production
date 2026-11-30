@@ -571,6 +571,6 @@ Največ jih je v povzetku. Težave niso v izmišljenih podatkih.
 | 15 | popravljeno: celotno merilo US v okviru in odgovoru 4 |
 | 16 | popravljeno: kontekst vlade, ki je opravljala tekoče posle |
 | 17 | popravljeno: enoletna prepoved v 10. poglavju in v primerjavi arhitektur |
-| 18 | odprto: primerjava kapice z Avstrijo, Nemčijo in Češko v predlogu še ni preverjena ob sliki |
+| 18 | popravljeno: primerjava iz predloga (str. 20) preverjena ob sliki in dodana v `cap-study.md` kot navedba predlagateljev, z razlikami v usklajevanju in obsegu |
 | 19 | popravljeno: pravni analogi postopnega uvajanja |
 | 20 | popravljeno, razen imen v H5, ki so odstranjena |

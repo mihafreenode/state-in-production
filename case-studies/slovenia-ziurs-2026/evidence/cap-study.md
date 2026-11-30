@@ -140,6 +140,25 @@ Kaj to pomeni (lastni analitični sklep):
 - Študije so iz drugih držav in poklicev in merijo davke na dohodek, ne prispevkov. Prenos na
   Slovenijo je negotov.
 
+## Mednarodna primerjava (navedba predlagateljev)
+
+Predlog zakona (`dz-15x-232cf9f433bc-1`, str. 20, preverjeno ob sliki) primerja kapico s tremi državami:
+
+| država | kaj navaja predlog |
+| --- | --- |
+| Avstrija | najvišja osnova za prispevke (Höchstbeitragsgrundlage) od 1. 1. 2026 6.930 EUR bruto; določa se vsako leto posebej in se običajno usklajuje z rastjo plač |
+| Nemčija | letna meja za zdravstveno in negovalno zavarovanje približno 69.750 EUR, za pokojninsko približno 101.400 EUR |
+| Češka | letna osnova približno 2.350.416 CZK (96.440 EUR) za pokojninsko in socialno zavarovanje; zdravstveno zavarovanje ni omejeno |
+
+To so navedbe predlagateljev; s tujimi uradnimi viri jih nismo preverili. Kapice za prispevke torej v
+sosednjih državah obstajajo, kar je najmočnejši primerjalni argument zagovornikov. Dve razliki pa
+predlog sam pove ali pokaže:
+- avstrijska meja se vsako leto usklajuje z rastjo plač, kapica v ZIURS pa je nominalna;
+- na Češkem zdravstveno zavarovanje ni omejeno, ZIURS pa omeji vse prispevke.
+
+Ali so v teh državah omejene tudi pravice iz zavarovanj in kako je meja povezana z njimi, predlog ne
+pove.
+
 ## Sklep o H4
 
 Lastni analitični sklep: podatki podpirajo H4 za tipičnega inženirja in razvijalca, ki je krepko

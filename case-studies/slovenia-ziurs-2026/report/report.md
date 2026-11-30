@@ -208,6 +208,9 @@ Podrobno v [`../evidence/cap-study.md`](../evidence/cap-study.md). Oktobra 2025 
 - pri zdravnikih in pilotih med mediano in zgornjim kvartilom;
 - pri direktorjih in kontrolorjih zračnega prometa pod mediano.
 
+Predlagatelji kapico primerjajo z Avstrijo, Nemčijo in Češko, kjer prispevne meje obstajajo; avstrijska
+se letno usklajuje z rastjo plač, kapica v ZIURS pa je nominalna (navedbe predloga, str. 20).
+
 Kdo je večina upravičencev, brez individualnih podatkov ni mogoče reči. Prag je nominalen, zato se
 krog upravičencev z rastjo plač širi.
 
