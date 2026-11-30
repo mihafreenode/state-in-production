@@ -95,7 +95,8 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   distribution by occupation (`analysis/cap-occupations.mjs`, `tools/px.mjs` reads SiStat
   tables). `evidence/constitutional-court.md` summarises U-I-106/26. `evidence/change-manifest.md` (+ `.csv`, checked by
   `tools/manifest.mjs`) records all 63 articles. Next: verify the four unreconciled index notes in the manifest;
-  the dependency graph (a cross-scope dependency review is under way), interest groups,
+  the dependency graph (a cross-scope dependency review is under way); interest groups are in
+  `evidence/stakeholder-positions.md`;
   the literature for the cap and the engineering chapter, then synthesis.
 - No conclusions of the research yet, no deliverables.
 - The referendum on the act is called for 6 December 2026.
