@@ -93,8 +93,10 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   Government and the Fiscal Council (`tools/fiscal-compare.mjs`) and the Council's
   dynamic results. `evidence/cap-study.md` places the 7,500 EUR cap in the SURS pay
   distribution by occupation (`analysis/cap-occupations.mjs`, `tools/px.mjs` reads SiStat
-  tables). `evidence/constitutional-court.md` summarises U-I-106/26. Next: trace article 29 in the amendment inquiry, the change
-  manifest analysis (from the bill's section IV), interest groups, the
+  tables). `evidence/constitutional-court.md` summarises U-I-106/26. `evidence/change-manifest.md` (+ `.csv`, checked by
+  `tools/manifest.mjs`) records all 63 articles. Next: trace article 29 in the
+  amendment inquiry; verify the four unreconciled index notes in the manifest;
+  the dependency graph from the manifest (from the bill's section IV), interest groups, the
   literature for the cap and the engineering chapter, then synthesis.
 - No conclusions of the research yet, no deliverables.
 - The referendum on the act is called for 6 December 2026.
