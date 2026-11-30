@@ -118,6 +118,17 @@ reading), **C** reusable reasoning procedure, **D** human expert judgment.
 - **Limits.** It checks PATH when the tool starts; it does not check the Poppler version
   (`check-tools.mjs` does).
 
+## 8. Reading SiStat tables — built, shared
+
+- **Problem.** The cap study needs SURS percentiles by occupation. SiStat's data API
+  answers only POST queries, which `capture-source.mjs` does not send, and a filtered query
+  is not the table. SiStat also serves each whole table as a raw PC-Axis file over GET.
+- **What exists.** `tools/px.mjs` reads such a file (windows-1250, STUB and HEADING order,
+  missing values as null), with tests. Tables are captured whole with
+  `capture-source.mjs --ext px`.
+- **Limits.** No KEYS (sparse) tables, no TIMEVAL syntax, no language variants; it stops
+  on KEYS.
+
 ## What is not here
 
 Dependency graphs, regression scenarios, fiscal consistency checks and review coverage
