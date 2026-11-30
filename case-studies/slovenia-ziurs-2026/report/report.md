@@ -235,8 +235,10 @@ vezana na posamezne ukrepe:
 - zdravniške organizacije podpirajo spremembe ZZDej;
 - KGZS podpira kmetijske ukrepe.
 
-Interesna skupina delodajalcev Državnega sveta podpira zakon v celoti. Glavne delodajalske
-organizacije v spisu niso zastopane.
+Interesna skupina delodajalcev Državnega sveta podpira zakon v celoti. Glavne delodajalske organizacije
+(GZS, OZS, TZS, ZDS, ZDOPS) so po poročilu RTV Slovenija 5. 11. 2026 pozvale h glasovanju za zakon, hkrati
+pa priznale, da način sprejemanja ni bil takšen, kot bi si ga želele, in napovedale predloge popravkov in
+socialni dialog po referendumu.
 
 ZZZS je po amandmaju o dolgotrajni oskrbi opozoril na izpad, ki ga ocenjuje na 74 mio EUR letno.
 

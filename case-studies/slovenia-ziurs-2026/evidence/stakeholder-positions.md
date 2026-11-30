@@ -84,3 +84,22 @@ povzema z lastnimi besedami in kratkimi navedki.
 - Prilog k pozivu sobodajalcev na strani Državnega sveta ni zajetih.
 - Šestnajst vrstic ni preverjenih ob sliki. Nimajo številk ali so iz besedilne plasti; to je
   označeno v CSV.
+
+## Gospodarske organizacije (dopolnitev 30. 11. 2026)
+
+Glavne delodajalske organizacije v zakonodajnem spisu niso zastopane. Njihovo stališče je zajeto iz
+novinarskega poročila RTV Slovenija z dne 5. 11. 2026 (`news-rtv-799103-delodajalci`, zasebni korpus).
+To je sekundarni vir: poročilo novinarja o novinarski konferenci, ne izjava organizacij same.
+
+- GZS, OZS, TZS, ZDS in ZDOPS so na skupni novinarski konferenci pozvali k udeležbi na referendumu in
+  glasovanju za zakon; po poročilu so zatrdili, da »ne prihajajo zaradi podpore vladi« in da je zakon
+  korak v pravo smer.
+- Po poročilu »priznavajo, da način sprejemanja zakona ni bil takšen, kot bi si ga želele«.
+- Zavezale so se, da bodo po referendumu predlagale popravke, kjer bodo potrebni, in se zavzele za
+  najširši socialni dialog. Od vlade pričakujejo, da bo spremljala učinke zakona in izboljšala rešitve,
+  ki se ne bodo izkazale za optimalne.
+
+Kaj to pomeni (lastni sklep): tudi zagovorniki vsebine priznavajo pomanjkljivosti postopka in
+predlagajo spremljanje učinkov in popravke po uveljavitvi. To je logika »corrective release«, ki jo v
+inženirstvu poznamo kot spremljanje po uvedbi. Razlika z nasprotniki ni v tem, ali je postopek imel
+pomanjkljivosti, temveč v tem, ali jih je mogoče popraviti po uveljavitvi.
