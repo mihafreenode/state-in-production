@@ -1,0 +1,53 @@
+{
+  "expected": "71ea75b45e201a05da5b52a00e1c46ff4e5c0769",
+  "actualHead": "71ea75b45e201a05da5b52a00e1c46ff4e5c0769",
+  "state": "OPEN",
+  "base": "5004c3031dd3fc337189f5b502fc2eb2c8377d35",
+  "baseEquivalentToOriginalReview": true,
+  "reviewWorkspaceBase": "8c87b2abb771b9d78c0dcd0c69baffe070c690a2",
+  "node": "v24.19.0",
+  "npm": "11.17.0",
+  "git": "2.55.0.windows.3",
+  "gh": "2.103.3",
+  "typescript": "7.0.2",
+  "vitest": "5.0.0",
+  "atTypesNode": "26.5.0",
+  "chrome": "157.0.8103.79",
+  "candidateProbes": {
+    "total": 1404,
+    "unexpected": 0
+  },
+  "baselineProbes": {
+    "revision": "94aab33f37da287eae7ec9e36667b32c296f3169",
+    "total": 1404,
+    "unsatisfiedCorrectedExpectations": 560
+  },
+  "visualInspection": {
+    "method": "CUA native Chrome, local generated files; representative desktop viewport; no independent Markdown parser.",
+    "screenshotsPublished": false,
+    "reason": "Screenshots include unrelated browser chrome; only synthetic-document observations and artifact hashes are recorded.",
+    "artifacts": [
+      {
+        "artifact": "counts_sl-sl_0____IMPLEMENTATION_explicit.html",
+        "sha256": "821a4310c38996b00c512c641d91c7c8f1b74d9352e3626c5da767b13f0e53d8",
+        "observed": "Native Chrome screenshot: answer and trace show literal cardinality and separate evidence qualification; style payload, where present, is literal."
+      },
+      {
+        "artifact": "counts_en-sl_1_IMPLEMENTATION_explicit.html",
+        "sha256": "4e17c03436f96d0116263419c7a1aba5c2046e31140eb6844f003f8feca4287e",
+        "observed": "Native Chrome screenshot: answer and trace show literal cardinality and separate evidence qualification; style payload, where present, is literal."
+      },
+      {
+        "artifact": "markup_sl-en__style_li_ul_display_none___style_.html",
+        "sha256": "f7bc798e80ef28e402d25d8cfa03e8758c8a7c1f3387af7ec2cd3e9205003b1c",
+        "observed": "Native Chrome screenshot: answer and trace show literal cardinality and separate evidence qualification; style payload, where present, is literal."
+      },
+      {
+        "artifact": "counts_en-en_2__5_IMPLEMENTATION_explicit.html",
+        "sha256": "ea08a49115b4bb3a11360dd84dd0581261f4faf309be61adcee80b82dfa3493a",
+        "observed": "Native Chrome screenshot: answer and trace show literal cardinality and separate evidence qualification; style payload, where present, is literal."
+      }
+    ]
+  },
+  "pin": "sha256:a4e293c2a6ed2818c155b01a887ca2c59642a8067b5c4fac6697c96a5745a036"
+}

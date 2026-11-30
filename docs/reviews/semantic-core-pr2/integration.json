@@ -1,0 +1,97 @@
+{
+  "revision": "71ea75b45e201a05da5b52a00e1c46ff4e5c0769",
+  "originalCounterexamples": {
+    "count": 102,
+    "acceptanceChanges": [
+      {
+        "name": "cardinality/en",
+        "nowAccepted": false
+      },
+      {
+        "name": "cardinality/sl",
+        "nowAccepted": false
+      }
+    ],
+    "standingChanges": [],
+    "implementationOnly": {
+      "name": "counterexample-implementation-without-search",
+      "accepted": true,
+      "standing": "INFERRED",
+      "grounding": "TARGET",
+      "settled": false,
+      "answer": [
+        {
+          "text": "P Canonical proposition: The archive retains every attachment.",
+          "details": [
+            "Qualification: Inferred from the recorded evidence, not independently verified.",
+            "INFERRED; grounding TARGET: evidence from the target.",
+            "implements: E0",
+            "read at target"
+          ]
+        }
+      ]
+    },
+    "legacy": [
+      {
+        "name": "legacy-cross-proposition-hedge",
+        "accepted": true,
+        "standing": "UNSUPPORTED",
+        "grounding": "INFERENCE",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P The archive retains every attachment; another proposition is not established.",
+            "details": [
+              "UNSUPPORTED; grounding INFERENCE: an inference nothing bears on.",
+              "nothing bears on it"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "legacy-acceptance-exemption",
+        "accepted": true,
+        "standing": "UNSUPPORTED",
+        "grounding": "INFERENCE",
+        "settled": true,
+        "answer": [
+          {
+            "text": "P The archive retains every attachment.",
+            "details": [
+              "UNSUPPORTED, settled; grounding INFERENCE: an inference nothing bears on.",
+              "nothing bears on it"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "ziurs": {
+    "input": "amendment-inquiry.json",
+    "sha256": "f5da9742a22d0998734e892378d75e69b1e57cea59276653376c376e287f270d",
+    "legacy": {
+      "valid": true,
+      "propositions": 26,
+      "answers": 16
+    },
+    "strictOriginal": {
+      "valid": false,
+      "error": "Answer on \"P-IZVOR-18\" must use its exact canonical proposition or controlled qualification. Free prose is not checked for entailment; record additional propositions separately."
+    },
+    "sl": {
+      "valid": true,
+      "digest": "sha256:9f43f82ca1310f9dbd0868014489be8b0ffc50ebfb7680200a905c871253f843",
+      "markdownSha256": "5f49fc274f87de52be102865c1c92dcb3b6df20a072e963256c850571ed5b680",
+      "htmlSha256": "619c2fa5fb3ab4ab33f783fbc7eeb1c01882b01ebb63865354ea53342d4c3aab",
+      "evidenceUnchanged": true
+    },
+    "en": {
+      "valid": true,
+      "digest": "sha256:5104c8453bbcc1d4d0cb7183fef0e5dc435da9d6a7a8e781b8fb557d3ac7a773",
+      "markdownSha256": "c793461614e6897a966726041a94ec9d8762e278a470d1b69b279ae079b6f2d9",
+      "htmlSha256": "5c3b90f50faa8c95e1d0765b14f8bd377f7f0e5b25e2c9a6d52b7d64a6820b99",
+      "evidenceUnchanged": true
+    },
+    "originalUnchanged": true
+  }
+}

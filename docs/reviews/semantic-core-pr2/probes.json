@@ -1,0 +1,442 @@
+{
+  "revision": "71ea75b45e201a05da5b52a00e1c46ff4e5c0769",
+  "node": "v24.19.0",
+  "phase": "Initial 1400-case matrix constructed and run before reading PR2 tests or follow-up verification; settlement/absence assertions and four original-example projections added afterwards.",
+  "total": 1404,
+  "families": {
+    "origins": {
+      "total": 528,
+      "unexpected": 0
+    },
+    "counts": {
+      "total": 840,
+      "unexpected": 0
+    },
+    "markup": {
+      "total": 24,
+      "unexpected": 0
+    },
+    "unreached": {
+      "total": 4,
+      "unexpected": 0
+    },
+    "irrelevant-search": {
+      "total": 4,
+      "unexpected": 0
+    },
+    "original-projection": {
+      "total": 4,
+      "unexpected": 0
+    }
+  },
+  "unexpected": [],
+  "samples": [
+    {
+      "name": "origins/en-en/search-implementation/false/false/bare",
+      "valid": true,
+      "expectedRejection": false,
+      "pass": true,
+      "standing": "INFERRED",
+      "settled": false,
+      "grounding": "TARGET",
+      "sections": {
+        "understanding": [],
+        "answer": [
+          "Qualification: Inferred from the recorded evidence, not independently verified."
+        ],
+        "trace": []
+      },
+      "checks": {
+        "standing": true,
+        "settled": true,
+        "repeat": true,
+        "answerQualification": true,
+        "answerNoInventedSearch": true,
+        "traceQualification": true,
+        "traceNoInventedSearch": true,
+        "markdownQualification": true,
+        "htmlQualification": true
+      },
+      "markdownSha256": "e8ae9e5f629ca055e2830673ce386683027205dd7949547b5403073918aa1fcd",
+      "htmlSha256": "8bdf2c629bb9ee3aacd41de06e5002c6bed58053a1858a64c63d09ccffff6d86",
+      "artifact": "origins_en-en_search-implementation_false_false_bare"
+    },
+    {
+      "name": "counts/en-en/2..5/IMPLEMENTATION/explicit",
+      "valid": true,
+      "expectedRejection": false,
+      "pass": true,
+      "standing": "INFERRED",
+      "settled": false,
+      "grounding": "TARGET",
+      "sections": {
+        "understanding": [
+          "Box has Item [target instances per source instance: 2..5]"
+        ],
+        "answer": [
+          " Canonical proposition: Box has Item [target instances per source instance: 2..5]",
+          "Qualification: Inferred from the recorded evidence, not independently verified."
+        ],
+        "trace": [
+          "Canonical proposition: Box has Item [target instances per source instance: 2..5]"
+        ]
+      },
+      "checks": {
+        "standing": true,
+        "settled": true,
+        "repeat": true,
+        "answerQualification": true,
+        "answerNoInventedSearch": true,
+        "traceQualification": true,
+        "traceNoInventedSearch": true,
+        "understandingWording": true,
+        "answerWording": true,
+        "traceWording": true,
+        "markdownWording": true,
+        "htmlWording": true,
+        "markdownQualification": true,
+        "htmlQualification": true
+      },
+      "markdownSha256": "6e5b082be11bef34f17f3678455d2c751e892397c0064389d2e2e5d4a939f1a1",
+      "htmlSha256": "ea08a49115b4bb3a11360dd84dd0581261f4faf309be61adcee80b82dfa3493a",
+      "artifact": "counts_en-en_2__5_IMPLEMENTATION_explicit"
+    },
+    {
+      "name": "irrelevant-search/en-en",
+      "valid": false,
+      "expectedRejection": true,
+      "pass": true,
+      "error": "Answer qualification on \"P\" must be INFERRED_FROM_EVIDENCE; it cannot change the derived grounding"
+    },
+    {
+      "name": "origins/en-sl/contract/false/false/wrong-qualification",
+      "valid": false,
+      "expectedRejection": true,
+      "pass": true,
+      "error": "Answer qualification on \"P\" must be INFERRED_FROM_EVIDENCE; it cannot change the derived grounding"
+    },
+    {
+      "name": "counts/en-sl/1/IMPLEMENTATION/explicit",
+      "valid": true,
+      "expectedRejection": false,
+      "pass": true,
+      "standing": "INFERRED",
+      "settled": false,
+      "grounding": "TARGET",
+      "sections": {
+        "understanding": [
+          "Box has Item [target instances per source instance: 1]"
+        ],
+        "answer": [
+          " Kanonična trditev: Box has Item [target instances per source instance: 1]",
+          "Opredelitev: Izpeljano iz zabeleženih dokazov, ne neodvisno preverjeno."
+        ],
+        "trace": [
+          "Kanonična trditev: Box has Item [target instances per source instance: 1]",
+          "Izpeljano iz zabeleženih dokazov, ne neodvisno preverjeno."
+        ]
+      },
+      "checks": {
+        "standing": true,
+        "settled": true,
+        "repeat": true,
+        "answerQualification": true,
+        "answerNoInventedSearch": true,
+        "traceQualification": true,
+        "traceNoInventedSearch": true,
+        "understandingWording": true,
+        "answerWording": true,
+        "traceWording": true,
+        "markdownWording": true,
+        "htmlWording": true,
+        "markdownQualification": true,
+        "htmlQualification": true
+      },
+      "markdownSha256": "6379735f2ff20efb90587fe896dfd4a852127111bfa9465a36985d9650747372",
+      "htmlSha256": "4e17c03436f96d0116263419c7a1aba5c2046e31140eb6844f003f8feca4287e",
+      "artifact": "counts_en-sl_1_IMPLEMENTATION_explicit"
+    },
+    {
+      "name": "counts/sl-en/9007199254740993/SEARCH/explicit",
+      "valid": true,
+      "expectedRejection": false,
+      "pass": true,
+      "standing": "INFERRED",
+      "settled": false,
+      "grounding": "TARGET",
+      "sections": {
+        "understanding": [
+          "»Škatla« — ima — »Predmet« [število ciljnih primerkov na izvorni primerek: 9007199254740993]"
+        ],
+        "answer": [
+          " Canonical proposition: »Škatla« — ima — »Predmet« [število ciljnih primerkov na izvorni primerek: 9007199254740993]",
+          "Qualification: Inferred from a bounded search, not independently verified."
+        ],
+        "trace": [
+          "Canonical proposition: »Škatla« — ima — »Predmet« [število ciljnih primerkov na izvorni primerek: 9007199254740993]"
+        ]
+      },
+      "checks": {
+        "standing": true,
+        "settled": true,
+        "repeat": true,
+        "answerQualification": true,
+        "traceQualification": true,
+        "understandingWording": true,
+        "answerWording": true,
+        "traceWording": true,
+        "markdownWording": true,
+        "htmlWording": true,
+        "markdownQualification": true,
+        "htmlQualification": true
+      },
+      "markdownSha256": "9b0271c3bec27628795fb921c4260b2a6566a4c50af3ce046523b0536805b32e",
+      "htmlSha256": "1f11198528b8b72687556d028c89aaccf27f3aaf1fa28d8cc0c8ef84136a3157"
+    },
+    {
+      "name": "origins/sl-sl/schema/true/true/explicit",
+      "valid": true,
+      "expectedRejection": false,
+      "pass": true,
+      "standing": "CONTRADICTED",
+      "settled": true,
+      "grounding": "UNRESOLVED",
+      "sections": {
+        "understanding": [],
+        "answer": [
+          "Opredelitev: Trditev je sporna; dokazi je ne razrešijo."
+        ],
+        "trace": [
+          "Trditev je sporna; dokazi je ne razrešijo.",
+          "Trditev je sporna; dokazi je ne razrešijo."
+        ]
+      },
+      "checks": {
+        "standing": true,
+        "settled": true,
+        "repeat": true,
+        "answerQualification": true,
+        "traceQualification": true,
+        "markdownQualification": true,
+        "htmlQualification": true
+      },
+      "markdownSha256": "e127450261b652e2454fe99d65a0f7aef34073c94a8f67b1933033ba1541e060",
+      "htmlSha256": "325bdb4567d0cc9bc1afd1649ed150238f1d839e2d8319d2bbce625a55d8dede"
+    },
+    {
+      "name": "counts/sl-sl/0..*/IMPLEMENTATION/explicit",
+      "valid": true,
+      "expectedRejection": false,
+      "pass": true,
+      "standing": "INFERRED",
+      "settled": false,
+      "grounding": "TARGET",
+      "sections": {
+        "understanding": [
+          "»Škatla« — ima — »Predmet« [število ciljnih primerkov na izvorni primerek: 0..*]"
+        ],
+        "answer": [
+          " Kanonična trditev: »Škatla« — ima — »Predmet« [število ciljnih primerkov na izvorni primerek: 0..*]",
+          "Opredelitev: Izpeljano iz zabeleženih dokazov, ne neodvisno preverjeno."
+        ],
+        "trace": [
+          "Kanonična trditev: »Škatla« — ima — »Predmet« [število ciljnih primerkov na izvorni primerek: 0..*]",
+          "Izpeljano iz zabeleženih dokazov, ne neodvisno preverjeno."
+        ]
+      },
+      "checks": {
+        "standing": true,
+        "settled": true,
+        "repeat": true,
+        "answerQualification": true,
+        "answerNoInventedSearch": true,
+        "traceQualification": true,
+        "traceNoInventedSearch": true,
+        "understandingWording": true,
+        "answerWording": true,
+        "traceWording": true,
+        "markdownWording": true,
+        "htmlWording": true,
+        "markdownQualification": true,
+        "htmlQualification": true
+      },
+      "markdownSha256": "c8131763282c3ea4a1b02a7635cbbdac1be27d321608290e2323152a6f23244d",
+      "htmlSha256": "821a4310c38996b00c512c641d91c7c8f1b74d9352e3626c5da767b13f0e53d8",
+      "artifact": "counts_sl-sl_0____IMPLEMENTATION_explicit"
+    },
+    {
+      "name": "unreached/sl-sl",
+      "valid": true,
+      "expectedRejection": false,
+      "pass": true,
+      "standing": "INFERRED",
+      "settled": false,
+      "grounding": "TARGET",
+      "sections": {
+        "understanding": [],
+        "answer": [
+          "Opredelitev: Izpeljano iz omejenega pregleda, ne neodvisno preverjeno."
+        ],
+        "trace": [
+          "Izpeljano iz omejenega pregleda, ne neodvisno preverjeno.",
+          "Izpeljano iz omejenega pregleda, ne neodvisno preverjeno."
+        ]
+      },
+      "checks": {
+        "standing": true,
+        "settled": true,
+        "repeat": true,
+        "answerQualification": true,
+        "traceQualification": true,
+        "markdownQualification": true,
+        "htmlQualification": true
+      },
+      "markdownSha256": "7910b3319e9d6578f412bacc4deadb332a03b01684fb56344830aff9648faf82",
+      "htmlSha256": "df9f0a0ab131bb3d28c661a09a00fc693e666bb7feda1eabd20056c01d3cae0a"
+    },
+    {
+      "name": "original-projection/en-en",
+      "valid": true,
+      "expectedRejection": false,
+      "pass": true,
+      "standing": "DEMONSTRATED",
+      "settled": false,
+      "grounding": "TARGET",
+      "sections": {
+        "understanding": [
+          "Archive has Attachment [target instances per source instance: 1]",
+          "Archive has Attachment [target instances per source instance: 0..*]"
+        ],
+        "answer": [
+          " Canonical proposition: Archive has Attachment [target instances per source instance: 1]",
+          " Canonical proposition: Archive has Attachment [target instances per source instance: 0..*]"
+        ],
+        "trace": [
+          "Canonical proposition: Archive has Attachment [target instances per source instance: 1]",
+          "Canonical proposition: Archive has Attachment [target instances per source instance: 0..*]"
+        ]
+      },
+      "checks": {
+        "standing": true,
+        "settled": true,
+        "repeat": true,
+        "understandingWording": true,
+        "answerWording": true,
+        "traceWording": true,
+        "markdownWording": true,
+        "htmlWording": true
+      },
+      "markdownSha256": "0cbe914167c0d8a6009330e40de4e7e56b2ec2a50cfc7ad7dac49ad358673727",
+      "htmlSha256": "825cd9e9666daadb023330a8798ba1efc94dcdc1c26de0b52edc2420b8c820f0",
+      "artifact": "original-projection_en-en"
+    },
+    {
+      "name": "original-projection/en-sl",
+      "valid": true,
+      "expectedRejection": false,
+      "pass": true,
+      "standing": "DEMONSTRATED",
+      "settled": false,
+      "grounding": "TARGET",
+      "sections": {
+        "understanding": [
+          "Archive has Attachment [target instances per source instance: 1]",
+          "Archive has Attachment [target instances per source instance: 0..*]"
+        ],
+        "answer": [
+          " Kanonična trditev: Archive has Attachment [target instances per source instance: 1]",
+          " Kanonična trditev: Archive has Attachment [target instances per source instance: 0..*]"
+        ],
+        "trace": [
+          "Kanonična trditev: Archive has Attachment [target instances per source instance: 1]",
+          "Kanonična trditev: Archive has Attachment [target instances per source instance: 0..*]"
+        ]
+      },
+      "checks": {
+        "standing": true,
+        "settled": true,
+        "repeat": true,
+        "understandingWording": true,
+        "answerWording": true,
+        "traceWording": true,
+        "markdownWording": true,
+        "htmlWording": true
+      },
+      "markdownSha256": "3da830558160615d4acc41dd331ab3dd678f828f82c7d68ec814532c1fe22c4d",
+      "htmlSha256": "aa8cb8ff9615b69518b16865249cd239aee1cd0cc837751e228753600d68bd72",
+      "artifact": "original-projection_en-sl"
+    },
+    {
+      "name": "original-projection/sl-en",
+      "valid": true,
+      "expectedRejection": false,
+      "pass": true,
+      "standing": "DEMONSTRATED",
+      "settled": false,
+      "grounding": "TARGET",
+      "sections": {
+        "understanding": [
+          "»Archive« — ima — »Attachment« [število ciljnih primerkov na izvorni primerek: 1]",
+          "»Archive« — ima — »Attachment« [število ciljnih primerkov na izvorni primerek: 0..*]"
+        ],
+        "answer": [
+          " Canonical proposition: »Archive« — ima — »Attachment« [število ciljnih primerkov na izvorni primerek: 1]",
+          " Canonical proposition: »Archive« — ima — »Attachment« [število ciljnih primerkov na izvorni primerek: 0..*]"
+        ],
+        "trace": [
+          "Canonical proposition: »Archive« — ima — »Attachment« [število ciljnih primerkov na izvorni primerek: 1]",
+          "Canonical proposition: »Archive« — ima — »Attachment« [število ciljnih primerkov na izvorni primerek: 0..*]"
+        ]
+      },
+      "checks": {
+        "standing": true,
+        "settled": true,
+        "repeat": true,
+        "understandingWording": true,
+        "answerWording": true,
+        "traceWording": true,
+        "markdownWording": true,
+        "htmlWording": true
+      },
+      "markdownSha256": "79cc3ec3ae5b72d13d1b273c4f971dff245ae43b2a52cf1dbf8b370b9c4790f9",
+      "htmlSha256": "62962d67012366ecba9447d9008224785091df2a10db61ead5c8e64f3efd7f0a",
+      "artifact": "original-projection_sl-en"
+    },
+    {
+      "name": "original-projection/sl-sl",
+      "valid": true,
+      "expectedRejection": false,
+      "pass": true,
+      "standing": "DEMONSTRATED",
+      "settled": false,
+      "grounding": "TARGET",
+      "sections": {
+        "understanding": [
+          "»Archive« — ima — »Attachment« [število ciljnih primerkov na izvorni primerek: 1]",
+          "»Archive« — ima — »Attachment« [število ciljnih primerkov na izvorni primerek: 0..*]"
+        ],
+        "answer": [
+          " Kanonična trditev: »Archive« — ima — »Attachment« [število ciljnih primerkov na izvorni primerek: 1]",
+          " Kanonična trditev: »Archive« — ima — »Attachment« [število ciljnih primerkov na izvorni primerek: 0..*]"
+        ],
+        "trace": [
+          "Kanonična trditev: »Archive« — ima — »Attachment« [število ciljnih primerkov na izvorni primerek: 1]",
+          "Kanonična trditev: »Archive« — ima — »Attachment« [število ciljnih primerkov na izvorni primerek: 0..*]"
+        ]
+      },
+      "checks": {
+        "standing": true,
+        "settled": true,
+        "repeat": true,
+        "understandingWording": true,
+        "answerWording": true,
+        "traceWording": true,
+        "markdownWording": true,
+        "htmlWording": true
+      },
+      "markdownSha256": "a664fcdd6d40f5bfa21183ef59a4363876f6442fbd654888e6d700596b51603a",
+      "htmlSha256": "62d8e6312cc43289515506974edca1edefec06b4bebf997ac8cfd8ebe3fd8fdd",
+      "artifact": "original-projection_sl-sl"
+    }
+  ]
+}
