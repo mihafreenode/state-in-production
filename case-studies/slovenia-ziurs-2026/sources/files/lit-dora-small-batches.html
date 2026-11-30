@@ -1,0 +1,115 @@
+<!doctype html><meta charset=utf-8><html lang=en><head><script async src="https://www.googletagmanager.com/gtag/js?id=G-HWLXSJLRVQ"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date),gtag("config","G-HWLXSJLRVQ")</script><title>DORA | Capabilities: Working in small batches</title><link rel=stylesheet href=/scss/main.b5ae96e0e39496f7835555d5fe3d223ce6c8aa3961c4ef4dd1bd5692a1673c77.css integrity="sha256-ta6W4OOUlveDVVXV/j0iPObIqjlhxO9N0b1WkqFnPHc="><link rel=stylesheet href=/css/quickcheck-variables.893d3e3acc263f6c37987aaa860c6ed32a88b3a286d6409d4fd06f0c1859cb82.css integrity="sha256-iT0+OswmP2w3mHqqhgxu0yqIs6KG1kCdT9BvDBhZy4I="><meta name=description content="DORA is a long running research program that seeks to understand the capabilities that drive software delivery and operations performance. DORA helps teams apply those capabilities, leading to better organizational performance."><meta name=keywords content="DevOps,Lead time,Deploy frequency,Change fail rate,MTTR,Time to restore,metrics,DORA"><meta name=viewport content="width=device-width,initial-scale=1"><link rel=preconnect href=https://fonts.googleapis.com><link rel=preconnect href=https://fonts.gstatic.com crossorigin><link href="https://fonts.googleapis.com/css?family=Google+Material+Icons&amp;lang=en" rel=stylesheet><link rel=apple-touch-icon sizes=180x180 href=/apple-touch-icon.png><link rel=icon type=image/png sizes=32x32 href=/favicon-32x32.png><link rel=icon type=image/png sizes=16x16 href=/favicon-16x16.png><link rel=manifest href=/site.webmanifest><link rel=mask-icon href=/safari-pinned-tab.svg color=#5bbad5><meta name=msapplication-TileColor content="#2d89ef"><meta name=theme-color content="#ffffff"><meta property="og:url" content="https://dora.dev"><meta property="og:type" content="website"><meta property="og:title" content="DORA | Capabilities: Working in small batches"><meta property="og:description" content="DORA is a long running research program that seeks to understand the capabilities that drive software delivery and operations performance. DORA helps teams apply those capabilities, leading to better organizational performance."><meta property="og:image" content="/img/misc/dora_social_image.png"><meta name=twitter:card content="summary_large_image"><meta property="twitter:domain" content="dora.dev"><meta property="twitter:url" content="https://dora.dev"><meta name=twitter:title content="DORA | Capabilities: Working in small batches"><meta name=twitter:description content="DORA is a long running research program that seeks to understand the capabilities that drive software delivery and operations performance. DORA helps teams apply those capabilities, leading to better organizational performance."><meta name=twitter:image content="/img/misc/dora_social_image.png"><script>document.addEventListener("DOMContentLoaded",function(){let e=document.querySelectorAll("h1[id], h2[id], h3[id], h4[id], h5[id], h6[id]");e.forEach(e=>{addAnchorLink(e)}),highlightSelectedHeading()});function addAnchorLink(e){let n=e.getAttribute("id"),t=Object.assign(document.createElement("a"),{href:"#"+n,className:"heading-link",innerHTML:'<span class="google-material-icons">link</span> <span class="click-to-copy">click to copy link</span>'});e.append(t),e.addEventListener("mouseover",e=>{t.style.visibility="visible"}),e.addEventListener("mouseout",e=>{t.style.visibility="hidden",t.lastChild.innerHTML="click to copy link"}),t.addEventListener("mouseover",e=>{t.lastChild.style.visibility="visible"}),t.addEventListener("mouseout",e=>{t.lastChild.style.visibility="hidden"}),t.addEventListener("click",e=>{e.preventDefault();let o=location.href.split("#")[0],s=`${o}#${n}`;navigator.clipboard.writeText(s),console.debug(`copied to clipboard: ${s}`),t.lastChild.innerHTML="<em>copied!</em>"})}function highlightSelectedHeading(){let e=location.href.split("#")[1];e&&document.querySelector(`#${e}`).classList.add("heading-highlight")}</script><style>.heading-link{visibility:hidden;text-decoration:none;padding-left:1rem}.heading-link .google-material-icons{color:#666}.heading-link .google-material-icons:hover{color:#1a73e8}.click-to-copy{font-size:.75rem;color:#666;text-decoration:none;visibility:hidden;vertical-align:middle}</style></head><body><header><div class=navContainer><div class=dora-logo-link><a href=/><img src=/img/dora-logo.svg height=48px class=dora-logo alt=DORA></a></div><nav><ul class=menuLinksDesktop><li><a href=/ai/>AI</a></li><li><a href=/research/>Research</a></li><li><a href=/capabilities/ class=active>Capabilities</a></li><li><a href=/guides/>Guides</a></li><li><a href=/insights/>Insights</a></li><li><a href=/quickcheck/>Quick Check</a></li><li id=searchLinkDesktop><a class=google-material-icons id=searchIcon aria-label="Search dora.dev">search</a></li><li><a href=https://dora.community/ target=_blank>Community&nbsp;&nbsp;<span class="google-material-icons open_in_new">open_in_new</span></a></li></ul><div id=searchInputPopover popover><div id=searchInputPopoverFields><form action=/search/ method=get id=searchForm><div class=searchInputContainer><input type=search name=q class=searchQuery placeholder="Search dora.dev for..." required><input type=submit value=search id=searchButton class=searchButton></div></form></div></div><div class=page-overlay></div><label id=hamburgerContainer><input type=checkbox id=mobileMenuController onchange=console.log(this.checked)>
+<span class=google-material-icons aria-label=menu id=hamburgerIcon><span class=menu>menu</span>
+<span class=close>close</span></span></label></nav></div></header><div class=menuLinksMobile><ul><li><a href=/ai/>AI</a></li><li><a href=/research/>Research</a></li><li><a href=/capabilities/ class=active>Capabilities</a></li><li><a href=/guides/>Guides</a></li><li><a href=/insights/>Insights</a></li><li><a href=/quickcheck/>Quick Check</a></li><li id=searchLinkMobile><a href=/search/>Search</a></li><li><a href=https://dora.community/ target=_blank>Community&nbsp;&nbsp;<span class="google-material-icons open_in_new">open_in_new</span></a></li></ul></div><script>document.querySelector("#searchIcon").addEventListener("click",e=>{e.preventDefault(),document.querySelector("#searchInputPopover").showPopover(),document.querySelector("#searchInputPopover .searchQuery").focus()})</script><div class=site-banner><a href=https://cloud.google.com/resources/content/dora-roi-of-ai-assisted-software-development target=_blank>Download the ROI of AI-assisted Software Development report.</a></div><div class="section-header capabilities"><a href=/capabilities/ class=content><span>Capabilities</span></a></div><main><link rel=stylesheet href=/scss/capabilities.f5ad9915a83b06a14cd4936a20882382788bf0b7ebb68247d804723652395a29.css integrity="sha256-9a2ZFag7BqFM1JNqIIgjgniL8LfrtoJH2ARyNlI5Wik="><h1 class=tags>Working in small batches
+<span class=labels><a class=core href=/research/#core-model>core</a>
+<a class=ai href=/ai/#explore-the-model>AI</a></span></h1><section><article><p>Working in small batches is an essential principle in any discipline where
+feedback loops are important, or you want to learn quickly from your
+decisions. Working in small batches allows you to rapidly test hypotheses about
+whether a particular improvement is likely to have the effect you want, and if
+not, lets you course correct or revisit assumptions. Although this article
+applies to any type of change that includes organizational transformation and
+process improvement, it focuses primarily on software delivery.</p><p>Working in small batches is part of lean product management. Together with
+capabilities like
+<a href=/capabilities/work-visibility-in-value-stream>visibility of work in the value stream</a>,
+<a href=/capabilities/team-experimentation>team experimentation</a>,
+and
+<a href=/capabilities/customer-feedback>visibility into customer feedback</a>, working in small batches predicts software
+delivery performance and organizational performance.</p><blockquote><p>In the era of generative AI, this capability has become even more critical. DORA research shows that working in small batches amplifies the positive impact of AI adoption on <strong>product performance</strong> and helps turn AI’s neutral effect on organizational friction into a net positive.</p></blockquote><p>One reason work is done in large batches is because of
+<a href=/capabilities/streamlining-change-approval>the large fixed cost of handing off changes</a>.
+In traditional phased approaches to software development, handoffs from
+development to test or from test to IT operations consist of whole releases:
+months worth of work by teams consisting of tens or hundreds of people. With
+this traditional approach, collecting feedback on a change can take weeks or
+months.</p><p>In contrast, modern practices, which utilize cross-functional teams and
+lightweight approaches, allow for software to progress from development through
+test and operations into production in a matter of minutes. However, this
+rapid progression requires working with code in small batches.</p><p>Working in small batches has many benefits:</p><ul><li>It reduces the time it takes to get feedback on changes, making it
+easier to triage and remediate problems.</li><li>It increases efficiency and motivation.</li><li>It prevents your organization from succumbing to the sunk-cost fallacy.</li><li>It acts as a safety net for AI adoption. AI adoption often leads to increased <a href=/guides/dora-metrics/#instability>software delivery instability</a>; working in small batches acts as a critical countermeasure to this risk, ensuring that the increased velocity from AI translates into value rather than chaos.</li></ul><p>You can apply the small batches approach at the feature and the product level.
+As an illustration, a minimum viable product, or MVP, is a prototype of a
+product with just enough features to enable validated learning about the product
+and its business model.</p><p>Continuous delivery builds upon working in small batches and tries to get every
+change in version control as early as possible. A goal of continuous
+delivery is to change the economics of the software delivery process, making it
+viable to work in small batches. This approach provides fast, comprehensive
+feedback to teams so that they can improve their work.</p><h2 id=how-to-work-in-small-batches>How to work in small batches</h2><p>When you plan new features, try to break them down into work units that can be
+completed independently and in short timeframes. We recommend that each feature
+or batch of work follow the agile concept of the
+<a href=https://wikipedia.org/wiki/INVEST_%28mnemonic%29 target=_blank>INVEST principle</a>:</p><ul><li><strong>Independent</strong>. Make batches of work as independent as possible from
+other batches, so that teams can work on them in any order, and deploy and
+validate them independent of other batches of work.</li><li><strong>Negotiable</strong>. Each batch of work is iterable and can be renegotiated
+as feedback is received.</li><li><strong>Valuable</strong>. Discrete batches of work are usable and provide value to
+the stakeholders.</li><li><strong>Estimable</strong>. Enough information exists about the batches of work that
+you can easily estimate the scope.</li><li><strong>Small</strong>. During a sprint, you should be able to complete batches of work
+in small increments of time, meaning hours to a couple days.</li><li><strong>Testable</strong>. Each batch of work can be tested, monitored, and verified
+as working in the way users expect.</li></ul><p>When features are of an appropriate size, you can split the development of the
+feature into even smaller batches. This process can be difficult and requires
+experience to develop. Ideally, your developers should be checking multiple
+small releasable changes
+<a href=/capabilities/trunk-based-development>into trunk at least once per day</a>.</p><p>This discipline is especially important when using AI coding assistants. While AI excels at generating large blocks of code quickly, large changes are difficult to review, test, and integrate safely. By enforcing small batches, you shift the developer&rsquo;s focus from raw code generation to thoughtful decomposition and verification.</p><p>The key is to start development at the service or API layer, not at the UI
+layer. In this way, you can make additions to the API that won&rsquo;t initially be
+available to users of the app, and check those changes into trunk. You can
+launch these changes to production without making them visible to users. This
+approach, called <em>dark launching</em>, allows developers to check in code for small
+batches that have been completed, but for features that are not yet fully
+complete. You can then run
+<a href=/capabilities/test-automation>automated tests</a>
+against these changes to prove that they behave in the expected way. This way,
+teams are still working quickly and
+<a href=/capabilities/trunk-based-development>developing off of trunk</a>
+and not long-lived feature branches.</p><p>You can also dark launch changes by using a
+<a href=https://martinfowler.com/bliki/FeatureToggle.html target=_blank>feature toggle</a>,
+which is a conditional statement based on configuration settings. For example,
+you can make UI elements visible or invisible, or you can enable or disable
+service logic. Feature-toggle configuration might be read either at deploy time or
+runtime. You can use these configuration settings to switch the behavior of new
+code further down the stack. You can also use similar technique known as
+<a href=https://continuousdelivery.com/2011/05/make-large-scale-changes-incrementally-with-branch-by-abstraction/ target=_blank>branch by abstraction</a>
+to make larger-scale changes to the system while continuing to develop and
+release off-trunk without the use of long-lived feature branches.</p><p>In this approach, batches of work aren&rsquo;t complete until they&rsquo;re deployed to
+production and the feedback process has begun to validate the changes. Feedback
+comes from many sources and in many forms, including users, system monitoring,
+quality assurance, and automated tests. Your goal is to optimize for speed so
+that you reduce the cycle time to get changes into the hands of users. This way,
+you can validate your hypothesis as quickly as possible.</p><h2 id=common-pitfalls-with-working-in-small-batches>Common pitfalls with working in small batches</h2><p>When you break down work into small batches, you encounter two pitfalls:</p><ul><li><p><strong>Not breaking up work into small enough pieces</strong>. Your first task is
+to break down the work in a meaningful way. We recommend that you commit
+code independent of the status of the feature and that individual features
+take no more than a few days to develop. Any batch of code that takes longer
+than a week to complete and check is too big. Throughout the development
+process, it&rsquo;s essential that you analyze how to break down ideas into
+increments that you can develop iteratively.</p><ul><li><em>AI Note:</em> This pitfall is common with AI tools, which are often optimized for generating large, complete features. Avoid the temptation to generate massive pull requests; the cognitive load required to review a small chunk of machine-generated code may be higher per line than reviewing human-written code.</li></ul></li><li><p><strong>Working in small batches but then regrouping the batches before
+sending them downstream for testing or release</strong>. Regrouping work in this
+way delays the feedback on whether the changes have defects, and whether
+your users and your organization agree the changes were the right thing to
+build in the first place.</p></li></ul><h2 id=ways-to-reduce-the-size-of-work-batches>Ways to reduce the size of work batches</h2><p>When you slice work into small batches that can be completed in hours, you can
+typically test and deploy those batches to production in less than an hour. The
+key is to decompose the work into small features that allow for rapid
+development, rather than developing complex features on branches and releasing
+them infrequently.</p><p>To improve small batch development, check your environment and confirm that the
+following conditions are true:</p><ul><li>Work is decomposed in a way that enables teams to make more frequent
+production releases.</li><li>Developers are experienced in breaking down work into small changes that
+can be completed in the space of hours, not days.</li></ul><p>For practical advice on splitting code changes into small, self-contained units,
+see Google&rsquo;s <a href=https://google.github.io/eng-practices/review/developer/small-cls.html target=_blank>Small CLs (changelists)</a>
+guide. Smaller changes are easier to review, merge, and roll back.</p><p>To become an expert in small batch development, strive to meet each of these conditions in
+all of your development teams. This practice is a necessary condition for both
+<a href=/capabilities/continuous-integration>continuous integration</a>
+and
+<a href=/capabilities/trunk-based-development>trunk-based development</a>.</p><h2 id=ways-to-measure-the-size-of-work-batches>Ways to measure the size of work batches</h2><p>When you understand
+<a href=/capabilities/continuous-integration>continuous integration</a>
+and
+<a href=/capabilities/monitoring-systems>monitoring</a>,
+you can outline possible ways to measure small batch development in your systems
+and development environment.</p><ul><li><strong>Application features are decomposed in a way that supports frequent
+releases</strong>. How often are releases possible? How does this release cadence
+differ across teams? Are delays in production related to features that are
+larger?</li><li><strong>Application features are sliced in a way that lets developers complete
+the work in one week or less</strong>. What proportion of features can you
+complete in one week or less? What features can&rsquo;t you complete in one week
+or less? Can you commit and release changes before the feature is complete?</li><li><strong>MVPs are defined and set as goals for teams</strong>. Is the work decomposed
+into features that allow for MVPs and rapid development, rather than
+complex and lengthy processes?</li></ul><p>Your measurements depend on the following:</p><ul><li>Knowing your organization&rsquo;s processes.</li><li>Setting goals for reducing waste.</li><li>Looking for ways to reduce complexity in the development process.</li></ul><h2 id=more-from-dora>More from DORA</h2><p>Read more about working in small batches in the following publications:</p><ul><li><a href=/ai/capabilities-model/report/>DORA AI Capabilities Model report</a></li><li><a href=/research/2025/dora-report>2025 State of AI-assisted Software Development</a></li><li><a href=/research/2023/dora-report>Accelerate State of DevOps Report 2023</a></li><li><a href=/research/2017/>State of DevOps Report 2017</a></li><li><a href=/research/2016/>State of DevOps Report 2016</a></li></ul><h2 id=whats-next>What&rsquo;s next</h2><ul><li>Take the
+<a href=/quickcheck/>DORA quick check</a>
+to understand where you stand in comparison with the rest of the industry.</li><li>Explore the <a href=/ai/#explore-the-model>DORA AI Capabilities Model</a> to see how small batches fit into a successful AI strategy.</li></ul></article></section><div class=updated>Last updated: December 8, 2025</div></main><footer><div class=container><div class=logo><a href=https://cloud.google.com/ target=_blank><img src=/img/cloud-logo-dark.svg></a></div><div class=links><a href=/resources/>Resources</a>
+<a href=/faq/>FAQ</a>
+<a href=/contact/>Contact Us</a></div><div class=search><form action=/search/ method=get><input type=text name=q placeholder="Search this site"></form></div><div class=license>DORA is a program run by Google Cloud. All content on this site is licensed by Google LLC under <a href=https://creativecommons.org/licenses/by/4.0/>CC BY 4.0</a>, unless otherwise specified.</div><div class=socials><a class=google-material-icons href=https://www.linkedin.com/company/doradotdev/ target=_blank aria-label="Follow us on LinkedIn">post_linkedin</a>
+<a class=google-material-icons href=https://www.youtube.com/@dora-dev target=_blank aria-label="Watch DORA videos on YouTube">post_youtube</a>
+<a class=google-material-icons href=https://github.com/dora-team/dora.dev target=_blank aria-label="This site's source code">github</a></div></div></footer></body></html>
