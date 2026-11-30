@@ -35,6 +35,21 @@ Stanje: 30. 11. 2026. Vir je odločba `usrs-u-i-106-26-odlocba` s štirimi loče
 | posledica | 61, str. 22 | Vključene so tudi pomembne vsebine (ZDR-1, ZPIZ-2, ZZVZZ). Državni zbor je s sklepom ogrozil uresničevanje pravice do referenduma. |
 | glasovanje | str. 23 | Sedem glasov proti enemu. Proti je glasoval sodnik Starman (odklonilno ločeno mnenje); pritrdilna mnenja so dali sodnica Šugman Stubbs ter sodnika Gorkič in Svetlič. |
 
+## Splošno merilo za omnibus zakone (59. točka)
+
+Sodišče je v 59. točki (str. 21–22, preverjeno ob sliki) zapisalo dvoje, kar seže dlje od
+referenduma:
+- spreminjanje večjega števila zakonov z različnih pravnih področij z enim zakonom mora biti
+  zaradi preglednosti, jasnosti in razumljivosti »izjema, ki mora biti v vsakem posameznem primeru
+  posebej utemeljena (istovrstnost rešitev, neločljiva medsebojna povezanost itd.)«;
+- izbira načina noveliranja pa »načeloma spada v polje proste presoje zakonodajalca«. Ustavnopravno
+  upoštevna postane, če krši načelo jasnosti in pravne varnosti (2. člen Ustave) ali ogrozi pravico
+  do referenduma. Pri tem se sklicuje na U-I-371/22.
+
+Merilo velja v obe smeri. Analiza odvisnosti ([`dependencies.md`](dependencies.md)) preverja prav
+»neločljivo medsebojno povezanost«. Zakonodajalcu pa je priznano široko polje presoje; neustavnosti
+omnibus tehnike sodišče ni ugotovilo, odločilo je le o referendumu.
+
 ## Odklonilno mnenje
 
 Sodnik Starman (`usrs-u-i-106-26-odklonilno-starman`, str. 1) meni, da bi morala presoja biti

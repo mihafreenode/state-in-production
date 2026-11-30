@@ -87,10 +87,27 @@ njega na proračun.
 - po desetih letih za 0,3–1,0 % oziroma 0,2–1,1 % BDP;
 - dolg po desetih letih v povprečju za dobrih 8 o. t. BDP višji, v najugodnejši simulaciji
   za slabe 2;
-- realni BDP po desetih letih višji za okoli 0,9 % (razpon 0,2–1,6 %).
+- realni BDP po desetih letih višji za okoli 0,9 % (razpon 0,2–1,6 %). To je metoda multiplikatorjev
+  brez ocene Neck in sod. (2021); povprečja na slikah izločijo simulacije z negativnim učinkom na
+  aktivnost (str. 11, opomba pod slikama 2.3 in 2.4). Model SVAR ob prilagajanju izdatkov pokaže
+  padec realnega BDP na kratek in dolg rok, model QUEST po desetih letih okoli 0,2 % (str. 11).
 
 Rast bi neposredni strošek v celoti pokrila šele pri multiplikatorju nad 2. Fiskalni svet
 uporabi povprečji 0,4 (kratek rok) in 0,8 (dolg rok); za Slovenijo sta 0,3 in 0,4.
+
+Izbira multiplikatorjev odloči, koliko stroška se povrne. Fiskalni svet sam navaja tudi višje
+vrednosti:
+- pregled van der Wielen (2020): 1,3 kratkoročno in 1,6 dolgoročno, za države EU 0,6 in 1,3
+  (opomba 31, str. 8);
+- za Slovenijo v analizi, ki jo navaja (Kilponen in sod. 2015), dolgoročni multiplikator trajnega
+  povečanja davka na dohodek iz dela -1,4 in davka na dohodek iz kapitala -3,3; po absolutni
+  vrednosti med višjimi v evrskem območju (opomba 26, str. 7). Predznak velja za povečanje davka;
+  pri znižanju je učinek na aktivnost pozitiven.
+
+Kapica je trajno znižanje davčnega bremena dela. Pri višjih vrednostih bi rast povrnila precej
+več kot polovico stroška, samofinanciranja pa ne bi dosegla, ker je za to potreben multiplikator
+nad 2. To je lasten sklep iz številk Fiskalnega sveta, ne njegova ocena; preverjen ni z
+izračunom.
 
 Manjše dolgoročno poslabšanje v modelih ni samo posledica rasti. Model sam zniža izdatke
 (reakcijska funkcija), kar zmanjša tudi pozitivni učinek na rast. Brez tega prilagajanja

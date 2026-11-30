@@ -93,9 +93,42 @@ Spor o dopustnosti je trajal od sklepa (27. 5.) do odločbe (24. 7.), 58 dni.
   Ekonomsko-socialnem svetu onemogočili obravnavo predloga. To ni preverjeno; odgovor dajo
   zapisniki Ekonomsko-socialnega sveta iz aprila in maja 2026.
 
-Trajanje je izračunano. Ali je bilo prekratko, je vprašanje meril. Zanj sta potrebna
-Poslovnik DZ (roki rednega postopka) in primerjava z drugimi zakoni podobnega obsega. Oboje
-še ni zajeto.
+Trajanje je izračunano. Ali je bilo prekratko, je vprašanje meril.
+
+## Primerjava z drugimi zakoni tega mandata
+
+Primerjava je izračunana iz istih odprtih podatkov DZ: [`analysis/procedure-durations.mjs`](../analysis/procedure-durations.mjs),
+[`data/derived/procedure-durations.csv`](../data/derived/procedure-durations.csv). Do 30. 11. 2026 je bilo v
+10. mandatu sprejetih 11 zakonov z datiranim končnim glasovanjem.
+
+| postopek | sprejetih | mediana dni od vložitve do sprejetja | razpon |
+| --- | ---: | ---: | --- |
+| redni (vključno z ZIURS) | 2 | 90 | 31–149 |
+| nujni (vsi vladni) | 4 | 28 | 8–47 |
+| skrajšani | 3 | 65 | 11–72 |
+| ratifikacija | 2 | 25,5 | 15–36 |
+
+ZIURS je bil sprejet po rednem postopku v 31 dneh. Drugi zakon, sprejet po rednem postopku v tem
+mandatu, je potreboval 149 dni. Štirje zakoni po nujnem postopku so potrebovali mediano 28 dni.
+Po trajanju je bil ZIURS torej bližje nujnim zakonom kot drugemu rednemu.
+
+Meje primerjave:
+- vzorec je majhen, mandat se je začel spomladi 2026;
+- zakoni, ki so še v postopku, niso šteti, zato so dolgi postopki podzastopani;
+- obseg zakonov ni upoštevan: ZIURS spreminja deset zakonov, drugi praviloma enega;
+- trajanje ni edino merilo. Za presojo časa za strokovno presojo je pomembnejše, da je bilo med
+  zadnjimi spremembami amandmajev in glasovanjem odbora le nekaj ur (7. 5.).
+
+## Seja odbora in politični okvir
+
+- Po slabih petih urah razprave na seji odbora so PS Svoboda, SD in Levica Vesna napovedale
+  obstrukcijo nadaljevanja obravnave (poročilo, str. 4, preverjeno ob sliki).
+- Vlado so na seji zastopali ministri, ki opravljajo tekoče posle (poročilo, str. 2). Mnenje Vlade,
+  ki je zakonu nasprotovala, je torej mnenje vlade v odhajanju. Katere stranke so jo sestavljale in
+  ali so iste kot poslanske skupine, ki so zakonu nasprotovale, iz zajetih virov ni ugotovljeno. To
+  je pomembno za presojo mnenja Vlade kot institucionalnega ali kot političnega glasu.
+- Predlagatelji so bili skupina poslancev, ne vlada. Ali in kako zanje veljajo standardi sodelovanja
+  javnosti (ReNDej, poslovnik Vlade), je odprto.
 
 ## Odprto
 
@@ -105,3 +138,5 @@ Poslovnik DZ (roki rednega postopka) in primerjava z drugimi zakoni podobnega ob
 | Ali je bila seja komisij DS sklicana in odpovedana, kot navaja Interesna skupina delojemalcev? | vabilo in obvestilo o odpovedi (DS) |
 | Kateri roki veljajo v rednem postopku in koliko so bili skrajšani? | Poslovnik DZ; primerjava z zakoni podobnega obsega |
 | Ob kateri uri je odbor prejel mnenje Vlade? | spis DZ (žig prejema), Vlada |
+| Katere stranke so sestavljale vlado, ki je opravljala tekoče posle? | sklepi DZ o izvolitvi vlade, Uradni list |
+| Kateri roki veljajo po Poslovniku DZ v rednem postopku in ali veljajo standardi ReNDej za predloge poslancev? | Poslovnik DZ; ReNDej (`ul-2009-95-rendej`) |

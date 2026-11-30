@@ -82,10 +82,13 @@ vrstica 14). Zunanje odvisnosti sistematično še niso popisane.
 - **Kaj ne sledi.** Iz ločljivosti ne sledi, da bi bilo ločevanje politično izvedljivo ali
   boljše. Paket je lahko pogoj za kompromis med strankami. To je vprašanje 13. in 14. poglavja
   naloge, ki ga ta analiza ne razreši.
-- **Potrditev od zunaj.** Ustavno sodišče je presodilo, da bi bila ločitev referendumsko izvzetih
-  vsebin »nomotehnično relativno enostavno opravilo«
-  ([`constitutional-court.md`](constitutional-court.md)). Sindikati so predlagali, naj se
-  ohrani le DDV ([`stakeholder-positions.md`](stakeholder-positions.md)).
+- **Ustavno sodišče.** Sodišče je presodilo, da bi bila ločitev referendumsko izvzetih vsebin od
+  drugih »nomotehnično relativno enostavno opravilo«. To se nanaša na delitev na izvzeti in
+  neizvzeti del, ne na 14 sklopov tega popisa. Njegovo merilo iz 59. točke, da mora biti omnibus
+  izjema, utemeljena z istovrstnostjo ali neločljivo povezanostjo, je merilo, ki ga ta analiza
+  preverja ([`constitutional-court.md`](constitutional-court.md)).
+- **Stališče stranke v sporu.** Sindikati so predlagali, naj se ohrani le DDV. To je politično
+  stališče, ne dokaz pravne ločljivosti ([`stakeholder-positions.md`](stakeholder-positions.md)).
 
 ## Pomanjkljivosti, ki jih je odkrila analiza odvisnosti
 
