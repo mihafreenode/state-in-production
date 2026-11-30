@@ -40,6 +40,7 @@ politične odločitve. Celotna naloga je shranjena dobesedno:
 
 | | stanje |
 | --- | --- |
+| [Esej (osnutek)](article/essay.md) | Država ni development branch: kaj nas programsko inženirstvo lahko nauči o kakovosti zakonodaje |
 | [Povzetek raziskave](report/executive-summary.md) | dve do tri strani za bralca brez strokovnega predznanja |
 | [Raziskovalno poročilo, različica 1](report/report.md) | celotna sinteza po poglavjih naloge |
 | [Pregled hipotez](report/hypothesis-review.md) | prvi sintezni rezultat: za vsako od H1–H10 dokazi za in proti ter preostala negotovost |

@@ -1,0 +1,127 @@
+# Država ni development branch
+
+*Kaj nas programsko inženirstvo lahko nauči o kakovosti zakonodaje*
+
+Osnutek javnega eseja (rezultat I), 30. 11. 2026. Esej ne priporoča, kako glasovati na referendumu.
+Vsaka dejstvena trditev ima vir v [raziskovalnem poročilu](../report/report.md) in dokumentih v
+`evidence/`.
+
+**English abstract.** An essay for the general public. It uses ZIURS as a case to ask how a democracy
+should change a system that cannot be switched off. It borrows from software engineering where the
+lesson holds:
+- small, separable changes are easier to review and to decide on;
+- an emergency procedure is for small, genuinely urgent changes and is followed by a proper review;
+- effects should be measured after a change.
+
+It is explicit about where the comparison breaks:
+- a law cannot be tested on part of the population;
+- repeal does not undo ended jobs;
+- a package can be the price of a democratic compromise.
+
+It proposes rules that would apply equally to any government. It takes no position on the measures
+themselves or on the referendum.
+
+---
+
+Ko programerji spreminjajo sistem, ki ga uporablja na milijone ljudi, imajo pravilo, ki se sliši
+dolgočasno: spremembe naj bodo majhne. Ne zato, ker bi bili majhni koraki sami po sebi boljši, temveč
+zato, ker majhno spremembo nekdo zares prebere, razume in odobri. Če gre kaj narobe, jo je lažje najti
+in umakniti. Velika sprememba, v kateri je vse pomešano, pa gre pogosto skozi pregled zato, ker je
+nihče ne more pregledati do konca.
+
+Maja 2026 je Državni zbor sprejel Zakon o interventnih ukrepih za razvoj Slovenije, ZIURS. En zakon
+spreminja deset drugih: davke samostojnih podjetnikov, prispevke za visoke plače, pokojnine in
+delovna razmerja starejših, dolgotrajno oskrbo, DDV na hrano in energente, zdravstvo in gostinstvo.
+Od vložitve do sprejetja je minilo 31 dni. O njem bomo 6. decembra odločali na referendumu.
+
+O tem, ali so ukrepi dobri, se razpravlja veliko. Ta esej sprašuje nekaj drugega: kako naj država, ki
+se med spremembami ne sme ustaviti, te spremembe izvaja.
+
+## Ena odločitev za devet vprašanj
+
+Raziskava je zakon razstavila člen za členom. Njegovih 63 členov se razdeli v 14 sklopov, ki se med
+seboj pravno ne potrebujejo. Kapica na prispevke ne potrebuje nižjega DDV na kruh. Polna pokojnina ob
+delu ne potrebuje sprememb v gostinstvu. Povezujeta jih skupni javni denar in politični cilj, da se
+razbremeni delo in gospodarstvo. To je legitimna vez, vendar ne pravna.
+
+Zakaj je to pomembno? V parlamentu se lahko o vsakem členu glasuje posebej in vsak člen se lahko
+spremeni z amandmajem. Na koncu pa poslanec glasuje o vsem hkrati. Na referendumu je tako od začetka:
+po zakonu se lahko odloča le o celotnem besedilu. Kdor podpira nižji DDV na osnovna živila in
+nasprotuje temu, da delavcu pogodba o zaposlitvi preneha po samem zakonu, ko izpolni pogoje za
+pokojnino, mora izbrati eno samo odločitev. Iz izida ne bo mogoče razbrati, kaj so ljudje zavrnili ali
+podprli: vsebino, način ali vlado.
+
+Ustavno sodišče je o tem povedalo dvoje. Prvič: spreminjanje več zakonov z enim mora biti izjema,
+utemeljena z neločljivo povezanostjo. Drugič: izbira tehnike je načeloma stvar zakonodajalca. V tem
+primeru je presodilo, da bi bilo vsebine, o katerih referendum ni dopusten, mogoče preprosto ločiti od
+drugih. Ker tega niso ločili, je referendum dopusten za celoto.
+
+## Hitro ni isto kot nujno
+
+V programskem inženirstvu obstajajo nujni popravki: ko sistem pade ali ko je ogrožena varnost. Googlove
+smernice so pri tem natančne. Nujna sprememba je majhna, odpravi resnično težavo in jo po umiritvi
+ponovno temeljito pregledamo. Ni nujno, če bi jo radi uvedli ta teden namesto naslednji teden.
+
+ZIURS se imenuje interventni zakon. Večina njegovih ukrepov pa je trajnih. Zakonodajno-pravna služba je
+opozorila, da po vsebini ni interventni. Šel je po rednem postopku, a je trajal približno toliko kot redki
+zakoni, sprejeti po nujnem postopku v tem mandatu. Mnenje Vlade je prišlo na dan seje odbora. Interventni so le nekateri ukrepi, na primer
+začasno znižanje DDV na energente. Zanje bi bil hiter postopek razumljiv.
+
+Hitrost sama po sebi ni napaka. Večina v Državnem zboru ima pravico hitro uresničiti svoj program. Vprašanje je, ali je hitrost potrebna za vse, kar je v zakonu, ali le za del.
+
+## Napake, ki jih nihče ni iskal
+
+Pri pregledu zakona so se pokazale napake in vrzeli, ki so tipične za velike spremembe:
+- nekateri roki in datumi so vezani na leto 2026, a jih je referendum prehitel, še preden bi zakon
+  začel veljati; kapica naj bi veljala od 1. julija 2026;
+- pri upokojencih, ki se vrnejo na delo, ni jasno, kaj velja za tiste, ki ne izpolnjujejo novih
+  pogojev;
+- en člen se sklicuje na napačen člen.
+
+Nič od tega ni katastrofa in podobne napake se zgodijo tudi pri manjših zakonih. A v inženirstvu vemo,
+da se napake v veliki spremembi lažje skrijejo, ker je pregledovalčeva pozornost razpršena.
+
+## Kje se primerjava konča
+
+Država ni program in prebivalci niso uporabniški računi. Programer lahko novo različico najprej uvede
+za odstotek uporabnikov in opazuje, kaj se zgodi. Zakon pa velja za vse enako, in tako mora biti.
+Programer lahko spremembo umakne. Država lahko zakon razveljavi, delovnih razmerij, ki so prenehala, pa
+s tem ne obnovi. Učinkov posameznih ukrepov ni mogoče meriti v laboratoriju, ker vsi delujejo hkrati v
+istem gospodarstvu.
+
+In najpomembnejše: zakon je dogovor med ljudmi z različnimi interesi. Paket je lahko cena kompromisa.
+Stranka podpre ukrep, ki ji ni všeč, ker dobi drugega, ki ga želi. Preveč drobljenja lahko pomeni, da se
+nič ne zgodi, da neučinkovite ureditve ostanejo in da se izgubi politični trenutek. Inženirstvo ne pozna
+volivcev in ne ve, kaj je legitimen kompromis.
+
+Zato iz inženirstva ne izhaja, da so veliki zakoni slabi. Izhaja manj: da mora tisti, ki združuje,
+povedati, zakaj. In da morajo stvari, ki so res nujne, ostati majhne.
+
+## Pravila, ki bi veljala za vse
+
+Kaj bi lahko država prevzela, ne da bi reforme ohromila? Nič od tega ni novo. Večino je zapisala že
+Resolucija o normativni dejavnosti iz leta 2009, Evropska komisija pa zahteva podobno za svoje predloge.
+Novo bi bilo, da veljajo enako za vsakega predlagatelja in vsako vlado:
+
+1. Kdor v enem zakonu spreminja več zakonov, v obrazložitvi pokaže, zakaj so deli neločljivi.
+2. Vsebine, o katerih referendum ni dovoljen, so v svojem zakonu.
+3. Vsak ukrep ima javnofinančno oceno za isto leto, z navedenimi predpostavkami, preden se o njem
+   glasuje.
+4. Med zadnjo spremembo besedila in glasovanjem je dovolj časa, da Vlada, zakonodajna služba in
+   Državni svet povedo svoje.
+5. Interventni zakon vsebuje le začasne ukrepe z rokom in naknadnim pregledom.
+6. Za trajne ukrepe z velikim učinkom je vnaprej določeno, kako se bo merilo, ali delujejo.
+7. Roki v zakonih, ki so lahko predmet referenduma, se štejejo od uveljavitve, ne od koledarskega
+   datuma.
+
+Več manjših zakonov ni nujno počasnejše. Lahko gredo skozi isto sejo in začnejo veljati isti dan.
+Razlika je v tem, da vsakega lahko preberemo, o vsakem lahko odločimo posebej in za vsakega vemo,
+kdo zanj odgovarja.
+
+## Preizkus simetrije
+
+Pošten preizkus teh pravil je preprost: ali bi jih sprejeli tudi, če bi paket predlagala stran, ki nam ni
+všeč? Če je odgovor da, so to pravila o kakovosti zakonodaje. Če ne, so orožje v politični tekmi.
+
+Država ni development branch, kjer se lahko poskuša in briše. Je produkcija, v kateri ljudje živijo.
+Prav zato si zasluži spremembe, ki jih je mogoče prebrati.
