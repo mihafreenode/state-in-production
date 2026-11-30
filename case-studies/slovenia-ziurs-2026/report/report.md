@@ -149,8 +149,9 @@ Vlada je zakonu nasprotovala, tudi z ustavnimi in mednarodnimi ugovori zoper pre
 zaposlitvi po samem zakonu ([`../evidence/government-objections.md`](../evidence/government-objections.md)).
 Ta vprašanja ostajajo odprta, dokončno o njih odloči sodišče. Vlada je mnenje dala kot vlada, ki je
 opravljala tekoče posle. Nova vlada koalicije SDS, NSi, SLS, FOKUS in Demokrati je 14. 10. 2026 zakon
-podprla (mnenje k odloku o referendumu); njeno oceno kapice potrjuje velikostni red ocene Fiskalnega sveta, druge
-njene trditve niso neodvisno preverjene ([`../evidence/timeline.md`](../evidence/timeline.md)).
+podprla (mnenje k odloku o referendumu). Mnenje ne vsebuje številčne javnofinančne ocene; kapico opiše kot
+nekaj manj kot trikratnik povprečne plače. Napove, da bo preverila roke, ki so morda potekli. Njene trditve
+niso neodvisno preverjene ([`../evidence/government-objections.md`](../evidence/government-objections.md)).
 
 Po Poslovniku DZ (115. člen) mora le vladni predlog zakona vsebovati presojo posledic in prikaz
 sodelovanja javnosti; predlog skupine poslancev, kot je ZIURS, ne. Odsotnost presoje zato ni kršitev

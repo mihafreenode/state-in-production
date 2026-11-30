@@ -135,10 +135,20 @@ podpisi). Nova vlada je 14. 10. 2026 dala mnenje k predlogu odloka o razpisu ref
 - zakon pozdravlja kot odgovor na visoke življenjske stroške, visoko obremenitev dela, dolge čakalne
   dobe, nizko delovno aktivnost starejših in upad konkurenčnosti;
 - navaja, da zakon »ne uvaja novih davkov ali prispevkov in ne znižuje nobene pokojnine«;
-- kapico utemeljuje z zadrževanjem in pridobivanjem najbolj usposobljenih strokovnjakov in s primerljivimi
-  mejami v Avstriji, Nemčiji in na Češkem;
+- kapico opiše kot »nekaj manj kot trikratnik zadnje znane povprečne mesečne plače« in jo utemeljuje z
+  zadrževanjem in pridobivanjem najbolj usposobljenih strokovnjakov in s primerljivimi mejami v Avstriji,
+  Nemčiji in na Češkem (str. 2);
+- številčne javnofinančne ocene ne navaja; poglavje o javnofinančnem vidiku je opisno (str. 4);
+- napove, da bo po uveljavitvi zakona »preverila roke, ki so morda že potekli, in po potrebi predlagala
+  njihovo uskladitev« (str. 4);
+- pri prenehanju pogodbe o zaposlitvi navaja, da delavcu »pripada odpravnina«, pri DDV pa med živili
+  »pšenično belo moko« in »brezglutenske prehranske izdelke« (str. 3). To je besedilo predloga zakona;
+  v sprejetem besedilu je stavek o odpravnini črtan, seznam živil pa spremenjen
+  ([`ziurs-changes-in-procedure.csv`](ziurs-changes-in-procedure.csv), 24. in 25. člen);
 - najnižjo osnovo za samozaposlene in kmete opiše kot »45 odstotkov minimalne plače«, brez navedbe, ali
   letne ali mesečne.
+
+Strani 2–4 so preverjene ob slikah strani; dopolnjeno po neodvisnem pregledu (Gemini, P2-4).
 
 To so trditve nove vlade, ne ugotovitve raziskave. Dve se srečata z našimi ugotovitvami:
 - Da zakon »ne znižuje nobene pokojnine«, velja za pokojnine, ki se že izplačujejo. Kapica seže pod mejo,
