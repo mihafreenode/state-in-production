@@ -96,6 +96,17 @@ reading), **C** reusable reasoning procedure, **D** human expert judgment.
   recognition noise alone. Every difference it reported was checked against the page
   images.
 
+## 6. Inquiry provenance against the manifest — built, shared
+
+- **Problem.** semantic-core validates an inquiry's structure but cannot know this
+  repository's manifest. While writing the ZIURS participants inquiry, three of seven
+  capture times were typed wrongly; the inquiry still validated. A wrong time breaks the
+  link between a claim and the exact bytes it was read from.
+- **What exists.** `tools/inquiry-provenance.mjs`, with tests. It compares each evidence
+  record's source id and `capturedAt` with `sources/manifest.csv`; a wrong time fails it,
+  and a source outside the manifest (the owner's prompt) is listed but is not an error.
+- **Limits.** It checks the id and the time, not that the excerpt is in the source.
+
 ## What is not here
 
 Dependency graphs, regression scenarios, fiscal consistency checks and review coverage
