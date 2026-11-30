@@ -59,7 +59,7 @@ progresiven. Indeksi so scenarij, ne izmerjena incidenca (neodvisni pregled Code
 | ukrep | kdo je upravičen | kaj vemo o porazdelitvi |
 | --- | --- | --- |
 | razvojna kapica | zavezanci za prispevke po ZPSV z osnovo nad 7.500 EUR; med zaposlenimi oktobra 2025 1,34–1,37 % | korist je izključno v vrhu porazdelitve plač; kapica seže pod mejo pravic in lahko zniža tudi pokojninsko osnovo, odvisno od zavarovalne zgodovine ([`cap-study.md`](cap-study.md)) |
-| polna pokojnina ob delu | kdor izpolni pogoje po 27. členu ZPIZ-2 (40 let dobe brez dokupa in 60 let) in dela naprej | porazdelitve po dohodku nismo našli; Fiskalni svet ocenjuje strošek na 257 mio EUR |
+| polna pokojnina ob delu | kdor izpolni pogoje po tretjem ali četrtem odstavku 27. člena ZPIZ-2 (62 let in 40 let pokojninske dobe, ali 40 let pokojninske dobe brez dokupa in starost, ki je v letih 2026 in 2027 60 let in nato postopno narašča; `ul-2025-90-zpiz2o`, str. 10202–10203, preverjeno ob sliki strani) in dela naprej | porazdelitve po dohodku nismo našli; Fiskalni svet ocenjuje strošek na 257 mio EUR |
 | prenehanje pogodbe po samem zakonu | delavci s pogodbo o zaposlitvi ob izpolnitvi pogojev | prizadene starejše delavce, ki delodajalcu ne predlagajo nadaljevanja ali jim ta ne ugodi |
 | normiranci in najem | samostojni podjetniki z normiranimi odhodki, najemodajalci | porazdelitve po dohodku nismo našli |
 | znižana osnova (145.a ZPIZ-2) | samozaposleni in kmetje s prihodki do minimalne plače | korist je pri nižjih prihodkih; nižja osnova pomeni tudi nižje pravice |
