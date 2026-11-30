@@ -103,7 +103,17 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
 - Deliverables, version 1: `report/report.md` (A), `report/executive-summary.md` (B),
   `evidence/change-manifest.md` (C), the evidence register in `evidence/` (D),
   `report/hypothesis-review.md` (E), `evidence/dependencies.md` (F),
-  `report/alternative-architecture.md` (G), `article/essay.md` (I). The critical review (H) is
-  being written by a fresh-context reviewer. None is reviewed by a lawyer, an economist or the
-  external reviewers yet.
+  `report/alternative-architecture.md` (G), `report/critical-review.md` (H, fresh-context
+  review with a response table; all 20 items addressed), `article/essay.md` (I). Two agentic
+  reviews were run (evidence and synthesis); none by a lawyer, an economist or the external
+  reviewers (Codex, Gemini).
+- Next, in order of value: (1) distributional analysis (assignment section 8): food VAT relief by
+  income quintile from SURS household budget data, the cap and full pension by who receives
+  them; (2) capture the coalition agreement KP26 and compare it with ZIURS (H5); (3) employer
+  organisations' positions (GZS, ZDS, OZS) and the proposers' referendum material; (4) OECD,
+  EC, IMF and Bank of Slovenia material on Slovenia (EUR-Lex, OECD and the Venice Commission
+  block automated fetching; try the browser or record as blocked); (5) Poslovnik DZ and
+  whether ReNDej consultation norms apply to MPs' bills; (6) the average tax and contribution
+  rate in art. 30 ZPIZ-2 (settles whether the cap lowers pension rights); (7) revise the report,
+  summary and essay with these; then the owner decides on independent review.
 - The referendum on the act is called for 6 December 2026.
