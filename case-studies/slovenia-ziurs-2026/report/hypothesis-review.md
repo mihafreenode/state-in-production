@@ -133,8 +133,14 @@ porazdelitve; o tem cilju brez števil upravičencev ni mogoče odločiti.
 **Proti.** Zakon vsebuje tudi podrobne sistemske rešitve, npr. dvojni status in 119.a ZDR-1, ki so
 več kot programska napoved.
 
-**Negotovost.** Koalicijska pogodba ni zajeta, zato celotne primerjave ni. Lastni sklep: podprto za
-kapico, za ostalo neugotovljeno.
+**Primerjava s koalicijsko pogodbo** ([`coalition-agreement.md`](../evidence/coalition-agreement.md)): kapica,
+normiranci, dohodnina od dolgoročnega najema, ukinitev prispevka za DO za upokojence in sobivanje javnega in
+zasebnega zdravstva so v pogodbi. Znižanje DDV, polna pokojnina ob delu s prenehanjem pogodbe, znižana osnova
+za samozaposlene, ZGos-1 in regresni zahtevki v njej niso najdeni.
+
+**Negotovost.** Primerjava je iskanje po ključnih besedah. Lastni sklep: zakon je deloma programski (ukrepi
+pogodbe, sprejeti pred oblikovanjem vlade), deloma pa vsebuje ukrepe, ki jih pogodba ne omenja, med njimi
+največjega po strošku. H5 je zato podprta le deloma.
 
 ## H6: združevanje heterogenih sprememb ustvarja dodatna institucionalna in operativna tveganja
 

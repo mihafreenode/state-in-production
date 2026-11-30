@@ -61,6 +61,8 @@ politične odločitve. Celotna naloga je shranjena dobesedno:
 | [Stališča interesnih skupin](evidence/stakeholder-positions.md) | 20 dokumentov, stališča po ukrepih: sindikati nasprotujejo večini ukrepov in postopku, podpora je ožja in vezana na posamezne ukrepe |
 | [Odvisnosti med ukrepi](evidence/dependencies.md) | 63 členov tvori 14 sklopov s pravnimi odvisnostmi; med sklopi le skupne blagajne in cilji; graf odvisnosti |
 | [Razvojna izhodišča (UMAR)](evidence/development-baseline.md) | ključni strukturni izzivi po Poročilu o razvoju 2026 in kje so ukrepi ZIURS v smeri UMAR-jevih priporočil in kje ne |
+| [ZIURS in koalicijska pogodba](evidence/coalition-agreement.md) | kapica, normiranci, najem, dolgotrajna oskrba in zdravstvo so v pogodbi; DDV, polna pokojnina ob delu in drugi ukrepi v njej niso najdeni |
+| [Porazdelitev učinkov](evidence/distribution.md) | nižji DDV na hrano: v evrih več za premožnejše, glede na porabo več za revnejše |
 | [Časovnica postopka](evidence/timeline.md) | od vložitve do sprejetja 31 dni, od splošne razprave do sprejetja 12; Državni svet veta ni sprejel (14 : 21); Ustavno sodišče je odpravilo sklep o nedopustnosti referenduma; referendum 6. 12. 2026 |
 | [Pripombe ZZZS in Sveta ZPIZ](evidence/participants-objections.md) | upoštevana sta dva predloga ZZZS (ustavitev pokojnine ob daljši bolniški, podatki ZPIZ delodajalcu); ZZZS je po amandmaju o dolgotrajni oskrbi opozoril na izpad, ki ga ocenjuje na 74 milijonov evrov letno; vsi trije ukrepi, ki jim je nasprotoval Svet ZPIZ, so v zakonu |
 | [Amandmaji v odboru, strojno](evidence/amendment-provenance.md) | 92 amandmajev, vloženih 6. in 7. maja 2026 |

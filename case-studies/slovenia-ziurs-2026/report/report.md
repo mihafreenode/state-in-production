@@ -344,7 +344,7 @@ Pregled je v [`hypothesis-review.md`](hypothesis-review.md) (rezultat E). Na kra
 | H2, H4, H6, H7 | večinoma podprte, z mejami |
 | H1, H3 | podprti z rezultati modelov, z veliko negotovostjo |
 | H10 | podprta kot strokovna ocena |
-| H5 | podprta za kapico |
+| H5 | deloma podprta: del ukrepov je iz koalicijske pogodbe, največji po strošku ne |
 | H8 | še ni preizkusljiva |
 | H9 | konceptualna |
 

@@ -109,7 +109,8 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   reviewers (Codex, Gemini).
 - Done since: distributional reading (`evidence/distribution.md`); the cap lowers pension rights
   in a simplified comparison (`analysis/cap-pension-base.mjs`).
-- Next, in order of value: (2) capture the coalition agreement KP26 and compare it with ZIURS (H5); (3) employer
+- Done since: coalition agreement compared (`evidence/coalition-agreement.md`).
+- Next, in order of value: (3) employer
   organisations' positions (GZS, ZDS, OZS) and the proposers' referendum material; (4) OECD,
   EC, IMF and Bank of Slovenia material on Slovenia (EUR-Lex, OECD and the Venice Commission
   block automated fetching; try the browser or record as blocked); (5) Poslovnik DZ and
