@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="sl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Poizvedba</title>
+<style>
+:root{--ink:#1a1a1a;--dim:#6b6b6b;--paper:#fdfcf7;--bg:#f2efe6;--warn:#8a5a00}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Times New Roman",serif;font-size:15px;line-height:1.5}
+body>header,main,footer,.contents{max-width:1100px;margin:0 auto;padding:0 20px}
+body>header{padding-top:22px}
+footer{padding:20px;color:var(--dim);font-size:12px;border-top:1px dashed #0004;margin-top:30px}
+h1{font-size:26px;margin:4px 0}
+h2{font-size:20px;margin:0 0 4px}
+h3{font-size:12px;margin:0 0 8px;text-transform:uppercase;letter-spacing:.08em;color:var(--dim)}
+h4{font-size:15px;margin:10px 0 4px}
+.kicker{font-size:11px;color:var(--dim);text-transform:uppercase;letter-spacing:.12em}
+.sub{color:var(--dim);max-width:90ch;font-size:13px}
+.callout{border:1px solid #0003;border-radius:6px;padding:6px 10px;font-size:13px}
+.contents{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:13px;margin-top:10px}
+.contents a{color:inherit}
+code{font-family:ui-monospace,Consolas,monospace;font-size:12px;background:#0000000d;padding:1px 4px;border-radius:3px}
+ul{list-style:none;margin:0;padding:0}
+.items>li{padding:3px 0}
+.items ul{margin:2px 0 0 18px;font-size:13px}
+.items ul>li{padding:1px 0}
+section{margin:18px 0}
+.navigation .items li{display:inline-block;margin:0 8px 6px 0}
+.screen{background:var(--paper);border:2px solid var(--ink);border-radius:12px 22px 12px 22px;padding:16px 18px;margin:18px 0;box-shadow:2px 3px 0 #0001}
+.screen>h2{margin-bottom:4px}
+.meta{color:var(--dim);font-size:12px;margin:0}
+.frame{display:grid;grid-template-columns:2fr 1fr;gap:14px}
+.frame>section{margin:0}
+.region{border:1px solid #0003;border-radius:6px;padding:10px 12px;background:#fff;min-width:0}
+.frame>section:nth-child(n+3){grid-column:1 / -1}
+.consequences{border-top:1px dashed #0004;padding-top:10px}
+table{border-collapse:collapse;width:100%;font-size:13px;margin:6px 0;background:var(--paper)}
+th,td{border:1px solid #0003;padding:6px 8px;text-align:left;vertical-align:top}
+th{background:#0000000d}
+.field,.action,.rule,.clause,.value,.availability{padding:6px 0;border-bottom:1px dotted #0003}
+.field:last-child,.action:last-child,.rule:last-child,.clause:last-child,.value:last-child,.availability:last-child{border-bottom:none}
+.availability.missing{border:2px dashed var(--warn);color:var(--warn);border-radius:6px;padding:6px 10px;margin:6px 0}
+.availability.not-yet,.availability.withheld{color:var(--dim)}
+.rule small{color:var(--dim)}
+.fieldname{display:inline-block;min-width:12ch;border-bottom:1px solid var(--ink);padding:0 2px}
+.kind{font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:var(--dim);margin-left:4px}
+.parts{margin:4px 0 0 18px}
+.part{font-size:13px;padding:2px 0}
+.button{display:inline-block;border:2px solid var(--ink);border-radius:6px;padding:3px 10px;text-decoration:none;color:inherit;background:var(--paper)}
+.conditions{margin:4px 0 0 12px;font-size:13px}
+.standing{font-size:11px;font-family:ui-monospace,Consolas,monospace;white-space:nowrap}
+.says,.layers{color:var(--dim);font-size:11px;overflow-wrap:anywhere}
+.gap{border:2px dashed var(--warn);color:var(--warn);border-radius:6px;padding:6px 10px;margin:6px 0;font-size:13px}
+.evidence li{font-size:13px;padding:3px 0;overflow-wrap:anywhere}
+@media (max-width:700px){.frame{grid-template-columns:1fr}.fieldname{min-width:0}.standing{white-space:normal}}
+</style>
+<header>
+<div class="kicker">Kaj je bilo razumljeno, sklepano, ugotovljeno in puščeno odprto; nato odgovor z dokazno podlago</div>
+<h1>Poizvedba</h1>
+<p>Od kod izvirajo vsebinske spremembe med predlogom ZIURS (10. 4. 2026) in sprejetim besedilom (11. 5. 2026): kateri amandma jih je vnesel, kdo ga je predlagal, s kakšno obrazložitvijo, ali odgovarjajo na pripombe Zakonodajno-pravne službe, katere pripombe ostajajo odprte, in ali je besedilo med zadnjim glasovanjem in sprejetim zakonom spremenil še kdo drug?</p>
+<p class="sub">Podlage: SPRAŠEVALEC, zgolj navedba spraševalca; ZNANJE, pomen na področju iz Semantic Core brez dokazov predmeta obravnave; PREDMET, dokazi iz korpusa ali predloženega gradiva; SKLEPANJE, brez dokazne povezave; NERAZREŠENO, nasprotni dokazi ali stran odprtega nesoglasja. Dokazni statusi iz rekonstrukcije so: IZKAZANO, NAVEDENO V VIRU, IZPELJANO, ZATRJEVANO, NAKAZANO, NEPODPRTO, Z NASPROTNIMI DOKAZI.</p>
+<p class="sub">Ta dokument ne podaja dokončne presoje. Znanje ugotavlja pomen izraza ali pričakovanje vira, nikoli ravnanja predmeta obravnave; odsotnost dokazov je odprto vprašanje, ne ugotovitev; sklepi, ki zahtevajo strokovno presojo, ostajajo v pristojnosti osebe, za katero je bila poizvedba pripravljena.</p>
+</header>
+<nav class="contents"><a href="#understanding">Kaj je bilo razumljeno</a> <a href="#questions">Kaj ostaja negotovo</a> <a href="#plan">Kako smo iskali odgovore</a> <a href="#evidence">Kaj je bilo ugotovljeno</a> <a href="#disagreements">Kje si dokazi nasprotujejo</a> <a href="#answer">Odgovor z dokazno podlago</a> <a href="#trace">Sledljivost</a></nav>
+<main>
+<!-- section understanding -->
+<section id="understanding">
+<h2>Kaj je bilo razumljeno</h2>
+<p>Vse trditve poizvedbe z dokaznim statusom in izvorom dokazov. Dokazni status se izpelje iz dokaznih povezav in se ne vpisuje; podlaga se izpelje iz statusa in pripadnosti dokazov. PODROČJE pomeni pomen izraza ali pričakovanje vira; PREDMET pomeni vsebino tega korpusa ali delovanje obravnavane organizacije.</p>
+<table>
+<thead><tr><th>oznaka</th><th>obseg</th><th>trditev</th><th>dokazni status</th><th>podlaga</th><th>podpirajo</th></tr></thead>
+<tbody>
+<tr><td><code>P-108-CRTANO</code></td><td>PREDMET</td><td>Predlog je v 119.a členu ZDR-1 določal, da delavcu ob prenehanju pogodbe pripada odpravnina po 108. členu ZDR-1; sprejeto besedilo odpravnine ne omenja nikjer.</td><td>IZKAZANO</td><td>PREDMET</td><td>PREDMET</td></tr>
+<tr><td><code>P-132-VELJA</code></td><td>PREDMET</td><td>Delavcu, ki mu pogodba o zaposlitvi preneha po samem zakonu po novem 119.a členu ZDR-1, pripada odpravnina po 132. členu ZDR-1.</td><td>NAVEDENO V VIRU</td><td>PREDMET</td><td>PREDMET</td></tr>
+<tr><td><code>P-41-PRESTEVILCENJE</code></td><td>PREDMET</td><td>Sklic »(37. člen)« v kazenski določbi je bil pravilen v predlogu in dopolnjenem predlogu in je postal napačen ob preštevilčenju pri pripravi sprejetega besedila.</td><td>IZKAZANO</td><td>PREDMET</td><td>PREDMET</td></tr>
+<tr><td><code>P-96-CRTANO</code></td><td>PREDMET</td><td>Amandma PS NSi, SLS, FOKUS k 4. členu je to omejitev črtal z obrazložitvijo, da sledi opozorilu ZPS; v sprejetem besedilu je ni.</td><td>IZKAZANO</td><td>PREDMET</td><td>PREDMET</td></tr>
+<tr><td><code>P-ENERGENTI-LAHKO</code></td><td>PREDMET</td><td>Sprejeti 40. člen Vladi znižano stopnjo DDV za energente dovoljuje, ne nalaga: Vlada »lahko« s sklepom določi enkratno obdobje največ devetih mesecev.</td><td>IZKAZANO</td><td>PREDMET</td><td>PREDMET</td></tr>
+<tr><td><code>P-ENERGENTI-RAZLOG</code></td><td>PREDMET</td><td>Obrazložitev amandmaja PS NSi, SLS, FOKUS k 37. členu navaja, da bo datum začetka znižane stopnje DDV za energente namesto 1. 7. 2026 določila Vlada s sklepom, ker geopolitična, varnostna in energetska nestabilnost povzroča nepredvidljivost trga in cen energentov.</td><td>IZKAZANO</td><td>PREDMET</td><td>PREDMET</td></tr>
+<tr><td><code>P-IZVOR-18</code></td><td>PREDMET</td><td>Vseh 18 vsebinskih sprememb med predlogom in sprejetim besedilom je v besedilo prišlo z amandmaji: 16 z amandmaji PS NSi, SLS, FOKUS, ki jih je sprejel odbor, ena z amandmajem Odbora k 45. členu predloga in ena z uskladitvenim amandmajem k 51. členu predloga.</td><td>IZKAZANO</td><td>PREDMET</td><td>PREDMET</td></tr>
+<tr><td><code>P-KAPICA-NESPREMENJENA</code></td><td>PREDMET</td><td>14. člen (novi 6.a člen ZPSV) je v sprejetem besedilu enak kot v predlogu; odbor amandmaja PS Svoboda, SD in Levica Vesna k 14. členu ni sprejel.</td><td>IZKAZANO</td><td>PREDMET</td><td>PREDMET</td></tr>
+<tr><td><code>P-NI-GLASOVANO</code></td><td>PREDMET</td><td>Redakcijske spremembe v 4., 17. in 26. členu ter preštevilčenje niso vsebovani v nobenem amandmaju, o katerem sta glasovala odbor ali DZ.</td><td>IZPELJANO</td><td>PREDMET</td><td>PREDMET</td></tr>
+<tr><td><code>P-NSI-132-NAVEDBA</code></td><td>PREDMET</td><td>Obrazložitev amandmaja PS NSi, SLS, FOKUS k 24. členu navaja, da delavcu tako kot v veljavni ureditvi ob upokojitvi pripada odpravnina v skladu s 132. členom ZDR-1 v višini dveh povprečnih mesečnih plač.</td><td>IZKAZANO</td><td>PREDMET</td><td>PREDMET</td></tr>
+<tr><td><code>P-OBRAZLOZITVE-ZPS</code></td><td>PREDMET</td><td>Obrazložitve amandmajev PS NSi, SLS, FOKUS se pri 2., 4., 23., 24., 25., 26., 27., 28., 29., 31., 34., 39., 42., 53. in 54. členu predloga sklicujejo na mnenje ZPS; pri 1., 15., 19., 20., 21., 22., 32., 35., 37., 49. in 52. členu ter pri novih 27.a, 29.a, 33.a in 43.a členu se nanj ne sklicujejo.</td><td>IZKAZANO</td><td>PREDMET</td><td>PREDMET</td></tr>
+<tr><td><code>P-ODBOR-GLASOVANJE</code></td><td>PREDMET</td><td>Odbor je o vseh členih skupaj glasoval z 9 glasovi za in 0 proti, potem ko so PS Svoboda, SD in Levica Vesna po slabih petih urah razprave napovedale obstrukcijo.</td><td>IZKAZANO</td><td>PREDMET</td><td>PREDMET</td></tr>
+<tr><td><code>P-ODBOR-SPREJEL</code></td><td>PREDMET</td><td>Odbor je 7. 5. 2026 sprejel amandmaje PS NSi, SLS, FOKUS k 1., 2., 4., 15., 19.–29., 31., 32., 34., 35., 37., 39., 42., 49., 52., 53., 54. in 59. členu ter za nove 27.a, 29.a, 33.a in 43.a člen, in amandma Odbora k 45. členu; nobenega amandmaja PS Svoboda, SD ali Levica Vesna ni sprejel.</td><td>IZKAZANO</td><td>PREDMET</td><td>PREDMET</td></tr>
+<tr><td><code>P-PO-GLASOVANJU</code></td><td>PREDMET</td><td>Sprejeto besedilo se od dopolnjenega predloga razlikuje v 55. in 63. členu, kar ustreza uskladitvenemu amandmaju, ter še v treh redakcijskih navodilih (4., 17. in 26. člen) in v oštevilčenju: člene 27.a, 29.a, 33.a in 43.a zamenja zaporedno oštevilčenje od 1 do 63.</td><td>IZKAZANO</td><td>PREDMET</td><td>PREDMET</td></tr>
+<tr><td><code>P-ROKI</code></td><td>PREDMET</td><td>Vsi datirani amandmaji v pregledu amandmajev so bili vloženi 6. ali 7. 5. 2026; odbor je zasedal 7. 5. 2026 od 9. ure; poročilo z dopolnjenim predlogom nosi elektronski podpis dokumentalista DZ z dne 11. 5. 2026 ob 8.41; DZ je zakon sprejel 11. 5. 2026 ob 19.29.</td><td>IZKAZANO</td><td>PREDMET</td><td>PREDMET</td></tr>
+<tr><td><code>P-SEJA-DZ</code></td><td>PREDMET</td><td>Na seji DZ 11. 5. 2026 je bil od amandmajev k dopolnjenemu predlogu sprejet le uskladitveni amandma k 51. in 59. členu (47 za, 35 proti); vsi drugi glasovani amandmaji so bili zavrnjeni, PS NSi, SLS, FOKUS pa je svoje amandmaje k 24., 35., 51. in 59. členu umaknila.</td><td>IZKAZANO</td><td>PREDMET</td><td>PREDMET</td></tr>
+<tr><td><code>P-ZGOS-AMANDMA</code></td><td>PREDMET</td><td>Amandma PS NSi, SLS, FOKUS k 39. členu je neuporabo razširil na podzakonske predpise in druge splošne akte, izdane na podlagi ZGos-1, z obrazložitvijo, da preprečuje kolizijo, na katero je opozorila ZPS.</td><td>IZKAZANO</td><td>PREDMET</td><td>PREDMET</td></tr>
+<tr><td><code>P-ZGOS-JEDRO</code></td><td>PREDMET</td><td>Sprejeti 42. člen še vedno določa, da se ZGos-1 od uveljavitve zakona do 31. 12. 2026 ne uporablja in da se v tem času uporablja prejšnji zakon o gostinstvu.</td><td>IZKAZANO</td><td>PREDMET</td><td>PREDMET</td></tr>
+<tr><td><code>P-ZIVILA-RAZSIRJENO</code></td><td>PREDMET</td><td>Amandmaja PS NSi, SLS, FOKUS k 25. in 26. členu sta brezglutenske izdelke nadomestila s širšo opredelitvijo izdelkov za posebne zdravstvene, presnovne ali fiziološke potrebe z obrazložitvijo, da upoštevata pripombo ZPS; tako se glasi sprejeto besedilo.</td><td>IZKAZANO</td><td>PREDMET</td><td>PREDMET</td></tr>
+<tr><td><code>P-ZPS-108</code></td><td>PREDMET</td><td>ZPS je v mnenju zapisala, da določitev odpravnine po 108. členu ZDR-1 v predlaganem 119.a členu ni razumljiva, ni obrazložena in je v nasprotju z ZDR-1, ter opozorila, da 132. člen ZDR-1 določa odpravnino ob upokojitvi.</td><td>IZKAZANO</td><td>PREDMET</td><td>PREDMET</td></tr>
+<tr><td><code>P-ZPS-132-NEJASNO</code></td><td>PREDMET</td><td>ZPS je pri prehodni določbi o prenehanju delovnega razmerja zapisala, da ni povsem jasno, ali delavec dobi odpravnino po 132. členu ZDR-1, kot splošno velja ob odhodu v upokojitev.</td><td>IZKAZANO</td><td>PREDMET</td><td>PREDMET</td></tr>
+<tr><td><code>P-ZPS-96</code></td><td>PREDMET</td><td>ZPS je zapisala, da je omejitev na stanovanjsko hišo z največ dvema stanovanjema s pripadajočim zemljiščem prevzeta iz 96. člena ZDoh-2, ki ureja drugo materijo, in predlagala, da se rešitev ponovno prouči.</td><td>IZKAZANO</td><td>PREDMET</td><td>PREDMET</td></tr>
+<tr><td><code>P-ZPS-ENAKOST</code></td><td>PREDMET</td><td>ZPS je opozorila, da vključitev zgolj brezglutenskih izdelkov, ne pa drugih izdelkov za posebne zdravstvene, presnovne ali fiziološke potrebe, odpira vprašanje skladnosti z načelom enakosti iz drugega odstavka 14. člena Ustave.</td><td>IZKAZANO</td><td>PREDMET</td><td>PREDMET</td></tr>
+<tr><td><code>P-ZPS-KAPICA</code></td><td>PREDMET</td><td>ZPS je opozorila, da bi bilo treba hkrati z uvedbo kapice usklajeno spremeniti vse relevantne zakone o socialnih zavarovanjih, da tega v tem postopku zaradi poslovniških omejitev ni mogoče zagotoviti in da zato obstaja tveganje nejasnosti, kolizij in neskladij med prispevki in pravicami.</td><td>IZKAZANO</td><td>PREDMET</td><td>PREDMET</td></tr>
+<tr><td><code>P-ZPS-NA-ODBORU</code></td><td>PREDMET</td><td>Po poročilu odbora je predstavnica ZPS na seji ocenila, da vloženi amandmaji ne odpravljajo ključnih sistemskih, ustavnopravnih in zakonodajno-tehničnih pomanjkljivosti predloga.</td><td>IZKAZANO</td><td>PREDMET</td><td>PREDMET</td></tr>
+<tr><td><code>P-ZPS-ZGOS</code></td><td>PREDMET</td><td>ZPS je ocenila, da je določba, ki začasno ustavi uporabo že uporabljanega ZGos-1 in določi uporabo zakona, ki se ne uporablja več, izrazito sporna z vidika načel pravne varnosti in zaupanja v pravo (2. člen Ustave), in opozorila, da ni jasno, kako bi se hkrati uporabljali podzakonski predpisi obeh zakonov.</td><td>IZKAZANO</td><td>PREDMET</td><td>PREDMET</td></tr>
+</tbody>
+</table>
+<p>Pojmi, na katere se nanašajo trditve:</p>
+<ul class="items">
+<li>Amandma k predlogu zakona <span class="kind">DEJANJE</span> (Amandma)</li>
+<li>Znižana stopnja DDV za energente (sprejeti 40. člen) <span class="kind">PRAVILO</span> (DDVEnergenti)</li>
+<li>Posebna nižja stopnja DDV za osnovna živila (sprejeta 25. in 26. člen) <span class="kind">PRAVILO</span> (DDVZivila)</li>
+<li>Dopolnjen predlog zakona, del poročila Skupnega odbora z dne 11. 5. 2026 <span class="kind">ZAPIS</span> (DopolnjenPredlog)</li>
+<li>Državni zbor na seji 11. 5. 2026 <span class="kind">PRISTOJNOST</span> (DZ)</li>
+<li>Najvišja osnova za prispevke, novi 6.a člen ZPSV (sprejeti 14. člen) <span class="kind">PRAVILO</span> (Kapica)</li>
+<li>Kazenska določba za obračun DDV po nepravilni stopnji (sprejeti 41. člen) <span class="kind">PRAVILO</span> (Kazen41)</li>
+<li>Stopnja dohodnine od najemnin, 135.č člen ZDoh-2 (sprejeti 4. člen) <span class="kind">PRAVILO</span> (Najemnine)</li>
+<li>Skupni odbor kot matično delovno telo <span class="kind">PRISTOJNOST</span> (Odbor)</li>
+<li>Odpravnina ob upokojitvi po 132. členu ZDR-1 <span class="kind">PRAVILO</span> (Odpravnina132)</li>
+<li>Poslanske skupine Svoboda, SD in Levica Vesna <span class="kind">ENTITETA</span> (Opozicija)</li>
+<li>Predlog ZIURS z dne 10. 4. 2026 <span class="kind">ZAPIS</span> (Predlog)</li>
+<li>Priprava besedila sprejetega zakona po zadnjem glasovanju <span class="kind">DEJANJE</span> (PripravaBesedila)</li>
+<li>Poslanska skupina NSi, SLS, FOKUS <span class="kind">ENTITETA</span> (PSNSi)</li>
+<li>Besedilo zakona, sprejeto 11. 5. 2026 in poslano Državnemu svetu 12. 5. 2026 <span class="kind">ZAPIS</span> (SprejetoBesedilo)</li>
+<li>Novi 119.a člen ZDR-1: prenehanje pogodbe o zaposlitvi ob izpolnitvi pogojev za starostno pokojnino (sprejeti 24. člen) <span class="kind">PRAVILO</span> (ZDR119a)</li>
+<li>Začasna neuporaba ZGos-1 (sprejeti 42. člen) <span class="kind">PRAVILO</span> (ZGos1)</li>
+<li>Zakonodajno-pravna služba Državnega zbora <span class="kind">PRISTOJNOST</span> (ZPS)</li>
+</ul>
+</section>
+<!-- /section understanding -->
+<!-- section questions -->
+<section id="questions">
+<h2>Kaj ostaja negotovo</h2>
+<ul class="items">
+<li><code>Q-132</code> Ali delavcu, ki mu pogodba o zaposlitvi preneha po samem zakonu po novem 119.a členu ZDR-1, pripada odpravnina po 132. členu ZDR-1, ali je ta člen vezan na upokojitev, ki se ob takem prenehanju ne zgodi nujno?<ul><li>o: P-132-VELJA, Odpravnina132, ZDR119a</li><li>kdo ali kaj lahko razreši vprašanje: veljavno besedilo ZDR-1 in strokovnjak za delovno pravo; dokončno delovno sodišče</li><li>razkrito z: E-ZPS, E-NSI-132</li></ul></li>
+<li><code>Q-ZGOS</code> Ali je začasna neuporaba že uporabljanega ZGos-1 z vrnitvijo k prejšnjemu zakonu skladna z načeloma pravne varnosti in zaupanja v pravo (2. člen Ustave)?<ul><li>o: ZGos1, P-ZPS-ZGOS, P-ZGOS-JEDRO</li><li>kdo ali kaj lahko razreši vprašanje: ustavnopravni strokovnjak; dokončno Ustavno sodišče</li><li>razkrito z: E-ZPS</li></ul></li>
+<li><code>Q-KAPICA</code> V katerih zakonih o socialnih zavarovanjih nastane neskladje med omejeno osnovo za prispevke in osnovo za odmero pravic, in kdo bo neskladje razreševal?<ul><li>o: Kapica, P-ZPS-KAPICA</li><li>kdo ali kaj lahko razreši vprašanje: ZPIZ, ZZZS, Zavod za zaposlovanje, FURS in pristojna ministrstva; veljavna besedila prizadetih zakonov</li><li>razkrito z: E-ZPS</li></ul></li>
+<li><code>Q-REDAKCIJA</code> Kdo je pripravil redakcijske spremembe in preštevilčenje po zadnjem glasovanju, na kateri podlagi Poslovnika in ali jih je kdo pregledal pred pošiljanjem besedila Državnemu svetu?<ul><li>o: PripravaBesedila, P-NI-GLASOVANO, P-41-PRESTEVILCENJE</li><li>kdo ali kaj lahko razreši vprašanje: Poslovnik Državnega zbora; služba DZ, ki je pripravila besedilo (ZPS ali sektor za zakonodajo)</li><li>razkrito z: E-PRIMERJAVA, E-ISKANJE-REDAKCIJA</li></ul></li>
+<li><code>Q-41-UCINEK</code> Kakšen je pravni učinek kazenske določbe, katere sklic kaže na člen, ki ne ureja stopnje DDV, in ali bo sklic v objavljenem besedilu popravljen?<ul><li>o: Kazen41, P-41-PRESTEVILCENJE</li><li>kdo ali kaj lahko razreši vprašanje: strokovnjak za prekrškovno pravo; objava zakona v Uradnem listu</li><li>razkrito z: E-STRUKTURA</li></ul></li>
+<li><code>Q-OCENA-AMANDMAJEV</code> Ali so amandmaji z največjimi vsebinskimi spremembami (115.a člen ZPIZ-2, 119.a člen ZDR-1, DDV za energente) imeli oceno finančnih ali drugih posledic, in ali sta jo Vlada ali ZPS pred glasovanjem presodili?<ul><li>o: Amandma, P-IZVOR-18</li><li>kdo ali kaj lahko razreši vprašanje: celotne obrazložitve amandmajev; magnetogram seje odbora 7. 5. 2026</li><li>razkrito z: E-NSI-AMANDMAJI, E-POROCILO-SEJA</li></ul></li>
+</ul>
+</section>
+<!-- /section questions -->
+<!-- section plan -->
+<section id="plan">
+<h2>Kako smo iskali odgovore</h2>
+<p>Vsak postopek (iskanje ali preverjanje) ima namen in navedbo, čemu služi. Postopek, ki ni našel ničesar, vrne zapis ISKANJE z opredelitvijo pregledanega nabora. Postopek ni več aktualen, ko je njegovo vprašanje odgovorjeno ali ko dokazi nasprotujejo preverjani razlagi.</p>
+<table>
+<thead><tr><th>oznaka</th><th>namen</th><th>za</th><th>postopek</th><th>pridobljeno</th><th>stanje</th></tr></thead>
+<tbody>
+<tr><td><code>V-IZVOR</code></td><td>PRIDOBI DOKAZE</td><td>trditev P-IZVOR-18</td><td>Preberi seznam sprejetih in nesprejetih amandmajev v poročilu odbora (str. 5, slika strani) in ga primerjaj s 18 vsebinskimi spremembami iz evidence/ziurs-changes-in-procedure.csv; primerjaj dopolnjen predlog s sprejetim besedilom (tools/compare-bill.mjs).</td><td>E-POROCILO-ODLOCITVE, E-PRIMERJAVA</td><td>aktualno</td></tr>
+<tr><td><code>V-ZPS</code></td><td>PRIDOBI DOKAZE</td><td>trditev P-OBRAZLOZITVE-ZPS</td><td>Za vsako obrazložitev, ki se sklicuje na ZPS, poišči ustrezno mesto v mnenju ZPS (besedilna plast) in ga navedi s stranjo.</td><td>E-ZPS</td><td>aktualno</td></tr>
+<tr><td><code>V-ODPRAVNINA</code></td><td>PREIZKUS</td><td>trditev P-132-VELJA</td><td>Zajemi veljavno besedilo 132. člena ZDR-1 in preveri, ali je pravica vezana na upokojitev ali na prenehanje pogodbe; poišči sodno prakso o odpravnini ob prenehanju po samem zakonu.</td><td>nič zabeleženega</td><td>aktualno</td></tr>
+<tr><td><code>V-REDAKCIJA</code></td><td>RAZREŠI</td><td>vprašanje Q-REDAKCIJA</td><td>Zajemi Poslovnik DZ in poišči določbo o pripravi besedila sprejetega zakona in redakcijskih popravkih; če je ni, vprašaj DZ.</td><td>nič zabeleženega</td><td>aktualno</td></tr>
+<tr><td><code>V-OCENA</code></td><td>RAZREŠI</td><td>vprašanje Q-OCENA-AMANDMAJEV</td><td>Preberi celotne obrazložitve amandmajev k 19., 24. in 37. členu in poišči oceno finančnih posledic; zajemi magnetogram 3. nujne seje odbora.</td><td>nič zabeleženega</td><td>aktualno</td></tr>
+</tbody>
+</table>
+</section>
+<!-- /section plan -->
+<!-- section evidence -->
+<section id="evidence">
+<h2>Kaj je bilo ugotovljeno</h2>
+<p>Dokazi po pripadnosti. Gradivo spraševalca je njegova navedba; znanje določa pomen na področju; le gradivo predmeta obravnave lahko ugotavlja dejstva o njem.</p>
+<!-- section evidence-asker -->
+<section id="evidence-asker">
+<h3>Izvor: SPRAŠEVALEC</h3>
+<p>Vloge: owner.</p>
+<ul class="evidence">
+<li><code>E-NALOGA</code> PRIČEVANJE owner/Prompt/2026-11-30-initial-research-prompt -- 3. poglavje: rekonstruiraj časovnico; razlikuj med prvotnim predlogom in končno sprejetim besedilom; pripomb na prvotni predlog ne pripisuj avtomatično končnemu zakonu.<ul><li>izvor: owner/Person/owner; način PREDLOŽENO; zajeto 2026-11-30T08:00:00.000Z</li></ul></li>
+</ul>
+</section>
+<!-- /section evidence-asker -->
+<!-- section evidence-knowledge -->
+<section id="evidence-knowledge">
+<h3>Izvor: ZNANJE</h3>
+<p>Nobena sistemska vloga ni pripisana: ZNANJE.</p>
+<div class="gap">Nič ni zabeleženo za: ZNANJE.</div>
+</section>
+<!-- /section evidence-knowledge -->
+<!-- section evidence-target -->
+<section id="evidence-target">
+<h3>Izvor: PREDMET</h3>
+<p>Vloge: dz.</p>
+<ul class="evidence">
+<li><code>E-GLASOVANJA</code> OPAZOVANJE dz/Votes/dz-opendata-pz-20261130 @ data/derived/dz-epa-0015-x-votes.csv -- Glasovanja 11. 5. 2026: 26 amandmajev zavrnjenih; uskladitveni amandma k 51. in 59. členu 47 za, 35 proti (19:00:19); zakon v celoti 47 za, 35 proti (19:29:56).<ul><li>izvor: dz/Document/dz-opendata-pz-20261130; način IZLUŠČENO; zajeto 2026-11-30T08:58:58.000Z</li></ul></li>
+<li><code>E-ISKANJE-ODPRAVNINA</code> ISKANJE dz/Search/adopted-text-odpravnina @ dz-15x-2839512cd88e-1 [pregledano: celotno besedilno plast sprejetega besedila (23 strani), po načinu BESEDILO] -- Besedilna plast sprejetega besedila, iskanje »odpravnin«: 0 zadetkov.<ul><li>izvor: dz/Document/dz-15x-2839512cd88e-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:49.000Z</li></ul></li>
+<li><code>E-ISKANJE-REDAKCIJA</code> ISKANJE dz/Search/voted-amendments-editorial @ dz-15x-e49ceb539fc7-1; dz-15x-3dcd491e656b-1; data/derived/dz-epa-0015-x-votes.csv [pregledano: amandmaji, sprejeti na seji odbora 7. 5. 2026 (poročilo, str. 5), in amandmaji, sprejeti na seji DZ 11. 5. 2026 (odprti podatki o glasovanjih), po načinu BESEDILO] -- Amandmaji, ki jih je sprejel odbor, so že vključeni v dopolnjen predlog, ki ima stara navodila in oštevilčenje s črkami; na seji DZ je bil sprejet le uskladitveni amandma, ki ureja samo 51. in 59. člen.<ul><li>izvor: dz/Document/dz-15x-e49ceb539fc7-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:47.000Z</li></ul></li>
+<li><code>E-NSI-132</code> DOKUMENTACIJA dz/Rationale/dz-15x-37343fba1187-1-k24 @ dz-15x-37343fba1187-1 -- Str. 8, preverjeno ob sliki strani: »Delavcu tako kot v veljavni ureditvi ob upokojitvi pripada odpravnina v skladu s 132. členom ZDR-1 v višini dveh povprečnih mesečnih plač.«<ul><li>izvor: dz/Document/dz-15x-37343fba1187-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:08.000Z</li></ul></li>
+<li><code>E-NSI-AMANDMAJI</code> OPAZOVANJE dz/Amendment/dz-15x-37343fba1187-1 @ dz-15x-37343fba1187-1; dz-15x-06a84c61aae7-1 -- Amandmaji PS NSi, SLS, FOKUS z obrazložitvami (prepoznano besedilo; str. 8 preverjena ob sliki): k 4. členu »ZPS je opozorila ... se ta omejitev črta«; k 25. členu »Upošteva se pripomba ZPS«; k 37. členu »datum začetka ... bo določila Vlada s sklepom«; k 39. členu »za preprečitev kolizije«; k 24. členu »Delavcu tako kot v veljavni ureditvi ob upokojitvi pripada odpravnina v skladu s 132. členom ZDR-1«.<ul><li>izvor: dz/Document/dz-15x-37343fba1187-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:08.000Z</li></ul></li>
+<li><code>E-POROCILO-ODLOCITVE</code> OPAZOVANJE dz/Report/dz-15x-e49ceb539fc7-1-p5 @ dz-15x-e49ceb539fc7-1 -- Stran 5, preverjeno ob sliki strani: »Odbor je sprejel amandmaje Poslanske skupine NSi, SLS, FOKUS k 1., 2., 4., 15., 19. ...«; »Odbor ni sprejel amandmajev« PS SD, Levica Vesna, Svoboda; amandma Odbora k 45. členu z obrazložitvijo.<ul><li>izvor: dz/Document/dz-15x-e49ceb539fc7-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:47.000Z</li></ul></li>
+<li><code>E-POROCILO-SEJA</code> OPAZOVANJE dz/Report/dz-15x-e49ceb539fc7-1-p1-6 @ dz-15x-e49ceb539fc7-1 -- Str. 1 (slika): seja 7. 5. 2026 ob 9. uri; podpis 08:41, 11.05.2026, DZ Dokumentalist GP. Str. 3 (prepoznano): ZPS »amandmaji ... ne odpravljajo ključnih sistemskih, ustavnopravnih in zakonodajno-tehničnih pomanjkljivosti«. Str. 4: »Po slabih petih urah razprave ... napovedale obstrukcijo«. Str. 6: »z 9 glasovi ZA in 0 PROTI«.<ul><li>izvor: dz/Document/dz-15x-e49ceb539fc7-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:47.000Z</li></ul></li>
+<li><code>E-PREGLED</code> OPAZOVANJE dz/Overview/dz-15x-8537077bb6f4-2 @ dz-15x-8537077bb6f4-2 -- Pregled amandmajev, 7. 5. 2026, razčlenjen z tools/amendments-index.mjs: 80 datiranih vnosov, 53 z dne 6. 5., 27 z dne 7. 5. 2026.<ul><li>izvor: dz/Document/dz-15x-8537077bb6f4-2; način IZLUŠČENO; zajeto 2026-11-30T08:59:53.000Z</li></ul></li>
+<li><code>E-PRIMERJAVA</code> OPAZOVANJE dz/Comparison/bill-amended-adopted @ data/derived/ziurs-bill-vs-adopted.csv; data/derived/ziurs-amended-vs-adopted.csv; evidence/ziurs-changes-in-procedure.csv -- Primerjava predloga, dopolnjenega predloga in sprejetega besedila po členih (tools/compare-bill.mjs, branje parov). Razlike dopolnjen predlog → sprejeto: 55., 63. člen; redakcijska navodila v 4., 17., 26. členu, preverjena ob slikah str. 11, 13, 17 dopolnjenega predloga.<ul><li>izvor: dz/Document/dz-15x-2839512cd88e-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:49.000Z</li></ul></li>
+<li><code>E-SPREJETO</code> OPAZOVANJE dz/Act/dz-15x-2839512cd88e-1 @ dz-15x-2839512cd88e-1 -- 40. člen: »lahko Vlada Republike Slovenije ... s sklepom določi, da se za enkratno obdobje največ 9 mesecev«; 42. člen: ZGos-1 »se ne uporabljajo od uveljavitve tega zakona do 31. decembra 2026«; 41. člen: »(37. člen)«.<ul><li>izvor: dz/Document/dz-15x-2839512cd88e-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:49.000Z</li></ul></li>
+<li><code>E-STRUKTURA</code> OPAZOVANJE dz/Comparison/article-41-three-versions @ evidence/structural-integrity.md -- Predlog str. 44–45 in dopolnjen predlog str. 22–23 (oboje ob slikah strani): znižana stopnja v 37. členu, kazenska določba v 38. členu s sklicem »(37. člen)«; sprejeto: 40. in 41. člen, sklic »(37. člen)«.<ul><li>izvor: dz/Document/dz-15x-e49ceb539fc7-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:47.000Z</li></ul></li>
+<li><code>E-UMIK</code> OPAZOVANJE dz/Withdrawal/dz-15x-87e0655a76da-1 @ dz-15x-87e0655a76da-1 -- »UMIK AMANDMAJEV k dopolnjenemu Predlogu zakona ... K 24. členu ... K 35. členu ... K 51. členu ... K 59. členu«, 11. 5. 2026.<ul><li>izvor: dz/Document/dz-15x-87e0655a76da-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:39.000Z</li></ul></li>
+<li><code>E-USKLADITVENI</code> OPAZOVANJE dz/Amendment/dz-15x-3dcd491e656b-1 @ dz-15x-3dcd491e656b-1 -- »K 51. členu ... se začneta uporabljati prvega dne naslednjega meseca po uveljavitvi tega zakona.« »K 59. členu: Drugi odstavek 59. člena se črta.«<ul><li>izvor: dz/Document/dz-15x-3dcd491e656b-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:31.000Z</li></ul></li>
+<li><code>E-ZPS</code> OPAZOVANJE dz/Opinion/dz-15x-20aa4c2676bd-1 @ dz-15x-20aa4c2676bd-1 -- Mnenje ZPS, 6. 5. 2026, besedilna plast: str. 7 (96. člen ZDoh-2), str. 9 (kapica, kolizije), str. 17 (odpravnina po 108. členu), str. 18 (enakost, 14. člen Ustave), str. 28 (ZGos-1, 2. člen Ustave), str. 31 (»ni povsem jasno, ali ... delavec morda ne dobi odpravnine po 132. členu ZDR-1«).<ul><li>izvor: dz/Document/dz-15x-20aa4c2676bd-1; način IZLUŠČENO; zajeto 2026-11-30T08:59:44.000Z</li></ul></li>
+</ul>
+</section>
+<!-- /section evidence-target -->
+</section>
+<!-- /section evidence -->
+<!-- section disagreements -->
+<section id="disagreements">
+<h2>Kje si dokazi nasprotujejo</h2>
+<div class="gap">Nobeno nesoglasje ni zabeleženo.</div>
+</section>
+<!-- /section disagreements -->
+<!-- section answer -->
+<section id="answer">
+<h2>Odgovor z dokazno podlago</h2>
+<p>Odgovori ponovijo kanonične trditve, njihove izpeljane opredelitve pa so prikazane ločeno. Preverjena sta sklic in besedilo, ne resničnost, pomensko sledenje ali veljavnost vzročne razlage.</p>
+<ul class="items">
+<li><code>P-IZVOR-18</code> Kanonična trditev: Vseh 18 vsebinskih sprememb med predlogom in sprejetim besedilom je v besedilo prišlo z amandmaji: 16 z amandmaji PS NSi, SLS, FOKUS, ki jih je sprejel odbor, ena z amandmajem Odbora k 45. členu predloga in ena z uskladitvenim amandmajem k 51. členu predloga.<ul><li>IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.</li><li>izkazuje: E-POROCILO-ODLOCITVE, E-PRIMERJAVA, E-USKLADITVENI</li><li>prebrano pri dz</li></ul></li>
+<li><code>P-ODBOR-SPREJEL</code> Kanonična trditev: Odbor je 7. 5. 2026 sprejel amandmaje PS NSi, SLS, FOKUS k 1., 2., 4., 15., 19.–29., 31., 32., 34., 35., 37., 39., 42., 49., 52., 53., 54. in 59. členu ter za nove 27.a, 29.a, 33.a in 43.a člen, in amandma Odbora k 45. členu; nobenega amandmaja PS Svoboda, SD ali Levica Vesna ni sprejel.<ul><li>IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.</li><li>izkazuje: E-POROCILO-ODLOCITVE</li><li>prebrano pri dz</li></ul></li>
+<li><code>P-ODBOR-GLASOVANJE</code> Kanonična trditev: Odbor je o vseh členih skupaj glasoval z 9 glasovi za in 0 proti, potem ko so PS Svoboda, SD in Levica Vesna po slabih petih urah razprave napovedale obstrukcijo.<ul><li>IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.</li><li>izkazuje: E-POROCILO-SEJA</li><li>prebrano pri dz</li></ul></li>
+<li><code>P-ROKI</code> Kanonična trditev: Vsi datirani amandmaji v pregledu amandmajev so bili vloženi 6. ali 7. 5. 2026; odbor je zasedal 7. 5. 2026 od 9. ure; poročilo z dopolnjenim predlogom nosi elektronski podpis dokumentalista DZ z dne 11. 5. 2026 ob 8.41; DZ je zakon sprejel 11. 5. 2026 ob 19.29.<ul><li>IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.</li><li>izkazuje: E-GLASOVANJA, E-POROCILO-SEJA, E-PREGLED</li><li>prebrano pri dz</li></ul></li>
+<li><code>P-SEJA-DZ</code> Kanonična trditev: Na seji DZ 11. 5. 2026 je bil od amandmajev k dopolnjenemu predlogu sprejet le uskladitveni amandma k 51. in 59. členu (47 za, 35 proti); vsi drugi glasovani amandmaji so bili zavrnjeni, PS NSi, SLS, FOKUS pa je svoje amandmaje k 24., 35., 51. in 59. členu umaknila.<ul><li>IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.</li><li>izkazuje: E-GLASOVANJA, E-UMIK</li><li>prebrano pri dz</li></ul></li>
+<li><code>P-OBRAZLOZITVE-ZPS</code> Kanonična trditev: Obrazložitve amandmajev PS NSi, SLS, FOKUS se pri 2., 4., 23., 24., 25., 26., 27., 28., 29., 31., 34., 39., 42., 53. in 54. členu predloga sklicujejo na mnenje ZPS; pri 1., 15., 19., 20., 21., 22., 32., 35., 37., 49. in 52. členu ter pri novih 27.a, 29.a, 33.a in 43.a členu se nanj ne sklicujejo.<ul><li>IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.</li><li>izkazuje: E-NSI-AMANDMAJI</li><li>prebrano pri dz</li></ul></li>
+<li><code>P-ZPS-NA-ODBORU</code> Kanonična trditev: Po poročilu odbora je predstavnica ZPS na seji ocenila, da vloženi amandmaji ne odpravljajo ključnih sistemskih, ustavnopravnih in zakonodajno-tehničnih pomanjkljivosti predloga.<ul><li>IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.</li><li>izkazuje: E-POROCILO-SEJA</li><li>prebrano pri dz</li></ul></li>
+<li><code>P-ZPS-96</code> Kanonična trditev: ZPS je zapisala, da je omejitev na stanovanjsko hišo z največ dvema stanovanjema s pripadajočim zemljiščem prevzeta iz 96. člena ZDoh-2, ki ureja drugo materijo, in predlagala, da se rešitev ponovno prouči.<ul><li>IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.</li><li>izkazuje: E-ZPS</li><li>prebrano pri dz</li></ul></li>
+<li><code>P-96-CRTANO</code> Kanonična trditev: Amandma PS NSi, SLS, FOKUS k 4. členu je to omejitev črtal z obrazložitvijo, da sledi opozorilu ZPS; v sprejetem besedilu je ni.<ul><li>IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.</li><li>izkazuje: E-NSI-AMANDMAJI, E-PRIMERJAVA</li><li>prebrano pri dz</li></ul></li>
+<li><code>P-ZPS-ENAKOST</code> Kanonična trditev: ZPS je opozorila, da vključitev zgolj brezglutenskih izdelkov, ne pa drugih izdelkov za posebne zdravstvene, presnovne ali fiziološke potrebe, odpira vprašanje skladnosti z načelom enakosti iz drugega odstavka 14. člena Ustave.<ul><li>IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.</li><li>izkazuje: E-ZPS</li><li>prebrano pri dz</li></ul></li>
+<li><code>P-ZIVILA-RAZSIRJENO</code> Kanonična trditev: Amandmaja PS NSi, SLS, FOKUS k 25. in 26. členu sta brezglutenske izdelke nadomestila s širšo opredelitvijo izdelkov za posebne zdravstvene, presnovne ali fiziološke potrebe z obrazložitvijo, da upoštevata pripombo ZPS; tako se glasi sprejeto besedilo.<ul><li>IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.</li><li>izkazuje: E-NSI-AMANDMAJI, E-PRIMERJAVA</li><li>prebrano pri dz</li></ul></li>
+<li><code>P-ZPS-108</code> Kanonična trditev: ZPS je v mnenju zapisala, da določitev odpravnine po 108. členu ZDR-1 v predlaganem 119.a členu ni razumljiva, ni obrazložena in je v nasprotju z ZDR-1, ter opozorila, da 132. člen ZDR-1 določa odpravnino ob upokojitvi.<ul><li>IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.</li><li>izkazuje: E-ZPS</li><li>prebrano pri dz</li></ul></li>
+<li><code>P-108-CRTANO</code> Kanonična trditev: Predlog je v 119.a členu ZDR-1 določal, da delavcu ob prenehanju pogodbe pripada odpravnina po 108. členu ZDR-1; sprejeto besedilo odpravnine ne omenja nikjer.<ul><li>IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.</li><li>izkazuje: E-PRIMERJAVA; pregledano: E-ISKANJE-ODPRAVNINA</li><li>prebrano pri dz</li></ul></li>
+<li><code>P-NSI-132-NAVEDBA</code> Kanonična trditev: Obrazložitev amandmaja PS NSi, SLS, FOKUS k 24. členu navaja, da delavcu tako kot v veljavni ureditvi ob upokojitvi pripada odpravnina v skladu s 132. členom ZDR-1 v višini dveh povprečnih mesečnih plač.<ul><li>IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.</li><li>izkazuje: E-NSI-AMANDMAJI</li><li>prebrano pri dz</li></ul></li>
+<li><code>P-ZPS-132-NEJASNO</code> Kanonična trditev: ZPS je pri prehodni določbi o prenehanju delovnega razmerja zapisala, da ni povsem jasno, ali delavec dobi odpravnino po 132. členu ZDR-1, kot splošno velja ob odhodu v upokojitev.<ul><li>IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.</li><li>izkazuje: E-ZPS</li><li>prebrano pri dz</li></ul></li>
+<li><code>P-132-VELJA</code> Kanonična trditev: Delavcu, ki mu pogodba o zaposlitvi preneha po samem zakonu po novem 119.a členu ZDR-1, pripada odpravnina po 132. členu ZDR-1.<ul><li>Opredelitev: Trditev je navedena, ni pa neodvisno ugotovljena.</li><li>NAVEDENO V VIRU; podlaga PREDMET: dokazi predmeta obravnave.</li><li>navaja: E-NSI-132</li><li>prebrano pri dz</li></ul></li>
+<li><code>P-ZPS-ZGOS</code> Kanonična trditev: ZPS je ocenila, da je določba, ki začasno ustavi uporabo že uporabljanega ZGos-1 in določi uporabo zakona, ki se ne uporablja več, izrazito sporna z vidika načel pravne varnosti in zaupanja v pravo (2. člen Ustave), in opozorila, da ni jasno, kako bi se hkrati uporabljali podzakonski predpisi obeh zakonov.<ul><li>IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.</li><li>izkazuje: E-ZPS</li><li>prebrano pri dz</li></ul></li>
+<li><code>P-ZGOS-AMANDMA</code> Kanonična trditev: Amandma PS NSi, SLS, FOKUS k 39. členu je neuporabo razširil na podzakonske predpise in druge splošne akte, izdane na podlagi ZGos-1, z obrazložitvijo, da preprečuje kolizijo, na katero je opozorila ZPS.<ul><li>IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.</li><li>izkazuje: E-NSI-AMANDMAJI</li><li>prebrano pri dz</li></ul></li>
+<li><code>P-ZGOS-JEDRO</code> Kanonična trditev: Sprejeti 42. člen še vedno določa, da se ZGos-1 od uveljavitve zakona do 31. 12. 2026 ne uporablja in da se v tem času uporablja prejšnji zakon o gostinstvu.<ul><li>IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.</li><li>izkazuje: E-SPREJETO</li><li>prebrano pri dz</li></ul></li>
+<li><code>P-ZPS-KAPICA</code> Kanonična trditev: ZPS je opozorila, da bi bilo treba hkrati z uvedbo kapice usklajeno spremeniti vse relevantne zakone o socialnih zavarovanjih, da tega v tem postopku zaradi poslovniških omejitev ni mogoče zagotoviti in da zato obstaja tveganje nejasnosti, kolizij in neskladij med prispevki in pravicami.<ul><li>IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.</li><li>izkazuje: E-ZPS</li><li>prebrano pri dz</li></ul></li>
+<li><code>P-KAPICA-NESPREMENJENA</code> Kanonična trditev: 14. člen (novi 6.a člen ZPSV) je v sprejetem besedilu enak kot v predlogu; odbor amandmaja PS Svoboda, SD in Levica Vesna k 14. členu ni sprejel.<ul><li>IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.</li><li>izkazuje: E-POROCILO-ODLOCITVE, E-PRIMERJAVA</li><li>prebrano pri dz</li></ul></li>
+<li><code>P-ENERGENTI-RAZLOG</code> Kanonična trditev: Obrazložitev amandmaja PS NSi, SLS, FOKUS k 37. členu navaja, da bo datum začetka znižane stopnje DDV za energente namesto 1. 7. 2026 določila Vlada s sklepom, ker geopolitična, varnostna in energetska nestabilnost povzroča nepredvidljivost trga in cen energentov.<ul><li>IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.</li><li>izkazuje: E-NSI-AMANDMAJI</li><li>prebrano pri dz</li></ul></li>
+<li><code>P-ENERGENTI-LAHKO</code> Kanonična trditev: Sprejeti 40. člen Vladi znižano stopnjo DDV za energente dovoljuje, ne nalaga: Vlada »lahko« s sklepom določi enkratno obdobje največ devetih mesecev.<ul><li>IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.</li><li>izkazuje: E-SPREJETO</li><li>prebrano pri dz</li></ul></li>
+<li><code>P-PO-GLASOVANJU</code> Kanonična trditev: Sprejeto besedilo se od dopolnjenega predloga razlikuje v 55. in 63. členu, kar ustreza uskladitvenemu amandmaju, ter še v treh redakcijskih navodilih (4., 17. in 26. člen) in v oštevilčenju: člene 27.a, 29.a, 33.a in 43.a zamenja zaporedno oštevilčenje od 1 do 63.<ul><li>IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.</li><li>izkazuje: E-PRIMERJAVA, E-USKLADITVENI</li><li>prebrano pri dz</li></ul></li>
+<li><code>P-NI-GLASOVANO</code> Kanonična trditev: Redakcijske spremembe v 4., 17. in 26. členu ter preštevilčenje niso vsebovani v nobenem amandmaju, o katerem sta glasovala odbor ali DZ.<ul><li>Opredelitev: Izpeljano iz omejenega pregleda, ne neodvisno preverjeno.</li><li>IZPELJANO; podlaga PREDMET: dokazi predmeta obravnave.</li><li>pregledano: E-ISKANJE-REDAKCIJA</li><li>prebrano pri dz</li></ul></li>
+<li><code>P-41-PRESTEVILCENJE</code> Kanonična trditev: Sklic »(37. člen)« v kazenski določbi je bil pravilen v predlogu in dopolnjenem predlogu in je postal napačen ob preštevilčenju pri pripravi sprejetega besedila.<ul><li>IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.</li><li>izkazuje: E-STRUKTURA</li><li>prebrano pri dz</li></ul></li>
+</ul>
+<p>Ni ugotovljeno in je tako tudi navedeno:</p>
+<ul class="items">
+<li>Ali delavcu, ki mu pogodba o zaposlitvi preneha po samem zakonu po novem 119.a členu ZDR-1, pripada odpravnina po 132. členu ZDR-1, ali je ta člen vezan na upokojitev, ki se ob takem prenehanju ne zgodi nujno? (veljavno besedilo ZDR-1 in strokovnjak za delovno pravo; dokončno delovno sodišče)</li>
+<li>Ali je začasna neuporaba že uporabljanega ZGos-1 z vrnitvijo k prejšnjemu zakonu skladna z načeloma pravne varnosti in zaupanja v pravo (2. člen Ustave)? (ustavnopravni strokovnjak; dokončno Ustavno sodišče)</li>
+<li>V katerih zakonih o socialnih zavarovanjih nastane neskladje med omejeno osnovo za prispevke in osnovo za odmero pravic, in kdo bo neskladje razreševal? (ZPIZ, ZZZS, Zavod za zaposlovanje, FURS in pristojna ministrstva; veljavna besedila prizadetih zakonov)</li>
+<li>Kdo je pripravil redakcijske spremembe in preštevilčenje po zadnjem glasovanju, na kateri podlagi Poslovnika in ali jih je kdo pregledal pred pošiljanjem besedila Državnemu svetu? (Poslovnik Državnega zbora; služba DZ, ki je pripravila besedilo (ZPS ali sektor za zakonodajo))</li>
+<li>Kakšen je pravni učinek kazenske določbe, katere sklic kaže na člen, ki ne ureja stopnje DDV, in ali bo sklic v objavljenem besedilu popravljen? (strokovnjak za prekrškovno pravo; objava zakona v Uradnem listu)</li>
+<li>Ali so amandmaji z največjimi vsebinskimi spremembami (115.a člen ZPIZ-2, 119.a člen ZDR-1, DDV za energente) imeli oceno finančnih ali drugih posledic, in ali sta jo Vlada ali ZPS pred glasovanjem presodili? (celotne obrazložitve amandmajev; magnetogram seje odbora 7. 5. 2026)</li>
+</ul>
+</section>
+<!-- /section answer -->
+<!-- section trace -->
+<section id="trace">
+<h2>Sledljivost</h2>
+<p>Izjava v odgovoru, trditev, ki jo izraža, njena podlaga, pripadajoči dokazi z izvorom in dovoljenim sklepom, postopek pridobitve dokazov ter vprašanje, ki mu je postopek služil. Sled je mogoče brati nazaj od vsakega stavka odgovora.</p>
+<table>
+<thead><tr><th>izjava</th><th>opredelitev</th><th>trditev</th><th>podlaga</th><th>dokazi</th><th>prek</th><th>za vprašanje</th></tr></thead>
+<tbody>
+<tr><td>Kanonična trditev: Vseh 18 vsebinskih sprememb med predlogom in sprejetim besedilom je v besedilo prišlo z amandmaji: 16 z amandmaji PS NSi, SLS, FOKUS, ki jih je sprejel odbor, ena z amandmajem Odbora k 45. členu predloga in ena z uskladitvenim amandmajem k 51. členu predloga.</td><td></td><td><code>P-IZVOR-18</code></td><td>PREDMET</td><td>E-POROCILO-ODLOCITVE (PREDMET, OPAZOVANJE, izkazuje)</td><td>V-IZVOR PRIDOBI DOKAZE</td><td></td></tr>
+<tr><td>Kanonična trditev: Vseh 18 vsebinskih sprememb med predlogom in sprejetim besedilom je v besedilo prišlo z amandmaji: 16 z amandmaji PS NSi, SLS, FOKUS, ki jih je sprejel odbor, ena z amandmajem Odbora k 45. členu predloga in ena z uskladitvenim amandmajem k 51. členu predloga.</td><td></td><td><code>P-IZVOR-18</code></td><td>PREDMET</td><td>E-PRIMERJAVA (PREDMET, OPAZOVANJE, izkazuje)</td><td>V-IZVOR PRIDOBI DOKAZE</td><td></td></tr>
+<tr><td>Kanonična trditev: Vseh 18 vsebinskih sprememb med predlogom in sprejetim besedilom je v besedilo prišlo z amandmaji: 16 z amandmaji PS NSi, SLS, FOKUS, ki jih je sprejel odbor, ena z amandmajem Odbora k 45. členu predloga in ena z uskladitvenim amandmajem k 51. členu predloga.</td><td></td><td><code>P-IZVOR-18</code></td><td>PREDMET</td><td>E-USKLADITVENI (PREDMET, OPAZOVANJE, izkazuje)</td><td></td><td></td></tr>
+<tr><td>Kanonična trditev: Odbor je 7. 5. 2026 sprejel amandmaje PS NSi, SLS, FOKUS k 1., 2., 4., 15., 19.–29., 31., 32., 34., 35., 37., 39., 42., 49., 52., 53., 54. in 59. členu ter za nove 27.a, 29.a, 33.a in 43.a člen, in amandma Odbora k 45. členu; nobenega amandmaja PS Svoboda, SD ali Levica Vesna ni sprejel.</td><td></td><td><code>P-ODBOR-SPREJEL</code></td><td>PREDMET</td><td>E-POROCILO-ODLOCITVE (PREDMET, OPAZOVANJE, izkazuje)</td><td>V-IZVOR PRIDOBI DOKAZE</td><td></td></tr>
+<tr><td>Kanonična trditev: Odbor je o vseh členih skupaj glasoval z 9 glasovi za in 0 proti, potem ko so PS Svoboda, SD in Levica Vesna po slabih petih urah razprave napovedale obstrukcijo.</td><td></td><td><code>P-ODBOR-GLASOVANJE</code></td><td>PREDMET</td><td>E-POROCILO-SEJA (PREDMET, OPAZOVANJE, izkazuje)</td><td></td><td></td></tr>
+<tr><td>Kanonična trditev: Vsi datirani amandmaji v pregledu amandmajev so bili vloženi 6. ali 7. 5. 2026; odbor je zasedal 7. 5. 2026 od 9. ure; poročilo z dopolnjenim predlogom nosi elektronski podpis dokumentalista DZ z dne 11. 5. 2026 ob 8.41; DZ je zakon sprejel 11. 5. 2026 ob 19.29.</td><td></td><td><code>P-ROKI</code></td><td>PREDMET</td><td>E-PREGLED (PREDMET, OPAZOVANJE, izkazuje)</td><td></td><td></td></tr>
+<tr><td>Kanonična trditev: Vsi datirani amandmaji v pregledu amandmajev so bili vloženi 6. ali 7. 5. 2026; odbor je zasedal 7. 5. 2026 od 9. ure; poročilo z dopolnjenim predlogom nosi elektronski podpis dokumentalista DZ z dne 11. 5. 2026 ob 8.41; DZ je zakon sprejel 11. 5. 2026 ob 19.29.</td><td></td><td><code>P-ROKI</code></td><td>PREDMET</td><td>E-POROCILO-SEJA (PREDMET, OPAZOVANJE, izkazuje)</td><td></td><td></td></tr>
+<tr><td>Kanonična trditev: Vsi datirani amandmaji v pregledu amandmajev so bili vloženi 6. ali 7. 5. 2026; odbor je zasedal 7. 5. 2026 od 9. ure; poročilo z dopolnjenim predlogom nosi elektronski podpis dokumentalista DZ z dne 11. 5. 2026 ob 8.41; DZ je zakon sprejel 11. 5. 2026 ob 19.29.</td><td></td><td><code>P-ROKI</code></td><td>PREDMET</td><td>E-GLASOVANJA (PREDMET, OPAZOVANJE, izkazuje)</td><td></td><td></td></tr>
+<tr><td>Kanonična trditev: Na seji DZ 11. 5. 2026 je bil od amandmajev k dopolnjenemu predlogu sprejet le uskladitveni amandma k 51. in 59. členu (47 za, 35 proti); vsi drugi glasovani amandmaji so bili zavrnjeni, PS NSi, SLS, FOKUS pa je svoje amandmaje k 24., 35., 51. in 59. členu umaknila.</td><td></td><td><code>P-SEJA-DZ</code></td><td>PREDMET</td><td>E-GLASOVANJA (PREDMET, OPAZOVANJE, izkazuje)</td><td></td><td></td></tr>
+<tr><td>Kanonična trditev: Na seji DZ 11. 5. 2026 je bil od amandmajev k dopolnjenemu predlogu sprejet le uskladitveni amandma k 51. in 59. členu (47 za, 35 proti); vsi drugi glasovani amandmaji so bili zavrnjeni, PS NSi, SLS, FOKUS pa je svoje amandmaje k 24., 35., 51. in 59. členu umaknila.</td><td></td><td><code>P-SEJA-DZ</code></td><td>PREDMET</td><td>E-UMIK (PREDMET, OPAZOVANJE, izkazuje)</td><td></td><td></td></tr>
+<tr><td>Kanonična trditev: Obrazložitve amandmajev PS NSi, SLS, FOKUS se pri 2., 4., 23., 24., 25., 26., 27., 28., 29., 31., 34., 39., 42., 53. in 54. členu predloga sklicujejo na mnenje ZPS; pri 1., 15., 19., 20., 21., 22., 32., 35., 37., 49. in 52. členu ter pri novih 27.a, 29.a, 33.a in 43.a členu se nanj ne sklicujejo.</td><td></td><td><code>P-OBRAZLOZITVE-ZPS</code></td><td>PREDMET</td><td>E-NSI-AMANDMAJI (PREDMET, OPAZOVANJE, izkazuje)</td><td></td><td></td></tr>
+<tr><td>Kanonična trditev: Po poročilu odbora je predstavnica ZPS na seji ocenila, da vloženi amandmaji ne odpravljajo ključnih sistemskih, ustavnopravnih in zakonodajno-tehničnih pomanjkljivosti predloga.</td><td></td><td><code>P-ZPS-NA-ODBORU</code></td><td>PREDMET</td><td>E-POROCILO-SEJA (PREDMET, OPAZOVANJE, izkazuje)</td><td></td><td></td></tr>
+<tr><td>Kanonična trditev: ZPS je zapisala, da je omejitev na stanovanjsko hišo z največ dvema stanovanjema s pripadajočim zemljiščem prevzeta iz 96. člena ZDoh-2, ki ureja drugo materijo, in predlagala, da se rešitev ponovno prouči.</td><td></td><td><code>P-ZPS-96</code></td><td>PREDMET</td><td>E-ZPS (PREDMET, OPAZOVANJE, izkazuje)</td><td>V-ZPS PRIDOBI DOKAZE</td><td></td></tr>
+<tr><td>Kanonična trditev: Amandma PS NSi, SLS, FOKUS k 4. členu je to omejitev črtal z obrazložitvijo, da sledi opozorilu ZPS; v sprejetem besedilu je ni.</td><td></td><td><code>P-96-CRTANO</code></td><td>PREDMET</td><td>E-NSI-AMANDMAJI (PREDMET, OPAZOVANJE, izkazuje)</td><td></td><td></td></tr>
+<tr><td>Kanonična trditev: Amandma PS NSi, SLS, FOKUS k 4. členu je to omejitev črtal z obrazložitvijo, da sledi opozorilu ZPS; v sprejetem besedilu je ni.</td><td></td><td><code>P-96-CRTANO</code></td><td>PREDMET</td><td>E-PRIMERJAVA (PREDMET, OPAZOVANJE, izkazuje)</td><td>V-IZVOR PRIDOBI DOKAZE</td><td></td></tr>
+<tr><td>Kanonična trditev: ZPS je opozorila, da vključitev zgolj brezglutenskih izdelkov, ne pa drugih izdelkov za posebne zdravstvene, presnovne ali fiziološke potrebe, odpira vprašanje skladnosti z načelom enakosti iz drugega odstavka 14. člena Ustave.</td><td></td><td><code>P-ZPS-ENAKOST</code></td><td>PREDMET</td><td>E-ZPS (PREDMET, OPAZOVANJE, izkazuje)</td><td>V-ZPS PRIDOBI DOKAZE</td><td></td></tr>
+<tr><td>Kanonična trditev: Amandmaja PS NSi, SLS, FOKUS k 25. in 26. členu sta brezglutenske izdelke nadomestila s širšo opredelitvijo izdelkov za posebne zdravstvene, presnovne ali fiziološke potrebe z obrazložitvijo, da upoštevata pripombo ZPS; tako se glasi sprejeto besedilo.</td><td></td><td><code>P-ZIVILA-RAZSIRJENO</code></td><td>PREDMET</td><td>E-NSI-AMANDMAJI (PREDMET, OPAZOVANJE, izkazuje)</td><td></td><td></td></tr>
+<tr><td>Kanonična trditev: Amandmaja PS NSi, SLS, FOKUS k 25. in 26. členu sta brezglutenske izdelke nadomestila s širšo opredelitvijo izdelkov za posebne zdravstvene, presnovne ali fiziološke potrebe z obrazložitvijo, da upoštevata pripombo ZPS; tako se glasi sprejeto besedilo.</td><td></td><td><code>P-ZIVILA-RAZSIRJENO</code></td><td>PREDMET</td><td>E-PRIMERJAVA (PREDMET, OPAZOVANJE, izkazuje)</td><td>V-IZVOR PRIDOBI DOKAZE</td><td></td></tr>
+<tr><td>Kanonična trditev: ZPS je v mnenju zapisala, da določitev odpravnine po 108. členu ZDR-1 v predlaganem 119.a členu ni razumljiva, ni obrazložena in je v nasprotju z ZDR-1, ter opozorila, da 132. člen ZDR-1 določa odpravnino ob upokojitvi.</td><td></td><td><code>P-ZPS-108</code></td><td>PREDMET</td><td>E-ZPS (PREDMET, OPAZOVANJE, izkazuje)</td><td>V-ZPS PRIDOBI DOKAZE</td><td></td></tr>
+<tr><td>Kanonična trditev: Predlog je v 119.a členu ZDR-1 določal, da delavcu ob prenehanju pogodbe pripada odpravnina po 108. členu ZDR-1; sprejeto besedilo odpravnine ne omenja nikjer.</td><td></td><td><code>P-108-CRTANO</code></td><td>PREDMET</td><td>E-PRIMERJAVA (PREDMET, OPAZOVANJE, izkazuje)</td><td>V-IZVOR PRIDOBI DOKAZE</td><td></td></tr>
+<tr><td>Kanonična trditev: Predlog je v 119.a členu ZDR-1 določal, da delavcu ob prenehanju pogodbe pripada odpravnina po 108. členu ZDR-1; sprejeto besedilo odpravnine ne omenja nikjer.</td><td></td><td><code>P-108-CRTANO</code></td><td>PREDMET</td><td>E-ISKANJE-ODPRAVNINA (PREDMET, ISKANJE, pregledano)</td><td></td><td></td></tr>
+<tr><td>Kanonična trditev: Obrazložitev amandmaja PS NSi, SLS, FOKUS k 24. členu navaja, da delavcu tako kot v veljavni ureditvi ob upokojitvi pripada odpravnina v skladu s 132. členom ZDR-1 v višini dveh povprečnih mesečnih plač.</td><td></td><td><code>P-NSI-132-NAVEDBA</code></td><td>PREDMET</td><td>E-NSI-AMANDMAJI (PREDMET, OPAZOVANJE, izkazuje)</td><td></td><td></td></tr>
+<tr><td>Kanonična trditev: ZPS je pri prehodni določbi o prenehanju delovnega razmerja zapisala, da ni povsem jasno, ali delavec dobi odpravnino po 132. členu ZDR-1, kot splošno velja ob odhodu v upokojitev.</td><td></td><td><code>P-ZPS-132-NEJASNO</code></td><td>PREDMET</td><td>E-ZPS (PREDMET, OPAZOVANJE, izkazuje)</td><td>V-ZPS PRIDOBI DOKAZE</td><td></td></tr>
+<tr><td>Kanonična trditev: Delavcu, ki mu pogodba o zaposlitvi preneha po samem zakonu po novem 119.a členu ZDR-1, pripada odpravnina po 132. členu ZDR-1.</td><td>Trditev je navedena, ni pa neodvisno ugotovljena.</td><td><code>P-132-VELJA</code></td><td>PREDMET</td><td>E-NSI-132 (PREDMET, DOKUMENTACIJA, navaja)</td><td></td><td></td></tr>
+<tr><td>Kanonična trditev: ZPS je ocenila, da je določba, ki začasno ustavi uporabo že uporabljanega ZGos-1 in določi uporabo zakona, ki se ne uporablja več, izrazito sporna z vidika načel pravne varnosti in zaupanja v pravo (2. člen Ustave), in opozorila, da ni jasno, kako bi se hkrati uporabljali podzakonski predpisi obeh zakonov.</td><td></td><td><code>P-ZPS-ZGOS</code></td><td>PREDMET</td><td>E-ZPS (PREDMET, OPAZOVANJE, izkazuje)</td><td>V-ZPS PRIDOBI DOKAZE</td><td></td></tr>
+<tr><td>Kanonična trditev: Amandma PS NSi, SLS, FOKUS k 39. členu je neuporabo razširil na podzakonske predpise in druge splošne akte, izdane na podlagi ZGos-1, z obrazložitvijo, da preprečuje kolizijo, na katero je opozorila ZPS.</td><td></td><td><code>P-ZGOS-AMANDMA</code></td><td>PREDMET</td><td>E-NSI-AMANDMAJI (PREDMET, OPAZOVANJE, izkazuje)</td><td></td><td></td></tr>
+<tr><td>Kanonična trditev: Sprejeti 42. člen še vedno določa, da se ZGos-1 od uveljavitve zakona do 31. 12. 2026 ne uporablja in da se v tem času uporablja prejšnji zakon o gostinstvu.</td><td></td><td><code>P-ZGOS-JEDRO</code></td><td>PREDMET</td><td>E-SPREJETO (PREDMET, OPAZOVANJE, izkazuje)</td><td></td><td></td></tr>
+<tr><td>Kanonična trditev: ZPS je opozorila, da bi bilo treba hkrati z uvedbo kapice usklajeno spremeniti vse relevantne zakone o socialnih zavarovanjih, da tega v tem postopku zaradi poslovniških omejitev ni mogoče zagotoviti in da zato obstaja tveganje nejasnosti, kolizij in neskladij med prispevki in pravicami.</td><td></td><td><code>P-ZPS-KAPICA</code></td><td>PREDMET</td><td>E-ZPS (PREDMET, OPAZOVANJE, izkazuje)</td><td>V-ZPS PRIDOBI DOKAZE</td><td></td></tr>
+<tr><td>Kanonična trditev: 14. člen (novi 6.a člen ZPSV) je v sprejetem besedilu enak kot v predlogu; odbor amandmaja PS Svoboda, SD in Levica Vesna k 14. členu ni sprejel.</td><td></td><td><code>P-KAPICA-NESPREMENJENA</code></td><td>PREDMET</td><td>E-PRIMERJAVA (PREDMET, OPAZOVANJE, izkazuje)</td><td>V-IZVOR PRIDOBI DOKAZE</td><td></td></tr>
+<tr><td>Kanonična trditev: 14. člen (novi 6.a člen ZPSV) je v sprejetem besedilu enak kot v predlogu; odbor amandmaja PS Svoboda, SD in Levica Vesna k 14. členu ni sprejel.</td><td></td><td><code>P-KAPICA-NESPREMENJENA</code></td><td>PREDMET</td><td>E-POROCILO-ODLOCITVE (PREDMET, OPAZOVANJE, izkazuje)</td><td>V-IZVOR PRIDOBI DOKAZE</td><td></td></tr>
+<tr><td>Kanonična trditev: Obrazložitev amandmaja PS NSi, SLS, FOKUS k 37. členu navaja, da bo datum začetka znižane stopnje DDV za energente namesto 1. 7. 2026 določila Vlada s sklepom, ker geopolitična, varnostna in energetska nestabilnost povzroča nepredvidljivost trga in cen energentov.</td><td></td><td><code>P-ENERGENTI-RAZLOG</code></td><td>PREDMET</td><td>E-NSI-AMANDMAJI (PREDMET, OPAZOVANJE, izkazuje)</td><td></td><td></td></tr>
+<tr><td>Kanonična trditev: Sprejeti 40. člen Vladi znižano stopnjo DDV za energente dovoljuje, ne nalaga: Vlada »lahko« s sklepom določi enkratno obdobje največ devetih mesecev.</td><td></td><td><code>P-ENERGENTI-LAHKO</code></td><td>PREDMET</td><td>E-SPREJETO (PREDMET, OPAZOVANJE, izkazuje)</td><td></td><td></td></tr>
+<tr><td>Kanonična trditev: Sprejeto besedilo se od dopolnjenega predloga razlikuje v 55. in 63. členu, kar ustreza uskladitvenemu amandmaju, ter še v treh redakcijskih navodilih (4., 17. in 26. člen) in v oštevilčenju: člene 27.a, 29.a, 33.a in 43.a zamenja zaporedno oštevilčenje od 1 do 63.</td><td></td><td><code>P-PO-GLASOVANJU</code></td><td>PREDMET</td><td>E-PRIMERJAVA (PREDMET, OPAZOVANJE, izkazuje)</td><td>V-IZVOR PRIDOBI DOKAZE</td><td></td></tr>
+<tr><td>Kanonična trditev: Sprejeto besedilo se od dopolnjenega predloga razlikuje v 55. in 63. členu, kar ustreza uskladitvenemu amandmaju, ter še v treh redakcijskih navodilih (4., 17. in 26. člen) in v oštevilčenju: člene 27.a, 29.a, 33.a in 43.a zamenja zaporedno oštevilčenje od 1 do 63.</td><td></td><td><code>P-PO-GLASOVANJU</code></td><td>PREDMET</td><td>E-USKLADITVENI (PREDMET, OPAZOVANJE, izkazuje)</td><td></td><td></td></tr>
+<tr><td>Kanonična trditev: Redakcijske spremembe v 4., 17. in 26. členu ter preštevilčenje niso vsebovani v nobenem amandmaju, o katerem sta glasovala odbor ali DZ.</td><td>Izpeljano iz omejenega pregleda, ne neodvisno preverjeno.</td><td><code>P-NI-GLASOVANO</code></td><td>PREDMET</td><td>E-ISKANJE-REDAKCIJA (PREDMET, ISKANJE, pregledano)</td><td></td><td></td></tr>
+<tr><td>Kanonična trditev: Sklic »(37. člen)« v kazenski določbi je bil pravilen v predlogu in dopolnjenem predlogu in je postal napačen ob preštevilčenju pri pripravi sprejetega besedila.</td><td></td><td><code>P-41-PRESTEVILCENJE</code></td><td>PREDMET</td><td>E-STRUKTURA (PREDMET, OPAZOVANJE, izkazuje)</td><td></td><td></td></tr>
+</tbody>
+</table>
+</section>
+<!-- /section trace -->
+</main>
+<footer>Ustvarjeno iz zapisa poizvedbe z orodjem semantic-core. Če se ta stran in zapis razlikujeta, velja zapis; stran je treba znova ustvariti. <span class="provenance">Ustvarjeno iz modela <code>sha256:1ba69e5a147fe6ee3373fec62d3463a238e0ea2640053d8023d27bb3989e0850</code> z orodjem nepripeto drevo semantic-core.</span></footer>
+</html>

@@ -1,0 +1,26 @@
+{
+  "candidateTreeHash": "sha256:573f25240fc90ea81b81cac5f00f350500da2803a21047742cf5c880b058192d",
+  "originalInquirySha256": "f5da9742a22d0998734e892378d75e69b1e57cea59276653376c376e287f270d",
+  "legacy": {
+    "builds": true,
+    "renderIdenticalToCommitted": true
+  },
+  "strictProbe": {
+    "claims": 16,
+    "authoredAccepted": 0,
+    "canonicalAccepted": 16
+  },
+  "strictCandidate": {
+    "answerClaims": 26,
+    "qualified": [
+      "P-132-VELJA:REPORTED",
+      "P-NI-GLASOVANO:INFERRED_FROM_SEARCH"
+    ]
+  },
+  "outputs": {
+    "amendment-inquiry.strict.json": "fd1dd2c9fbf5df8db601b5682872d1920af94dfac75f1bcf6aa322bf72626ad8",
+    "amendment-inquiry.strict.md": "67fe4926922ace362cb8b6fe70c9c718db0a206ac2a96eb787bfd4e847c86653",
+    "amendment-inquiry.strict.html": "a94761effd0207c449121c43923f8c1a4891a3e14b3c09e86f0bfecef2c74a26",
+    "probe.json": "d97fe86ded2e9faea8dca1b8cda030611f6cf3aaeff198fd23d0b90bf04972b7"
+  }
+}

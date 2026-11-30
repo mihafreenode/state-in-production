@@ -12,6 +12,11 @@ run validation. The pin remains at the baseline recorded in `semantic-core.pin.m
 
 ## 1. Hedge words are English only
 
+**Status, 30 November 2026.** Corrected upstream in `7b8b3fe` (PR #1 and #2): an inquiry
+may declare `language`, and hedges become controlled qualifications. Not yet in our pin;
+the update and the migration it implies are proposed in
+[`proposals/semantic-core-pin-7b8b3fe`](proposals/semantic-core-pin-7b8b3fe/README.md).
+
 **Problem.** An inquiry's answer may state an unsupported proposition only if the sentence
 says so, using one of the words in `QUALIFIERS` (`semantic-core/src/reconnaissance/draft.ts`):
 "not established", "unresolved", "disputed" and so on. The list is English. The method's
@@ -39,6 +44,9 @@ answer, grounded"), while the project's presentation language is Slovenian. Less
 the document is a reviewer's artefact, and the case study writes its own Slovenian summary.
 
 ## 2. A parliamentary record establishes a decision by conferred standing
+
+**Status, 30 November 2026.** Still open. Upstream recorded a neutral witness for it
+(`docs/inquiry/conferred-standing.md` at `7b8b3fe`) and left the question open.
 
 **Problem.** The evidence kinds license what a source can establish: documentation
 asserts, an observation demonstrates. The committee's report is the official record of

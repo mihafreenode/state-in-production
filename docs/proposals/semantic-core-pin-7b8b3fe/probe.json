@@ -1,0 +1,178 @@
+[
+  {
+    "proposition": "P-IZVOR-18",
+    "authoredText": "Vseh 18 vsebinskih sprememb med predlogom in sprejetim zakonom izvira iz amandmajev: 16 jih je vnesla PS NSi, SLS, FOKUS, eno amandma Odbora in eno uskladitveni amandma na seji DZ.",
+    "canonical": "Vseh 18 vsebinskih sprememb med predlogom in sprejetim besedilom je v besedilo prišlo z amandmaji: 16 z amandmaji PS NSi, SLS, FOKUS, ki jih je sprejel odbor, ena z amandmajem Odbora k 45. členu predloga in ena z uskladitvenim amandmajem k 51. členu predloga.",
+    "authoredAccepted": false,
+    "authoredRefusal": "Answer on \"P-IZVOR-18\" must use its exact canonical proposition or controlled qualification. Free prose is not checked for entailment; record additional propositions separately.",
+    "canonicalAccepted": true,
+    "qualificationsAccepted": [
+      "REPORTED"
+    ]
+  },
+  {
+    "proposition": "P-ODBOR-SPREJEL",
+    "authoredText": "Odbor je sprejel vse amandmaje PS NSi, SLS, FOKUS in nobenega od amandmajev PS Svoboda, SD in Levica Vesna.",
+    "canonical": "Odbor je 7. 5. 2026 sprejel amandmaje PS NSi, SLS, FOKUS k 1., 2., 4., 15., 19.–29., 31., 32., 34., 35., 37., 39., 42., 49., 52., 53., 54. in 59. členu ter za nove 27.a, 29.a, 33.a in 43.a člen, in amandma Odbora k 45. členu; nobenega amandmaja PS Svoboda, SD ali Levica Vesna ni sprejel.",
+    "authoredAccepted": false,
+    "authoredRefusal": "Answer on \"P-ODBOR-SPREJEL\" must use its exact canonical proposition or controlled qualification. Free prose is not checked for entailment; record additional propositions separately.",
+    "canonicalAccepted": true,
+    "qualificationsAccepted": [
+      "REPORTED"
+    ]
+  },
+  {
+    "proposition": "P-ODBOR-GLASOVANJE",
+    "authoredText": "O členih je odbor glasoval z 9 glasovi za in 0 proti, potem ko so opozicijske poslanske skupine po slabih petih urah razprave napovedale obstrukcijo.",
+    "canonical": "Odbor je o vseh členih skupaj glasoval z 9 glasovi za in 0 proti, potem ko so PS Svoboda, SD in Levica Vesna po slabih petih urah razprave napovedale obstrukcijo.",
+    "authoredAccepted": false,
+    "authoredRefusal": "Answer on \"P-ODBOR-GLASOVANJE\" must use its exact canonical proposition or controlled qualification. Free prose is not checked for entailment; record additional propositions separately.",
+    "canonicalAccepted": true,
+    "qualificationsAccepted": [
+      "REPORTED"
+    ]
+  },
+  {
+    "proposition": "P-ROKI",
+    "authoredText": "Amandmaji so bili vloženi 6. in 7. maja, odbor je zasedal 7. maja, poročilo je podpisano 11. maja ob 8.41, zakon je bil sprejet istega dne ob 19.29.",
+    "canonical": "Vsi datirani amandmaji v pregledu amandmajev so bili vloženi 6. ali 7. 5. 2026; odbor je zasedal 7. 5. 2026 od 9. ure; poročilo z dopolnjenim predlogom nosi elektronski podpis dokumentalista DZ z dne 11. 5. 2026 ob 8.41; DZ je zakon sprejel 11. 5. 2026 ob 19.29.",
+    "authoredAccepted": false,
+    "authoredRefusal": "Answer on \"P-ROKI\" must use its exact canonical proposition or controlled qualification. Free prose is not checked for entailment; record additional propositions separately.",
+    "canonicalAccepted": true,
+    "qualificationsAccepted": [
+      "REPORTED"
+    ]
+  },
+  {
+    "proposition": "P-SEJA-DZ",
+    "authoredText": "Na seji DZ je bil od amandmajev sprejet le uskladitveni; PS NSi, SLS, FOKUS je štiri svoje amandmaje umaknila.",
+    "canonical": "Na seji DZ 11. 5. 2026 je bil od amandmajev k dopolnjenemu predlogu sprejet le uskladitveni amandma k 51. in 59. členu (47 za, 35 proti); vsi drugi glasovani amandmaji so bili zavrnjeni, PS NSi, SLS, FOKUS pa je svoje amandmaje k 24., 35., 51. in 59. členu umaknila.",
+    "authoredAccepted": false,
+    "authoredRefusal": "Answer on \"P-SEJA-DZ\" must use its exact canonical proposition or controlled qualification. Free prose is not checked for entailment; record additional propositions separately.",
+    "canonicalAccepted": true,
+    "qualificationsAccepted": [
+      "REPORTED"
+    ]
+  },
+  {
+    "proposition": "P-OBRAZLOZITVE-ZPS",
+    "authoredText": "Obrazložitve amandmajev se pri 15 členih predloga sklicujejo na mnenje ZPS, pri drugih ne.",
+    "canonical": "Obrazložitve amandmajev PS NSi, SLS, FOKUS se pri 2., 4., 23., 24., 25., 26., 27., 28., 29., 31., 34., 39., 42., 53. in 54. členu predloga sklicujejo na mnenje ZPS; pri 1., 15., 19., 20., 21., 22., 32., 35., 37., 49. in 52. členu ter pri novih 27.a, 29.a, 33.a in 43.a členu se nanj ne sklicujejo.",
+    "authoredAccepted": false,
+    "authoredRefusal": "Answer on \"P-OBRAZLOZITVE-ZPS\" must use its exact canonical proposition or controlled qualification. Free prose is not checked for entailment; record additional propositions separately.",
+    "canonicalAccepted": true,
+    "qualificationsAccepted": [
+      "REPORTED"
+    ]
+  },
+  {
+    "proposition": "P-ZPS-NA-ODBORU",
+    "authoredText": "Po poročilu odbora je ZPS na seji ocenila, da amandmaji ključnih sistemskih, ustavnopravnih in zakonodajno-tehničnih pomanjkljivosti ne odpravljajo.",
+    "canonical": "Po poročilu odbora je predstavnica ZPS na seji ocenila, da vloženi amandmaji ne odpravljajo ključnih sistemskih, ustavnopravnih in zakonodajno-tehničnih pomanjkljivosti predloga.",
+    "authoredAccepted": false,
+    "authoredRefusal": "Answer on \"P-ZPS-NA-ODBORU\" must use its exact canonical proposition or controlled qualification. Free prose is not checked for entailment; record additional propositions separately.",
+    "canonicalAccepted": true,
+    "qualificationsAccepted": [
+      "REPORTED"
+    ]
+  },
+  {
+    "proposition": "P-96-CRTANO",
+    "authoredText": "Opozorilo ZPS o omejitvi pri najemninah, prevzeti iz 96. člena ZDoh-2, je amandma upošteval: omejitev je črtana.",
+    "canonical": "Amandma PS NSi, SLS, FOKUS k 4. členu je to omejitev črtal z obrazložitvijo, da sledi opozorilu ZPS; v sprejetem besedilu je ni.",
+    "authoredAccepted": false,
+    "authoredRefusal": "Answer on \"P-96-CRTANO\" must use its exact canonical proposition or controlled qualification. Free prose is not checked for entailment; record additional propositions separately.",
+    "canonicalAccepted": true,
+    "qualificationsAccepted": [
+      "REPORTED"
+    ]
+  },
+  {
+    "proposition": "P-ZIVILA-RAZSIRJENO",
+    "authoredText": "Opozorilo ZPS o neenaki obravnavi pri DDV na živila je amandma upošteval z razširitvijo na vse izdelke za posebne prehranske potrebe.",
+    "canonical": "Amandmaja PS NSi, SLS, FOKUS k 25. in 26. členu sta brezglutenske izdelke nadomestila s širšo opredelitvijo izdelkov za posebne zdravstvene, presnovne ali fiziološke potrebe z obrazložitvijo, da upoštevata pripombo ZPS; tako se glasi sprejeto besedilo.",
+    "authoredAccepted": false,
+    "authoredRefusal": "Answer on \"P-ZIVILA-RAZSIRJENO\" must use its exact canonical proposition or controlled qualification. Free prose is not checked for entailment; record additional propositions separately.",
+    "canonicalAccepted": true,
+    "qualificationsAccepted": [
+      "REPORTED"
+    ]
+  },
+  {
+    "proposition": "P-108-CRTANO",
+    "authoredText": "Odpravnino po 108. členu ZDR-1, ki jo je ZPS označila za nerazumljivo, je amandma črtal; sprejeti zakon odpravnine ne omenja.",
+    "canonical": "Predlog je v 119.a členu ZDR-1 določal, da delavcu ob prenehanju pogodbe pripada odpravnina po 108. členu ZDR-1; sprejeto besedilo odpravnine ne omenja nikjer.",
+    "authoredAccepted": false,
+    "authoredRefusal": "Answer on \"P-108-CRTANO\" must use its exact canonical proposition or controlled qualification. Free prose is not checked for entailment; record additional propositions separately.",
+    "canonicalAccepted": true,
+    "qualificationsAccepted": [
+      "REPORTED"
+    ]
+  },
+  {
+    "proposition": "P-132-VELJA",
+    "authoredText": "Da delavcu namesto tega pripada odpravnina po 132. členu ZDR-1, trdi obrazložitev amandmaja; v zakonu tega ni, ZPS je isto vprašanje označila kot nejasno in ostaja odprto.",
+    "canonical": "Delavcu, ki mu pogodba o zaposlitvi preneha po samem zakonu po novem 119.a členu ZDR-1, pripada odpravnina po 132. členu ZDR-1.",
+    "authoredAccepted": false,
+    "authoredRefusal": "Answer on \"P-132-VELJA\" must use its exact canonical proposition or controlled qualification. Free prose is not checked for entailment; record additional propositions separately.",
+    "canonicalAccepted": true,
+    "qualificationsAccepted": [
+      "REPORTED"
+    ]
+  },
+  {
+    "proposition": "P-ZGOS-AMANDMA",
+    "authoredText": "Pri ZGos-1 je amandma odgovoril na opozorilo o koliziji podzakonskih predpisov z razširitvijo neuporabe nanje.",
+    "canonical": "Amandma PS NSi, SLS, FOKUS k 39. členu je neuporabo razširil na podzakonske predpise in druge splošne akte, izdane na podlagi ZGos-1, z obrazložitvijo, da preprečuje kolizijo, na katero je opozorila ZPS.",
+    "authoredAccepted": false,
+    "authoredRefusal": "Answer on \"P-ZGOS-AMANDMA\" must use its exact canonical proposition or controlled qualification. Free prose is not checked for entailment; record additional propositions separately.",
+    "canonicalAccepted": true,
+    "qualificationsAccepted": [
+      "REPORTED"
+    ]
+  },
+  {
+    "proposition": "P-ZGOS-JEDRO",
+    "authoredText": "Začasna neuporaba že uporabljanega ZGos-1, ki jo je ZPS ocenila kot izrazito sporno s stališča pravne varnosti, je v sprejetem zakonu ostala.",
+    "canonical": "Sprejeti 42. člen še vedno določa, da se ZGos-1 od uveljavitve zakona do 31. 12. 2026 ne uporablja in da se v tem času uporablja prejšnji zakon o gostinstvu.",
+    "authoredAccepted": false,
+    "authoredRefusal": "Answer on \"P-ZGOS-JEDRO\" must use its exact canonical proposition or controlled qualification. Free prose is not checked for entailment; record additional propositions separately.",
+    "canonicalAccepted": true,
+    "qualificationsAccepted": [
+      "REPORTED"
+    ]
+  },
+  {
+    "proposition": "P-KAPICA-NESPREMENJENA",
+    "authoredText": "Člen o kapici je ostal nespremenjen, čeprav je ZPS opozorila, da bi zahteval usklajene spremembe drugih zakonov o socialnih zavarovanjih.",
+    "canonical": "14. člen (novi 6.a člen ZPSV) je v sprejetem besedilu enak kot v predlogu; odbor amandmaja PS Svoboda, SD in Levica Vesna k 14. členu ni sprejel.",
+    "authoredAccepted": false,
+    "authoredRefusal": "Answer on \"P-KAPICA-NESPREMENJENA\" must use its exact canonical proposition or controlled qualification. Free prose is not checked for entailment; record additional propositions separately.",
+    "canonicalAccepted": true,
+    "qualificationsAccepted": [
+      "REPORTED"
+    ]
+  },
+  {
+    "proposition": "P-ENERGENTI-LAHKO",
+    "authoredText": "Znižana stopnja DDV za energente je iz obveznosti z določenimi datumi postala pooblastilo Vladi, ki ga lahko uporabi s sklepom.",
+    "canonical": "Sprejeti 40. člen Vladi znižano stopnjo DDV za energente dovoljuje, ne nalaga: Vlada »lahko« s sklepom določi enkratno obdobje največ devetih mesecev.",
+    "authoredAccepted": false,
+    "authoredRefusal": "Answer on \"P-ENERGENTI-LAHKO\" must use its exact canonical proposition or controlled qualification. Free prose is not checked for entailment; record additional propositions separately.",
+    "canonicalAccepted": true,
+    "qualificationsAccepted": [
+      "REPORTED"
+    ]
+  },
+  {
+    "proposition": "P-NI-GLASOVANO",
+    "authoredText": "Po zadnjem glasovanju je bilo besedilo še redakcijsko spremenjeno in preštevilčeno, česar ne vsebuje noben izglasovan amandma; v tem koraku je nastal napačen sklic v 41. členu.",
+    "canonical": "Redakcijske spremembe v 4., 17. in 26. členu ter preštevilčenje niso vsebovani v nobenem amandmaju, o katerem sta glasovala odbor ali DZ.",
+    "authoredAccepted": false,
+    "authoredRefusal": "Answer on \"P-NI-GLASOVANO\" must use its exact canonical proposition or controlled qualification. Free prose is not checked for entailment; record additional propositions separately.",
+    "canonicalAccepted": true,
+    "qualificationsAccepted": [
+      "INFERRED_FROM_SEARCH"
+    ]
+  }
+]

@@ -10,7 +10,7 @@ SPDX-FileCopyrightText = "2026 Miha Pirnat"
 SPDX-License-Identifier = "CC-BY-4.0"
 
 [[annotations]]
-path = ["tools/**", "case-studies/*/tools/**", "case-studies/*/analysis/**", "docs/reviews/*/*.mjs"]
+path = ["tools/**", "case-studies/*/tools/**", "case-studies/*/analysis/**", "docs/reviews/*/*.mjs", "docs/proposals/*/*.mjs"]
 precedence = "override"
 SPDX-FileCopyrightText = "2026 Miha Pirnat"
 SPDX-License-Identifier = "MIT"
