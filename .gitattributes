@@ -1,2 +1,10 @@
+# Project files are stored and checked out with LF, so a recorded sha256 of a file
+# matches on every machine.
+* text=auto eol=lf
+
 # The pinned tree is stored and checked out byte for byte; its hash depends on it.
 semantic-core/** -text
+
+# Archived sources and raw data are evidence: never converted.
+sources/** -text
+data/raw/** -text

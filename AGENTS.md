@@ -1,15 +1,86 @@
 # AGENTS.md
 
+## Purpose
+
+This is a research repository. Its subject is the Slovenian *Zakon o interventnih ukrepih
+za razvoj Slovenije* (ZIURS) and, through it, how a state should manage change in a complex
+social system that cannot be stopped while it is being reformed.
+
+The assignment is `prompts/2026-11-30-initial-research-prompt.md`, saved verbatim. It
+governs scope, hypotheses, required sources, deliverables and integrity rules. Read it
+before any research task. Do not edit it; a change of direction is a new dated file in
+`prompts/`.
+
+The end product is a Slovenian article with infographics, published on LinkedIn and
+linking back to this repository, where every claim and figure can be traced and rerun.
+
 ## Where meaning lives
 
 This project's semantic model is in `model/`, its evidence in `evidence/`, and its open
 questions and precedents in `model/questions/` and `model/precedents/`. They are ours.
-None of these exist yet; create each when there is something to put in it.
 
 The method is in the pinned release below us. Read `semantic-core/AGENTS.md` first; for a
 semantic-modeling task load `semantic-core/.agents/skills/semantic-modeling/SKILL.md` and
 follow its routing. Paths those files name are inside `semantic-core/` and are read, not
 written; anything they tell you to record belongs in this project's locations above.
+For examining source material against expectations or answering from a corpus, the pin's
+`inquiry`, `audit` and `rag` skills apply the same way.
+
+## Layout
+
+Create a directory when there is something to put in it, not before.
+
+| path | holds | rule |
+| --- | --- | --- |
+| `prompts/` | the research assignment and later direction changes, verbatim | append-only |
+| `sources/` | archived primary sources and `sources/manifest.csv` | never edited after capture |
+| `data/raw/` | datasets as downloaded | never edited after capture |
+| `data/derived/` | datasets produced by scripts | regenerated, never hand-edited |
+| `analysis/` | the scripts that produce `data/derived/` and `figures/` | deterministic |
+| `evidence/` | the evidence register | every claim in a deliverable resolves here |
+| `model/` | semantic model, open questions, precedents | ours, canonical language Slovenian |
+| `figures/` | infographics and charts | generated from `data/` by `analysis/` |
+| `report/` | deliverables A to I of the assignment | Slovenian, English abstract each |
+| `article/` | the LinkedIn article | derived from `report/` |
+| `docs/` | project decisions such as `docs/language-policy.md` | |
+| `semantic-core/` | the pinned method | read and run, never written |
+
+## Reproducibility and auditability
+
+These are requirements of the owner, not preferences.
+
+1. **Every source is captured, not just cited.** Each row of `sources/manifest.csv`
+   records: an id, title, publisher, document date, URL, retrieval timestamp (UTC), the
+   sha256 of the captured file, its local path, and access limitations. If a document
+   cannot be obtained, it gets a row that says so.
+2. **Respect copyright.** Official texts (laws, parliamentary material, court decisions,
+   official statistics) are archived in full. For media and other copyrighted material,
+   record the URL, retrieval time, hash and short quoted passages only; keep any full
+   capture out of git.
+3. **Every claim has a register entry.** An entry in `evidence/` names the source id, the
+   exact locator (article, page, section, table), what the source actually demonstrates,
+   its limitations, and its kind: verified fact, legal interpretation, empirical finding,
+   model result, expert opinion, own analytical conclusion, hypothesis, or open question.
+   These kinds are never merged.
+4. **No number without a path.** A figure in a deliverable is either quoted from a
+   register entry or computed by a script in `analysis/` from files in `data/`. No number
+   is typed in by hand, and no chart is drawn by hand.
+5. **Derivations rerun.** Scripts take no input from the network at run time, use no
+   randomness without a fixed seed, and write the same bytes on every run. Dependencies
+   are pinned with exact versions.
+6. **Nothing is invented.** No fabricated data, court decisions, studies, quotes or
+   references. What is unknown is recorded as unknown, with who or what could settle it.
+7. **Original proposal and adopted text are different objects.** A comment on one is not
+   attributed to the other.
+8. **Model knowledge is not a source.** What an agent recalls about ZIURS or anything else
+   is a lead to verify against a captured source, never an entry in the register.
+9. **History is the audit trail.** Captured sources and prompts are not rewritten;
+   corrections are new commits that say what was wrong.
+
+## Language
+
+`docs/language-policy.md`. Deliverables are Slovenian with an English abstract written
+from the finished Slovenian text. File and directory names are ASCII English.
 
 ## The pin
 
@@ -21,15 +92,11 @@ record included. Check it with:
 
 Machinery runs from inside the pin with project paths passed as arguments. Updating the
 pin is a deliberate change; follow "Updating the pin" in `semantic-core/docs/adoption.md`.
-`.gitattributes` keeps git from converting line endings inside the pin, which would
-change its hash.
 
 ## Not yet decided
 
-- **Language policy.** The working language, the canonical language of the model and the
-  language of generated perspectives have not been established. Settle this with the
-  person directing the work before creating the model
-  (`semantic-core/.agents/skills/semantic-modeling/templates/language-policy.md`), and
-  record it in this repository.
 - **Operating method.** The optional `repository-method` skill in the pin has not been
-  adopted. This file carries only the routing above.
+  adopted. This file carries the routing and the rules above only.
+- **Licence** for this repository's own text, data and figures.
+- **The public repository URL and the LinkedIn article link.** The owner supplies them
+  later; `README.md` has the placeholders.
