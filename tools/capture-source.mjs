@@ -1,0 +1,114 @@
+/**
+ * Capture one source: download it, hash it, store it, and append a manifest row.
+ *
+ *   node tools/capture-source.mjs --id <id> --url <url> --title <t> --publisher <p>
+ *        [--date <document date>] [--kind <kind>] [--ext <ext>] [--note <limitations>]
+ *        [--no-git]     keep the captured file out of git (copyrighted material)
+ *
+ *   node tools/capture-source.mjs --verify      re-hash every captured file against the manifest
+ *
+ * The captured bytes are written unchanged to sources/files/<id>.<ext> (or
+ * sources/local/ with --no-git, which is gitignored). A source id is never reused:
+ * capturing an existing id is refused, so a manifest row always describes the bytes
+ * that were retrieved at the time it names. A later version of the same document is a
+ * new id.
+ *
+ * Dependency-free. The only network access in this repository happens here.
+ */
+
+import { createHash } from "node:crypto";
+import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const MANIFEST = path.join(ROOT, "sources", "manifest.csv");
+const COLUMNS = ["id", "title", "publisher", "document_date", "kind", "url", "final_url", "retrieved_utc", "http_status", "content_type", "bytes", "sha256", "path", "in_git", "limitations"];
+
+const csv = (value) => {
+  const text = String(value ?? "");
+  return /[",\r\n]/.test(text) ? `"${text.replaceAll('"', '""')}"` : text;
+};
+
+function parseCsv(text) {
+  const rows = [];
+  let row = [], field = "", quoted = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (quoted) {
+      if (c === '"' && text[i + 1] === '"') { field += '"'; i++; }
+      else if (c === '"') quoted = false;
+      else field += c;
+    } else if (c === '"') quoted = true;
+    else if (c === ",") { row.push(field); field = ""; }
+    else if (c === "\n") { row.push(field); rows.push(row); row = []; field = ""; }
+    else if (c !== "\r") field += c;
+  }
+  if (field !== "" || row.length > 0) { row.push(field); rows.push(row); }
+  const [header, ...body] = rows;
+  return body.map((r) => Object.fromEntries(header.map((h, i) => [h, r[i] ?? ""])));
+}
+
+const readManifest = () => (existsSync(MANIFEST) ? parseCsv(readFileSync(MANIFEST, "utf8")) : []);
+const sha256 = (buffer) => createHash("sha256").update(buffer).digest("hex");
+
+function options(argv) {
+  const out = {};
+  for (let i = 0; i < argv.length; i++) {
+    if (!argv[i].startsWith("--")) continue;
+    const key = argv[i].slice(2);
+    const next = argv[i + 1];
+    if (next === undefined || next.startsWith("--")) out[key] = true;
+    else { out[key] = next; i++; }
+  }
+  return out;
+}
+
+const EXTENSIONS = { "application/pdf": "pdf", "text/html": "html", "application/json": "json", "text/csv": "csv", "text/plain": "txt", "application/xml": "xml", "text/xml": "xml", "application/vnd.openxmlformats-officedocument.wordprocessingml.document": "docx", "application/msword": "doc", "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet": "xlsx", "application/zip": "zip" };
+
+const opt = options(process.argv.slice(2));
+
+if (opt.verify) {
+  let bad = 0;
+  const rows = readManifest();
+  for (const row of rows) {
+    if (row.path === "") continue;
+    const file = path.join(ROOT, row.path);
+    if (!existsSync(file)) {
+      if (row.in_git === "no") { console.log(`absent (not in git): ${row.id}`); continue; }
+      console.error(`MISSING ${row.id}: ${row.path}`); bad++; continue;
+    }
+    const actual = sha256(readFileSync(file));
+    if (actual !== row.sha256) { console.error(`CHANGED ${row.id}: recorded ${row.sha256}, actual ${actual}`); bad++; }
+  }
+  console.log(`verify: ${rows.length} rows, ${bad} problems.`);
+  process.exit(bad === 0 ? 0 : 1);
+}
+
+for (const required of ["id", "url", "title", "publisher"]) {
+  if (typeof opt[required] !== "string") { console.error(`capture-source: --${required} is required.`); process.exit(2); }
+}
+if (!/^[a-z0-9][a-z0-9-]*$/.test(opt.id)) { console.error("capture-source: id must be lowercase ASCII letters, digits and hyphens."); process.exit(2); }
+if (readManifest().some((row) => row.id === opt.id)) { console.error(`capture-source: id ${opt.id} is already in the manifest. Ids are never reused.`); process.exit(2); }
+
+const response = await fetch(opt.url, { redirect: "follow", headers: { "user-agent": "Mozilla/5.0 (research source archiver)", accept: "*/*" } });
+const body = Buffer.from(await response.arrayBuffer());
+const contentType = (response.headers.get("content-type") ?? "").split(";")[0].trim().toLowerCase();
+if (!response.ok) { console.error(`capture-source: ${opt.url} answered HTTP ${response.status}; nothing recorded.`); process.exit(1); }
+
+const ext = typeof opt.ext === "string" ? opt.ext : EXTENSIONS[contentType] ?? (body.subarray(0, 5).toString("latin1") === "%PDF-" ? "pdf" : "bin");
+const inGit = opt["no-git"] !== true;
+const relative = `sources/${inGit ? "files" : "local"}/${opt.id}.${ext}`;
+mkdirSync(path.dirname(path.join(ROOT, relative)), { recursive: true });
+writeFileSync(path.join(ROOT, relative), body);
+
+const row = {
+  id: opt.id, title: opt.title, publisher: opt.publisher, document_date: opt.date ?? "", kind: opt.kind ?? "",
+  url: opt.url, final_url: response.url === opt.url ? "" : response.url,
+  retrieved_utc: new Date().toISOString().replace(/\.\d{3}Z$/, "Z"), http_status: response.status,
+  content_type: contentType, bytes: body.length, sha256: sha256(body), path: relative, in_git: inGit ? "yes" : "no",
+  limitations: opt.note ?? "",
+};
+if (!existsSync(MANIFEST)) writeFileSync(MANIFEST, COLUMNS.join(",") + "\n");
+appendFileSync(MANIFEST, COLUMNS.map((c) => csv(row[c])).join(",") + "\n");
+console.log(`${row.id}  ${row.bytes} bytes  ${contentType}  sha256:${row.sha256}  -> ${relative}`);

@@ -2,8 +2,10 @@
 
 **Raziskava o ZIURS, razvojni politiki in upravljanju sprememb v kompleksnih družbenih sistemih**
 
-> **Stanje (30. 11. 2026): raziskava se še ni začela.** Repozitorij vsebuje raziskovalno
-> nalogo, metodo in pravila sledljivosti. Ugotovitev še ni, zato jih ta dokument ne navaja.
+> **Stanje (30. 11. 2026): zajeti so prvi primarni viri, branje se še ni začelo.**
+> Repozitorij vsebuje raziskovalno nalogo, metodo, pravila sledljivosti in 99 shranjenih
+> virov, med njimi celoten zakonodajni spis DZ. Ugotovitev še ni, zato jih ta dokument ne
+> navaja.
 
 ## Abstract (English)
 
@@ -25,8 +27,8 @@ Development of Slovenia), adopted in May 2026.
   from stored data, so the work can be rerun and audited.
 - **Output.** A Slovenian research report and public essay with infographics, each with an
   English abstract.
-- **Status.** Research has not started. This repository currently contains the assignment,
-  the method and the rules, and no findings.
+- **Status.** Source capture has begun (99 sources, including the complete parliamentary
+  file); none has been read yet. The repository contains no findings.
 
 ## Kaj je to
 
@@ -111,8 +113,9 @@ temveč kvečjemu sled, ki jo je treba preveriti v shranjenem dokumentu.
 | [docs/language-policy.md](docs/language-policy.md) | jezikovna politika | obstaja |
 | [AGENTS.md](AGENTS.md) | pravila dela za agente in sodelavce | obstaja |
 | [semantic-core/](semantic-core/) | pripeta metoda, samo za branje ([zapis](semantic-core.pin.md)) | obstaja |
-| `sources/` | shranjeni primarni viri in njihov seznam | še ne |
-| `data/` | surovi in izpeljani podatki | še ne |
+| [sources/](sources/) | shranjeni primarni viri in njihov seznam | 99 virov, še neprebrani |
+| [data/derived/](data/derived/) | indeks zakonodajnega spisa DZ (dokumenti, priloge, glasovanja) | obstaja |
+| [tools/](tools/) | orodja za zajem virov in izpeljavo indeksa | obstaja |
 | `analysis/` | skripti za izračune in grafe | še ne |
 | `evidence/` | register dokazov | še ne |
 | `model/` | semantični model, odprta vprašanja | še ne |

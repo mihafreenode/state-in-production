@@ -37,6 +37,7 @@ Create a directory when there is something to put in it, not before.
 | `data/raw/` | datasets as downloaded | never edited after capture |
 | `data/derived/` | datasets produced by scripts | regenerated, never hand-edited |
 | `analysis/` | the scripts that produce `data/derived/` and `figures/` | deterministic |
+| `tools/` | source capture (`capture-source.mjs`, the only code that touches the network) and index derivation | capture appends to the manifest; ids are never reused |
 | `evidence/` | the evidence register | every claim in a deliverable resolves here |
 | `model/` | semantic model, open questions, precedents | ours, canonical language Slovenian |
 | `figures/` | infographics and charts | generated from `data/` by `analysis/` |

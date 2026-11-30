@@ -1,0 +1,111 @@
+# Viri / Sources
+
+Zajeti primarni viri. Vsak ima vrstico v [`manifest.csv`](manifest.csv): naslov, izdajatelj,
+URL, čas pridobitve (UTC), sha256 in pot do shranjene datoteke. Datoteke v `files/` so
+natančno to, kar je vrnil strežnik, in se ne urejajo.
+
+Captured primary sources. Each has a row in `manifest.csv`. Files under `files/` are the
+bytes the server returned and are never edited.
+
+**Stanje 30. 11. 2026: zajem, brez branja.** Dokumenti so shranjeni in razvrščeni po tem,
+kako jih imenuje izdajatelj. Njihova vsebina še ni prebrana in v registru dokazov še ni
+nobene trditve. Ta stran zato ne povzema, kaj dokumenti pravijo.
+
+## Preverjanje / Verification
+
+```powershell
+node tools/capture-source.mjs --verify
+```
+
+Ponovno izračuna sha256 vsake datoteke in ga primerja z manifestom.
+
+## Kaj je zajeto
+
+99 virov, 35 MB.
+
+| sklop | št. | id | opomba |
+| --- | --- | --- | --- |
+| Odprti podatki DZ, vsi predlogi zakonov mandata X | 1 | `dz-opendata-pz-20261130` | posnetek živega izvoza; iz njega je izpeljan indeks spisa |
+| Zakonodajni spis ZIURS, EPA 15-X: vse priloge | 86 | `dz-15x-*` | seznam v [`data/derived/dz-epa-0015-x-attachments.csv`](../data/derived/dz-epa-0015-x-attachments.csv) |
+| Uradni list RS | 2 | `ul-2026-771-*`, `ul-2026-1692-*` | sklep o nedopustnosti referenduma; odlok o razpisu referenduma |
+| Ustavno sodišče | 1 | `usrs-u-i-106-26` | stran z odločbo |
+| Fiskalni svet | 5 | `fs-2026-*` | analiza ZIURS (september 2026), ocena koalicijske pogodbe (junij 2026), dva govora, stran objave |
+| Državni svet | 1 | `ds-2026-izredna-25-veto` | samo novica o seji, ne gradivo |
+| Državna volilna komisija | 1 | `dvk-referendum-ziurs` | živa stran, vsebina se bo še spreminjala |
+| Kopije pri tretjih | 2 | `iusinfo-*`, `ozs-*` | glej »Dvojniki« |
+
+### Ključni dokumenti spisa EPA 15-X
+
+Nazivi in avtorji so tisti, ki jih navaja DZ v odprtih podatkih.
+
+| dokument | datum | id |
+| --- | --- | --- |
+| Besedilo predloga zakona (osnovno besedilo) | 2026-04-10 | `dz-15x-232cf9f433bc-1` |
+| Mnenje Zakonodajno-pravne službe | 2026-05-06 | `dz-15x-20aa4c2676bd-1` |
+| Mnenje Vlade o predlogu zakona | 2026-05-07 | `dz-15x-59cf07104085-1`, `-2` |
+| Mnenji ZZZS | 2026-05-06, 2026-05-08 | `dz-15x-81b0572696ad-1`, `-2`, `dz-15x-802f77f64daa-1` |
+| Seznanitev ZPIZ | 2026-05-07 | `dz-15x-5958d2d880f9-1`, `-2` |
+| Pregledi amandmajev | 2026-05-06, 2026-05-11 | `dz-15x-8537077bb6f4-1`, `-2`, `dz-15x-07116cdab9a4-1` |
+| Poročilo Skupnega odbora, dopolnjen predlog zakona | 2026-05-11 | `dz-15x-e49ceb539fc7-1` |
+| Uskladitveni amandma | 2026-05-11 | `dz-15x-3dcd491e656b-1` |
+| Besedilo zakona, poslano Državnemu svetu (sprejeto besedilo) | 2026-05-12 | `dz-15x-2839512cd88e-1` |
+| Mnenja ZPS o referendumski pobudi in o sklepu o nedopustnosti | 2026-05-19, 2026-05-26 | `dz-15x-1df72ecb3607-1`, `dz-15x-ecce6b3ea776-1` |
+| Predlog sklepa o nedopustnosti referenduma | 2026-05-20 | `dz-15x-99abd0ee8674-1` |
+| Zahteva za razpis referenduma | 2026-10-09 | `dz-15x-25bd81a52645-1` |
+| Mnenje Vlade o predlogu odloka o razpisu referenduma | 2026-10-14 | `dz-15x-72e107f18b4b-1`, `-2` |
+
+V spisu so tudi stališča sindikalnih central, združenj občin, zdravniških organizacij,
+KGZS, Skupnosti socialnih zavodov, Slovenskega tehnološkega foruma in drugih.
+
+### Indeks spisa
+
+`tools/dz-file-index.mjs` iz posnetka odprtih podatkov izpelje tri tabele v `data/derived/`:
+
+- `dz-epa-0015-x-documents.csv`: 243 zapisov spisa (mapa, 6 obravnav, 236 dokumentov), od
+  tega 125 amandmajev;
+- `dz-epa-0015-x-attachments.csv`: 86 prilog z id-jem vira;
+- `dz-epa-0015-x-votes.csv`: 32 zabeleženih glasovanj s časom, kvorumom ter glasovi za in proti.
+
+## Dvojniki
+
+Dve kopiji pri tretjih sta bajt za bajtom enaki izvirnikoma DZ (enak sha256):
+
+- `ozs-interventni-zakon-2026` = `dz-15x-2839512cd88e-1` (besedilo zakona, poslano DS);
+- `iusinfo-pripdz-epa15x-n53` = `dz-15x-744d40479599-1` (besedilo sklepa, poslano Uradnemu listu).
+
+Kot vir se navaja izvirnik DZ. Kopiji ostaneta v manifestu kot zapis, da sta bili preverjeni.
+
+## Znane omejitve zajetega
+
+- **Polje »avtor« v odprtih podatkih DZ ni zanesljivo.** Pri več dokumentih je kot avtor
+  naveden predlagatelj zakona, čeprav naziv kaže na drugega avtorja. Avtorja je treba
+  prebrati iz dokumenta.
+- **En vložitveni dokument ima datum 2025-05-06**, pred vložitvijo zakona. Verjetno napaka
+  v podatkih DZ; ni preverjeno.
+- **Amandmaji nimajo lastnih prilog.** Njihovo besedilo je v vložitvenih dokumentih in
+  pregledih amandmajev.
+- **Odprti podatki DZ so živ izvoz.** Poznejši prenos iste povezave bo dal drugačno datoteko.
+- **Strani v HTML** (US, DVK, DS, FS) so posnetek na dan zajema, brez slik in skript.
+
+## Česa še ni
+
+Glede na seznam v raziskovalni nalogi, 3. poglavje. Nič od tega še ni bilo iskano do konca;
+»ni zajeto« ne pomeni »ne obstaja«.
+
+| zahtevano | stanje |
+| --- | --- |
+| objava zakona v Uradnem listu | ni ugotovljeno, ali je bil zakon objavljen; odprti podatki DZ objave ne navajajo |
+| zapis predpisa v PISRS (ZAKO9444) | ni zajeto, stran se naloži s skriptom |
+| odločba US U-I-106/26 kot PDF, ločena mnenja | zajeta samo stran v HTML |
+| gradiva Državnega sveta (predlog veta, mnenja komisij) | zajeta samo novica |
+| magnetogrami sej Skupnega odbora in DZ | ni zajeto |
+| spis odloka o razpisu referenduma (EPA 341-X) | ni zajeto; ni v izvozu predlogov zakonov |
+| mnenja posameznih ministrstev | v spisu je samo mnenje Vlade |
+| ocene Ministrstva za finance kot samostojni dokumenti | ni zajeto |
+| koalicijska pogodba | ni zajeto |
+| referendumska gradiva kampanje | ni zajeto |
+| analize neodvisnih ekonomistov in pravnikov | ni zajeto |
+| UMAR, OECD, Evropska komisija, Eurostat, SURS, Banka Slovenije, IMF | ni zajeto |
+| podatki o porazdelitvi plač (SURS, FURS) | ni zajeto |
+| sodna praksa US o omnibusnih in interventnih zakonih | ni zajeto |
+| inženirska in primerjalnopravna literatura | ni zajeto |
