@@ -91,7 +91,10 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   (`tools/timeline.mjs`); the National Council materials are captured and in it.
   `evidence/fiscal-estimates.md` lines up the static estimates of the proposers, the
   Government and the Fiscal Council (`tools/fiscal-compare.mjs`) and the Council's
-  dynamic results. Next: interest groups, the Constitutional Court decision
-  U-I-106/26, then the change manifest with prior law.
+  dynamic results. `evidence/cap-study.md` places the 7,500 EUR cap in the SURS pay
+  distribution by occupation (`analysis/cap-occupations.mjs`, `tools/px.mjs` reads SiStat
+  tables). `evidence/constitutional-court.md` summarises U-I-106/26. Next: the change
+  manifest with prior law (from the bill's section IV), interest groups, the
+  literature for the cap and the engineering chapter, then synthesis.
 - No conclusions of the research yet, no deliverables.
 - The referendum on the act is called for 6 December 2026.
