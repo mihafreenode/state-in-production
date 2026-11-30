@@ -152,6 +152,9 @@ opravljala tekoče posle. Nova vlada koalicije SDS, NSi, SLS, FOKUS in Demokrati
 podprla (mnenje k odloku o referendumu); njeno oceno kapice potrjuje velikostni red ocene Fiskalnega sveta, druge
 njene trditve niso neodvisno preverjene ([`../evidence/timeline.md`](../evidence/timeline.md)).
 
+Po Poslovniku DZ (115. člen) mora le vladni predlog zakona vsebovati presojo posledic in prikaz
+sodelovanja javnosti; predlog skupine poslancev, kot je ZIURS, ne. Odsotnost presoje zato ni kršitev
+Poslovnika, temveč pot, ki jo ta dopušča vsem poslanskim predlogom ([`../evidence/timeline.md`](../evidence/timeline.md)).
 Resolucija o normativni dejavnosti priporoča sodelovanje javnosti praviloma 30 do 60 dni. Izjeme so
 mogoče, npr. pri nujnih postopkih. Ali velja za predloge poslancev, je odprto.
 
@@ -363,7 +366,9 @@ obstaja v slovenskih in evropskih pravilih. Resolucija o normativni dejavnosti, 
 - preverjanje izvajanja.
 
 Sporočilo Komisije o boljši pripravi predpisov (COM(2021) 219) zajema presojo učinkov in naknadno
-vrednotenje. Novi niso elementi, temveč njihova zavezujočnost in enaka uporaba za vse predlagatelje.
+vrednotenje. Novi niso elementi, temveč njihova zavezujočnost in enaka uporaba za vse predlagatelje. Poslovnik DZ
+zdaj presojo posledic in prikaz sodelovanja javnosti zahteva le od vlade (115. člen); poslanski predlog,
+ki ga podpira večina, ju lahko obide.
 Predlog, ki izhaja iz te študije, je politično nevtralen in velja za vse vlade:
 
 1. **Omejitev obsega.** Zakon, ki spreminja več zakonov, mora v obrazložitvi pokazati, zakaj so deli
@@ -372,6 +377,9 @@ Predlog, ki izhaja iz te študije, je politično nevtralen in velja za vse vlade
    zunanjih odvisnosti.
 3. **Fiskalna sledljivost.** Ocena za vse ukrepe, za isto leto in z navedenimi predpostavkami. Ocena
    neodvisne institucije pred glasovanjem, ne po njem.
+3a. **Enake sestavine za vse predlagatelje.** Presoja posledic in prikaz sodelovanja javnosti naj bosta
+   obvezna tudi za predloge poslancev, vsaj kadar ima zakon velik javnofinančni učinek ali spreminja
+   več zakonov.
 4. **Čas za presojo.** Minimalen čas med zadnjo spremembo amandmajev in glasovanjem odbora ter za
    mnenja Vlade, ZPS in Državnega sveta, ne glede na predlagatelja.
 5. **Interventna varovalka.** Interventni zakon vsebuje le začasne ukrepe z rokom, izhodom in

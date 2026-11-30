@@ -95,6 +95,33 @@ Spor o dopustnosti je trajal od sklepa (27. 5.) do odločbe (24. 7.), 58 dni.
 
 Trajanje je izračunano. Ali je bilo prekratko, je vprašanje meril.
 
+## Kaj določa Poslovnik DZ
+
+Vir: neuradno prečiščeno besedilo Poslovnika državnega zbora (PoDZ-1), NPB 10 v PISRS
+(`pisrs-podz1-npb-67965328`, zasebni korpus). Uradne objave v Uradnem listu nismo primerjali.
+
+- **Najkrajšega trajanja rednega postopka Poslovnik ne določa.** Določa posamične roke:
+  - zahteva za splošno razpravo v 15 dneh po posredovanju predloga (122. člen); pri ZIURS osem dni;
+  - amandmaji pet dni pred sejo DZ, oziroma dan pred sejo do 12. ure, če zakon ni bil v terminskem
+    programu (135. člen);
+  - izredno sejo na zahtevo četrtine poslancev predsednik skliče najkasneje v 15 dneh (58. člen).
+- **Tretja obravnava na isti seji je dovoljena** (138. člen), če so bili v drugi obravnavi sprejeti
+  amandmaji k manj kot desetini členov dopolnjenega predloga in temu ne nasprotuje več kot tretjina
+  navzočih. Državni zbor lahko preide na glasovanje tudi takoj, če se upravičeni predlagatelji
+  amandmajev temu odpovedo. Ali so bili pri ZIURS pogoji izpolnjeni, nismo preverili.
+- **Predlog poslancev nima istih obveznosti kot vladni predlog.** Po 115. členu mora uvod predloga
+  vsebovati tudi presojo posledic (administrativnih, okoljskih, gospodarskih, socialnih in drugih),
+  prikaz sodelovanja javnosti ter podatke o zunanjih strokovnjakih. Te sestavine »vsebuje le predlog
+  zakona, ki ga predlaga vlada« (115. člen, četrti odstavek). Predlog skupine poslancev mora vsebovati
+  oceno finančnih posledic in prikaz ureditve v najmanj treh državah EU, presoje posledic in prikaza
+  sodelovanja javnosti pa ne.
+
+Kaj to pomeni (lastni sklep, pravna interpretacija besedila): ZIURS kot predlog skupine poslancev ni bil
+dolžan vsebovati presoje posledic in prikaza sodelovanja javnosti. Odsotnost teh sestavin zato ni kršitev
+Poslovnika, temveč posledica poti, ki jo Poslovnik dopušča vsakemu predlagatelju iz vrst poslancev, ne glede
+na vlado. To je sistemsko vprašanje, ne vprašanje tega zakona. Ali naj veljajo enaki standardi za vse
+predlagatelje, je vprašanje za okvir upravljanja sprememb.
+
 ## Primerjava z drugimi zakoni tega mandata
 
 Primerjava je izračunana iz istih odprtih podatkov DZ: [`analysis/procedure-durations.mjs`](../analysis/procedure-durations.mjs),
