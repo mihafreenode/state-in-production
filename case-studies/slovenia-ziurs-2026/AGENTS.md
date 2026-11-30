@@ -126,4 +126,7 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   (`capture-source.mjs --from-file`). The opponents' claims are checked the same way
   (`evidence/opponents-material.md`, `evidence/campaign-claims.md`). Next: the Commission's autumn 2026 package; capture ZZDej and ZDDV-1 consolidations to settle the open
   dependency records and the 5 % food rate.
+- Independent review of version 2 (candidate 6e300b5) prepared in `docs/reviews/ziurs-research-v2/`
+  (brief and identical prompt for Codex and Gemini; each writes only to its own subfolder). Respond to
+  each finding in separate commits, as for version 1.
 - The referendum on the act is called for 6 December 2026.
