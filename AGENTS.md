@@ -49,7 +49,8 @@ answering from a corpus the `inquiry`, `audit` and `rag` skills. Paths those fil
 are inside the pin and are read, never written; what they tell you to record belongs in
 the case study. The pin is read-only and must stay byte for byte what upstream published:
 `node semantic-core/tools/check-pin.mjs`. Updating it is a deliberate change described in
-`semantic-core/docs/adoption.md`.
+`semantic-core/docs/adoption.md`. What using it has taught us, including shortcomings, is in
+`docs/semantic-core-findings.md`.
 
 ## Tools
 
