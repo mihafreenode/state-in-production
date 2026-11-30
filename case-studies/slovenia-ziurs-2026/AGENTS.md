@@ -95,8 +95,8 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   distribution by occupation (`analysis/cap-occupations.mjs`, `tools/px.mjs` reads SiStat
   tables). `evidence/constitutional-court.md` summarises U-I-106/26. `evidence/change-manifest.md` (+ `.csv`, checked by
   `tools/manifest.mjs`) records all 63 articles. `evidence/development-baseline.md` sets
-  IMAD's diagnosis against the measures. Next: an adversarial review of the accumulated
-  findings (fresh context), then the hypothesis review (E), the alternative architecture (G),
+  IMAD's diagnosis against the measures. An adversarial review was run and its corrections
+  applied (`evidence/reviews/2026-11-30-adversarial-review.md`, with a response table). Next: the hypothesis review (E), the alternative architecture (G),
   the limits of the engineering analogy, the report (A), summary (B), critical review (H)
   and article (I). Still open: the four unreconciled index notes in the manifest, OECD/EC/IMF
   sources, the literature on high-skill mobility for the cap.

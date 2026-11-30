@@ -285,3 +285,26 @@ Both are quoted correctly, and the evidence-strength table (practitioner guidanc
 **Fiscal register discipline.** Every fiscal figure is labelled a model result, and the object and year differences between the bill and the adopted text are stated (`fiscal-estimates.md:26-34`). The Fiscal Council's own statement that the total is not a permanent annual cost is carried through.
 
 **Amendment tracing.** Post-vote editorial changes are described with an explicit caveat that they "lahko običajna in dovoljena praksa". No impropriety is claimed. The severance-pay discrepancy between rationale and text is correctly framed as an open legal question.
+
+---
+
+## Response (30 November 2026)
+
+What the case study did with each finding; the commits are in the history of `main`.
+
+| finding | response |
+| --- | --- |
+| A1 maximum pension base | added to `cap-study.md`, with the equivalence and solidarity readings; whether 7,500 EUR gross reaches the maximum base is recorded as open |
+| A2 beneficiaries by occupation | the claim is withdrawn; head counts are listed as unknown |
+| A3 dependencies by construction | restated as what the 30-pair review found; selection, coverage and dependencies on unamended statutes recorded; a separate column for external dependencies is not yet added |
+| A4 timeline comparator | `analysis/procedure-durations.mjs` compares all 11 bills adopted in term X; the session length and the obstruction are added |
+| A5 caretaker government | recorded as context and as an open question (composition not established from captured sources) |
+| A6 multipliers | the higher multipliers the Fiscal Council cites, its exclusion of negative runs, SVAR and QUEST added to `fiscal-estimates.md` |
+| A7 bundling vs simultaneity | the engineering claim is split accordingly |
+| A8 court's general standard | paragraph 59 added; the dependency file no longer calls the court or the unions confirmation |
+| A9 classification bug | fixed in `analysis/cap-occupations.mjs`; the corrected groups are in `cap-study.md` |
+| A10 nominal threshold | noted in `cap-study.md` |
+| A11 sampling of interest groups | reworded; missing employer organisations recorded |
+| A12 consultation standards | the baseline row is now »nejasno«; the applicable-standard question is open in `timeline.md` |
+| A13 smaller issues | items 1–10 corrected (the manifest title by an erratum in `sources/README.md`) |
+| B missing perspectives | not yet done: the bill's own comparisons with other countries' caps, employer organisations' positions, OECD, EC, IMF and Bank of Slovenia material, Poslovnik DZ |
