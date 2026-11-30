@@ -116,8 +116,9 @@ decembra 2026, glasuje se o celotnem zakonu.
 ## Česa ne vemo
 
 Ne vemo, koliko ljudi v posameznem poklicu bi kapica dejansko zajela, kako bi se odzvali podjetja in
-delavci, in kako bi se učinki porazdelili po gospodinjstvih. Gradivo zagovornikov iz kampanje je
-zajeto in preverjeno ob registru; trditve nasprotnikov po enakem postopku še niso preverjene. Manjka
+delavci, in kako bi se učinki porazdelili po gospodinjstvih. Trditve obeh strani v kampanji so
+zajete in preverjene ob registru po istem postopku; obe opisujeta ukrepe večinoma pravilno in obe
+izgubita pridržke tam, kjer najbolj prepričujeta. Manjka
 jesenski sveženj Evropske komisije. Ocene OECD, Komisije, IMF in Banke Slovenije so zajete; vse
 štejejo ZIURS za ukrep, ki povečuje primanjkljaj, in priporočajo nižje davke na delo, financirane z
 drugimi davki, ne z nižjim DDV. Raziskava ni pravno mnenje in ne pove, kako

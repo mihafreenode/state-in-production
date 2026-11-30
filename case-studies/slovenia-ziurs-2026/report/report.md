@@ -67,7 +67,7 @@ pregledal agentni adversarialni pregled dokazov ([`../evidence/reviews/2026-11-3
 
 **Omejitve.** Raziskavo izvajajo AI agenti brez pravnega in ekonomskega strokovnega pregleda človeka.
 Viri so večinoma uradni dokumenti in javni podatki. Stanje dokazov:
-- ni zajeto: jesenski sveženj Komisije 2026; morebitne poznejše objave IMF; gradivo nasprotnikov iz kampanje ni preverjeno po trditvah;
+- ni zajeto: jesenski sveženj Komisije 2026; morebitne poznejše objave IMF;
 - zajeto in uporabljeno z omejitvami: koalicijska pogodba (primerjava po ključnih besedah); Poslovnik DZ
   (neuradno prečiščeno besedilo); stališče delodajalskih organizacij (le iz novinarskega poročila);
 - analizirano le delno: porazdelitev (scenarij za DDV na hrano; za druge ukrepe le, kdo je upravičen),
@@ -266,7 +266,11 @@ Gradivo zagovornikov v kampanji ([`../evidence/supporters-material.md`](../evide
 NSi, poziv SDS, sporočila gospodarskih organizacij in strani vlade. Opisi ukrepov so večinoma pravilni,
 pridržki pa se izgubijo v naslovnih tabelah in izračunih za gospodinjstva (začasnost DDV na energente,
 pogoji pri najemu in znižani osnovi, popoln prenos DDV v cene). Navedba, da kapica stane 50 do 60 mio
-EUR, ustreza le oceni predlagateljev. Trditev nasprotnikov po enakem postopku nismo preverili.
+EUR, ustreza le oceni predlagateljev. Gradivo nasprotnikov ([`../evidence/opponents-material.md`](../evidence/opponents-material.md))
+je preverjeno po istem postopku: opisi ukrepov so večinoma pravilni, pridržki se izgubijo pri »1,2
+milijarde vsako leto« (ocena Fiskalnega sveta velja za 2027 in vključuje začasne ukrepe) in pri tem,
+kdo pridobi. Obe strani se oprata na oceno, ki jima ustreza; primerjava je v
+[`../evidence/campaign-claims.md`](../evidence/campaign-claims.md).
 
 ZZZS je po amandmaju o dolgotrajni oskrbi opozoril na izpad, ki ga ocenjuje na 74 mio EUR letno.
 

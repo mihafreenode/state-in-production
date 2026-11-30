@@ -18,16 +18,16 @@ and household calculators:
 - the cheaper contributions for micro sole traders are limited and temporary;
 - the calculators assume full pass-through into prices.
 
-Two claims are contradicted, both the same FAQ answer on two sites. It puts the cap's cost at 50 to 60
-million EUR, while every estimate except the proposers' own is far higher.
-
-The opponents' campaign claims have not yet been checked the same way. Until they are, this table is
-not a comparison of the two sides.
+No claim is contradicted. The weakest is the FAQ answer, on two sites, that puts the cap's cost at 50 to
+60 million EUR. It matches only the proposers' own estimate, and every other estimate is far higher. It
+was first marked as contradicted and changed to partly, so that one rule applies to both sides. The
+opponents' claims are checked the same way in [`opponents-material.md`](opponents-material.md), and the
+comparison is in [`campaign-claims.md`](campaign-claims.md).
 
 Stanje: 30. 11. 2026. Zapisi: [`supporters-claims.csv`](supporters-claims.csv) (vir, mesto, povzetek trditve,
 navedek do 15 besed, presoja, sklic na register, opomba); štetje:
-[`../analysis/supporters-claims-summary.mjs`](../analysis/supporters-claims-summary.mjs) →
-[`../data/derived/supporters-claims-summary.csv`](../data/derived/supporters-claims-summary.csv). Viri so v
+[`../analysis/campaign-claims-summary.mjs`](../analysis/campaign-claims-summary.mjs) →
+[`../data/derived/campaign-claims-summary.csv`](../data/derived/campaign-claims-summary.csv). Viri so v
 zasebnem korpusu (`camp-*`, `mf-*`), ker pogoji ponovne uporabe niso pregledani. Trditve je izluščil in ob
 registru presodil agent; vsak navedek je strojno preverjen kot dobeseden, dve presoji sta pri pregledu
 popravljeni (spodaj). Presoje so lastne analitične presoje, ne ugotovitve sodišča ali ustanove.
@@ -75,8 +75,10 @@ Lastni sklepi na podlagi [`supporters-claims.csv`](supporters-claims.csv):
     izpodbijajo ([`distribution.md`](distribution.md)).
 - **Strošek kapice.** Odgovor »Danes se govori o 50 ali 60 milijonih« ustreza le neutemeljeni oceni
   predlagateljev (55,7 mio EUR). Odhajajoča vlada je ocenila 146, Fiskalni svet 265, ministrstvo nove
-  vlade 158 mio EUR bruto ([`fiscal-estimates.md`](fiscal-estimates.md)). To je edina trditev, ki ji
-  register nasprotuje (dvakrat, ker je odgovor na obeh straneh).
+  vlade 158 mio EUR bruto ([`fiscal-estimates.md`](fiscal-estimates.md)). Presoja je »deloma«
+  (dvakrat, ker je odgovor na obeh straneh). Prvotno je bila »v nasprotju«; popravljena je, ker isto
+  pravilo pri nasprotnikih da »deloma« za neoznačeno številko enega ocenjevalca
+  ([`campaign-claims.md`](campaign-claims.md)).
 - **Celotni strošek.** Navedbe, da se denar vrne, so deloma utemeljene: Fiskalni svet ocenjuje, da se v
   desetih letih vrne okoli polovica, samofinanciranja pa ni v nobeni simulaciji.
 - **Starejši delavci.** Trditev, da se starejši »sami odločijo«, izpusti, da pogodba po 119.a členu
@@ -88,7 +90,10 @@ Lastni sklepi na podlagi [`supporters-claims.csv`](supporters-claims.csv):
 - **Socialni dialog.** Trditev, da so sindikati onemogočili obravnavo na ESS, register vodi kot
   nepreverjeno navedbo ene strani ([`timeline.md`](timeline.md)).
 
-## Popravljeni presoji
+## Popravljene presoje
+
+- Trditev o 50 do 60 mio EUR za kapico: prvotno »v nasprotju«, ob pregledu trditev nasprotnikov
+  popravljeno v »deloma« (pravilo 3 v [`campaign-claims.md`](campaign-claims.md)).
 
 - Odgovor »DDV ne bo izgubljen, ampak bodo sredstva ostala pri ljudeh« je agent označil kot v nasprotju z
   registrom. Popravljeno v »deloma«. Gre za uokvirjenje, ne za trditev, da prihodek ne bo izgubljen: isti
@@ -100,7 +105,5 @@ Lastni sklepi na podlagi [`supporters-claims.csv`](supporters-claims.csv):
 
 ## Česa ne vemo
 
-- Trditev nasprotnikov v kampanji nismo preverili po enakem postopku. To je naslednji korak, da bo
-  primerjava uravnotežena.
 - Kdo upravlja stran 4za.si, na katero kaže stran SDS (stran se ni naložila).
 - Ali so se strani kampanje po zajemu spremenile; zajeti so bajti z dne 30. 11. 2026.

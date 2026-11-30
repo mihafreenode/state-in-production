@@ -1,0 +1,95 @@
+# Gradivo nasprotnikov za referendum
+
+**English abstract.** The opponents' campaign material for the 6 December 2026 referendum, checked by
+the method applied to the supporters ([`supporters-material.md`](supporters-material.md)). Captured:
+- the union coalition site protirazkroju.si and its leaflet;
+- the NGO site protiunicevanju.si with the data file of its measure explorer;
+- five ZSSS pages, including its transparency notice and a health-fund press conference;
+- the SVIZ report of the unions' launch;
+- Gibanje Svoboda's call to vote against;
+- the SD rebuttal of ten coalition claims and its transparency notice;
+- CNVOS and Danes je nov dan.
+
+The claims were checked against the evidence register: 290 claim rows.
+
+Descriptions of what the act does are mostly accurate, and most Fiscal Council citations are exact.
+Qualifications are lost mainly in the fiscal headline and on who gains:
+- the Council's EUR 1,195 million is for 2027, includes temporary measures and is not a permanent
+  annual cost, yet the campaign says "1.2 billion every year";
+- "forced retirement" and "dismissal without a reason" omit the continuation procedure.
+
+Three claims are contradicted:
+- the exit threshold for side-activity lump-sum filers was 30,000 or 50,000 EUR, not 12,500;
+- doctors' pay would not stay the same: a quarter to a half of doctors earn above the cap;
+- sole traders under 80,000 EUR are not all left without gain.
+
+Stanje: 30. 11. 2026. Zapisi: [`opponents-claims.csv`](opponents-claims.csv) (enaki stolpci kot pri
+zagovornikih); štetje obeh strani: [`../analysis/campaign-claims-summary.mjs`](../analysis/campaign-claims-summary.mjs)
+→ [`../data/derived/campaign-claims-summary.csv`](../data/derived/campaign-claims-summary.csv). Viri so v
+zasebnem korpusu (`camp-*`). Trditve je izluščil in presodil agent po istem navodilu kot pri zagovornikih,
+z dvema praviloma, sprejetima pri pregledu zagovornikov (uokvirjenje ni dejstvena trditev; trditev, ki se
+opira na nezajet zakon, ni ovržena). Vsak navedek je strojno preverjen kot dobeseden. Pri pregledu so
+popravljene tri presoje (spodaj). Primerjava obeh strani: [`campaign-claims.md`](campaign-claims.md).
+
+## Kaj je zajeto
+
+| vir | izdajatelj | datum | vsebina |
+| --- | --- | --- | --- |
+| `camp-protirazkroju-domov`, `camp-protirazkroju-letak` | protirazkroju.si; na strani navedene centrale ZSSS, Alternativa, Pergam, KS 90, KNSS, KSJS; operater ni naveden | – | stran z argumenti in številkami; letak A5 |
+| `camp-protiunicevanju-domov`, `-ukrepi`, `-data` | protiunicevanju.si; izdajatelj ni naveden (nanjo kažejo CNVOS, Danes je nov dan, 8. marec) | – | ukrepi po členih z argumenti in tabela ocen Fiskalnega sveta |
+| `camp-zsss-hub`, `-zakaj-smo-proti`, `-s-cim-grozi`, `-obvestilo`, `-zdravstvena-blagajna` | ZSSS | 24. 11. 2026 (konferenca) | razlogi proti, grožnje, obvestilo o preglednosti, zdravstvena blagajna |
+| `camp-sviz-proti-razgradnji` | SVIZ (povzetek STA) | 5. 11. 2026 | začetek kampanje sindikatov |
+| `camp-svoboda-glasujmo-proti` | Gibanje Svoboda | 22. 11. 2026 | poziv h glasovanju proti |
+| `camp-sd-glasuj-proti`, `camp-sd-preglednost` | Socialni demokrati | – | odgovori na deset trditev koalicije; obvestilo o preglednosti |
+| `camp-cnvos-zacenja-se` | CNVOS | 10. 11. 2026 | pridružitev kampanji nevladnih organizacij |
+| `camp-djnd-zakaj-smo-proti` | Danes je nov dan | 16. 11. 2026 | razlogi proti »zakonu za bogate« |
+
+Ni zajeto: kalkulator ZSSS in igra zakonzabogate.si (delujeta le v brskalniku), Pergam (potekel
+certifikat), KSJS, Levica in druge nevladne organizacije.
+
+## Glavne teme nasprotnikov (povzetek)
+
+- »zakon za bogate«: kapica koristi okoli 13 do 15 tisoč ljudem, vodilnim, ne inženirjem;
+- milijardna luknja brez financiranja in rezi v socialne transferje;
+- zdravstvo: delo zdravnikov v javnem in zasebnem sektorju, izplačilo dobička koncesionarjev;
+- »prisilno upokojevanje« ob polni pokojnini ob delu;
+- izčrpavanje blagajne za dolgotrajno oskrbo in manjša odgovornost delodajalcev do ZZZS;
+- prekarno delo prek normirancev in znižane osnove;
+- stanovanja: nižja dohodnina od najema in odlog ZGos-1 (kratkotrajni najem);
+- dvom, da se znižanje DDV prenese v cene (primer Hrvaške);
+- postopek: brez obravnave na ESS, sprejet pred oblikovanjem vlade, omnibus, »ni ne interventni ne
+  razvojni«.
+
+## Kaj pokaže primerjava z registrom
+
+Lastni sklepi na podlagi [`opponents-claims.csv`](opponents-claims.csv):
+- **Mehanika ukrepov je opisana večinoma pravilno**: kapica, črtanje izplačila 40 % oziroma 20 %
+  pokojnine, postopek po 119.a ZDR-1, omejitev regresnih zahtevkov, odlog ZGos-1.
+- **Navedbe Fiskalnega sveta so večinoma točne**, tudi celotna Tabela 1.1. Pridržek se izgubi pri
+  »1,2 milijarde vsako leto«: znesek velja za leto 2027, vključuje začasno znižanje DDV na energente in
+  po Fiskalnem svetu ni trajni letni strošek; ministrstvo nove vlade ocenjuje 647 mio EUR
+  ([`fiscal-estimates.md`](fiscal-estimates.md)).
+- **Upokojevanje.** »Prisilno upokojevanje« in »odpust brez navedbe razloga« izpustita, da lahko delavec
+  predlaga nadaljevanje, da molk delodajalca pomeni nadaljevanje in da mora biti zavrnitev utemeljena.
+  Enako kot pri zagovornikih je trditev »delni«, ker je mehanizem prenehanja po samem zakonu resničen.
+- **Kdo pridobi.** Trditev, da bodo plače zdravnikov ostale enake, nasprotuje študiji kapice: prag leži
+  med mediano in zgornjim kvartilom plač zdravnikov ([`cap-study.md`](cap-study.md)). Trditvi, da
+  normiranci do 80.000 EUR ne pridobijo ničesar in da je bil izstopni prag za popoldanske normirance
+  12.500 EUR, nasprotuje popis sprememb (2. in 3. člen).
+- **Dolgotrajna oskrba.** »Okoli 100 mio EUR« izpada je več kot katerakoli ocena v registru (65 do 81 mio
+  EUR, ZZZS 74 mio EUR); presoja je »delno«.
+- **Različne številke med nasprotniki samimi.** Izpad ZZZS je naveden kot 113, 137 ali 207 mio EUR,
+  povprečna korist kapice kot 10.000 ali 20.000 EUR letno. Vsaka navedba je zapisana posebej.
+- **Ne preverjeno.** Trditve o lastni odškodnini poškodovanih delavcev se opirajo na pravo, ki ni zajeto;
+  register pokaže le, da ZIURS spreminja regresne zahtevke ZZZS.
+
+## Popravljene presoje
+
+- »Delodajalci lahko brez navedbe razloga odslovijo«: agent je označil kot v nasprotju z registrom.
+  Popravljeno v »deloma«, enako kot zrcalna trditev zagovornikov, da se starejši »sami odločijo«.
+- »Nižja obdavčitev samo za dohodek nad 5.000 EUR na mesec«: agent je označil kot v nasprotju.
+  Popravljeno v »deloma«: odstavek govori o polnih normirancih (navaja njihov izstopni prag 120.000
+  EUR), za katere drži; popoldanski normiranci pridobijo že pri nižjih prihodkih.
+- Pri zagovornikih je ob tem pregledu trditev o 50 do 60 mio EUR za kapico popravljena iz »v
+  nasprotju« v »deloma«, da obe strani presojamo po istem pravilu
+  ([`campaign-claims.md`](campaign-claims.md)).

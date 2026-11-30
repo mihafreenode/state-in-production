@@ -238,7 +238,7 @@ ki jih predlaga izvršilna oblast ([`international-assessments.md`](../evidence/
 
 ## Kaj manjka za trdnejše sklepe
 
-- Preverjanje trditev nasprotnikov v kampanji po enakem postopku kot pri zagovornikih ([`supporters-material.md`](../evidence/supporters-material.md)); primerjava s koalicijsko pogodbo je le po ključnih besedah (H5).
+- Primerjava s koalicijsko pogodbo je le po ključnih besedah (H5).
 - Neposredni viri delodajalskih organizacij (zdaj le novinarsko poročilo) in stališča ekonomistov,
   naklonjenih davčnim razbremenitvam.
 - Jesenski sveženj Komisije 2026 in morebitne poznejše objave IMF (H3); viri OECD, Komisije, IMF in Banke Slovenije so zajeti.

@@ -1,0 +1,32 @@
+/**
+ * Count the checked campaign claims of both sides by source and verdict.
+ *
+ *   node analysis/campaign-claims-summary.mjs
+ *     writes data/derived/campaign-claims-summary.csv
+ *
+ * Input: evidence/supporters-claims.csv and evidence/opponents-claims.csv (one row per factual
+ * claim, with the verdict against the evidence register; both checked by the same method). Text
+ * repeated on several pages is recorded under each source, so the rows count claim records, not
+ * distinct claims; the side totals are therefore not a measure of how many distinct claims each side
+ * made, and the shares depend on what each side chose to publish.
+ */
+
+import { readFileSync, writeFileSync } from "node:fs";
+import { parseCsv } from "../../../tools/lib-env.mjs";
+
+const VERDICTS = ["supported", "partly", "contradicted", "not addressed"];
+const SIDES = [["zagovorniki", "evidence/supporters-claims.csv"], ["nasprotniki", "evidence/opponents-claims.csv"]];
+const out = [["side", "source_id", ...VERDICTS.map((v) => v.replace(" ", "_")), "rows"].join(",")];
+for (const [side, file] of SIDES) {
+  const rows = parseCsv(readFileSync(file, "utf8"));
+  const other = rows.filter((r) => !VERDICTS.includes(r.verdict));
+  if (other.length) throw new Error(`${file}: unknown verdicts ${[...new Set(other.map((r) => r.verdict))].join(", ")}`);
+  const line = (label, filter) => {
+    const c = VERDICTS.map((v) => rows.filter((r) => filter(r) && r.verdict === v).length);
+    out.push([side, label, ...c, c.reduce((a, b) => a + b, 0)].join(","));
+  };
+  for (const s of [...new Set(rows.map((r) => r.source_id))]) line(s, (r) => r.source_id === s);
+  line("all", () => true);
+}
+writeFileSync("data/derived/campaign-claims-summary.csv", out.join("\n") + "\n");
+console.log(out.join("\n"));
