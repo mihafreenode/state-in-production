@@ -63,7 +63,7 @@ besedilo preverjeno še v uradnem prečiščenem besedilu ([`participants-object
 
 Večina pravnih odvisnosti je med členi istega zakona ali med vsebinskim členom in njegovo prehodno
 določbo. Kako je zakon razdeljen na sklope, ki so med seboj povezani le fiskalno ali s ciljem, bo
-pokazala analiza odvisnosti (graf odvisnosti, rezultat F naloge). Ta še ni narejena.
+pokaže analiza odvisnosti ([`dependencies.md`](dependencies.md)).
 
 ## Ugotovitve, ki jih je odkril popis
 

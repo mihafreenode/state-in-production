@@ -101,9 +101,9 @@ Iz podatkov:
   skupine (stolpec `threshold_to_median` za skupine 211, 2144, 2151, 2152, 2511, 2512, 2514 in
   2519). Nad njim je manj kot desetina skupine.
 - Delež nad pragom je največji pri direktorjih in članih uprav, kontrolorjih zračnega prometa,
-  zdravnikih, kapitanih in pilotih ter menedžerjih v rudarstvu. Zdravniki so večinoma zaposleni v
-  javnem sektorju. Tam kapica zniža stroške dela države, česar ocena Fiskalnega sveta ne zajame
-  (po njegovi oceni je v sektorju država nad pragom okoli 2 tisoč zaposlenih).
+  zdravnikih, kapitanih in pilotih ter menedžerjih v rudarstvu. V sektorju država je po oceni Fiskalnega sveta nad
+  pragom okoli 2 tisoč zaposlenih; tam kapica zniža stroške dela države, česar njegova ocena ne
+  zajame. Koliko od teh je zdravnikov, ni ugotovljeno.
 
 Česa ne vemo:
 - **Kdo so upravičenci po številu.** Majhen delež velike skupine je lahko več ljudi kot velik

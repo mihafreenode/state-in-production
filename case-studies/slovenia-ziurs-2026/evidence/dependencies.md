@@ -7,21 +7,25 @@ or operational dependencies:
 - the full pension while working together with the end of employment by law and the transitional
   rules;
 - the reduced base for the self-employed together with the long-term care contribution;
-- food VAT and the temporary energy VAT;
+- food VAT;
+- the temporary energy VAT;
 - health insurance recovery claims;
 - the catering suspension;
 - six small health-sector clusters.
 
-Between clusters there is no legal dependency. The only ties are shared funds (the pension fund,
-the health insurance fund, VAT revenue) and, among the health clusters, a shared stated goal.
-Each cluster could, on this reading, have been a separate act, possibly entering into force on
-the same day. This agrees with the Constitutional Court's remark that separating the content
-would have been a simple drafting task.
+Clusters are, by construction, the groups that legal links join, so the substantive finding is
+narrower than "no legal dependency between clusters": within the 30 article pairs an independent
+review examined, no legal link was found that would merge clusters. The remaining ties are shared
+funds (the pension fund, the health insurance fund, VAT revenue) and, among the health clusters, a
+shared stated goal. On this reading the clusters are separable from each other and could have been
+separate acts, possibly entering into force on the same day. This agrees with the Constitutional
+Court's remark that separating the content would have been a simple drafting task.
 
-The finding rests on dependency judgments recorded in the change manifest. Those were checked
-once by an independent review, which added legal links inside clusters and fiscal links between
-them, but found no legal link across clusters. The dependencies are analytical judgments, not
-facts, and a lawyer specialising in each area could see links we did not.
+Separable is not self-contained. Several clusters, the cap above all, depend on statutes the act did
+not amend: the Legislative Service and the Government say the cap needs matching changes in the
+social insurance acts. The dependency judgments are analytical, made by agents and reviewed once by
+another agent; 91 cluster pairs exist and not all were examined; a lawyer specialising in each area
+could see links we did not.
 
 Stanje: 30. 11. 2026. Odvisnosti so v stolpcu `dependencies` v
 [`change-manifest.csv`](change-manifest.csv), dopolnjene po neodvisnem pregledu
@@ -57,6 +61,16 @@ Pregled je zavrnil povezave, ki bi se lahko zdele očitne:
 - prispevek od pokojnin ni povezan s polno pokojnino ob delu;
 - dohodnina od najema ni povezana z ZGos-1;
 - delo zdravstvenih delavcev po podjemnih pogodbah ni povezano s 119.a ZDR-1.
+
+## Kako je bil izbran pregled in zunanje odvisnosti
+
+Pregledovalec je dobil seznam področij, kjer so povezave verjetne (skupne osnove in blagajne,
+samozaposleni, pokojnine in delovno pravo, zdravstvo in regresni zahtevki, datumi uporabe, tokovi
+podatkov, DDV), in sam izbral pare. Pregledal je 30 parov; med 14 sklopi je 91 možnih parov sklopov.
+Graf zajema le odvisnosti med členi ZIURS. Odvisnosti od zakonov, ki jih ZIURS ne spreminja, niso v
+grafu, so pa za izvedljivost pomembne. Najjasnejša je kapica: po ZPS in Vladi ni usklajena z
+pravili o osnovah za pravice v ZPIZ-2, ZZVZZ, ZSDP-1 in ZUTD ([`change-manifest.md`](change-manifest.md),
+vrstica 14). Zunanje odvisnosti sistematično še niso popisane.
 
 ## Kaj iz tega sledi in česa ne
 

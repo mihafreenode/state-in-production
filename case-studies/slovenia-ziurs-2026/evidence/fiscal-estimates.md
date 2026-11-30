@@ -47,8 +47,8 @@ dolgotrajno oskrbo od pokojnin ukine, predlog pa je plačilo le prenesel na ZPIZ
 | DDV, energenti, 9 mesecev (40.) | 172 | 130 | 183 | 1,1 |
 | **skupaj** | **571,7** | | **1.195** | **2,1** |
 
-Seštevki in razmerja so izračunani. Vladin znesek za dolgotrajno oskrbo je vsota dveh
-postavk: 6,3 za postranski poklic in okoli 70, kolikor prispevki upokojencev letno prinesejo
+Seštevki in razmerja so izračunani. Vladin znesek za dolgotrajno oskrbo (76,3) ni primerljiv z
+drugima: je vsota dveh postavk, od katerih Vlada le prvo opiše kot izpad. Postavki: 6,3 za postranski poklic in okoli 70, kolikor prispevki upokojencev letno prinesejo
 v blagajno. Slednjih Vlada ne opiše kot izpad, temveč kot prenos bremena na ZPIZ in prek
 njega na proračun.
 
@@ -58,12 +58,16 @@ njega na proračun.
    »nima drugih finančnih posledic«. Fiskalni svet jo oceni na 257 mio EUR, skoraj enako kot
    ZPIZ. Ocena je odvisna od tega, koliko ljudi bo po izpolnitvi pogojev delalo naprej.
    Dodatno jo oteži 24. člen, po katerem pogodba o zaposlitvi takrat preneha.
-2. **Razvojna kapica.** Tri ocene, trije pristopi:
+2. **Razvojna kapica.** Tri ocene z različnimi podatki in leti:
    - Vlada: podatki odmere 2023, okoli 1,2 % zavezancev s plačo, neto 146 mio EUR (ZPIZ −106,
      ZZZS −67, proračun +27 iz višje dohodnine);
    - Fiskalni svet: leto 2027 s skoraj 22 tisoč upravičenci. Ker je prag nominalen (7.500 EUR),
      pade s trikratnika na okoli 2,6-kratnik povprečne plače.
    - predlagatelji: kako so prišli do 55,7 mio EUR, v predlogu ni pojasnjeno.
+
+   Ocena Vlade (2023) in ocena Fiskalnega sveta (2027) se razlikujeta tudi zato, ker se z rastjo
+   plač in nominalnim pragom število upravičencev povečuje. Ali sta po uskladitvi leta istega reda,
+   nismo izračunali. Neusklajena je predvsem ocena predlagateljev, ki je ne pojasnijo.
 
    Ocena Fiskalnega sveta ne upošteva, da država kot delodajalec plača manj prispevkov za
    okoli 2 tisoč svojih zaposlenih nad pragom. Zato je v tem delu previsoka.

@@ -75,7 +75,7 @@ Lastna analitična presoja: primerjava ukrepov z UMAR-jevo diagnozo, ne ocena u�
 | ukinitev prispevka za dolgotrajno oskrbo | reforma je v začetni fazi; presežek prihodkov leta 2025 odraža uvajanje (82) | ne podpira, presoja vzdržnosti manjka |
 | začasna neuporaba ZGos-1 | časovne omejitve kratkoročnega oddajanja iz ZGos-1 šteje za napredek (48) | ne |
 | zdravstvo (ZZDej) | novelo ZZDej iz maja 2025 šteje kot krepitev javne mreže; priporoča krepitev javne mreže in krajšanje čakalnih dob (27, 72–74) | ZIURS deloma razveljavi novelo; smer nasprotna, cilj (čakalne dobe) skupen |
-| način sprejemanja | priporoča predvidljiv regulativni in davčni okvir in spoštovanje standardov sodelovanja javnosti (191, 195, 205) | ne (glej [`timeline.md`](timeline.md)) |
+| način sprejemanja | priporoča predvidljiv regulativni in davčni okvir in spoštovanje standardov sodelovanja javnosti (191, 195, 205) | nejasno: standardi sodelovanja so vezani predvsem na vladne predloge; ali in kako veljajo za predlog skupine poslancev ob vladi, ki opravlja tekoče posle, je odprto ([`timeline.md`](timeline.md)) |
 
 ## Omejitve
 

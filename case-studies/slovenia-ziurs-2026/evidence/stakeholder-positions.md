@@ -11,8 +11,12 @@ measures and the procedure. They propose withdrawing the bill or keeping only th
 food and energy, with safeguards, and moving the rest to social dialogue. That is a modular
 alternative put forward by a party to the dispute.
 
-Support is narrower and measure-specific:
-- the technology forum and the employers' group back the cap;
+Among the documents filed in EPA 15-X and on the National Council's pages, support is mostly
+measure-specific. That reflects who filed documents, not the distribution of support: the main
+employer organisations (GZS, ZDS, OZS) and the proposers' referendum material are not in the
+register. The exception is the National Council's employers' group, which supports the act as a
+whole.
+- the technology forum backs the cap;
 - doctors' organisations back reversing parts of the 2025 health reform;
 - the farmers' chamber backs the farm measures;
 - the hosts back suspending the catering act.

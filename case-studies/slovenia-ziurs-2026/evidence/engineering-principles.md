@@ -13,9 +13,11 @@ The sources:
 - DORA: survey-based and correlational;
 - Herzig and Zeller (2013): a peer-reviewed empirical study of tangled changes.
 
-The strongest transferable point is not "small is good". It is two related claims:
-- changes with no real dependency between them make review harder and corrupt later attribution
-  of effects;
+The strongest transferable point is not "small is good". It is these claims, kept apart:
+- bundling unrelated changes removes granularity at the final decision, the vote on the whole act
+  and the referendum, while amendments and committee votes stay per article;
+- simultaneous entry into force makes later attribution of effects harder, whether the changes sit
+  in one act or in several acts that take effect on the same day;
 - emergency procedures are meant for small, genuinely urgent changes, followed by a full review
   afterwards.
 
@@ -58,9 +60,7 @@ utemeljiti posebej. To je lastna analitična presoja, ne ugotovitev virov.
   pregled, temveč tudi politično pogajanje.
 - **ZIURS.** 63 členov spreminja deset zakonov in uvaja tri začasne ukrepe. Pregled je trajal 12
   dni od splošne razprave do sprejetja. Mnenji ZPS in Vlade sta prišli dan pred sejo odbora
-  oziroma na dan seje ([`timeline.md`](timeline.md)). Pri dveh členih se je izkazalo, da
-  sprememb v postopku ni opazilo niti naše strojno primerjanje
-  ([`bill-vs-adopted.md`](bill-vs-adopted.md)). To so dejstva o obsegu in času, ne dokaz, da
+  oziroma na dan seje ([`timeline.md`](timeline.md)). To so dejstva o obsegu in času, ne dokaz, da
   je bil pregled slabši, kot bi bil pri manjših zakonih.
 
 ### 2. Prepletene spremembe (tangled changes) in ločevanje vsebin
@@ -70,9 +70,10 @@ utemeljiti posebej. To je lastna analitična presoja, ne ugotovitev virov.
   Herzig in Zeller najdeta do 15 % popravkov napak sestavljenih iz več prepletenih sprememb.
   V povprečju najmanj 16,6 % datotek je zato napačno povezanih s prijavami napak.
 - **Dokazi.** Recenzirana empirična študija, omejena na pet projektov v Javi.
-- **Analogija.** Če zakon združi nepovezane ukrepe, je pozneje težje ugotoviti, kateri ukrep je
-  povzročil kateri učinek: na javne finance, trg dela ali zdravstvo. Ob sprejemanju se odločanje
-  o enem ukrepu veže na drugega.
+- **Analogija.** Če začne več nepovezanih ukrepov veljati hkrati, je pozneje težje ugotoviti,
+  kateri je povzročil kateri učinek: na javne finance, trg dela ali zdravstvo. To velja enako za
+  en zakon kot za več zakonov z istim dnem uveljavitve; pomaga le zamik ali ločeno spremljanje.
+  Združitev v en zakon pa ob sprejemanju veže odločitev o enem ukrepu na drugega.
 - **Meje analogije.** Pri programski opremi je mogoče zgodovino pozneje razplesti. Pri družbenih
   učinkih je ločevanje vzrokov težko tudi pri ločenih zakonih, ker ukrepi delujejo hkrati v
   istem gospodarstvu.
@@ -118,8 +119,9 @@ utemeljiti posebej. To je lastna analitična presoja, ne ugotovitev virov.
 - **ZIURS.**
   - Zakon se imenuje interventni. Predlagatelji ga utemeljujejo z nujnim odzivom na
     poslabšanje gospodarskega položaja (poročilo odbora, str. 4).
-  - ZPS je menila, da izjemne okoliščine niso izkazane (navedba IS delojemalcev, predlog veta,
-    str. 4; mnenje ZPS je treba še prebrati na tem mestu).
+  - Predstavnica ZPS je na seji odbora opozorila, da »kljub oznaki »interventni« Predlog zakona
+    po vsebini tega ne odraža«, ker v večjem delu uvaja trajne in sistemske spremembe (poročilo
+    odbora, `dz-15x-e49ceb539fc7-1`, str. 3, preverjeno ob sliki).
   - Večina ukrepov je trajnih, popis našteje 9 začasnih ukrepov med 63 členi.
   - Naknadni pregled ni predviden: zakon nima določbe o vrednotenju učinkov. To je lastno
     opažanje iz popisa in ga je treba preveriti.

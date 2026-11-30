@@ -107,6 +107,14 @@ Kot vir se navaja izvirnik DZ. Kopiji ostaneta v manifestu kot zapis, da sta bil
 - **Odprti podatki DZ so živ izvoz.** Poznejši prenos iste povezave bo dal drugačno datoteko.
 - **Strani v HTML** (US, DVK, DS, FS) so posnetek na dan zajema, brez slik in skript.
 
+## Popravki metapodatkov
+
+Vrstice manifesta se ne spreminjajo. Napake v naslovih zato popravljamo tukaj:
+
+| id | napaka | pravilno |
+| --- | --- | --- |
+| `usrs-u-i-106-26-odklonilno-starman` | naslov pravi »sodnice mag. Starman« | odklonilno ločeno mnenje sodnika mag. Marka Starmana (odločba, str. 23) |
+
 ## Česa še ni
 
 Glede na seznam v raziskovalni nalogi, 3. poglavje. Nič od tega še ni bilo iskano do konca;
