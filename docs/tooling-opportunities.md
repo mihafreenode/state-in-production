@@ -1,0 +1,71 @@
+# Tooling opportunities
+
+Reusable review tools and methods that the research has actually run into. An entry is
+added when a concrete problem showed up in a case study, not before. The owner's
+instruction is [`prompts/2026-11-30-reusable-legislative-review-tools.md`](../prompts/2026-11-30-reusable-legislative-review-tools.md).
+
+Kinds: **A** deterministic tool, **B** hybrid (mechanical extraction, human or agent
+reading), **C** reusable reasoning procedure, **D** human expert judgment.
+
+## 1. References an act makes to its own articles — built
+
+- **Problem that revealed it.** In ZIURS the penalty for charging the wrong VAT rate cites
+  "article 37", which after renumbering amends the health insurance act
+  ([evidence](../case-studies/slovenia-ziurs-2026/evidence/structural-integrity.md)).
+  Found by eye while reading; nothing would have caught it otherwise.
+- **Kind.** B. Finding the references and checking that the target exists is mechanical.
+  Whether an existing target is the *right* one is not.
+- **Tool.** [`tools/law-references.mjs`](../tools/law-references.mjs), tests in
+  `tools/law-references.test.mjs` (`node --test "tools/*.test.mjs"`). Input: the articles of one act,
+  each with a number, text and a subject label. Output per reference: `missing`,
+  `other-subject` or `ok`.
+- **Real example.** `node tools/check-references.mjs` in the ZIURS case study: 10
+  references, 9 `ok`, 1 `other-subject` (article 41 → 37).
+- **Limits.** The subject labels come from the caller, and the signal is only as good as
+  they are. A wrong reference that stays within one subject is not flagged: had the
+  citation pointed at article 39 instead of 40, the check would pass (there is a test for
+  exactly this). It reads Slovenian drafting conventions and guillemet quotation marks.
+  It does not check references into other acts, which is where most references in an
+  amending act point; that needs the consolidated texts of those acts.
+- **False findings so far.** One case study: no false positive, no known miss. That is
+  one document, not a measured rate.
+- **Beyond ZIURS.** Any act that is renumbered late in the procedure. Not yet tried on a
+  second act.
+
+## 2. Aligning and comparing two versions of a bill — partly built, case-specific
+
+- **Problem.** The bill had 59 articles and the adopted act 63; which article corresponds
+  to which, and what changed inside each?
+- **Kind.** B. Alignment and a word-level difference are mechanical; deciding whether a
+  difference changes the rule is not.
+- **What exists.** `compare-bill.mjs` and `diff-articles.mjs` in the ZIURS case study.
+  They are not shared tools: the inserted articles are given by hand, and the source
+  locations are written in.
+- **What the research showed.**
+  - Similarity scores are useless for short articles when one text is OCR output; a
+    single misread character moves a five-word article below any threshold.
+  - Tables and page breaks reorder recognised text, which produces differences that are
+    not there (a paragraph reported as removed from one article and added to the next).
+  - Dropping differences shorter than four words removes the OCR noise and also hides
+    exactly the changes that matter most in law: one number, one date, "may" for "shall".
+    A targeted comparison of numbers, dates, percentages and amounts per article pair
+    would cover that gap. Not built.
+  - The parliamentary committee marks its changes in bold in the amended bill. OCR loses
+    it. Reading bold from the page images would give amendment provenance almost for free.
+    Not built.
+- **Generalising** needs a second document pair before it is worth doing.
+
+## 3. Calendar dates against the date of entry into force — observed, not built
+
+- **Problem.** ZIURS enters into force the day after publication, and several provisions
+  are tied to fixed dates in 2026 that passed while the act awaited a referendum
+  ([evidence](../case-studies/slovenia-ziurs-2026/evidence/README.md), observation 2).
+- **Kind.** B. Extracting every date and every "upon entry into force" trigger is
+  mechanical; what a lapsed date means is legal interpretation (**D**).
+- **Would need.** A list of dated provisions with their trigger, compared with a supplied
+  or hypothetical entry-into-force date.
+
+## What is not here
+
+Dependency graphs, regression scenarios, fiscal consistency checks and review coverage
+have not come up in the research yet. They get an entry when they do.

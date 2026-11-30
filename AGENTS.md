@@ -58,6 +58,10 @@ Shared tools are in `tools/` and are run from a case-study directory, for exampl
 programs they need; do not introduce another, or a different build, without adding it
 there and recording the version.
 
+A tool is built only for a problem the research actually met, as the smallest thing that
+solves it, with tests (`node --test "tools/*.test.mjs"`) and its limits written down.
+`docs/tooling-opportunities.md` records what was met and what was built.
+
 ## Licensing, third-party rights and privacy
 
 `docs/licensing-policy.md`. In short:

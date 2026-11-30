@@ -55,5 +55,9 @@ Derived tables are in `data/derived/` and are produced by the scripts in `tools/
 case study's `AGENTS.md` lists the commands. Text extraction and OCR depend on the tool
 versions, which are recorded in `data/derived/tool-versions.txt`.
 
+Shared tools have tests: `node --test "tools/*.test.mjs"` from the repository root. What
+each tool was built for and what it cannot do is in
+[tooling-opportunities.md](tooling-opportunities.md).
+
 The pinned method is checked with `node semantic-core/tools/check-pin.mjs`, run from the
 repository root.
