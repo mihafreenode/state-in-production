@@ -66,13 +66,12 @@ sklepe in odprta vprašanja. Del dela so opravili agenti po skupnih navodilih, u
 pregledal agentni adversarialni pregled dokazov ([`../evidence/reviews/2026-11-30-adversarial-review.md`](../evidence/reviews/2026-11-30-adversarial-review.md)).
 
 **Omejitve.** Raziskavo izvajajo AI agenti brez pravnega in ekonomskega strokovnega pregleda človeka.
-Viri so večinoma uradni dokumenti in javni podatki. Manjkajo:
-- koalicijska pogodba;
-- stališča delodajalskih organizacij;
-- gradivo zagovornikov za referendum;
-- viri OECD, Evropske komisije, IMF in Banke Slovenije;
-- Poslovnik DZ;
-- analiza porazdelitve po gospodinjstvih.
+Viri so večinoma uradni dokumenti in javni podatki. Stanje dokazov:
+- ni zajeto: gradivo zagovornikov za referendum; viri OECD, Evropske komisije, IMF in Banke Slovenije;
+- zajeto in uporabljeno z omejitvami: koalicijska pogodba (primerjava po ključnih besedah); Poslovnik DZ
+  (neuradno prečiščeno besedilo); stališče delodajalskih organizacij (le iz novinarskega poročila);
+- analizirano le delno: porazdelitev (scenarij za DDV na hrano; za druge ukrepe le, kdo je upravičen),
+  celovite analize po gospodinjstvih ni.
 
 Sklepi so zato omejeni na to, kar zajeti viri podpirajo.
 

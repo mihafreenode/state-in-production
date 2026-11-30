@@ -1,12 +1,13 @@
 # Register dokazov / Evidence register
 
-**English abstract.** First layer of the evidence register: a structural reading of the
-adopted text of ZIURS, one row per article (63), stating what each article does to which
-act, whether it is permanent, temporary or transitional, and when it starts to apply. Every
-row is a reading of one captured source and is checked mechanically against it. It records
-what the text says, not what it causes: prior law, declared purpose, fiscal and other
-effects are not in it yet. The original bill is a 97-page scan without a text layer and has
-not been compared.
+**English abstract.** The evidence register of the ZIURS case study. Its first layer is a
+structural reading of the adopted text, one row per article (63), checked mechanically against
+the captured source. Later layers compare the bill with the adopted text, trace amendments and
+objections, and record the change manifest with prior law, purpose, effects and dependencies.
+Further files cover the timeline, fiscal estimates, the Constitutional Court decision, the cap,
+the dependency analysis, stakeholder positions, the development baseline, distribution, the
+coalition agreement and the engineering principles. Each file states its sources and the kind
+of each claim. The table below lists them.
 
 ## Kaj je tukaj
 
@@ -14,12 +15,24 @@ not been compared.
 | --- | --- | --- |
 | [`ziurs-adopted-articles.csv`](ziurs-adopted-articles.csv) | strukturni popis sprejetega besedila, vrstica na člen | preverjeno dejstvo: kaj piše v besedilu |
 | [`structural-integrity.md`](structural-integrity.md) | strojno preverjanje notranjih sklicev; sklic v 41. členu izsleden skozi tri besedila | opažanja, potrjena napaka in odprta vprašanja so ločeni |
-| [`amendment-tracing.md`](amendment-tracing.md) | izvor 18 od 19 vsebinskih sprememb, upoštevanje pripomb ZPS, spremembe po zadnjem glasovanju; povzetek [zapisa preiskave](../model/amendment-inquiry.json) | opažanja, trditve iz obrazložitev in odprta pravna vprašanja so ločeni |
+| [`amendment-tracing.md`](amendment-tracing.md) | izvor vseh 19 vsebinskih sprememb, upoštevanje pripomb ZPS, spremembe po zadnjem glasovanju; povzetek [zapisa preiskave](../model/amendment-inquiry.json) | opažanja, trditve iz obrazložitev in odprta pravna vprašanja so ločeni |
 | [`government-objections.md`](government-objections.md) | ugovori iz mnenja Vlade in kaj je z njimi v sprejetem besedilu; povzetek [zapisa preiskave](../model/government-inquiry.json) | »v smeri ugovora« ne pomeni, da je sprememba nastala zaradi Vlade; mogoče napake niso potrjene |
 | [`participants-objections.md`](participants-objections.md) | predlogi ZZZS, dodatno mnenje ZZZS po seji odbora, sklep Sveta ZPIZ in kaj je z njimi v sprejetem besedilu; povzetek [zapisa preiskave](../model/participants-inquiry.json) | zneski so ocene ZZZS; odsotnost analize ZPIZ je ugotovljena le v spisu |
 | [`amendment-provenance.md`](amendment-provenance.md) | amandmaji v odboru in dobesedno ujemanje predlaganega besedila s sprejetim | strojna opažanja; izvor in namen še nista ugotovljena |
 | [`ziurs-changes-in-procedure.csv`](ziurs-changes-in-procedure.csv) | kaj se je spremenilo v vsakem različnem členu | lasten analitični sklep o razliki besedil |
 | [`bill-vs-adopted.md`](bill-vs-adopted.md) | strukturna primerjava predloga in sprejetega besedila | dejstva o obeh besedilih; lastni sklepi so označeni |
+| [`change-manifest.md`](change-manifest.md) (+ `.csv`) | popis vseh 63 členov: prejšnja ureditev, namen, učinki, odvisnosti, izvedba, povratnost (rezultat C) | dejstva iz besedil; presoje so analitične |
+| [`dependencies.md`](dependencies.md) | sklopi pravno povezanih členov in delni pregled odvisnosti (rezultat F) | lasten analitični sklep z omejeno pokritostjo |
+| [`timeline.md`](timeline.md) | potek postopka od vložitve do referenduma, Poslovnik DZ | dejstva iz spisa; trajanje izračunano |
+| [`fiscal-estimates.md`](fiscal-estimates.md) | ocene predlagateljev, Vlade in Fiskalnega sveta | navedbe virov in rezultati modelov |
+| [`constitutional-court.md`](constitutional-court.md) | odločba U-I-106/26 in odklonilno mnenje | dejstva o odločbi; pravne interpretacije označene |
+| [`cap-study.md`](cap-study.md) | kapica v porazdelitvi plač po poklicih, pokojninska osnova, literatura | empirične ugotovitve, rezultati raziskav, lastni sklepi |
+| [`stakeholder-positions.md`](stakeholder-positions.md) | stališča deležnikov | navedbe deležnikov, ne ugotovitve |
+| [`development-baseline.md`](development-baseline.md) | diagnoza UMAR ob ukrepih ZIURS | strokovna ocena UMAR; primerjava je lasten sklep |
+| [`distribution.md`](distribution.md) | porazdelitev: scenarij za DDV na hrano, upravičenci drugih ukrepov | scenarij ob predpostavkah |
+| [`coalition-agreement.md`](coalition-agreement.md) | ZIURS in koalicijska pogodba 2026–2030 | iskanje po ključnih besedah |
+| [`engineering-principles.md`](engineering-principles.md) | načela upravljanja sprememb iz programskega inženirstva in njihove meje | viri literature; prenos je lasten sklep |
+| [`reviews/`](reviews/) | agentni adversarialni pregled dokazov z odzivom | pregled, ne vir |
 
 Vir vseh vrstic: `dz-15x-2839512cd88e-1`, »Besedilo zakona poslano Državnemu svetu«, DZ,
 datum dokumenta 12. 5. 2026, številka 002-01/26-6/, EPA 15-X. Mesto v viru je člen; stran
@@ -97,15 +110,7 @@ primerjano z drugimi dokumenti, zato so zapisana kot odprta vprašanja, ne kot u
 
 ## Česa v registru še ni
 
-- **Prejšnja ureditev** za vsako spremenjeno določbo. Zahteva veljavna besedila desetih
-  zakonov, ki še niso zajeta.
-- **Deklarirani namen** ukrepov. Je v obrazložitvi predloga zakona.
-- **Vsebinska primerjava s prvotnim predlogom.** Strukturna je narejena
-  ([`bill-vs-adopted.md`](bill-vs-adopted.md)). Predlog (`dz-15x-232cf9f433bc-1`, 97 strani) in
-  poročilo Skupnega odbora z dopolnjenim predlogom (`dz-15x-e49ceb539fc7-1`, 30 strani)
-  sta skenirana brez besedilne plasti; orodja za OCR na tem računalniku ni. Tabela
-  [`data/derived/source-text-layer.csv`](../data/derived/source-text-layer.csv) kaže, da
-  je takih 47 od 94 zajetih PDF-jev (336 strani).
-- **Finančni učinki, prizadete skupine, odvisnosti med ukrepi, zahtevnost izvedbe.**
-- **Mnenja** Zakonodajno-pravne službe, Vlade, ZZZS in Fiskalnega sveta. Imajo besedilno
-  plast in so naslednja na vrsti za branje.
+Prva različica tega razdelka je opisovala stanje pred popisom sprememb in pred prepoznavo skeniranih
+virov; skenirani viri so zdaj prepoznani (`../data/derived/ocr/`), popis zajema prejšnjo ureditev,
+namen, učinke in odvisnosti. Kar še manjka, je zapisano v razdelkih »Odprto« posameznih datotek in v
+[`../report/hypothesis-review.md`](../report/hypothesis-review.md), »Kaj manjka za trdnejše sklepe«.

@@ -116,6 +116,7 @@ decembra 2026, glasuje se o celotnem zakonu.
 ## Česa ne vemo
 
 Ne vemo, koliko ljudi v posameznem poklicu bi kapica dejansko zajela, kako bi se odzvali podjetja in
-delavci, in kako bi se učinki porazdelili po gospodinjstvih. Manjkajo koalicijska pogodba, stališča
-delodajalskih organizacij in nekatere mednarodne analize. Raziskava ni pravno mnenje in ne pove, kako
+delavci, in kako bi se učinki porazdelili po gospodinjstvih. Manjkajo gradivo zagovornikov za
+referendum, neposredni viri delodajalskih organizacij (njihovo stališče poznamo iz novinarskega
+poročila) in analize OECD, Evropske komisije, IMF in Banke Slovenije. Raziskava ni pravno mnenje in ne pove, kako
 glasovati.

@@ -215,8 +215,8 @@ rednem postopku sprejet v času, primerljivem z nujnimi postopki ([`timeline.md`
 **Proti.** Večja gospodarska dinamika lahko dolgoročno izboljša javne storitve. Modeli Fiskalnega
 sveta kažejo pozitiven, a majhen učinek na BDP.
 
-**Negotovost.** Hipoteza je konceptualna. Analiza porazdelitve učinkov po gospodinjstvih še ni
-narejena. Lastni sklep: dokazi ponazarjajo napetost med osebno koristjo in javnimi viri, ne
+**Negotovost.** Hipoteza je konceptualna. Porazdelitev je analizirana le kot scenarij za DDV na hrano
+([`distribution.md`](../evidence/distribution.md)); celovite analize po gospodinjstvih ni. Lastni sklep: dokazi ponazarjajo napetost med osebno koristjo in javnimi viri, ne
 odločijo pa o njej.
 
 ## H10: stabilnost institucij, predvidljivost in kakovost upravljanja sprememb so samostojni razvojni dejavniki
@@ -231,8 +231,9 @@ navajajo predvidljivost. Priporoča predvidljiv regulativni in davčni okvir
 
 ## Kaj manjka za trdnejše sklepe
 
-- Koalicijska pogodba (H5) in material zagovornikov za referendum.
-- Stališča delodajalskih organizacij in ekonomistov, naklonjenih davčnim razbremenitvam.
+- Material zagovornikov za referendum; primerjava s koalicijsko pogodbo je le po ključnih besedah (H5).
+- Neposredni viri delodajalskih organizacij (zdaj le novinarsko poročilo) in stališča ekonomistov,
+  naklonjenih davčnim razbremenitvam.
 - Viri OECD, Evropske komisije, IMF in Banke Slovenije (H1, H3).
-- Analiza porazdelitve učinkov po gospodinjstvih (H9).
+- Celovita analiza porazdelitve učinkov po gospodinjstvih; narejen je le scenarij za DDV na hrano (H9).
 - Primerjava z drugimi omnibus zakoni (H6, H8).

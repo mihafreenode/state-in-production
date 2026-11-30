@@ -77,8 +77,9 @@ delodajalcev je zakon podprla (`ds-2026-25izr-porocilo-komisije`,
 2. DZ je 27. 5. sprejel sklep o nedopustnosti referenduma (48 ZA, 35 PROTI). Sklep je objavljen
    v Uradnem listu RS, št. 771/2026, z dne 28. 5. Zbiranje podpisov je zadržano 29. 5.
 3. KSJS in Branimir Štrukelj sta 12. 6. vložila zahtevo za oceno sklepa. Ustavno sodišče ga
-   je odpravilo 24. 7. (U-I-106/26). Odločba in štiri ločena mnenja so zajeti, a še niso
-   analizirani.
+   je odpravilo 24. 7. (U-I-106/26). Odločba in štiri ločena mnenja so zajeti; odločba
+   in odklonilno mnenje sta povzeta v [`constitutional-court.md`](constitutional-court.md), pritrdilna
+   mnenja še niso prebrana.
 4. Podpisi so bili potrjeni 7. 10., zahteva za razpis vložena 9. 10. Odlok je objavljen
    v Uradnem listu RS, št. 1692/2026, z dne 16. 10. Glasovanje bo 6. 12. 2026.
 
@@ -164,7 +165,6 @@ Meje primerjave:
 | --- | --- |
 | Je ESS obravnavo onemogočil, kot pravijo predlagatelji? | zapisniki in sporočila ESS, april–maj 2026 |
 | Ali je bila seja komisij DS sklicana in odpovedana, kot navaja Interesna skupina delojemalcev? | vabilo in obvestilo o odpovedi (DS) |
-| Kateri roki veljajo v rednem postopku in koliko so bili skrajšani? | Poslovnik DZ; primerjava z zakoni podobnega obsega |
 | Ob kateri uri je odbor prejel mnenje Vlade? | spis DZ (žig prejema), Vlada |
 | Katere stranke so sestavljale vlado, ki je opravljala tekoče posle? | sklepi DZ o izvolitvi vlade, Uradni list |
-| Kateri roki veljajo po Poslovniku DZ v rednem postopku in ali veljajo standardi ReNDej za predloge poslancev? | Poslovnik DZ; ReNDej (`ul-2009-95-rendej`) |
+| Ali so bili pri tretji obravnavi na isti seji izpolnjeni pogoji 138. člena PoDZ-1, in ali veljajo standardi ReNDej za predloge poslancev? (Roki Poslovnika so povzeti zgoraj.) | glasovanja in amandmaji v spisu DZ; ReNDej (`ul-2009-95-rendej`) |
