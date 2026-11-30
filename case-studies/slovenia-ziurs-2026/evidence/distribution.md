@@ -3,14 +3,16 @@
 **English abstract.** A first distributional reading of the main measures (assignment, section 8),
 limited to what data allow.
 
-Lower VAT on food is the one measure we can quantify by income. Using SURS household budget data
-for 2022:
-- in euros, the richest fifth of households gains about twice as much as the poorest fifth, because
-  it spends more on food;
-- as a share of total spending, the poorest fifth gains most.
+Lower VAT on food is the one measure we can put in a scenario by income. Using SURS household
+budget data for 2022, and assuming that the foods listed in ZIURS are the same share of food spending
+in every quintile and that the cut passes fully into prices:
+- in euros, the richest fifth of households would gain about twice as much as the poorest fifth,
+  because it spends more on food;
+- as a share of total spending, the poorest fifth would gain most.
 
-Both the Government's objection (higher spenders gain more) and the proposers' claim (it relieves
-lower incomes) are therefore true, each by a different measure.
+Under these assumptions both the Government's objection (higher spenders gain more) and the
+proposers' claim (it relieves lower incomes) hold, each by a different measure. The data do not test
+the assumptions; the indices are a scenario, not measured incidence.
 
 For the other measures we can say who is eligible, not how much each household gains:
 - the cap reaches the top 1.34 % of employees by pay;
@@ -47,9 +49,10 @@ Predpostavke:
 - velja struktura porabe iz leta 2022.
 
 Vlada ocenjuje razbremenitev na okoli 3 EUR na potrošnika mesečno in navaja, da več pridobijo tisti z
-višjo potrošnjo (`dz-15x-59cf07104085-2`, str. 37). Podatki SURS to potrjujejo v evrih in hkrati kažejo,
-da je razbremenitev glede na porabo največja pri gospodinjstvih z najnižjimi dohodki. Lastni sklep: ukrep je
-v evrih regresiven, glede na porabo progresiven. Kateri pogled je pomembnejši, je vrednostno vprašanje.
+višjo potrošnjo (`dz-15x-59cf07104085-2`, str. 37). Ob zgornjih predpostavkah se to iz podatkov SURS
+pokaže v evrih, hkrati pa je razbremenitev glede na porabo največja pri gospodinjstvih z najnižjimi
+dohodki. Lastni sklep, pogojen s predpostavkami: ukrep bi bil v evrih regresiven, glede na porabo
+progresiven. Indeksi so scenarij, ne izmerjena incidenca (neodvisni pregled Codex, R5). Kateri pogled je pomembnejši, je vrednostno vprašanje.
 
 ## Drugi ukrepi: kdo je upravičen
 

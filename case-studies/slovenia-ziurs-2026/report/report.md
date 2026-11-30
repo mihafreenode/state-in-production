@@ -247,9 +247,11 @@ socialni dialog po referendumu.
 
 ZZZS je po amandmaju o dolgotrajni oskrbi opozoril na izpad, ki ga ocenjuje na 74 mio EUR letno.
 
-Porazdelitev ([`../evidence/distribution.md`](../evidence/distribution.md)): nižji DDV na hrano po podatkih
-SURS najvišjemu dohodkovnemu kvintilu prinese v evrih okoli dvakrat več kot najnižjemu, glede na porabo pa
-največ najnižjemu. Za druge ukrepe vemo, kdo je upravičen, ne pa porazdelitve po gospodinjstvih. Kdo bo
+Porazdelitev ([`../evidence/distribution.md`](../evidence/distribution.md)): po scenariju iz podatkov SURS
+(2022) bi nižji DDV na hrano najvišjemu dohodkovnemu kvintilu v evrih prinesel okoli dvakrat več kot
+najnižjemu, glede na porabo pa največ najnižjemu. Scenarij predpostavlja, da je delež živil iz ZIURS v
+izdatkih za hrano enak v vseh kvintilih in da se znižanje v celoti prenese v cene; podatki tega ne
+preverijo. Za druge ukrepe vemo, kdo je upravičen, ne pa porazdelitve po gospodinjstvih. Kdo bo
 plačal strošek, zakon ne določa.
 
 ## 9. Odvisnosti in alternativna arhitektura

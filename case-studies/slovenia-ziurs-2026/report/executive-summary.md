@@ -81,9 +81,10 @@ Proti govori, da je odziv domačih strokovnjakov majhen in da kapica ni omejena 
 
 ## Kdo pridobi
 
-Nižji DDV na hrano prinese gospodinjstvom z najvišjimi dohodki v evrih okoli dvakrat več kot tistim z
-najnižjimi, ker porabijo več. Glede na celotno porabo pa največ pridobijo gospodinjstva z najnižjimi
-dohodki. Kapica zadeva le zaposlene z najvišjimi plačami. Kdo bo plačal strošek, ki ga rast ne povrne,
+Če se nižji DDV na hrano v celoti prenese v cene in so živila iz zakona enak delež porabe hrane v vseh
+skupinah, bi gospodinjstva z najvišjimi dohodki v evrih pridobila okoli dvakrat več kot tista z
+najnižjimi, ker porabijo več; glede na celotno porabo pa največ gospodinjstva z najnižjimi dohodki.
+Podatki teh predpostavk ne preverijo. Kapica zadeva le zaposlene z najvišjimi plačami. Kdo bo plačal strošek, ki ga rast ne povrne,
 zakon ne določa.
 
 ## Zakaj referendum
