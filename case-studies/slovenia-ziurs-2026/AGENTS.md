@@ -94,9 +94,11 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   dynamic results. `evidence/cap-study.md` places the 7,500 EUR cap in the SURS pay
   distribution by occupation (`analysis/cap-occupations.mjs`, `tools/px.mjs` reads SiStat
   tables). `evidence/constitutional-court.md` summarises U-I-106/26. `evidence/change-manifest.md` (+ `.csv`, checked by
-  `tools/manifest.mjs`) records all 63 articles. Next: verify the four unreconciled index notes in the manifest;
-  `evidence/dependencies.md` gives the dependency graph (14 clusters, reviewed); interest
-  groups are in `evidence/stakeholder-positions.md`;
-  the literature for the cap and the engineering chapter, then synthesis.
+  `tools/manifest.mjs`) records all 63 articles. `evidence/development-baseline.md` sets
+  IMAD's diagnosis against the measures. Next: an adversarial review of the accumulated
+  findings (fresh context), then the hypothesis review (E), the alternative architecture (G),
+  the limits of the engineering analogy, the report (A), summary (B), critical review (H)
+  and article (I). Still open: the four unreconciled index notes in the manifest, OECD/EC/IMF
+  sources, the literature on high-skill mobility for the cap.
 - No conclusions of the research yet, no deliverables.
 - The referendum on the act is called for 6 December 2026.
