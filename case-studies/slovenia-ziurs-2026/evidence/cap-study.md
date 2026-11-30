@@ -145,8 +145,8 @@ Iz podatkov:
 
 Zagovorniki trdijo, da je kapica ključna za ohranjanje in privabljanje visoko usposobljenih
 kadrov (poročilo odbora, str. 4, `dz-15x-e49ceb539fc7-1`). Tri empirične študije o odzivu
-lokacije najbolje plačanih na davke (delovni članki NBER, zasebni korpus; povzetki na prvi
-strani):
+lokacije najbolje plačanih na davke (delovni članki NBER, zasebni korpus; povzetki na 2. strani
+PDF, za naslovnico zbirke):
 
 | študija | podatki | ugotovitev (elastičnost števila glede na neto stopnjo) |
 | --- | --- | --- |
