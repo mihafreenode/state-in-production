@@ -55,3 +55,12 @@ kept privately by the owner and are not published.
 
 This is a verification of what was checked, not a legal clearance; the
 [licensing policy](licensing-policy.md) lists the interpretations it rests on.
+
+## Initial publication, 30 November 2026
+
+The `main` branch was published to the canonical repository with an ordinary push, into
+an empty remote. Checked afterwards: local and remote `main` are the same commit; all 13
+published commits carry the owner's project identity; the licence, citation and case-study
+files are present; no private-corpus path exists in the published tree; there is one
+branch and no tag. A repository ruleset now blocks force pushes to `main` and its
+deletion. From here on, history is corrected by adding to it.
