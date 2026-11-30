@@ -2,8 +2,8 @@
 
 **Correction, 30 November 2026.** The change register now lists 19 substantive changes: article 29 (ZZDej article 5, paragraph 7 also deleted) was misclassified. It is now traced in the inquiry (`P-29-SEDMI`): the PS NSi, SLS, FOKUS amendment to bill article 28, adopted by the committee, added paragraph 7 and cites the Legislative Service's opinion; so it is also a Legislative Service objection that was followed. The statements below about »18« refer to the first comparison.
 
-**English abstract.** All 18 substantive changes between the ZIURS bill and the adopted
-act came through amendments: 16 filed by the PS NSi, SLS, FOKUS parliamentary group and
+**English abstract.** All 19 substantive changes between the ZIURS bill and the adopted
+act came through amendments: 17 filed by the PS NSi, SLS, FOKUS parliamentary group and
 adopted by the committee on 7 May 2026, one committee amendment and one reconciling
 amendment adopted in plenary. The committee adopted none of the opposition's amendments,
 and voted 9 to 0 after the opposition groups announced an obstruction. Some objections of
@@ -95,8 +95,12 @@ preštevilčeni od 1 do 63 (`P-PO-GLASOVANJU`). Nobena od teh sprememb ni v aman
 katerem sta glasovala odbor ali DZ (`P-NI-GLASOVANO`). V istem koraku je nastal napačen
 sklic v 41. členu ([strukturna celovitost](structural-integrity.md), `P-41-PRESTEVILCENJE`).
 
-Redakcijski popravki po glasovanju so lahko običajna in dovoljena praksa. Kdo jih je
-pripravil, na kateri podlagi in ali jih je kdo pregledal, ni ugotovljeno (`Q-REDAKCIJA`).
+Redakcijski popravki po glasovanju so lahko običajna in dovoljena praksa. Po 141. členu PoDZ-1,
+tretji odstavek, »Na podlagi odločitev državnega zbora pripravi zakonodajno-pravna služba končno
+besedilo zakona (izvirnik zakona)« (`pisrs-podz1-npb-67965328`, neuradno prečiščeno besedilo, zasebni
+korpus). Podlaga in pristojnost sta torej znani. Kdo je spremembe pri ZIURS dejansko pripravil, ali
+segajo onkraj odločitev DZ in ali jih je kdo pregledal, ni ugotovljeno (`Q-REDAKCIJA`). Dopolnjeno po
+neodvisnem pregledu (Gemini, P3-3).
 
 ## Odprta vprašanja
 
@@ -105,7 +109,7 @@ pripravil, na kateri podlagi in ali jih je kdo pregledal, ni ugotovljeno (`Q-RED
 | `Q-132` | Ali delavcu po novem 119.a členu ZDR-1 pripada odpravnina ob upokojitvi? | delovno pravo; delovno sodišče |
 | `Q-ZGOS` | Ali je začasna neuporaba že uporabljanega ZGos-1 skladna z 2. členom Ustave? | ustavno pravo; Ustavno sodišče |
 | `Q-KAPICA` | Kje nastane neskladje med omejeno osnovo za prispevke in osnovo za pravice? | ZPIZ, ZZZS, Zavod za zaposlovanje, FURS |
-| `Q-REDAKCIJA` | Kdo in na kateri podlagi je besedilo spremenil po zadnjem glasovanju? | Poslovnik DZ; služba DZ |
+| `Q-REDAKCIJA` | Kdo je pri ZIURS besedilo spremenil po zadnjem glasovanju in ali spremembe segajo onkraj odločitev DZ? (Podlaga: 141. člen PoDZ-1, tretji odstavek, končno besedilo pripravi ZPS.) | ZPS; služba DZ |
 | `Q-41-UCINEK` | Kakšen je pravni učinek napačnega sklica v 41. členu? | prekrškovno pravo; objava v Uradnem listu |
 | `Q-OCENA-AMANDMAJEV` | Ali so največji amandmaji imeli oceno finančnih in drugih posledic? | celotne obrazložitve; magnetogram seje odbora |
 
