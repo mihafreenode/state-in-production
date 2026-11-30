@@ -113,7 +113,6 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   organisations' positions (GZS, ZDS, OZS) and the proposers' referendum material; (4) OECD,
   EC, IMF and Bank of Slovenia material on Slovenia (EUR-Lex, OECD and the Venice Commission
   block automated fetching; try the browser or record as blocked); (5) Poslovnik DZ and
-  whether ReNDej consultation norms apply to MPs' bills; (6) the average tax and contribution
-  rate in art. 30 ZPIZ-2 (settles whether the cap lowers pension rights); (7) revise the report,
+  whether ReNDej consultation norms apply to MPs' bills; (7) revise the report,
   summary and essay with these; then the owner decides on independent review.
 - The referendum on the act is called for 6 December 2026.
