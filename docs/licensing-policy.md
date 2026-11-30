@@ -182,9 +182,23 @@ the owner's explicit authorisation, for one purpose: to remove the 24 class 3 fi
 that they are absent from every commit intended for publication. Nothing else was
 changed. Commit messages, order, authorship and dates are as they were, and each affected
 message carries a note. The original history and the complete corpus are kept in a
-private backup outside the repository. The commit identifiers before and after are
-recorded at the end of this section once the rewrite is done; the old identifiers do not
-exist in the public history.
+private backup outside the repository. The old identifiers do not exist in the rewritten history.
+
+| before | after | commit |
+| --- | --- | --- |
+| `ca26999` | `ca26999` | Initialise repository with pinned semantic-core |
+| `5025dd9` | `5025dd9` | Set up as a research repository and save the research prompt |
+| `d88a939` | `f0f5074` | Capture primary sources and index the parliamentary file (21 files removed) |
+| `dee9587` | `d27557d` | Index the adopted text of ZIURS article by article |
+| `2c63572` | `fe1c819` | List the required external tools and add OCR tooling |
+| `37f4b92` | `3272dc7` | Adopt the owner's working principles |
+| `71a5fe8` | `6dcef22` | Adopt CC BY 4.0 and MIT, and audit rights in captured sources (3 files removed) |
+| `13c8465` | `fcb51b7` | Keep only redistributable sources in the public tree |
+| `ed52448` | `052add3` | Add recognised text of the public scanned sources |
+
+Commits after the first two changed identifier because each depends on its parent. Text
+written before the rewrite, in commit messages and in earlier versions of documents,
+still names the old identifiers and the original file counts.
 
 ## 8. Publication readiness (licensing and copyright only)
 
@@ -206,6 +220,6 @@ clearance. Before publishing, the owner should know:
 | public and private corpus | `capture-source --verify`: 107 rows, all files present and matching on the capturing machine; fails if a private file is in `sources/files/` |
 | manifest integrity and identifier stability | the manifest is append-only: every earlier row is unchanged, ids are never reused |
 | evidence register references | every source id cited in `evidence/` is in the manifest and is public |
-| retrieval | `--fetch-missing` run in a clean clone of the rewritten history: result recorded below |
-| restricted material absent from history | result recorded below |
+| retrieval | in a clean clone of the rewritten history `--fetch-missing` retrieved 23 of the 24 private files with matching sha256. The 24th, the National Council news page `ds-2026-izredna-25-veto`, is served with different bytes on each request and cannot be reproduced; the private corpus holds the captured copy |
+| restricted material absent from history | none of the 24 private files or the 8 private recognised texts exists as an object in the repository (checked by content hash after pruning), and none of their paths appears in any commit; one branch, no tags, no stash |
 | pin | `node semantic-core/tools/check-pin.mjs` passes; `semantic-core/` unmodified |
