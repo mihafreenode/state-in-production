@@ -102,8 +102,9 @@ decembra 2026, glasuje se o celotnem zakonu.
   več manjšimi zakoni. Nekatere bi lahko sprejeli na isti seji, druge šele po uskladitvi z zakoni o
   socialnih zavarovanjih ali po socialnem dialogu. To bi omogočilo ločeno odločanje. Ugotovitev
   temelji na pregledu dela povezav in jo mora potrditi pravnik.
-- **V zakonu so napake in vrzeli.** Raziskava je našla roke, ki jih je prehitel referendum, vrzeli
-  pri upokojencih, ki delajo, in redakcijske napake. Ali so posledica obsega in hitrosti, ni
+- **V zakonu so mogoče napake in vrzeli.** Raziskava je našla roke, ki jih je prehitel referendum,
+  mogoče vrzeli pri upokojencih, ki delajo, in redakcijske napake. Razen napačnega sklica in prehitenih
+  datumov gre za lastno analitično presojo, ki jo mora potrditi pristojni organ. Ali so posledica obsega in hitrosti, ni
   dokazano: drugih zakonov nismo pregledali enako natančno.
 - **Pravila imajo luknjo, ki ni odvisna od vlade.** Po Poslovniku DZ mora le vladni predlog zakona
   vsebovati presojo posledic in prikaz sodelovanja javnosti. ZIURS so predlagali poslanci, zato tega ni

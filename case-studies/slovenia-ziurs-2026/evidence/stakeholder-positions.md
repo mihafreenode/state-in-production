@@ -99,7 +99,9 @@ To je sekundarni vir: poročilo novinarja o novinarski konferenci, ne izjava org
   najširši socialni dialog. Od vlade pričakujejo, da bo spremljala učinke zakona in izboljšala rešitve,
   ki se ne bodo izkazale za optimalne.
 
-Kaj to pomeni (lastni sklep): tudi zagovorniki vsebine priznavajo pomanjkljivosti postopka in
-predlagajo spremljanje učinkov in popravke po uveljavitvi. To je logika »corrective release«, ki jo v
-inženirstvu poznamo kot spremljanje po uvedbi. Razlika z nasprotniki ni v tem, ali je postopek imel
-pomanjkljivosti, temveč v tem, ali jih je mogoče popraviti po uveljavitvi.
+Kaj to pomeni (lastni sklep): te gospodarske organizacije, po novinarskem poročilu, priznavajo
+pomanjkljivosti postopka in predlagajo spremljanje učinkov in popravke po uveljavitvi. To je logika
+»corrective release«, ki jo v inženirstvu poznamo kot spremljanje po uvedbi. Ne velja za vse zagovornike:
+predlagatelji so postopek v odboru branili s splošno razpravo v DZ in z očitkom, da so obravnavo na ESS
+onemogočili sindikati (`dz-15x-e49ceb539fc7-1`, str. 4, preverjeno ob sliki strani). Prva različica je
+stališče organizacij posplošila na vse zagovornike (neodvisna pregleda Codex R7, Gemini P2-5).

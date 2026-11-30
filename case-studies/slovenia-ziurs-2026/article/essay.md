@@ -51,8 +51,9 @@ nasprotuje temu, da delavcu pogodba o zaposlitvi preneha po samem zakonu, ko izp
 pokojnino, mora izbrati eno samo odločitev. Iz izida ne bo mogoče razbrati, kaj so ljudje zavrnili ali
 podprli: vsebino, način ali vlado.
 
-Ustavno sodišče je o tem povedalo dvoje. Prvič: spreminjanje več zakonov z enim mora biti izjema,
-utemeljena z neločljivo povezanostjo. Drugič: izbira tehnike je načeloma stvar zakonodajalca. V tem
+Ustavno sodišče je o tem povedalo dvoje. Prvič: spreminjanje več zakonov z enim mora biti izjema, ki jo
+je treba v vsakem primeru posebej utemeljiti, na primer z istovrstnostjo rešitev ali neločljivo
+medsebojno povezanostjo; seznam razlogov je odprt. Drugič: izbira tehnike je načeloma stvar zakonodajalca. V tem
 primeru je presodilo, da bi bilo vsebine, o katerih referendum ni dopusten, mogoče preprosto ločiti od
 drugih. Ker tega niso ločili, je referendum dopusten za celoto.
 
@@ -69,15 +70,18 @@ začasno znižanje DDV na energente. Zanje bi bil hiter postopek razumljiv.
 
 Hitrost sama po sebi ni napaka. Večina v Državnem zboru ima pravico hitro uresničiti svoj program. Vprašanje je, ali je hitrost potrebna za vse, kar je v zakonu, ali le za del.
 
-Zanimivo je, da tudi zagovorniki zakona ne branijo načina, kako je bil sprejet. Gospodarske organizacije,
-ki pozivajo h glasovanju zanj, priznavajo, da postopek ni bil takšen, kot bi si ga želele, in od vlade
-pričakujejo, da bo spremljala učinke in popravila, kar se ne bo obneslo. To je v inženirstvu znano kot
-spremljanje po uvedbi in popravna različica. Razlika med stranema torej ni v tem, ali je imel postopek
-pomanjkljivosti, temveč v tem, ali jih je varno popravljati po uveljavitvi.
+Predlagatelji so postopek branili: v odboru so odgovorili, da je bila v Državnem zboru opravljena
+splošna razprava in da so obravnavo na Ekonomsko-socialnem svetu onemogočili sindikati. Pet gospodarskih
+organizacij, ki pozivajo h glasovanju za zakon, pa je po poročilu RTV Slovenija priznalo, da način
+sprejemanja ni bil takšen, kot bi si ga želele, in od vlade pričakuje, da bo spremljala učinke in
+popravila, kar se ne bo obneslo. To je v inženirstvu znano kot spremljanje po uvedbi in popravna
+različica. Za te organizacije vprašanje ni, ali je imel postopek pomanjkljivosti, temveč ali jih je varno
+popravljati po uveljavitvi.
 
 ## Napake, ki jih nihče ni iskal
 
-Pri pregledu zakona so se pokazale napake in vrzeli, ki so tipične za velike spremembe:
+Pri pregledu zakona so se pokazale mogoče napake in vrzeli, ki so tipične za velike spremembe. Gre za
+analitično presojo raziskave; potrdi jih lahko šele pristojni organ ali sodišče:
 - nekateri roki in datumi so vezani na leto 2026, a jih je referendum prehitel, še preden bi zakon
   začel veljati; kapica naj bi veljala od 1. julija 2026;
 - pri upokojencih, ki se vrnejo na delo, ni jasno, kaj velja za tiste, ki ne izpolnjujejo novih
