@@ -148,7 +148,8 @@ Zakonodajno-pravna služba je opozorila:
 Vlada je zakonu nasprotovala, tudi z ustavnimi in mednarodnimi ugovori zoper prenehanje pogodbe o
 zaposlitvi po samem zakonu ([`../evidence/government-objections.md`](../evidence/government-objections.md)).
 Ta vprašanja ostajajo odprta, dokončno o njih odloči sodišče. Vlada je mnenje dala kot vlada, ki je
-opravljala tekoče posle; njeno oceno kapice potrjuje velikostni red ocene Fiskalnega sveta, druge
+opravljala tekoče posle. Nova vlada koalicije SDS, NSi, SLS, FOKUS in Demokrati je 14. 10. 2026 zakon
+podprla (mnenje k odloku o referendumu); njeno oceno kapice potrjuje velikostni red ocene Fiskalnega sveta, druge
 njene trditve niso neodvisno preverjene ([`../evidence/timeline.md`](../evidence/timeline.md)).
 
 Resolucija o normativni dejavnosti priporoča sodelovanje javnosti praviloma 30 do 60 dni. Izjeme so
@@ -318,7 +319,9 @@ paket. Ta raziskava jih uporablja za način sprejemanja, ne za vsebino ukrepov.
 - starejši zapuščajo trg dela zgodaj (UMAR);
 - po navedbi predlagateljev je zakon nujen odziv na poslabšanje gospodarskega položaja, odhajanje
   podjetij in kadrov ter težave v zdravstvu (poročilo odbora, str. 4);
-- izbira tehnike je v polju presoje zakonodajalca (US).
+- izbira tehnike je v polju presoje zakonodajalca (US);
+- nova vlada (14. 10. 2026) zakon podpira kot odgovor na visoke življenjske stroške, obremenitev dela,
+  čakalne dobe, nizko aktivnost starejših in upad konkurenčnosti (njene navedbe).
 
 **Proti zakonu:**
 - noben model Fiskalnega sveta ne pokaže samofinanciranja, dolg naraste (rezultat modelov);

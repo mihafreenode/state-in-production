@@ -124,3 +124,28 @@ Stavek, ki ga je Vlada označila za jezikovno neustreznega, je v spremenjeni obl
   trditev, ne naša ugotovitev.
 - **Drugi udeleženci:** pripombe ZZZS in Sveta ZPIZ so v
   [ločenem povzetku](participants-objections.md); drugih še niso izsledene.
+
+## Mnenje nove vlade (14. 10. 2026)
+
+Vlada, ki je mnenje dala maja 2026, je opravljala tekoče posle. Koalicijo nove večine so 21. 5. 2026 s
+koalicijsko pogodbo sklenile SDS, NSi, SLS, FOKUS in Demokrati (`kp26-koalicijska-pogodba`, uvod in
+podpisi). Nova vlada je 14. 10. 2026 dala mnenje k predlogu odloka o razpisu referenduma
+(`dz-15x-72e107f18b4b-2`; za ministra za finance navaja mag. Andreja Širclja):
+- k odloku nima pripomb in spoštuje pravico volivcev, da o zakonu odločijo;
+- zakon pozdravlja kot odgovor na visoke življenjske stroške, visoko obremenitev dela, dolge čakalne
+  dobe, nizko delovno aktivnost starejših in upad konkurenčnosti;
+- navaja, da zakon »ne uvaja novih davkov ali prispevkov in ne znižuje nobene pokojnine«;
+- kapico utemeljuje z zadrževanjem in pridobivanjem najbolj usposobljenih strokovnjakov in s primerljivimi
+  mejami v Avstriji, Nemčiji in na Češkem;
+- najnižjo osnovo za samozaposlene in kmete opiše kot »45 odstotkov minimalne plače«, brez navedbe, ali
+  letne ali mesečne.
+
+To so trditve nove vlade, ne ugotovitve raziskave. Dve se srečata z našimi ugotovitvami:
+- Da zakon »ne znižuje nobene pokojnine«, velja za pokojnine, ki se že izplačujejo. Po poenostavljenem
+  izračunu bi kapica znižala pokojninsko osnovo tistih, ki jih zajame, za prihodnje pravice
+  ([`cap-study.md`](cap-study.md)).
+- Opis osnove za samozaposlene kot 45 % minimalne plače se ujema z obrazložitvijo amandmaja, ne pa z
+  besedilom sprejetega 145.a člena, ki govori o letni minimalni plači (`Q-145A`).
+
+Stari in nova vlada sta torej o istem zakonu zavzeli nasprotni stališči. V tej raziskavi »Vlada« brez
+dodatka pomeni vlado, ki je maja opravljala tekoče posle.

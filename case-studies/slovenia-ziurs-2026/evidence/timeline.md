@@ -124,9 +124,10 @@ Meje primerjave:
 - Po slabih petih urah razprave na seji odbora so PS Svoboda, SD in Levica Vesna napovedale
   obstrukcijo nadaljevanja obravnave (poročilo, str. 4, preverjeno ob sliki).
 - Vlado so na seji zastopali ministri, ki opravljajo tekoče posle (poročilo, str. 2). Mnenje Vlade,
-  ki je zakonu nasprotovala, je torej mnenje vlade v odhajanju. Katere stranke so jo sestavljale in
-  ali so iste kot poslanske skupine, ki so zakonu nasprotovale, iz zajetih virov ni ugotovljeno. To
-  je pomembno za presojo mnenja Vlade kot institucionalnega ali kot političnega glasu.
+  ki je zakonu nasprotovala, je torej mnenje vlade v odhajanju. Katere stranke so jo sestavljale, iz
+  zajetih virov ni ugotovljeno. Koalicijsko pogodbo nove večine so 21. 5. 2026, deset dni po sprejetju
+  ZIURS, sklenile SDS, NSi, SLS, FOKUS in Demokrati (`kp26-koalicijska-pogodba`). Nova vlada je
+  14. 10. 2026 zakon podprla ([`government-objections.md`](government-objections.md)).
 - Predlagatelji so bili skupina poslancev, ne vlada. Ali in kako zanje veljajo standardi sodelovanja
   javnosti (ReNDej, poslovnik Vlade), je odprto.
 
