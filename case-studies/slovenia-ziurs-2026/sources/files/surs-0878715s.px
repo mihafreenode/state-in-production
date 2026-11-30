@@ -1,0 +1,140 @@
+CHARSET="ANSI";
+AXIS-VERSION="2013";
+CODEPAGE="windows-1250";
+LANGUAGE="sl";
+LANGUAGES="sl","en";
+CREATION-DATE="20231219 10:30";
+DECIMALS=2;
+SHOWDECIMALS=2;
+MATRIX="0878715S";
+SUBJECT-CODE="53";
+SUBJECT-AREA="Kakovost življenja - Quality of Life";
+SUBJECT-AREA[en]="Quality of Life";
+COPYRIGHT=YES;
+DESCRIPTION="Povpreèna porabljena sredstva gospodinjstev po kvintilih, Slovenija, veèletno";
+DESCRIPTION[en]="Average annual allocated assets of households by quintiles, Slovenia, multiannually";
+TITLE="Povpreèna porabljena sredstva gospodinjstev po: MERITVE, COICOP, LETO, KVINTIL";
+TITLE[en]="Average annual allocated assets of households by MEASURES, COICOP, YEAR and QUINTILE";
+CONTENTS="Povpreèna porabljena sredstva gospodinjstev";
+CONTENTS[en]="Average annual allocated assets of households";
+UNITS="%, EUR";
+UNITS[en]="%, EUR";
+STUB="MERITVE","COICOP";
+STUB[en]="MEASURES","COICOP";
+HEADING="LETO","KVINTIL";
+HEADING[en]="YEAR","QUINTILE";
+VALUES("MERITVE")="Povpreèna poraba na gospodinjstvo (EUR)","Struktura (%)";
+VALUES[en]("MEASURES")="Average per household (EUR)","Structure (%)";
+VALUES("COICOP")="00 PORABLJENA SREDSTVA","001 Izdatki za življenjske potrebšèine",
+"01 HRANA IN BREZALKOHOLNE PIJAÈE","02 ALKOHOLNE PIJAÈE IN TOBAK","03 OBLAÈILA IN OBUTEV",
+"04 STANOVANJA, VODA, ELEKTRIÈNA ENERGIJA, PLIN IN DRUGO GORIVO",
+"05 STANOVANJSKA IN GOSPODINJSKA OPREMA IN TEKOÈE VZDRŽEVANJE STANOVANJ","06 ZDRAVSTVO","07 PREVOZ",
+"08 INFORMACIJE IN KOMUNIKACIJE","09 REKREACIJA, ŠPORT IN KULTURA","10 IZOBRAŽEVANJE",
+"11 RESTAVRACIJE IN HOTELI","12 ZAVAROVANJE IN FINANÈNE STORITVE",
+"13 RAZNOVRSTNO BLAGO IN STORITVE","20 DRUGI IZDATKI, KI NISO DEL POTROŠNIH IZDATKOV";
+VALUES[en]("COICOP")="00 ALLOCATED ASSETS","001 Consumption expenditure",
+"01 FOOD AND NON-ALCOHOLIC BEVERAGES","02 ALCOHOLIC BEVERAGES, TOBACCO AND NARCOTICS",
+"03 CLOTHING AND FOOTWEAR","04 HOUSING, WATER, ELECTRICITY, GAS AND OTHER FUELS",
+"05 FURNISHINGS, HOUSEHOLD EQUIPMENT AND ROUTINE HOUSEHOLD MAINTENANCE","06 HEALTH","07 TRANSPORT",
+"08 INFORMATION AND COMMUNICATION","09 RECREATION, SPORT AND CULTURE","10 EDUCATION SERVICES",
+"11 RESTAURANTS AND ACCOMMODATION SERVICES","12 INSURANCE AND FINANCIAL SERVICES",
+"13 PERSONAL CARE, SOCIAL PROTECTION AND MISCELLANEOUS GOODS AND SERVICES",
+"20 OTHER EXPENDITURE (not part of consumption expenditure)";
+VALUES("LETO")="2022";
+VALUES[en]("YEAR")="2022";
+VALUES("KVINTIL")="Kvintil - SKUPAJ","1. kvintil","2. kvintil","3. kvintil","4. kvintil",
+"5. kvintil";
+VALUES[en]("QUINTILE")="Quintile - TOTAL","1. quintile","2. quintile","3. quintile","4. quintile",
+"5. quintile";
+CODES("MERITVE")="1","2";
+CODES[en]("MEASURES")="1","2";
+CODES("COICOP")="00","001","01","02","03","04","05","06","07","08","09","10","11","12","13","20";
+CODES[en]("COICOP")="00","001","01","02","03","04","05","06","07","08","09","10","11","12","13","20";
+CODES("LETO")="2022";
+CODES[en]("YEAR")="2022";
+CODES("KVINTIL")="1","2","3","4","5","6";
+CODES[en]("QUINTILE")="1","2","3","4","5","6";
+LAST-UPDATED="20250910 10:30";
+CONTACT="Statistièni urad RS, T: (01) 241 64 04, E: gp.surs@gov.si";
+CONTACT[en]="Statistical Office of the Republic of Slovenia, T: +386 1 241 64 04, E: gp.surs@gov.si";
+DATABASE="SI-STAT";
+DATABASE[en]="SI-STAT";
+SOURCE="Statistièni urad Republike Slovenije";
+SOURCE[en]="Statistical Office of the Republic of Slovenia";
+NOTEX="Podatki o povpreènih porabljenih denarnih sredstvih gospodinjstev po kvintilih za leta 2000–2010, 2012, 2015 in 2018 so v arhivu v tabeli <A class=seznam HREF= https://pxweb.stat.si/SiStatData/pxweb/sl/Data/-/0878702S.px/ target=_blank>0878702S</"
+"A>.#";
+NOTEX[en]="Data on average annual allocated assets of households by quintiles for 2000-2010, 2012, 2015 and 2018 are available in the archive in table <A class=seznam HREF= https://pxweb.stat.si/SiStatData/pxweb/en/Data/-/0878702S.px/ target=_"
+"blank>0878702S</A>.##";
+NOTE="Povezane vsebine:#- <A class=seznam HREF=https://www.stat.si/statweb/File/DocSysFile/7782 target=_blank>Metodološka pojasnila</A>";
+NOTE[en]="Linked content:# - <A class=seznam HREF=https://www.stat.si/statweb/File/DocSysFile/8350 target=_blank>Methodological explanations</A>";
+DATASYMBOL1="N";
+DATASYMBOL1[en]="N";
+DATASYMBOL2="-";
+DATASYMBOL2[en]="-";
+DATASYMBOL4="z";
+DATASYMBOL4[en]="z";
+DATANOTECELL("1","02","2022","3")=" M";
+DATANOTECELL[en]("1","02","2022","3")=" M";
+DATANOTECELL("1","03","2022","3")=" M";
+DATANOTECELL[en]("1","03","2022","3")=" M";
+DATANOTECELL("1","06","2022","2")=" M";
+DATANOTECELL[en]("1","06","2022","2")=" M";
+DATANOTECELL("1","06","2022","3")=" M";
+DATANOTECELL[en]("1","06","2022","3")=" M";
+DATANOTECELL("1","07","2022","2")=" M";
+DATANOTECELL[en]("1","07","2022","2")=" M";
+DATANOTECELL("1","09","2022","2")=" M";
+DATANOTECELL[en]("1","09","2022","2")=" M";
+DATANOTECELL("1","09","2022","3")=" M";
+DATANOTECELL[en]("1","09","2022","3")=" M";
+DATANOTECELL("1","10","2022","3")=" M";
+DATANOTECELL[en]("1","10","2022","3")=" M";
+DATANOTECELL("1","10","2022","4")=" M";
+DATANOTECELL[en]("1","10","2022","4")=" M";
+DATANOTECELL("1","10","2022","5")=" M";
+DATANOTECELL[en]("1","10","2022","5")=" M";
+DATANOTECELL("1","11","2022","2")=" M";
+DATANOTECELL[en]("1","11","2022","2")=" M";
+DATANOTECELL("1","11","2022","3")=" M";
+DATANOTECELL[en]("1","11","2022","3")=" M";
+DATANOTECELL("1","20","2022","2")=" M";
+DATANOTECELL[en]("1","20","2022","2")=" M";
+DATANOTECELL("1","20","2022","3")=" M";
+DATANOTECELL[en]("1","20","2022","3")=" M";
+DATANOTECELL("1","20","2022","5")=" M";
+DATANOTECELL[en]("1","20","2022","5")=" M";
+DATANOTECELL("1","20","2022","6")=" M";
+DATANOTECELL[en]("1","20","2022","6")=" M";
+DATA=
+26473.88 13286.54 18617.04 24958.26 32893.71 42586.15 
+24329.2 12580.89 16777.68 23517.44 29957.57 38788.15 
+4077.43 2787.14 3124.99 4034.63 4855.88 5582 
+486.27 374.16 411.43 438.29 580.22 627.01 
+1688.43 569.57 958.85 1559.09 2123.76 3228.47 
+3405.84 2985.03 3381.93 3351.69 3513.1 3796.44 
+1394 717.84 994.35 1280.19 1641.95 2334.22 
+804.32 393.21 609.25 919.64 826.88 1271.75 
+5109.87 1650.12 2756.71 4814.74 7266 9054.89 
+1429.74 898.23 1150.79 1452.89 1695.12 1950.6 
+1646.66 602.87 884.34 1508.56 1921.84 3313.38 
+203.5 "." 46.84 163.25 321.05 413.64 
+1540.01 387.54 742.36 1429.75 2055.26 3082.71 
+1659.37 739.51 1116.97 1635.4 2068.55 2734.5 
+883.77 403.21 598.86 929.33 1087.95 1398.54 
+2144.69 705.64 1839.36 1440.82 2936.15 3797.99 
+100 100 100 100 100 100 
+91.9 94.69 90.12 94.23 91.07 91.08 
+15.4 20.98 16.79 16.17 14.76 13.11 
+1.84 2.82 2.21 1.76 1.76 1.47 
+6.38 4.29 5.15 6.25 6.46 7.58 
+12.86 22.47 18.17 13.43 10.68 8.91 
+5.27 5.4 5.34 5.13 4.99 5.48 
+3.04 2.96 3.27 3.68 2.51 2.99 
+19.3 12.42 14.81 19.29 22.09 21.26 
+5.4 6.76 6.18 5.82 5.15 4.58 
+6.22 4.54 4.75 6.04 5.84 7.78 
+0.77 0.55 0.25 0.65 0.98 0.97 
+5.82 2.92 3.99 5.73 6.25 7.24 
+6.27 5.57 6 6.55 6.29 6.42 
+3.34 3.03 3.22 3.72 3.31 3.28 
+8.1 5.31 9.88 5.77 8.93 8.92; 
