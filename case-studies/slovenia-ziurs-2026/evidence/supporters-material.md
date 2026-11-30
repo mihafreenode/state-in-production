@@ -1,0 +1,106 @@
+# Gradivo zagovornikov za referendum
+
+**English abstract.** The supporters' own campaign material for the 6 December 2026 referendum, which
+the research had lacked. Captured:
+- the joint coalition site zaslovenijo.si (home page, questions, calculations, transparency notice;
+  sponsors SDS, NSi, Demokrati, SLS, FOKUS and Resni.ca);
+- the NSi FAQ, which repeats the site's questions;
+- the SDS call to vote for;
+- the joint statement of five employer organisations and a ZDS letter;
+- the new government's and the Ministry of Finance's pages, with its fiscal estimate.
+
+Every factual claim in the campaign pages was checked against the evidence register: 151 claim rows.
+
+Descriptions of what the act does are mostly accurate. Most qualifications are lost in headline tables
+and household calculators:
+- the energy VAT cut is a temporary government option, not an automatic rate;
+- the 5 % rent rate applies only to young tenants or families;
+- the cheaper contributions for micro sole traders are limited and temporary;
+- the calculators assume full pass-through into prices.
+
+Two claims are contradicted, both the same FAQ answer on two sites. It puts the cap's cost at 50 to 60
+million EUR, while every estimate except the proposers' own is far higher.
+
+The opponents' campaign claims have not yet been checked the same way. Until they are, this table is
+not a comparison of the two sides.
+
+Stanje: 30. 11. 2026. Zapisi: [`supporters-claims.csv`](supporters-claims.csv) (vir, mesto, povzetek trditve,
+navedek do 15 besed, presoja, sklic na register, opomba); štetje:
+[`../analysis/supporters-claims-summary.mjs`](../analysis/supporters-claims-summary.mjs) →
+[`../data/derived/supporters-claims-summary.csv`](../data/derived/supporters-claims-summary.csv). Viri so v
+zasebnem korpusu (`camp-*`, `mf-*`), ker pogoji ponovne uporabe niso pregledani. Trditve je izluščil in ob
+registru presodil agent; vsak navedek je strojno preverjen kot dobeseden, dve presoji sta pri pregledu
+popravljeni (spodaj). Presoje so lastne analitične presoje, ne ugotovitve sodišča ali ustanove.
+
+## Kaj je zajeto
+
+| vir | izdajatelj | datum | vsebina |
+| --- | --- | --- | --- |
+| `camp-zaslovenijo-domov`, `-vprasanja`, `-izracuni`, `-preglednost` | zaslovenijo.si; naročniki po strani SDS, NSi, Demokrati, SLS, FOKUS, Resni.ca | stran o preglednosti 11. 11. 2026 | tabela ukrepov, vprašanja in odgovori, izračuni za gospodinjstva, obvestilo o naročnikih |
+| `camp-nsi-vprasali-ste` | NSi | 15. 10. 2026 | vprašanja in odgovori; besedilo se ujema z vprašanji na zaslovenijo.si |
+| `camp-sds-za-na-referendumu` | SDS | 27. 11. 2026 | poziv h glasovanju za |
+| `camp-ozs-skupna-izjava` | OZS v imenu OZS, GZS, TZS, ZDS, ZDOPS | 24. 11. 2026 | zavrnitev diskreditacije gospodarstva; vključitev v kampanjo za zakon; poziv vladi k načrtu financiranja |
+| `camp-zds-prvi-korak` | ZDS | 30. 11. 2026 | pismo članom: zakon je prvi korak; odločitev na referendumu je osebna |
+| `mf-vlada-2026-10-14-novica`, `mf-2026-11-02-novica-sircelj`, `mf-2026-11-06-pojasnilo`, `mf-2026-11-ocena-ucinkov-ziurs` | Vlada, Ministrstvo za finance | 14. 10.–6. 11. 2026 | podpora zakonu; ocena učinkov ([`fiscal-estimates.md`](fiscal-estimates.md)) |
+
+Seznam prijavljenih organizatorjev kampanje pri DVK (58 organizatorjev, 12. 11. 2026) ni zajet: vsebuje
+imena in e-naslove odgovornih oseb, tudi zasebne. Stran organizatorjev ne razvršča po stališču.
+
+## Glavne teme zagovornikov (povzetek)
+
+- konkretne koristi gospodinjstev: nižji DDV na hrano in energente, nižja dohodnina od najema, nižji
+  prispevki za mikro samostojne podjetnike in kmete, višje neto pokojnine, polna pokojnina ob delu;
+- zakon popravlja davčna bremena prejšnje vlade in je »prvi korak«;
+- strošek je obvladljiv ali precenjen; denar se vrne prek rasti, manj sive ekonomije in več dohodnine;
+  primerjalno z rastjo javne porabe v zadnjih letih je majhen;
+- kapica zadrži razvojni del gospodarstva v Sloveniji;
+- starejši niso prisiljeni delati; zakon skrajša čakalne vrste;
+- postopek: socialni dialog je bil, sindikati so obravnavo na ESS onemogočili; odločba Ustavnega sodišča
+  je nenavadna, ker je jedro zakona davčno;
+- gospodarske organizacije poudarjajo spoštljivo razpravo in od vlade zahtevajo pregleden načrt
+  financiranja.
+
+## Kaj pokaže primerjava z registrom
+
+Lastni sklepi na podlagi [`supporters-claims.csv`](supporters-claims.csv):
+- **Mehanika ukrepov je opisana večinoma pravilno**: pragovi pri normirancih, spremembe prispevka za
+  dolgotrajno oskrbo, 100 % pokojnine namesto 40 % oziroma 20 %, stopnje pri najemu, omejitev znižane
+  osnove na 24 mesecev, začetek veljavnosti.
+- **Pridržki se izgubijo v naslovnih tabelah in kalkulatorjih:**
+  - DDV na energente je pooblastilo vladi za enkratno obdobje največ devetih mesecev, ne samodejna
+    stopnja;
+  - stopnja 5 % pri najemu velja le za mlade do 30 let ali najemnike z otrokom, splošna je 15 %;
+  - znižana osnova za mikro podjetnike velja le pri prihodkih do minimalne plače in največ 24 mesecev;
+  - izračuni za gospodinjstva predpostavljajo popoln prenos znižanja DDV v cene, kar sindikati in SOPS
+    izpodbijajo ([`distribution.md`](distribution.md)).
+- **Strošek kapice.** Odgovor »Danes se govori o 50 ali 60 milijonih« ustreza le neutemeljeni oceni
+  predlagateljev (55,7 mio EUR). Odhajajoča vlada je ocenila 146, Fiskalni svet 265, ministrstvo nove
+  vlade 158 mio EUR bruto ([`fiscal-estimates.md`](fiscal-estimates.md)). To je edina trditev, ki ji
+  register nasprotuje (dvakrat, ker je odgovor na obeh straneh).
+- **Celotni strošek.** Navedbe, da se denar vrne, so deloma utemeljene: Fiskalni svet ocenjuje, da se v
+  desetih letih vrne okoli polovica, samofinanciranja pa ni v nobeni simulaciji.
+- **Starejši delavci.** Trditev, da se starejši »sami odločijo«, izpusti, da pogodba po 119.a členu
+  ZDR-1 preneha po samem zakonu in da je nadaljevanje odvisno od predloga delavca in odločitve
+  delodajalca ([`government-objections.md`](government-objections.md)).
+- **Ustavno sodišče.** Trditev, da je jedro zakona davčno, je delna: sodišče je presodilo, da
+  pokojninski, delovnopravni, zdravstveni deli in dolgotrajna oskrba niso izvzeti in niso
+  podrejenega pomena ([`constitutional-court.md`](constitutional-court.md)).
+- **Socialni dialog.** Trditev, da so sindikati onemogočili obravnavo na ESS, register vodi kot
+  nepreverjeno navedbo ene strani ([`timeline.md`](timeline.md)).
+
+## Popravljeni presoji
+
+- Odgovor »DDV ne bo izgubljen, ampak bodo sredstva ostala pri ljudeh« je agent označil kot v nasprotju z
+  registrom. Popravljeno v »deloma«. Gre za uokvirjenje, ne za trditev, da prihodek ne bo izgubljen: isti
+  odgovor predlaga kritje z zmernejšo rastjo porabe in ga ocenjuje na okoli 100 mio EUR. Izpad prihodkov
+  je po vseh ocenah realen in zakon ne določa kritja.
+- Pri DDV na hrano in semena je agent zapisal, da stopnja 5 % ni v sprejetem besedilu. Natančneje:
+  sprejeto besedilo blago uvrsti v Prilogo IV ZDDV-1 (posebna nižja stopnja); odstotka ne navaja, ker ga
+  določa ZDDV-1, ki ni zajet. Stopnja 5 % torej tu ni preverjena, ni pa ovržena.
+
+## Česa ne vemo
+
+- Trditev nasprotnikov v kampanji nismo preverili po enakem postopku. To je naslednji korak, da bo
+  primerjava uravnotežena.
+- Kdo upravlja stran 4za.si, na katero kaže stran SDS (stran se ni naložila).
+- Ali so se strani kampanje po zajemu spremenile; zajeti so bajti z dne 30. 11. 2026.

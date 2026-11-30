@@ -140,7 +140,7 @@ Glede na seznam v raziskovalni nalogi, 3. poglavje. Nič od tega še ni bilo isk
 | mnenja posameznih ministrstev | v spisu je samo mnenje Vlade |
 | ocene Ministrstva za finance kot samostojni dokumenti | ni zajeto |
 | koalicijska pogodba | zajeto (`kp26-koalicijska-pogodba`, kopija na gov.si, zasebni korpus) |
-| referendumska gradiva kampanje | ni zajeto; stališče gospodarskih organizacij le iz novinarskega poročila (`news-rtv-799103-delodajalci`) |
+| referendumska gradiva kampanje | zagovorniki zajeti (`camp-*`, zasebni korpus); gradivo nasprotnikov v kampanji ne; seznam organizatorjev DVK ne (osebni podatki) |
 | analize neodvisnih ekonomistov in pravnikov | ni zajeto |
 | UMAR, OECD, Evropska komisija, Eurostat, SURS, Banka Slovenije, IMF | vsi zajeti; OECD, IMF in pogoji Sveta EU prek brskalnika (`--from-file`); jesenski sveženj Komisije 2026 ne |
 | podatki o porazdelitvi plač (SURS, FURS) | SURS zajet (`surs-0782584s`, `surs-0711359s`); FURS ne |

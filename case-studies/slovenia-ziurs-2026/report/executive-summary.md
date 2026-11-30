@@ -116,9 +116,9 @@ decembra 2026, glasuje se o celotnem zakonu.
 ## Česa ne vemo
 
 Ne vemo, koliko ljudi v posameznem poklicu bi kapica dejansko zajela, kako bi se odzvali podjetja in
-delavci, in kako bi se učinki porazdelili po gospodinjstvih. Manjkajo gradivo zagovornikov za
-referendum, neposredni viri delodajalskih organizacij (njihovo stališče poznamo iz novinarskega
-poročila) in jesenski sveženj Evropske komisije. Ocene OECD, Komisije, IMF in Banke Slovenije so zajete; vse
+delavci, in kako bi se učinki porazdelili po gospodinjstvih. Gradivo zagovornikov iz kampanje je
+zajeto in preverjeno ob registru; trditve nasprotnikov po enakem postopku še niso preverjene. Manjka
+jesenski sveženj Evropske komisije. Ocene OECD, Komisije, IMF in Banke Slovenije so zajete; vse
 štejejo ZIURS za ukrep, ki povečuje primanjkljaj, in priporočajo nižje davke na delo, financirane z
 drugimi davki, ne z nižjim DDV. Raziskava ni pravno mnenje in ne pove, kako
 glasovati.

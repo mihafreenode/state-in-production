@@ -67,7 +67,7 @@ pregledal agentni adversarialni pregled dokazov ([`../evidence/reviews/2026-11-3
 
 **Omejitve.** Raziskavo izvajajo AI agenti brez pravnega in ekonomskega strokovnega pregleda človeka.
 Viri so večinoma uradni dokumenti in javni podatki. Stanje dokazov:
-- ni zajeto: gradivo zagovornikov za referendum; jesenski sveženj Komisije 2026; morebitne poznejše objave IMF;
+- ni zajeto: jesenski sveženj Komisije 2026; morebitne poznejše objave IMF; gradivo nasprotnikov iz kampanje ni preverjeno po trditvah;
 - zajeto in uporabljeno z omejitvami: koalicijska pogodba (primerjava po ključnih besedah); Poslovnik DZ
   (neuradno prečiščeno besedilo); stališče delodajalskih organizacij (le iz novinarskega poročila);
 - analizirano le delno: porazdelitev (scenarij za DDV na hrano; za druge ukrepe le, kdo je upravičen),
@@ -259,7 +259,14 @@ vezana na posamezne ukrepe:
 Interesna skupina delodajalcev Državnega sveta podpira zakon v celoti. Glavne delodajalske organizacije
 (GZS, OZS, TZS, ZDS, ZDOPS) so po poročilu RTV Slovenija 5. 11. 2026 pozvale h glasovanju za zakon, hkrati
 pa priznale, da način sprejemanja ni bil takšen, kot bi si ga želele, in napovedale predloge popravkov in
-socialni dialog po referendumu.
+socialni dialog po referendumu. V skupnem sporočilu z dne 24. 11. 2026 od vlade zahtevajo pregleden načrt
+financiranja.
+
+Gradivo zagovornikov v kampanji ([`../evidence/supporters-material.md`](../evidence/supporters-material.md)): skupna stran šestih koalicijskih strank, vprašanja in odgovori
+NSi, poziv SDS, sporočila gospodarskih organizacij in strani vlade. Opisi ukrepov so večinoma pravilni,
+pridržki pa se izgubijo v naslovnih tabelah in izračunih za gospodinjstva (začasnost DDV na energente,
+pogoji pri najemu in znižani osnovi, popoln prenos DDV v cene). Navedba, da kapica stane 50 do 60 mio
+EUR, ustreza le oceni predlagateljev. Trditev nasprotnikov po enakem postopku nismo preverili.
 
 ZZZS je po amandmaju o dolgotrajni oskrbi opozoril na izpad, ki ga ocenjuje na 74 mio EUR letno.
 
