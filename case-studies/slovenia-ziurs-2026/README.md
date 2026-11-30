@@ -41,6 +41,7 @@ politične odločitve. Celotna naloga je shranjena dobesedno:
 | | stanje |
 | --- | --- |
 | [Pregled hipotez](report/hypothesis-review.md) | prvi sintezni rezultat: za vsako od H1–H10 dokazi za in proti ter preostala negotovost |
+| [Alternativna arhitektura](report/alternative-architecture.md) | devet manjših zakonov namesto enega: ločeni pravni sklopi, izvzete vsebine posebej, skupna fiskalna presoja za skupne blagajne, ozek interventni zakon le za začasne ukrepe |
 | Sklepi raziskave | v nastajanju |
 | Poročilo, povzetek, članek | še ni |
 | [Popis sprejetega besedila po členih](evidence/README.md) | 63 členov: kaj vsak določa, katero določbo spreminja in od kdaj velja |

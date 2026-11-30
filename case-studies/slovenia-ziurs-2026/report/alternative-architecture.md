@@ -1,0 +1,91 @@
+# Alternativna arhitektura zakonodajnega paketa (rezultat G)
+
+**English abstract.** How the same political goals could have been organised as smaller, self-contained
+acts, without slowing them down. The proposal starts from the 14 legally linked clusters of the change
+manifest and groups them into nine acts. Its organising principles:
+- separate legal fields;
+- separate referendum-exempt from non-exempt content, which the Constitutional Court called a simple
+  drafting task;
+- assess jointly the acts that draw on the same fund (the pension fund);
+- keep only the genuinely temporary measures (energy VAT, the catering suspension) in a narrowly
+  defined intervention act.
+
+Several acts can be adopted at the same session and enter into force on the same day, so modularity
+need not mean slower reform. Four architectures are compared: the actual omnibus act; parallel
+systemic acts; sequencing; and systemic acts plus a narrow intervention act. Each comparison covers
+benefits, costs, risks and the conditions under which it fits.
+
+This is our analytical proposal, not a finding. It takes the measures' goals as given and does not
+judge whether they are desirable.
+
+Stanje: 30. 11. 2026. Podlaga so [`../evidence/dependencies.md`](../evidence/dependencies.md) (sklopi in vezi),
+[`../evidence/change-manifest.md`](../evidence/change-manifest.md) (zahtevnost, povratnost, datumi),
+[`../evidence/constitutional-court.md`](../evidence/constitutional-court.md) (izvzete in neizvzete
+vsebine) in [`../evidence/fiscal-estimates.md`](../evidence/fiscal-estimates.md).
+
+## Načela razdelitve
+
+1. **Pravno povezano gre skupaj.** Sklop iz analize odvisnosti se ne deli.
+2. **Izvzeto od neizvzetega.** Vsebine, o katerih referendum po Ustavi ni dopusten (davki in
+   prispevki po presoji Ustavnega sodišča), so v zakonih brez drugih vsebin. Volivec ima tako
+   referendum o tistem, o čemer ga sme imeti, in samo o tem.
+3. **Skupna blagajna, skupna fiskalna presoja.** Zakoni, ki posegajo v isto blagajno, imajo skupno
+   oceno javnofinančnih posledic, lahko pa so ločeni zakoni.
+4. **Začasno ločeno od trajnega.** Interventni zakon zajema le ukrepe z rokom in izhodom.
+5. **Zunanje odvisnosti v istem zakonu.** Kjer ukrep zahteva usklajene spremembe zakonov, ki jih
+   ZIURS ni spremenil, gredo te spremembe v isti zakon. Primer je kapica in osnove za pravice.
+
+## Predlagani zakoni
+
+| # | zakon (delovni naslov) | sklopi in členi ZIURS | referendum | zunanje odvisnosti, ki jih je treba vključiti | fiskalna vez |
+| --- | --- | --- | --- | --- | --- |
+| 1 | novela ZDoh-2 in ZPZR: normiranci, najem | sklop 1 (2–13, 48–51) | izvzet (davki) | – | proračun |
+| 2 | novela ZPSV: najvišja osnova za prispevke | sklop 2 (14, 52) | izvzet (prispevki) | osnove za pravice v ZPIZ-2, ZZVZZ, ZSDP-1, ZUTD (ZPS, Vlada) | pokojninska in zdravstvena blagajna |
+| 3 | novela ZPIZ-2 in ZDR-1: delo po izpolnitvi pogojev za pokojnino | sklop 3 (15–20, 24, 53, 56) | dopusten | – | pokojninska blagajna |
+| 4 | novela ZPIZ-2 in ZDOsk-1: samozaposleni in dolgotrajna oskrba | sklop 4 (21–23, 54, 55) | dopusten (po presoji US) | – | pokojninska blagajna, blagajna DO |
+| 5 | novela ZDDV-1: DDV na osnovna živila | sklop 5 (25, 26, 57–59) | izvzet | – | proračun (DDV) |
+| 6 | novela ZZDej in ZDIUPZ: zdravstvena dejavnost | sklopi 6–11 (27–36, 47, 60, 61) | dopusten, razen 33. člena | – | zdravstvena blagajna |
+| 7 | novela ZZVZZ: regresni zahtevki | sklop 12 (37, 38, 62) | dopusten | – | zdravstvena blagajna |
+| 8 | interventni zakon: DDV na energente | sklop 13 (39–41) | izvzet | – | proračun (DDV) |
+| 9 | interventni zakon: začasna ureditev gostinstva in kratkotrajnega najema | sklop 14 (42–46) | dopusten | – | – |
+
+Zakoni 2, 3 in 4 posegajo v pokojninsko blagajno, zakoni 2, 6 in 7 v zdravstveno. Zakone, ki si
+delijo blagajno, je smiselno sprejeti ob skupni oceni Fiskalnega sveta ali ministrstva za finance,
+čeprav so ločeni. Zakona 8 in 9
+sta začasna. Ostali so trajni in sistemski.
+
+## Zaporedje in hkratnost
+
+Lastna analitična presoja na podlagi popisa:
+- **Isti dan je mogoče.** Zakoni 1, 5 in 8 nimajo medsebojnih ali zunanjih odvisnosti in bi lahko
+  šli skozi isto sejo kot ZIURS, z istim dnem uveljavitve.
+- **Najprej usklajevanje.** Zakon 2 zahteva usklajene spremembe pravil o osnovah za pravice. Brez
+  njih je po ZPS in Vladi neizvedljiv. To je razlog za več časa, ne za omnibus.
+- **Socialni dialog.** Zakona 3 in 4 posegata v pokojninski sistem in delovna razmerja, ki ju
+  obravnava Ekonomsko-socialni svet. Tam je časovno najzahtevnejši korak socialni dialog. Ali bi ta
+  potekal, je politično vprašanje; zakonodajna arhitektura ga ne nadomesti.
+- **Zdravstvo.** Zakon 6 popravlja nedavno reformo (ZZDej-N, 2025). Prehodne roke je treba
+  uskladiti z datumi te reforme, ki so po popisu deloma že potekli.
+
+## Primerjava arhitektur
+
+| arhitektura | koristi | stroški in tveganja | kdaj je primerna |
+| --- | --- | --- | --- |
+| **en omnibus zakon (dejansko stanje)** | en postopek, en politični dogovor, ena seja; omogoča pakete kompromisov | volivec in poslanec odločata o celoti; referendum o izvzetih vsebinah skupaj z drugimi; napake se lahko skrijejo v obsegu; težje pripisovanje odgovornosti za posamezen ukrep | ko so deli res pravno ali operativno neločljivi, ali ko je paket pogoj političnega dogovora in to izrecno povemo |
+| **vzporedni sistemski zakoni** (tabela zgoraj) | granularno glasovanje; ločeni referendumi; jasna odgovornost; vsak zakon dobi svojo obrazložitev in oceno | več dokumentov in mnenj ZPS; tveganje, da se politični paket razpade, ko so glasovanja ločena | ko so deli ločljivi in ko je politični dogovor dovolj trden, da prenese ločena glasovanja |
+| **postopno zaporedje** | čas za učenje med koraki, spremljanje učinkov prvih ukrepov | počasneje; izguba političnega momenta; tveganje, da se kasnejši koraki ne zgodijo | ko so učinki negotovi in ko so na voljo kazalniki za spremljanje |
+| **sistemski zakoni in ozek interventni zakon** | nujni in začasni ukrepi (DDV na energente) gredo hitro, sistemske spremembe v redne postopke | dve hitrosti; interventni zakon se lahko spet razširi | ko obstaja dokazana časovna nujnost za del ukrepov; pri ZIURS po popisu le za začasne ukrepe |
+
+## Najmočnejši ugovor
+
+Paketni zakon je lahko pogoj za kompromis med strankami. Stranka lahko podpre ukrep, ki ga ne mara,
+ker paket vsebuje ukrep, ki ga želi. Pri ločenih glasovanjih lahko tak dogovor razpade. Naloga
+(14. poglavje) to šteje za legitimno vlogo paketov v parlamentu. Pri ZIURS so stališča za zakon na seji
+odbora predstavile iste poslanske skupine (poročilo odbora, str. 4). Lastni sklep, ki ga ni mogoče
+preveriti: ločena glasovanja v DZ bi verjetno dala podoben izid. Za referendum to ne velja: ločeni zakoni bi volivcem dali možnost ločenega odločanja.
+
+## Česa ta predlog ne pove
+
+- Ali bi bili ukrepi s to arhitekturo boljši, ni predmet predloga. Ta zadeva način, ne vsebine.
+- Pravna izvedljivost ločitve zunaj meje izvzeto/neizvzeto ni preverjena s pravnikom.
+- Časovni okvir posameznih korakov (socialni dialog, mnenja) ni ocenjen.
