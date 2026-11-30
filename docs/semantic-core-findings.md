@@ -13,9 +13,10 @@ run validation. The pin remains at the baseline recorded in `semantic-core.pin.m
 ## 1. Hedge words are English only
 
 **Status, 30 November 2026.** Corrected upstream in `7b8b3fe` (PR #1 and #2): an inquiry
-may declare `language`, and hedges become controlled qualifications. Not yet in our pin;
-the update and the migration it implies are proposed in
-[`proposals/semantic-core-pin-7b8b3fe`](proposals/semantic-core-pin-7b8b3fe/README.md).
+may declare `language`, and hedges become controlled qualifications. Adopted: the pin is at
+`7b8b3fe`, and the ZIURS inquiry uses the explicit Slovenian policy
+([`proposals/semantic-core-pin-7b8b3fe`](proposals/semantic-core-pin-7b8b3fe/README.md)).
+The text below describes the previous pin.
 
 **Problem.** An inquiry's answer may state an unsupported proposition only if the sentence
 says so, using one of the words in `QUALIFIERS` (`semantic-core/src/reconnaissance/draft.ts`):

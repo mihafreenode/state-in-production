@@ -1,8 +1,11 @@
 # Proposal: re-pin semantic-core to `7b8b3fe`
 
-**Status: proposal, not adopted.** The pin in `semantic-core/`, its record
-`semantic-core.pin.md`, the ZIURS inquiry `model/amendment-inquiry.json`, its rendering and
-all evidence are unchanged. Nothing here takes effect until the owner approves adoption.
+**Status: adopted 30 November 2026.** The owner approved decisions 1 and 2 below (pin and
+migration); decisions 3 and 4 are not yet taken. The pin was replaced in its own commit, and
+the ZIURS inquiry was migrated in the next one. The migrated inquiry has the same content as
+`amendment-inquiry.strict.json` here, with the original file's formatting kept, and it
+renders byte for byte as `amendment-inquiry.strict.md`. The text below is the proposal as
+it was approved.
 
 **Summary.** The candidate is upstream merge `7b8b3fe`, PR #2 of semantic-core. Its tree is
 identical to the independently reviewed candidate `71ea75b`. We ran it in isolation
@@ -70,7 +73,9 @@ or the candidate. From the repository root:
 node docs/proposals/semantic-core-pin-7b8b3fe/reproduce.mjs <candidate-tree> <output-dir>
 ```
 
-The script makes no network calls. Two runs gave identical bytes. It writes:
+The script reads the case study's inquiry, and that file is now migrated. To rerun the
+script, check out `3c1f5791ddcebebd64993fe84f1f064d1f8a337e`, the last commit before
+adoption, in a separate worktree. The script makes no network calls. Two runs gave identical bytes. It writes:
 - the strict migration candidate and its Markdown and HTML renderings;
 - a per-claim probe;
 - `results.json` with hashes.

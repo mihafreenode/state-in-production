@@ -75,7 +75,9 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/amendmen
 - `model/amendment-inquiry.json` is the semantic-core inquiry tracing all 18 substantive
   changes to their amendments, decisions and stated reasons, with five Legislative
   Service objections followed to the adopted text; `evidence/amendment-tracing.md`
-  summarises it. Next: the Government's and other participants' objections, then the
+  summarises it. The inquiry declares `language: sl/sl`, so every answer sentence is a
+  canonical proposition or a controlled qualification of one; paraphrases belong in
+  `evidence/`, not in the answer. Next: the Government's and other participants' objections, then the
   change manifest with prior law.
 - No conclusions of the research yet, no deliverables.
 - The referendum on the act is called for 6 December 2026.

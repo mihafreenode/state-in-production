@@ -1,4 +1,5 @@
 {
+  "language": { "canonical": "sl", "presentation": "sl" },
   "question": "Od kod izvirajo vsebinske spremembe med predlogom ZIURS (10. 4. 2026) in sprejetim besedilom (11. 5. 2026): kateri amandma jih je vnesel, kdo ga je predlagal, s kakšno obrazložitvijo, ali odgovarjajo na pripombe Zakonodajno-pravne službe, katere pripombe ostajajo odprte, in ali je besedilo med zadnjim glasovanjem in sprejetim zakonom spremenil še kdo drug?",
   "parties": {
     "ASKER": ["owner"],
@@ -272,21 +273,31 @@
     { "procedure": "V-ZPS", "evidence": "E-ZPS" }
   ],
   "answer": [
-    { "proposition": "P-IZVOR-18", "text": "Vseh 18 vsebinskih sprememb med predlogom in sprejetim zakonom izvira iz amandmajev: 16 jih je vnesla PS NSi, SLS, FOKUS, eno amandma Odbora in eno uskladitveni amandma na seji DZ." },
-    { "proposition": "P-ODBOR-SPREJEL", "text": "Odbor je sprejel vse amandmaje PS NSi, SLS, FOKUS in nobenega od amandmajev PS Svoboda, SD in Levica Vesna." },
-    { "proposition": "P-ODBOR-GLASOVANJE", "text": "O členih je odbor glasoval z 9 glasovi za in 0 proti, potem ko so opozicijske poslanske skupine po slabih petih urah razprave napovedale obstrukcijo." },
-    { "proposition": "P-ROKI", "text": "Amandmaji so bili vloženi 6. in 7. maja, odbor je zasedal 7. maja, poročilo je podpisano 11. maja ob 8.41, zakon je bil sprejet istega dne ob 19.29." },
-    { "proposition": "P-SEJA-DZ", "text": "Na seji DZ je bil od amandmajev sprejet le uskladitveni; PS NSi, SLS, FOKUS je štiri svoje amandmaje umaknila." },
-    { "proposition": "P-OBRAZLOZITVE-ZPS", "text": "Obrazložitve amandmajev se pri 15 členih predloga sklicujejo na mnenje ZPS, pri drugih ne." },
-    { "proposition": "P-ZPS-NA-ODBORU", "text": "Po poročilu odbora je ZPS na seji ocenila, da amandmaji ključnih sistemskih, ustavnopravnih in zakonodajno-tehničnih pomanjkljivosti ne odpravljajo." },
-    { "proposition": "P-96-CRTANO", "text": "Opozorilo ZPS o omejitvi pri najemninah, prevzeti iz 96. člena ZDoh-2, je amandma upošteval: omejitev je črtana." },
-    { "proposition": "P-ZIVILA-RAZSIRJENO", "text": "Opozorilo ZPS o neenaki obravnavi pri DDV na živila je amandma upošteval z razširitvijo na vse izdelke za posebne prehranske potrebe." },
-    { "proposition": "P-108-CRTANO", "text": "Odpravnino po 108. členu ZDR-1, ki jo je ZPS označila za nerazumljivo, je amandma črtal; sprejeti zakon odpravnine ne omenja." },
-    { "proposition": "P-132-VELJA", "text": "Da delavcu namesto tega pripada odpravnina po 132. členu ZDR-1, trdi obrazložitev amandmaja; v zakonu tega ni, ZPS je isto vprašanje označila kot nejasno in ostaja odprto." },
-    { "proposition": "P-ZGOS-AMANDMA", "text": "Pri ZGos-1 je amandma odgovoril na opozorilo o koliziji podzakonskih predpisov z razširitvijo neuporabe nanje." },
-    { "proposition": "P-ZGOS-JEDRO", "text": "Začasna neuporaba že uporabljanega ZGos-1, ki jo je ZPS ocenila kot izrazito sporno s stališča pravne varnosti, je v sprejetem zakonu ostala." },
-    { "proposition": "P-KAPICA-NESPREMENJENA", "text": "Člen o kapici je ostal nespremenjen, čeprav je ZPS opozorila, da bi zahteval usklajene spremembe drugih zakonov o socialnih zavarovanjih." },
-    { "proposition": "P-ENERGENTI-LAHKO", "text": "Znižana stopnja DDV za energente je iz obveznosti z določenimi datumi postala pooblastilo Vladi, ki ga lahko uporabi s sklepom." },
-    { "proposition": "P-NI-GLASOVANO", "text": "Po zadnjem glasovanju je bilo besedilo še redakcijsko spremenjeno in preštevilčeno, česar ne vsebuje noben izglasovan amandma; v tem koraku je nastal napačen sklic v 41. členu." }
+    { "proposition": "P-IZVOR-18" },
+    { "proposition": "P-ODBOR-SPREJEL" },
+    { "proposition": "P-ODBOR-GLASOVANJE" },
+    { "proposition": "P-ROKI" },
+    { "proposition": "P-SEJA-DZ" },
+    { "proposition": "P-OBRAZLOZITVE-ZPS" },
+    { "proposition": "P-ZPS-NA-ODBORU" },
+    { "proposition": "P-ZPS-96" },
+    { "proposition": "P-96-CRTANO" },
+    { "proposition": "P-ZPS-ENAKOST" },
+    { "proposition": "P-ZIVILA-RAZSIRJENO" },
+    { "proposition": "P-ZPS-108" },
+    { "proposition": "P-108-CRTANO" },
+    { "proposition": "P-NSI-132-NAVEDBA" },
+    { "proposition": "P-ZPS-132-NEJASNO" },
+    { "proposition": "P-132-VELJA", "qualification": "REPORTED" },
+    { "proposition": "P-ZPS-ZGOS" },
+    { "proposition": "P-ZGOS-AMANDMA" },
+    { "proposition": "P-ZGOS-JEDRO" },
+    { "proposition": "P-ZPS-KAPICA" },
+    { "proposition": "P-KAPICA-NESPREMENJENA" },
+    { "proposition": "P-ENERGENTI-RAZLOG" },
+    { "proposition": "P-ENERGENTI-LAHKO" },
+    { "proposition": "P-PO-GLASOVANJU" },
+    { "proposition": "P-NI-GLASOVANO", "qualification": "INFERRED_FROM_SEARCH" },
+    { "proposition": "P-41-PRESTEVILCENJE" }
   ]
 }
