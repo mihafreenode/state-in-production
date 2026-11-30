@@ -95,8 +95,13 @@ besedilu.
 | vrsta | št. | pomen |
 | --- | --- | --- |
 | `substantive` | 18 | spremenjena je vsebina pravila: pogoj, obseg, rok, pristojnost ali upravičenci |
-| `technical` | 7 | isti poseg, natančneje zapisan, ali posledica druge spremembe |
-| `none-apparent` | 12 | razlika je na ravni napak prepoznave ali razporeditve besedila |
+| `technical` | 8 | isti poseg, natančneje zapisan, ali posledica druge spremembe |
+| `none-apparent` | 11 | razlika je na ravni napak prepoznave ali razporeditve besedila |
+
+Popravek 30. 11. 2026: 23. člen je bil prej označen `none-apparent`. Med pisanjem popisa sprememb
+se je izkazalo, da sprejeto besedilo doda »za posamezen mesec« (predlog str. 39, sprejeto besedilo
+str. 10, oboje ob sliki), kar je zahtevala Zakonodajno-pravna služba. Sprememba treh besed je bila
+pod pragom primerjalnega orodja; zdaj je `technical`.
 
 Razvrstitev je *lasten analitični sklep* o razliki med besediloma. Ne pove, kakšen učinek
 ima sprememba v praksi.
