@@ -119,10 +119,10 @@ from,to,type,declared_both_ways
 38,37,pravna,da
 38,62,pravna,da
 39,40,pravna,da
-39,41,pravna,ne
+39,41,pravna,da
 40,39,pravna,da
 40,41,pravna,da
-41,37,pravna,ne
+41,39,pravna,da
 41,40,pravna,da
 42,43,pravna,da
 42,44,pravna,da
