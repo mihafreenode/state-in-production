@@ -81,6 +81,21 @@ reading), **C** reusable reasoning procedure, **D** human expert judgment.
   report and the recorded votes for the actual decision. No tests yet; it stays in the
   case study until it has them.
 
+## 5. Text changed after the last vote — built, case-specific
+
+- **Problem.** Between the committee's amended bill and the adopted text, drafting
+  instructions were reworded and articles renumbered without any voted amendment; the
+  stale reference in article 41 arose in that step
+  ([evidence](../case-studies/slovenia-ziurs-2026/evidence/amendment-tracing.md)).
+- **Kind.** A for finding the differences between the last voted text and the final text;
+  D for judging whether an editorial change is within what the rules allow.
+- **What exists.** The second stage of `compare-bill.mjs` in the ZIURS case study. It is
+  the legislative analogue of diffing what was approved in review against what was
+  merged.
+- **Limits.** One side is OCR output; short articles score below the threshold on
+  recognition noise alone. Every difference it reported was checked against the page
+  images.
+
 ## What is not here
 
 Dependency graphs, regression scenarios, fiscal consistency checks and review coverage

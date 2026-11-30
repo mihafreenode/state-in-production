@@ -79,3 +79,26 @@ if (b !== bill.length) throw new Error(`pairing used ${b} of ${bill.length} bill
 writeFileSync("data/derived/ziurs-bill-vs-adopted.csv", rows.join("\n") + "\n");
 const count = {}; for (const r of rows.slice(1)) { const s = r.split(",").at(-1); count[s] = (count[s] ?? 0) + 1; }
 console.log(`bill pages ${first}-${last}; ` + Object.entries(count).map(([k, v]) => `${k}: ${v}`).join(", "));
+
+// Second stage: the committee's amended bill (part of its report, a scan) against the
+// adopted text. The amended bill numbers the four inserted articles 27.a, 29.a, 33.a and
+// 43.a, so its 63 headings are taken in order and paired one to one with adopted 1..63.
+const amendedPages = readFileSync("data/derived/ocr/dz-15x-e49ceb539fc7-1.txt", "utf8").split("\f");
+const start = amendedPages.findIndex((p) => /DOPOLNJEN PREDLOG ZAKONA/.test(p));
+if (start === -1) throw new Error("the amended bill was not found in the committee report");
+const lines = [];
+amendedPages.forEach((page, p) => { if (p >= start) page.split("\n").forEach((l) => lines.push({ page: p + 1, text: l.trim() })); });
+const heads = lines.map((l, i) => ({ i, m: l.text.match(/^(\d+\.[a-z]?) ?člen$/) })).filter((h) => h.m);
+if (heads.length !== adopted.length) throw new Error(`amended bill has ${heads.length} article headings, adopted text ${adopted.length}`);
+const amendedRows = ["adopted_article,amended_article,amended_page,similarity,status"];
+const amendedCount = {};
+heads.forEach((h, k) => {
+  const text = lines.slice(h.i + 1, k + 1 < heads.length ? heads[k + 1].i : lines.length).map((l) => l.text).join(" ");
+  const wa = words(adopted[k].text), wo = words(text);
+  const s = (2 * lcs(wa, wo)) / (wa.length + wo.length);
+  const status = s >= 0.97 ? "same" : s >= 0.8 ? "edited" : "rewritten";
+  amendedCount[status] = (amendedCount[status] ?? 0) + 1;
+  amendedRows.push([k + 1, h.m[1].replace(/\.$/, ""), lines[h.i].page, s.toFixed(3), status].join(","));
+});
+writeFileSync("data/derived/ziurs-amended-vs-adopted.csv", amendedRows.join("\n") + "\n");
+console.log("amended bill against adopted text: " + Object.entries(amendedCount).map(([k, v]) => `${k}: ${v}`).join(", "));

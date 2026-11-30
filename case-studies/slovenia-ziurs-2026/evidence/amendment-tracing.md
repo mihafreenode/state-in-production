@@ -1,0 +1,110 @@
+# Od predloga do zakona: kdo je kaj spremenil in zakaj
+
+**English abstract.** All 18 substantive changes between the ZIURS bill and the adopted
+act came through amendments: 16 filed by the PS NSi, SLS, FOKUS parliamentary group and
+adopted by the committee on 7 May 2026, one committee amendment and one reconciling
+amendment adopted in plenary. The committee adopted none of the opposition's amendments,
+and voted 9 to 0 after the opposition groups announced an obstruction. Some objections of
+the National Assembly's Legislative Service were met (the rental-income restriction, the
+VAT food list, a severance rule it called contrary to labour law); others remain in the
+adopted text (the suspension of the hospitality act, the contribution cap). After the last
+vote the text was also edited and renumbered without any voted amendment, and the stale
+reference in article 41 arose in that step. Whether a worker whose contract ends by law
+under the new article 119.a ZDR-1 is still entitled to retirement severance is asserted in
+an amendment's rationale but not in the act, and is left open as a legal question.
+
+Stanje: 30. 11. 2026. Vse spodaj je zapisano v [zapisu preiskave](../model/amendment-inquiry.json),
+ki ga preveri orodje semantic-core; izrisan dokument z vsemi dokazi in sledjo je
+[`data/derived/amendment-inquiry.md`](../data/derived/amendment-inquiry.md).
+
+## Kaj je ugotovljeno
+
+Vsaka točka je trditev iz zapisa preiskave; v oklepaju je njena oznaka.
+
+**Izvor sprememb.** Vseh 18 vsebinskih sprememb iz [popisa](ziurs-changes-in-procedure.csv)
+je v besedilo prišlo z amandmaji: 16 z amandmaji PS NSi, SLS, FOKUS, ki jih je sprejel
+odbor, ena z amandmajem Odbora k 45. členu predloga (rok za priglasitev normiranih
+odhodkov, če zakon začne veljati po 15. juniju 2026) in ena z uskladitvenim amandmajem
+na seji DZ (začetek uporabe sprememb ZDOsk-1). (`P-IZVOR-18`)
+
+**Odbor.** Odbor je 7. 5. 2026 sprejel vse amandmaje PS NSi, SLS, FOKUS in nobenega od
+amandmajev PS Svoboda, SD in Levica Vesna (`P-ODBOR-SPREJEL`). O členih je glasoval z 9
+glasovi za in 0 proti, potem ko so te tri poslanske skupine po slabih petih urah razprave
+napovedale obstrukcijo (`P-ODBOR-GLASOVANJE`). Predstavnica ZPS je na seji po poročilu
+odbora ocenila, da amandmaji ne odpravljajo ključnih sistemskih, ustavnopravnih in
+zakonodajno-tehničnih pomanjkljivosti (`P-ZPS-NA-ODBORU`).
+
+**Časovnica.** Amandmaji so bili vloženi 6. in 7. maja. Odbor je zasedal 7. maja od
+9. ure. Poročilo z dopolnjenim predlogom nosi elektronski podpis z dne 11. maja ob 8.41,
+zakon je bil sprejet istega dne ob 19.29 (`P-ROKI`). Čas podpisa ni nujno čas, ko so ga
+poslanci prejeli.
+
+**Seja DZ.** Sprejet je bil le uskladitveni amandma (47 za, 35 proti); vsi drugi
+glasovani amandmaji so bili zavrnjeni, PS NSi, SLS, FOKUS pa je štiri svoje umaknila
+(`P-SEJA-DZ`).
+
+## Pripombe Zakonodajno-pravne službe: kaj je bilo upoštevano
+
+Obrazložitve amandmajev se pri 15 členih predloga sklicujejo na mnenje ZPS
+(`P-OBRAZLOZITVE-ZPS`). Pet pripomb ZPS smo izsledili do sprejetega besedila:
+
+| pripomba ZPS (mnenje, stran) | kaj se je zgodilo | oznaka |
+| --- | --- | --- |
+| Omejitev pri najemninah na hišo z največ dvema stanovanjema je prevzeta iz 96. člena ZDoh-2, ki ureja drugo materijo (str. 7) | upoštevano: omejitev črtana | `P-96-CRTANO` |
+| Vključitev zgolj brezglutenskih izdelkov odpira vprašanje enakosti (14. člen Ustave) (str. 18) | upoštevano: razširjeno na vse izdelke za posebne prehranske potrebe | `P-ZIVILA-RAZSIRJENO` |
+| Odpravnina po 108. členu ZDR-1 v novem 119.a členu je nerazumljiva in v nasprotju z ZDR-1 (str. 17) | stavek črtan; v zakonu odpravnina ni omenjena | `P-108-CRTANO` |
+| Neuporaba že uporabljanega ZGos-1 je izrazito sporna s stališča pravne varnosti; ni jasno, kateri podzakonski predpisi veljajo (str. 28) | upoštevan drugi del (neuporaba razširjena na podzakonske predpise), prvi ne: neuporaba je ostala | `P-ZGOS-AMANDMA`, `P-ZGOS-JEDRO` |
+| Kapica zahteva usklajene spremembe vseh zakonov o socialnih zavarovanjih, česar v tem postopku ni mogoče zagotoviti (str. 9) | ni spremenjeno; člen je enak kot v predlogu | `P-KAPICA-NESPREMENJENA` |
+
+»Upoštevano« pomeni, da se je besedilo spremenilo v smeri pripombe. Ne pomeni, da je
+pripomba v celoti razrešena; to bi presodila ZPS ali pravnik.
+
+## Primer, kjer obrazložitev in besedilo ne govorita istega
+
+Predlog je v novem 119.a členu ZDR-1 določal, da delavcu ob prenehanju pogodbe zaradi
+izpolnitve pogojev za starostno pokojnino pripada odpravnina po 108. členu ZDR-1. ZPS je
+to označila za nerazumljivo in v nasprotju z ZDR-1 ter opozorila na 132. člen, ki ureja
+odpravnino ob upokojitvi. Amandma je stavek črtal. Njegova obrazložitev pravi:
+
+> »Delavcu tako kot v veljavni ureditvi ob upokojitvi pripada odpravnina v skladu s 132.
+> členom ZDR-1 v višini dveh povprečnih mesečnih plač.«
+> — amandma PS NSi, SLS, FOKUS k 24. členu, `dz-15x-37343fba1187-1`, str. 8 (preverjeno ob sliki strani)
+
+V sprejetem besedilu odpravnina ni omenjena nikjer. ZPS je pri prehodni določbi zapisala,
+da »ni povsem jasno«, ali delavec dobi odpravnino po 132. členu (str. 31).
+
+- **Opažanje:** trditev o odpravnini je v obrazložitvi, ne v zakonu (`P-NSI-132-NAVEDBA`,
+  `P-108-CRTANO`).
+- **Odprto pravno vprašanje:** ali 132. člen ZDR-1 velja tudi, kadar pogodba preneha po
+  samem zakonu ob izpolnitvi pogojev, delavec pa se ne upokoji nujno (`Q-132`). Odgovor
+  zahteva veljavno besedilo ZDR-1 in presojo strokovnjaka za delovno pravo.
+
+## Kar se je zgodilo po zadnjem glasovanju
+
+Sprejeto besedilo se od dopolnjenega predloga, kot ga je pripravil odbor, ne razlikuje
+samo za uskladitveni amandma. Spremenjena so še redakcijska navodila v 4., 17. in
+26. členu (na primer »se črtajo vse ponovitve besedila« → »se črtata besedi«) in členi so
+preštevilčeni od 1 do 63 (`P-PO-GLASOVANJU`). Nobena od teh sprememb ni v amandmaju, o
+katerem sta glasovala odbor ali DZ (`P-NI-GLASOVANO`). V istem koraku je nastal napačen
+sklic v 41. členu ([strukturna celovitost](structural-integrity.md), `P-41-PRESTEVILCENJE`).
+
+Redakcijski popravki po glasovanju so lahko običajna in dovoljena praksa. Kdo jih je
+pripravil, na kateri podlagi in ali jih je kdo pregledal, ni ugotovljeno (`Q-REDAKCIJA`).
+
+## Odprta vprašanja
+
+| | vprašanje | kdo lahko odgovori |
+| --- | --- | --- |
+| `Q-132` | Ali delavcu po novem 119.a členu ZDR-1 pripada odpravnina ob upokojitvi? | delovno pravo; delovno sodišče |
+| `Q-ZGOS` | Ali je začasna neuporaba že uporabljanega ZGos-1 skladna z 2. členom Ustave? | ustavno pravo; Ustavno sodišče |
+| `Q-KAPICA` | Kje nastane neskladje med omejeno osnovo za prispevke in osnovo za pravice? | ZPIZ, ZZZS, Zavod za zaposlovanje, FURS |
+| `Q-REDAKCIJA` | Kdo in na kateri podlagi je besedilo spremenil po zadnjem glasovanju? | Poslovnik DZ; služba DZ |
+| `Q-41-UCINEK` | Kakšen je pravni učinek napačnega sklica v 41. členu? | prekrškovno pravo; objava v Uradnem listu |
+| `Q-OCENA-AMANDMAJEV` | Ali so največji amandmaji imeli oceno finančnih in drugih posledic? | celotne obrazložitve; magnetogram seje odbora |
+
+## Česa še ni
+
+- Pripombe Vlade, ZZZS, ZPIZ in drugih udeležencev še niso izsledene do besedila.
+- Od 18 vsebinskih sprememb jih je pet povezanih s konkretno pripombo ZPS; za ostale je
+  znan le izvor (amandma in predlagatelj), ne pa, ali odgovarjajo na kakšno pripombo.
+- Magnetogrami sej niso zajeti.

@@ -55,6 +55,10 @@ sprejetem besedilu.
    Ciglerjem Kraljem. Katerim poslanskim skupinam pripadajo predlagatelji, v zajetih
    virih še ni preverjeno.
 
+**Dopolnjeno 30. 11. 2026.** Katere amandmaje je odbor sprejel, navaja njegovo poročilo;
+izsledeno je v [`amendment-tracing.md`](amendment-tracing.md). Spodnja tabela ostaja
+strojni prvi korak.
+
 ## Kaj to pomeni in česa ne
 
 - **Dobesedno ujemanje ni dokaz izvora.** Pove, da je sprejeto besedilo enako

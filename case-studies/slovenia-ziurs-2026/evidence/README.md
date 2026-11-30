@@ -14,6 +14,7 @@ not been compared.
 | --- | --- | --- |
 | [`ziurs-adopted-articles.csv`](ziurs-adopted-articles.csv) | strukturni popis sprejetega besedila, vrstica na člen | preverjeno dejstvo: kaj piše v besedilu |
 | [`structural-integrity.md`](structural-integrity.md) | strojno preverjanje notranjih sklicev; sklic v 41. členu izsleden skozi tri besedila | opažanja, potrjena napaka in odprta vprašanja so ločeni |
+| [`amendment-tracing.md`](amendment-tracing.md) | izvor 18 vsebinskih sprememb, upoštevanje pripomb ZPS, spremembe po zadnjem glasovanju; povzetek [zapisa preiskave](../model/amendment-inquiry.json) | opažanja, trditve iz obrazložitev in odprta pravna vprašanja so ločeni |
 | [`amendment-provenance.md`](amendment-provenance.md) | amandmaji v odboru in dobesedno ujemanje predlaganega besedila s sprejetim | strojna opažanja; izvor in namen še nista ugotovljena |
 | [`ziurs-changes-in-procedure.csv`](ziurs-changes-in-procedure.csv) | kaj se je spremenilo v vsakem različnem členu | lasten analitični sklep o razliki besedil |
 | [`bill-vs-adopted.md`](bill-vs-adopted.md) | strukturna primerjava predloga in sprejetega besedila | dejstva o obeh besedilih; lastni sklepi so označeni |

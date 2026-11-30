@@ -53,6 +53,10 @@ node ../../tools/ocr.mjs --scans                      # recognise scanned source
 node tools/compare-bill.mjs                           # bill against adopted text, per article
 node tools/check-references.mjs                       # the act's references to its own articles
 node tools/amendments-index.mjs                       # committee amendments; proposed wording in the adopted text
+
+# from semantic-core/ (the pin resolves paths from its own root): check and render the inquiry
+node tools/inquiry.mjs validate ../case-studies/slovenia-ziurs-2026/model/amendment-inquiry.json
+node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/amendment-inquiry.json --as markdown > ../case-studies/slovenia-ziurs-2026/data/derived/amendment-inquiry.md
 ```
 
 ## Status, 30 November 2026
@@ -66,8 +70,12 @@ node tools/amendments-index.mjs                       # committee amendments; pr
   the adopted text structurally (59 articles became 63) and says where they differ.
   `evidence/ziurs-changes-in-procedure.csv` records what changed in each differing
   article (18 substantive changes). `evidence/structural-integrity.md` holds the
-  reference check. `evidence/amendment-provenance.md` is a first mechanical pass over the committee
-  amendments. Next: link each substantive change to its amendment, the committee
-  decision and the stated reason, as an inquiry record.
-- No findings, no model, no deliverables.
+  reference check. `evidence/amendment-provenance.md` is a first mechanical pass over the
+  committee amendments.
+- `model/amendment-inquiry.json` is the semantic-core inquiry tracing all 18 substantive
+  changes to their amendments, decisions and stated reasons, with five Legislative
+  Service objections followed to the adopted text; `evidence/amendment-tracing.md`
+  summarises it. Next: the Government's and other participants' objections, then the
+  change manifest with prior law.
+- No conclusions of the research yet, no deliverables.
 - The referendum on the act is called for 6 December 2026.
