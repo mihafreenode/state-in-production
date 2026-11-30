@@ -9,8 +9,8 @@ provision still cites "article 37" although the provision it refers to became ar
 What changed inside each article, which amendment changed it and why are not yet
 established.
 
-Stanje: 30. 11. 2026. To je prvi korak primerjave. Pove, **kje** se besedili razlikujeta,
-ne še, **kaj** se je spremenilo in **zakaj**.
+Stanje: 30. 11. 2026. Primerjava pove, **kje** se besedili razlikujeta in **kaj** se je
+spremenilo. **Kdo** je spremembo predlagal in **zakaj**, še ni izsledeno.
 
 ## Vira
 
@@ -85,10 +85,48 @@ strani**: predlog v 37. členu določa znižano stopnjo DDV za energente za obdo
 1. julija 2026 do vključno 31. marca 2027« (stran 44), sprejeti 40. člen pa določa, da
 jo za enkratno obdobje največ devetih mesecev lahko s sklepom uvede Vlada.
 
+## Kaj se je spremenilo
+
+Vseh 37 parov, ki niso označeni `same`, je prebranih. Popis je v
+[`ziurs-changes-in-procedure.csv`](ziurs-changes-in-procedure.csv): za vsak par vrsta
+spremembe, opis in ali je bil predlog preverjen ob sliki strani ali samo v prepoznanem
+besedilu.
+
+| vrsta | št. | pomen |
+| --- | --- | --- |
+| `substantive` | 18 | spremenjena je vsebina pravila: pogoj, obseg, rok, pristojnost ali upravičenci |
+| `technical` | 7 | isti poseg, natančneje zapisan, ali posledica druge spremembe |
+| `none-apparent` | 12 | razlika je na ravni napak prepoznave ali razporeditve besedila |
+
+Razvrstitev je *lasten analitični sklep* o razliki med besediloma. Ne pove, kakšen učinek
+ima sprememba v praksi.
+
+Vsebinske spremembe, preverjene ob sliki strani predloga:
+
+- **119.a člen ZDR-1 (sprejeti 24. člen).** Predlog je določal, da delavcu ob prenehanju
+  pogodbe o zaposlitvi zaradi izpolnitve pogojev za starostno pokojnino »pripada
+  odpravnina, kot jo določa 108. člen tega zakona« (stran 40). V sprejetem besedilu tega
+  stavka ni.
+- **DDV na osnovna živila (25. in 26. člen).** »Brezglutenski prehranski izdelki« so
+  nadomeščeni s širšo opredelitvijo izdelkov, prilagojenih posebnim zdravstvenim,
+  presnovnim ali fiziološkim potrebam; »pšenična bela moka« je postala »pšenična moka«.
+- **DDV na energente (40. člen).** Predlog je določal obdobje od 1. julija 2026 do
+  31. marca 2027. Sprejeto besedilo pooblašča Vlado, da ukrep s sklepom uvede za enkratno
+  obdobje največ devetih mesecev. Obvezna določba je postala diskrecijska.
+- **Neuporaba ZGos-1 (42. člen).** Razširjena na podzakonske predpise; v dopolnjenem
+  predlogu je člen izpisan krepko, torej ga je spremenil odbor.
+
+Največja sprememba po obsegu, za zdaj preverjena samo v prepoznanem besedilu: novi
+115.a člen ZPIZ-2 o dvojnem statusu je iz enega odstavka zrasel v deset, z novimi pogoji
+in izključitvami.
+
+Omejitev: bralni pripomoček (`tools/diff-articles.mjs`) izpušča razlike, krajše od štirih
+besed, ker so večinoma napake prepoznave. Sprememba ene številke ali ene besede je zato
+lahko spregledana; odkrije jo šele branje ob slikah strani.
+
 ## Česa ta korak ne pove
 
-- **Kaj se je spremenilo** v 37 členih, ki niso označeni `same`. Treba jih je prebrati v
-  paru, člen za členom.
+- **Drobne spremembe** (ena beseda, ena številka), glej omejitev zgoraj.
 - **Kateri amandma** je spremembo vnesel in **kakšna je bila njegova obrazložitev**.
   Viri so v spisu: pregledi amandmajev, poročilo Skupnega odbora z dopolnjenim predlogom,
   uskladitveni amandma, zapisi glasovanj.

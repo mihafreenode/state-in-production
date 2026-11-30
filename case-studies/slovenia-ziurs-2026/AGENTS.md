@@ -63,7 +63,8 @@ node tools/check-references.mjs                       # the act's references to 
   observations to verify.
 - Scanned documents are recognised. `evidence/bill-vs-adopted.md` compares the bill with
   the adopted text structurally (59 articles became 63) and says where they differ.
-  Next: read the differing articles in pairs, then trace each change to its amendment
-  and stated reason, as an inquiry record.
+  `evidence/ziurs-changes-in-procedure.csv` records what changed in each differing
+  article (18 substantive changes). `evidence/structural-integrity.md` holds the
+  reference check. Next: trace each change to its amendment and stated reason.
 - No findings, no model, no deliverables.
 - The referendum on the act is called for 6 December 2026.
