@@ -52,6 +52,7 @@ politične odločitve. Celotna naloga je shranjena dobesedno:
 | [Popis sprememb](evidence/change-manifest.md) | vseh 63 členov: prejšnja in nova ureditev, namen, učinek, prizadeti, odvisnosti, zahtevnost izvedbe, povratnost; referendum je prehitel več fiksnih rokov |
 | [Inženirska načela in ZIURS (osnutek)](evidence/engineering-principles.md) | majhne in ločene spremembe, nujne spremembe, postopno uvajanje, umik, opazljivost: pomen, moč dokazov, analogija, meje analogije in kaj kaže ZIURS |
 | [Stališča interesnih skupin](evidence/stakeholder-positions.md) | 20 dokumentov, stališča po ukrepih: sindikati nasprotujejo večini ukrepov in postopku, podpora je ožja in vezana na posamezne ukrepe |
+| [Odvisnosti med ukrepi](evidence/dependencies.md) | 63 členov tvori 14 sklopov s pravnimi odvisnostmi; med sklopi le skupne blagajne in cilji; graf odvisnosti |
 | [Časovnica postopka](evidence/timeline.md) | od vložitve do sprejetja 31 dni, od splošne razprave do sprejetja 12; Državni svet veta ni sprejel (14 : 21); Ustavno sodišče je odpravilo sklep o nedopustnosti referenduma; referendum 6. 12. 2026 |
 | [Pripombe ZZZS in Sveta ZPIZ](evidence/participants-objections.md) | upoštevana sta dva predloga ZZZS (ustavitev pokojnine ob daljši bolniški, podatki ZPIZ delodajalcu); ZZZS je po amandmaju o dolgotrajni oskrbi opozoril na izpad, ki ga ocenjuje na 74 milijonov evrov letno; vsi trije ukrepi, ki jim je nasprotoval Svet ZPIZ, so v zakonu |
 | [Amandmaji v odboru, strojno](evidence/amendment-provenance.md) | 92 amandmajev, vloženih 6. in 7. maja 2026 |

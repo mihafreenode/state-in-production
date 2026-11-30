@@ -1,0 +1,13 @@
+cluster_a,cluster_b,type,edges
+1,4,cilj,1
+2,12,fiskalna,1
+2,3,fiskalna,1
+2,4,fiskalna,1
+3,4,fiskalna,1
+5,13,fiskalna,1
+6,10,cilj,2
+6,11,cilj,1
+7,11,cilj,2
+8,10,cilj,2
+8,11,cilj,1
+8,9,cilj,2

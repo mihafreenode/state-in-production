@@ -77,9 +77,9 @@ utemeljiti posebej. To je lastna analitična presoja, ne ugotovitev virov.
   učinkih je ločevanje vzrokov težko tudi pri ločenih zakonih, ker ukrepi delujejo hkrati v
   istem gospodarstvu.
 - **ZIURS.**
-  - Po popisu sprememb tvori 63 členov 16 sklopov, med katerimi so pravne odvisnosti le znotraj
-    sklopa. To je začasna ugotovitev: neodvisni pregled odvisnosti med sklopi še poteka
-    ([`change-manifest.md`](change-manifest.md)).
+  - Po popisu sprememb in neodvisnem pregledu odvisnosti tvori 63 členov 14 sklopov. Pravne
+    odvisnosti so le znotraj sklopov, med njimi pa le skupni javnofinančni viri in cilji
+    ([`dependencies.md`](dependencies.md)).
   - Ustavno sodišče je presodilo, da je zakon združil vsebine, o katerih referendum ni dopusten,
     z drugimi, ki po obsegu in pomenu niso podrejene. Ločitev bi bila »nomotehnično relativno
     enostavno opravilo« ([`constitutional-court.md`](constitutional-court.md), 60. točka).
@@ -100,9 +100,9 @@ utemeljiti posebej. To je lastna analitična presoja, ne ugotovitev virov.
   - normiranci v ZDoh-2 in ZPZR;
   - zdravstvo med ZZDej in ZDIUPZ.
 
-  Prenehanje pogodbe po samem zakonu (119.a ZDR-1) je s polno pokojnino povezano po cilju in
-  fiskalno, ne pravno. Ali ti sklopi potrebujejo drug drugega, je vprašanje, ki ga rešuje
-  pregled odvisnosti.
+  Prenehanje pogodbe po samem zakonu (119.a ZDR-1) je bilo v osnutku popisa s polno pokojnino
+  povezano le po cilju in fiskalno. Neodvisni pregled je ugotovil, da je tudi ta vez pravna; oba sta v istem sklopu
+  ([`dependencies.md`](dependencies.md)).
 
 ### 4. Nujne spremembe (emergency change management)
 

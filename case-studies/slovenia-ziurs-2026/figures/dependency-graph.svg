@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 855" width="1180" height="855" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">ZIURS: odvisnosti med sklopi členov</title>
+<desc id="d">14 sklopov členov, povezanih s pravnimi odvisnostmi; med sklopi le skupni javnofinančni viri (polna črta) in skupni cilji (črtkano).</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="30" y="40" font-size="16" font-weight="bold" fill="#111">ZIURS: sklopi členov s pravnimi odvisnostmi in vezi med njimi</text>
+<line x1="155" y1="155" x2="445" y2="155" stroke="#8a5a00" stroke-width="2" stroke-dasharray="6 5" fill="none" opacity="0.85"/>
+<line x1="735" y1="155" x2="735" y2="325" stroke="#1f4e9a" stroke-width="2" fill="none" opacity="0.85"/>
+<line x1="735" y1="155" x2="1025" y2="155" stroke="#1f4e9a" stroke-width="2" fill="none" opacity="0.85"/>
+<line x1="735" y1="155" x2="445" y2="155" stroke="#1f4e9a" stroke-width="2" fill="none" opacity="0.85"/>
+<path d="M 1025 105 C 1025 63, 445 63, 445 105" stroke="#1f4e9a" stroke-width="2" fill="none" opacity="0.85"/>
+<line x1="155" y1="325" x2="445" y2="325" stroke="#1f4e9a" stroke-width="2" fill="none" opacity="0.85"/>
+<line x1="155" y1="495" x2="445" y2="495" stroke="#8a5a00" stroke-width="3" stroke-dasharray="6 5" fill="none" opacity="0.85"/>
+<line x1="155" y1="495" x2="445" y2="665" stroke="#8a5a00" stroke-width="2" stroke-dasharray="6 5" fill="none" opacity="0.85"/>
+<line x1="155" y1="665" x2="445" y2="665" stroke="#8a5a00" stroke-width="3" stroke-dasharray="6 5" fill="none" opacity="0.85"/>
+<line x1="735" y1="495" x2="445" y2="495" stroke="#8a5a00" stroke-width="3" stroke-dasharray="6 5" fill="none" opacity="0.85"/>
+<line x1="735" y1="495" x2="445" y2="665" stroke="#8a5a00" stroke-width="2" stroke-dasharray="6 5" fill="none" opacity="0.85"/>
+<line x1="735" y1="495" x2="1025" y2="495" stroke="#8a5a00" stroke-width="3" stroke-dasharray="6 5" fill="none" opacity="0.85"/>
+<rect x="30" y="105" width="250" height="100" rx="8" fill="#f4f4f4" stroke="#333" stroke-width="1.2"/>
+<text x="40" y="125" font-size="13" font-weight="bold" fill="#111">1. ZDoh-2, ZPZR, ZDoh-2AB,</text>
+<text x="40" y="141" font-size="13" font-weight="bold" fill="#111">ZDavP-2</text>
+<text x="40" y="159" font-size="12" fill="#333">členi 2, 3, 4, 5, 6, 7, 8, 9, 10, 11,</text>
+<text x="40" y="175" font-size="12" fill="#333">12, 13, 48, 49, 50, 51</text>
+<rect x="610" y="105" width="250" height="100" rx="8" fill="#f4f4f4" stroke="#333" stroke-width="1.2"/>
+<text x="620" y="125" font-size="13" font-weight="bold" fill="#111">2. ZPSV</text>
+<text x="620" y="143" font-size="12" fill="#333">členi 14, 52</text>
+<rect x="900" y="105" width="250" height="100" rx="8" fill="#f4f4f4" stroke="#333" stroke-width="1.2"/>
+<text x="910" y="125" font-size="13" font-weight="bold" fill="#111">3. ZPIZ-2, ZDR-1</text>
+<text x="910" y="143" font-size="12" fill="#333">členi 15, 16, 17, 18, 19, 20, 24, 53,</text>
+<text x="910" y="159" font-size="12" fill="#333">56</text>
+<rect x="320" y="105" width="250" height="100" rx="8" fill="#f4f4f4" stroke="#333" stroke-width="1.2"/>
+<text x="330" y="125" font-size="13" font-weight="bold" fill="#111">4. ZPIZ-2, ZDOsk-1</text>
+<text x="330" y="143" font-size="12" fill="#333">členi 21, 22, 23, 54, 55</text>
+<rect x="30" y="275" width="250" height="100" rx="8" fill="#f4f4f4" stroke="#333" stroke-width="1.2"/>
+<text x="40" y="295" font-size="13" font-weight="bold" fill="#111">5. ZDDV-1</text>
+<text x="40" y="313" font-size="12" fill="#333">členi 25, 26, 57, 58, 59</text>
+<rect x="30" y="445" width="250" height="100" rx="8" fill="#f4f4f4" stroke="#333" stroke-width="1.2"/>
+<text x="40" y="465" font-size="13" font-weight="bold" fill="#111">6. ZZDej</text>
+<text x="40" y="483" font-size="12" fill="#333">členi 27</text>
+<rect x="30" y="615" width="250" height="100" rx="8" fill="#f4f4f4" stroke="#333" stroke-width="1.2"/>
+<text x="40" y="635" font-size="13" font-weight="bold" fill="#111">7. ZZDej</text>
+<text x="40" y="653" font-size="12" fill="#333">členi 28</text>
+<rect x="610" y="445" width="250" height="100" rx="8" fill="#f4f4f4" stroke="#333" stroke-width="1.2"/>
+<text x="620" y="465" font-size="13" font-weight="bold" fill="#111">8. ZZDej, ZDIUPZ</text>
+<text x="620" y="483" font-size="12" fill="#333">členi 29, 33, 34, 35, 60, 61</text>
+<rect x="900" y="445" width="250" height="100" rx="8" fill="#f4f4f4" stroke="#333" stroke-width="1.2"/>
+<text x="910" y="465" font-size="13" font-weight="bold" fill="#111">9. ZZDej</text>
+<text x="910" y="483" font-size="12" fill="#333">členi 30</text>
+<rect x="320" y="445" width="250" height="100" rx="8" fill="#f4f4f4" stroke="#333" stroke-width="1.2"/>
+<text x="330" y="465" font-size="13" font-weight="bold" fill="#111">10. ZZDej, ZDIUPZ</text>
+<text x="330" y="483" font-size="12" fill="#333">členi 31, 36</text>
+<rect x="320" y="615" width="250" height="100" rx="8" fill="#f4f4f4" stroke="#333" stroke-width="1.2"/>
+<text x="330" y="635" font-size="13" font-weight="bold" fill="#111">11. ZZDej, ZZDej-N</text>
+<text x="330" y="653" font-size="12" fill="#333">členi 32, 47</text>
+<rect x="610" y="275" width="250" height="100" rx="8" fill="#f4f4f4" stroke="#333" stroke-width="1.2"/>
+<text x="620" y="295" font-size="13" font-weight="bold" fill="#111">12. ZZVZZ</text>
+<text x="620" y="313" font-size="12" fill="#333">členi 37, 38, 62</text>
+<rect x="320" y="275" width="250" height="100" rx="8" fill="#f4f4f4" stroke="#333" stroke-width="1.2"/>
+<text x="330" y="295" font-size="13" font-weight="bold" fill="#111">13. začasni ukrep (DDV)</text>
+<text x="330" y="313" font-size="12" fill="#333">členi 39, 40, 41</text>
+<rect x="900" y="275" width="250" height="100" rx="8" fill="#f4f4f4" stroke="#333" stroke-width="1.2"/>
+<text x="910" y="295" font-size="13" font-weight="bold" fill="#111">14. ZGos-1</text>
+<text x="910" y="313" font-size="12" fill="#333">členi 42, 43, 44, 45, 46</text>
+<line x1="30" y1="825" x2="70" y2="825" stroke="#1f4e9a" stroke-width="2"/><text x="78" y="829" font-size="12" fill="#111">skupni javnofinančni vir (fiskalna)</text>
+<line x1="330" y1="825" x2="370" y2="825" stroke="#8a5a00" stroke-width="2" stroke-dasharray="6 5"/><text x="378" y="829" font-size="12" fill="#111">le skupni cilj (cilj)</text>
+</svg>
