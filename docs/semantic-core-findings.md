@@ -3,6 +3,13 @@
 Findings about the pinned method, from actual use. The pin is never edited; a finding is
 recorded here, and travels upstream as a neutral scenario if the owner chooses to send it.
 
+Independent acceptance review of upstream PR #1, candidate
+`94aab33f37da287eae7ec9e36667b32c296f3169`:
+[`reviews/semantic-core-pr1/`](reviews/semantic-core-pr1/README.md). The review
+requests corrections to generated inference qualifications and relationship
+cardinality rendering. It includes reproducible counterexamples and independently
+run validation. The pin remains at the baseline recorded in `semantic-core.pin.md`.
+
 ## 1. Hedge words are English only
 
 **Problem.** An inquiry's answer may state an unsupported proposition only if the sentence

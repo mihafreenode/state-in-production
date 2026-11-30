@@ -1,0 +1,19 @@
+{
+  "candidate": "94aab33f37da287eae7ec9e36667b32c296f3169",
+  "baseline": "e9f9881b75b4b66f02143c8c47d7c2001bc1322c",
+  "merge": "5004c3031dd3fc337189f5b502fc2eb2c8377d35",
+  "mergedAt": "2026-11-30T12:06:11Z",
+  "state": "MERGED",
+  "headMatches": true,
+  "mergeTreeMatches": true,
+  "node": "v24.19.0",
+  "git": "git version 2.55.0.windows.3",
+  "npm": "11.17.0",
+  "gh": "2.103.3",
+  "typescript": "7.0.2",
+  "vitest": "5.0.0",
+  "atTypesNode": "26.5.0",
+  "probeCount": 102,
+  "reviewBase": "e87774a72e95dc179d7e3c7e6cf6c7debd134aaf",
+  "pin": "sha256:a4e293c2a6ed2818c155b01a887ca2c59642a8067b5c4fac6697c96a5745a036"
+}

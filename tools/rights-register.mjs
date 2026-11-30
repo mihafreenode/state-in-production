@@ -56,6 +56,8 @@ if (existsSync(index)) for (const a of parseCsv(readFileSync(index, "utf8"))) at
 
 function classify(s) {
   const id = s.id;
+  if (["sc-pr1-review-candidate", "sc-pr1-review-baseline", "sc-pr1-review-license"].includes(id)) return { status: 2, category: "semantic-core review snapshot", basis: "Upstream Apache-2.0 LICENSE captured as sc-pr1-review-license; same licensing basis as the existing semantic-core pin. Snapshots retained locally; no relicensing of upstream material.", conditions: "Preserve upstream licence and notices; identify modifications under Apache-2.0 section 4." };
+  if (id === "sc-pr1-review-metadata") return { status: 3, category: "GitHub PR metadata", basis: "PR metadata captured for revision verification. No redistribution right assessed for the full PR body; capture stays local.", conditions: "" };
   if (id.startsWith("ul-")) return OFFICIAL;
   if (id.startsWith("pisrs-z")) return { ...OFFICIAL, basis: OFFICIAL.basis + " The unofficial consolidation is compiled by PISRS; its reuse terms were not checked." , status: 2, conditions: "Consolidation by PISRS: terms not checked; the statute text itself is an official text." };
   if (id.startsWith("dz-15x-")) {

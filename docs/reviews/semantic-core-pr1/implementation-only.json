@@ -1,0 +1,59 @@
+{
+  "language": {
+    "canonical": "en",
+    "presentation": "en"
+  },
+  "question": "What supports the retention proposition?",
+  "parties": {
+    "TARGET": [
+      "target"
+    ]
+  },
+  "model": {
+    "concepts": [
+      {
+        "id": "Archive",
+        "name": "Archive",
+        "kind": "ENTITY"
+      }
+    ],
+    "propositions": [
+      {
+        "id": "P",
+        "kind": "STATEMENT",
+        "statement": "The archive retains every attachment.",
+        "about": [
+          "Archive"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "id": "E0",
+        "kind": "IMPLEMENTATION",
+        "anchor": "target/Record/0",
+        "provenance": {
+          "source": "target/Record/0",
+          "method": "OBSERVED",
+          "capturedAt": "2026-11-30T10:00:00Z"
+        }
+      }
+    ],
+    "bearings": [
+      {
+        "evidence": "E0",
+        "proposition": "P",
+        "stance": "SUPPORTS"
+      }
+    ]
+  },
+  "scopes": {
+    "P": "TARGET"
+  },
+  "answer": [
+    {
+      "proposition": "P",
+      "text": "The archive retains every attachment."
+    }
+  ]
+}

@@ -1,0 +1,1627 @@
+{
+  "candidate": {
+    "revision": "94aab33f37da287eae7ec9e36667b32c296f3169",
+    "node": "v24.19.0",
+    "probes": [
+      {
+        "name": "en/en/UNSUPPORTED",
+        "accepted": true,
+        "standing": "UNSUPPORTED",
+        "grounding": "INFERENCE",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Canonical proposition: The archive retains every attachment.",
+            "details": [
+              "Qualification: It is not established that the proposition holds.",
+              "UNSUPPORTED; grounding INFERENCE: an inference nothing bears on.",
+              "nothing bears on it"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "en/en/UNSUPPORTED/flat",
+        "accepted": false,
+        "error": "Answer claim \"The archive retains every attachment.\" states \"P\" as a fact, and its grounding is an inference nothing bears on. Use qualification NOT_ESTABLISHED with no text, or the complete canonical sentence: It is not established that the proposition “The archive retains every attachment.” holds."
+      },
+      {
+        "name": "en/en/DOCUMENTATION",
+        "accepted": true,
+        "standing": "ASSERTED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Canonical proposition: The archive retains every attachment.",
+            "details": [
+              "Qualification: The proposition is reported, not independently established.",
+              "ASSERTED; grounding TARGET: evidence from the target.",
+              "asserts: E0",
+              "read at target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "en/en/TESTIMONY",
+        "accepted": true,
+        "standing": "CLAIMED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Canonical proposition: The archive retains every attachment.",
+            "details": [
+              "Qualification: The proposition is reported, not independently established.",
+              "CLAIMED; grounding TARGET: target evidence that only claims (a person's word).",
+              "claims: E0",
+              "read at target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "en/en/TESTIMONY/flat",
+        "accepted": false,
+        "error": "Answer claim \"The archive retains every attachment.\" states \"P\" as a fact, and its grounding is target evidence that only claims (a person's word). Use qualification REPORTED with no text, or the complete canonical sentence: The proposition “The archive retains every attachment.” is reported, not independently established."
+      },
+      {
+        "name": "en/en/NAMING",
+        "accepted": true,
+        "standing": "SUSPECTED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Canonical proposition: The archive retains every attachment.",
+            "details": [
+              "Qualification: The proposition is only suggested, not established.",
+              "SUSPECTED; grounding TARGET: target evidence that only suggests (a name).",
+              "suggests: E0",
+              "read at target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "en/en/NAMING/flat",
+        "accepted": false,
+        "error": "Answer claim \"The archive retains every attachment.\" states \"P\" as a fact, and its grounding is target evidence that only suggests (a name). Use qualification TENTATIVE with no text, or the complete canonical sentence: The proposition “The archive retains every attachment.” is only suggested, not established."
+      },
+      {
+        "name": "en/en/SEARCH",
+        "accepted": true,
+        "standing": "INFERRED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Canonical proposition: The archive retains every attachment.",
+            "details": [
+              "Qualification: Inferred from a bounded search, not independently verified.",
+              "INFERRED; grounding TARGET: evidence from the target.",
+              "searched: E0",
+              "read at target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "en/en/IMPLEMENTATION",
+        "accepted": true,
+        "standing": "INFERRED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Canonical proposition: The archive retains every attachment.",
+            "details": [
+              "Qualification: Inferred from a bounded search, not independently verified.",
+              "INFERRED; grounding TARGET: evidence from the target.",
+              "implements: E0",
+              "read at target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "en/en/SCHEMA",
+        "accepted": true,
+        "standing": "INFERRED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Canonical proposition: The archive retains every attachment.",
+            "details": [
+              "Qualification: Inferred from a bounded search, not independently verified.",
+              "INFERRED; grounding TARGET: evidence from the target.",
+              "implements: E0",
+              "read at target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "en/en/CONTRACT",
+        "accepted": true,
+        "standing": "INFERRED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Canonical proposition: The archive retains every attachment.",
+            "details": [
+              "Qualification: Inferred from a bounded search, not independently verified.",
+              "INFERRED; grounding TARGET: evidence from the target.",
+              "implements: E0",
+              "read at target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "en/en/OBSERVATION",
+        "accepted": true,
+        "standing": "DEMONSTRATED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Canonical proposition: The archive retains every attachment.",
+            "details": [
+              "DEMONSTRATED; grounding TARGET: evidence from the target.",
+              "demonstrates: E0",
+              "read at target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "en/sl/UNSUPPORTED",
+        "accepted": true,
+        "standing": "UNSUPPORTED",
+        "grounding": "INFERENCE",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Kanonična trditev: The archive retains every attachment.",
+            "details": [
+              "Opredelitev: Ni ugotovljeno, da trditev drži.",
+              "NEPODPRTO; podlaga SKLEPANJE: sklep brez dokazne povezave.",
+              "brez dokazne povezave"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "en/sl/UNSUPPORTED/flat",
+        "accepted": false,
+        "error": "Answer claim \"The archive retains every attachment.\" states \"P\" as a fact, and its grounding is an inference nothing bears on. Use qualification NOT_ESTABLISHED with no text, or the complete canonical sentence: It is not established that the proposition “The archive retains every attachment.” holds."
+      },
+      {
+        "name": "en/sl/DOCUMENTATION",
+        "accepted": true,
+        "standing": "ASSERTED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Kanonična trditev: The archive retains every attachment.",
+            "details": [
+              "Opredelitev: Trditev je navedena, ni pa neodvisno ugotovljena.",
+              "NAVEDENO V VIRU; podlaga PREDMET: dokazi predmeta obravnave.",
+              "navaja: E0",
+              "prebrano pri target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "en/sl/TESTIMONY",
+        "accepted": true,
+        "standing": "CLAIMED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Kanonična trditev: The archive retains every attachment.",
+            "details": [
+              "Opredelitev: Trditev je navedena, ni pa neodvisno ugotovljena.",
+              "ZATRJEVANO; podlaga PREDMET: gradivo predmeta obravnave, ki le zatrjuje (izjava osebe).",
+              "zatrjuje: E0",
+              "prebrano pri target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "en/sl/TESTIMONY/flat",
+        "accepted": false,
+        "error": "Answer claim \"The archive retains every attachment.\" states \"P\" as a fact, and its grounding is target evidence that only claims (a person's word). Use qualification REPORTED with no text, or the complete canonical sentence: The proposition “The archive retains every attachment.” is reported, not independently established."
+      },
+      {
+        "name": "en/sl/NAMING",
+        "accepted": true,
+        "standing": "SUSPECTED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Kanonična trditev: The archive retains every attachment.",
+            "details": [
+              "Opredelitev: Trditev je zgolj nakazana, ni pa ugotovljena.",
+              "NAKAZANO; podlaga PREDMET: gradivo predmeta obravnave, ki le nakazuje (poimenovanje).",
+              "nakazuje: E0",
+              "prebrano pri target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "en/sl/NAMING/flat",
+        "accepted": false,
+        "error": "Answer claim \"The archive retains every attachment.\" states \"P\" as a fact, and its grounding is target evidence that only suggests (a name). Use qualification TENTATIVE with no text, or the complete canonical sentence: The proposition “The archive retains every attachment.” is only suggested, not established."
+      },
+      {
+        "name": "en/sl/SEARCH",
+        "accepted": true,
+        "standing": "INFERRED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Kanonična trditev: The archive retains every attachment.",
+            "details": [
+              "Opredelitev: Izpeljano iz omejenega pregleda, ne neodvisno preverjeno.",
+              "IZPELJANO; podlaga PREDMET: dokazi predmeta obravnave.",
+              "pregledano: E0",
+              "prebrano pri target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "en/sl/IMPLEMENTATION",
+        "accepted": true,
+        "standing": "INFERRED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Kanonična trditev: The archive retains every attachment.",
+            "details": [
+              "Opredelitev: Izpeljano iz omejenega pregleda, ne neodvisno preverjeno.",
+              "IZPELJANO; podlaga PREDMET: dokazi predmeta obravnave.",
+              "izvaja: E0",
+              "prebrano pri target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "en/sl/SCHEMA",
+        "accepted": true,
+        "standing": "INFERRED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Kanonična trditev: The archive retains every attachment.",
+            "details": [
+              "Opredelitev: Izpeljano iz omejenega pregleda, ne neodvisno preverjeno.",
+              "IZPELJANO; podlaga PREDMET: dokazi predmeta obravnave.",
+              "izvaja: E0",
+              "prebrano pri target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "en/sl/CONTRACT",
+        "accepted": true,
+        "standing": "INFERRED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Kanonična trditev: The archive retains every attachment.",
+            "details": [
+              "Opredelitev: Izpeljano iz omejenega pregleda, ne neodvisno preverjeno.",
+              "IZPELJANO; podlaga PREDMET: dokazi predmeta obravnave.",
+              "izvaja: E0",
+              "prebrano pri target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "en/sl/OBSERVATION",
+        "accepted": true,
+        "standing": "DEMONSTRATED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Kanonična trditev: The archive retains every attachment.",
+            "details": [
+              "IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.",
+              "izkazuje: E0",
+              "prebrano pri target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "sl/en/UNSUPPORTED",
+        "accepted": true,
+        "standing": "UNSUPPORTED",
+        "grounding": "INFERENCE",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Canonical proposition: Arhiv hrani vsako prilogo.",
+            "details": [
+              "Qualification: It is not established that the proposition holds.",
+              "UNSUPPORTED; grounding INFERENCE: an inference nothing bears on.",
+              "nothing bears on it"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "sl/en/UNSUPPORTED/flat",
+        "accepted": false,
+        "error": "Answer claim \"Arhiv hrani vsako prilogo.\" states \"P\" as a fact, and its grounding is an inference nothing bears on. Use qualification NOT_ESTABLISHED with no text, or the complete canonical sentence: Za trditev »Arhiv hrani vsako prilogo.« ni ugotovljeno, da drži."
+      },
+      {
+        "name": "sl/en/DOCUMENTATION",
+        "accepted": true,
+        "standing": "ASSERTED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Canonical proposition: Arhiv hrani vsako prilogo.",
+            "details": [
+              "Qualification: The proposition is reported, not independently established.",
+              "ASSERTED; grounding TARGET: evidence from the target.",
+              "asserts: E0",
+              "read at target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "sl/en/TESTIMONY",
+        "accepted": true,
+        "standing": "CLAIMED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Canonical proposition: Arhiv hrani vsako prilogo.",
+            "details": [
+              "Qualification: The proposition is reported, not independently established.",
+              "CLAIMED; grounding TARGET: target evidence that only claims (a person's word).",
+              "claims: E0",
+              "read at target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "sl/en/TESTIMONY/flat",
+        "accepted": false,
+        "error": "Answer claim \"Arhiv hrani vsako prilogo.\" states \"P\" as a fact, and its grounding is target evidence that only claims (a person's word). Use qualification REPORTED with no text, or the complete canonical sentence: Trditev »Arhiv hrani vsako prilogo.« je navedena, ni pa neodvisno ugotovljena."
+      },
+      {
+        "name": "sl/en/NAMING",
+        "accepted": true,
+        "standing": "SUSPECTED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Canonical proposition: Arhiv hrani vsako prilogo.",
+            "details": [
+              "Qualification: The proposition is only suggested, not established.",
+              "SUSPECTED; grounding TARGET: target evidence that only suggests (a name).",
+              "suggests: E0",
+              "read at target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "sl/en/NAMING/flat",
+        "accepted": false,
+        "error": "Answer claim \"Arhiv hrani vsako prilogo.\" states \"P\" as a fact, and its grounding is target evidence that only suggests (a name). Use qualification TENTATIVE with no text, or the complete canonical sentence: Trditev »Arhiv hrani vsako prilogo.« je zgolj nakazana, ni pa ugotovljena."
+      },
+      {
+        "name": "sl/en/SEARCH",
+        "accepted": true,
+        "standing": "INFERRED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Canonical proposition: Arhiv hrani vsako prilogo.",
+            "details": [
+              "Qualification: Inferred from a bounded search, not independently verified.",
+              "INFERRED; grounding TARGET: evidence from the target.",
+              "searched: E0",
+              "read at target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "sl/en/IMPLEMENTATION",
+        "accepted": true,
+        "standing": "INFERRED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Canonical proposition: Arhiv hrani vsako prilogo.",
+            "details": [
+              "Qualification: Inferred from a bounded search, not independently verified.",
+              "INFERRED; grounding TARGET: evidence from the target.",
+              "implements: E0",
+              "read at target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "sl/en/SCHEMA",
+        "accepted": true,
+        "standing": "INFERRED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Canonical proposition: Arhiv hrani vsako prilogo.",
+            "details": [
+              "Qualification: Inferred from a bounded search, not independently verified.",
+              "INFERRED; grounding TARGET: evidence from the target.",
+              "implements: E0",
+              "read at target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "sl/en/CONTRACT",
+        "accepted": true,
+        "standing": "INFERRED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Canonical proposition: Arhiv hrani vsako prilogo.",
+            "details": [
+              "Qualification: Inferred from a bounded search, not independently verified.",
+              "INFERRED; grounding TARGET: evidence from the target.",
+              "implements: E0",
+              "read at target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "sl/en/OBSERVATION",
+        "accepted": true,
+        "standing": "DEMONSTRATED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Canonical proposition: Arhiv hrani vsako prilogo.",
+            "details": [
+              "DEMONSTRATED; grounding TARGET: evidence from the target.",
+              "demonstrates: E0",
+              "read at target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "sl/sl/UNSUPPORTED",
+        "accepted": true,
+        "standing": "UNSUPPORTED",
+        "grounding": "INFERENCE",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Kanonična trditev: Arhiv hrani vsako prilogo.",
+            "details": [
+              "Opredelitev: Ni ugotovljeno, da trditev drži.",
+              "NEPODPRTO; podlaga SKLEPANJE: sklep brez dokazne povezave.",
+              "brez dokazne povezave"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "sl/sl/UNSUPPORTED/flat",
+        "accepted": false,
+        "error": "Answer claim \"Arhiv hrani vsako prilogo.\" states \"P\" as a fact, and its grounding is an inference nothing bears on. Use qualification NOT_ESTABLISHED with no text, or the complete canonical sentence: Za trditev »Arhiv hrani vsako prilogo.« ni ugotovljeno, da drži."
+      },
+      {
+        "name": "sl/sl/DOCUMENTATION",
+        "accepted": true,
+        "standing": "ASSERTED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Kanonična trditev: Arhiv hrani vsako prilogo.",
+            "details": [
+              "Opredelitev: Trditev je navedena, ni pa neodvisno ugotovljena.",
+              "NAVEDENO V VIRU; podlaga PREDMET: dokazi predmeta obravnave.",
+              "navaja: E0",
+              "prebrano pri target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "sl/sl/TESTIMONY",
+        "accepted": true,
+        "standing": "CLAIMED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Kanonična trditev: Arhiv hrani vsako prilogo.",
+            "details": [
+              "Opredelitev: Trditev je navedena, ni pa neodvisno ugotovljena.",
+              "ZATRJEVANO; podlaga PREDMET: gradivo predmeta obravnave, ki le zatrjuje (izjava osebe).",
+              "zatrjuje: E0",
+              "prebrano pri target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "sl/sl/TESTIMONY/flat",
+        "accepted": false,
+        "error": "Answer claim \"Arhiv hrani vsako prilogo.\" states \"P\" as a fact, and its grounding is target evidence that only claims (a person's word). Use qualification REPORTED with no text, or the complete canonical sentence: Trditev »Arhiv hrani vsako prilogo.« je navedena, ni pa neodvisno ugotovljena."
+      },
+      {
+        "name": "sl/sl/NAMING",
+        "accepted": true,
+        "standing": "SUSPECTED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Kanonična trditev: Arhiv hrani vsako prilogo.",
+            "details": [
+              "Opredelitev: Trditev je zgolj nakazana, ni pa ugotovljena.",
+              "NAKAZANO; podlaga PREDMET: gradivo predmeta obravnave, ki le nakazuje (poimenovanje).",
+              "nakazuje: E0",
+              "prebrano pri target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "sl/sl/NAMING/flat",
+        "accepted": false,
+        "error": "Answer claim \"Arhiv hrani vsako prilogo.\" states \"P\" as a fact, and its grounding is target evidence that only suggests (a name). Use qualification TENTATIVE with no text, or the complete canonical sentence: Trditev »Arhiv hrani vsako prilogo.« je zgolj nakazana, ni pa ugotovljena."
+      },
+      {
+        "name": "sl/sl/SEARCH",
+        "accepted": true,
+        "standing": "INFERRED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Kanonična trditev: Arhiv hrani vsako prilogo.",
+            "details": [
+              "Opredelitev: Izpeljano iz omejenega pregleda, ne neodvisno preverjeno.",
+              "IZPELJANO; podlaga PREDMET: dokazi predmeta obravnave.",
+              "pregledano: E0",
+              "prebrano pri target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "sl/sl/IMPLEMENTATION",
+        "accepted": true,
+        "standing": "INFERRED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Kanonična trditev: Arhiv hrani vsako prilogo.",
+            "details": [
+              "Opredelitev: Izpeljano iz omejenega pregleda, ne neodvisno preverjeno.",
+              "IZPELJANO; podlaga PREDMET: dokazi predmeta obravnave.",
+              "izvaja: E0",
+              "prebrano pri target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "sl/sl/SCHEMA",
+        "accepted": true,
+        "standing": "INFERRED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Kanonična trditev: Arhiv hrani vsako prilogo.",
+            "details": [
+              "Opredelitev: Izpeljano iz omejenega pregleda, ne neodvisno preverjeno.",
+              "IZPELJANO; podlaga PREDMET: dokazi predmeta obravnave.",
+              "izvaja: E0",
+              "prebrano pri target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "sl/sl/CONTRACT",
+        "accepted": true,
+        "standing": "INFERRED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Kanonična trditev: Arhiv hrani vsako prilogo.",
+            "details": [
+              "Opredelitev: Izpeljano iz omejenega pregleda, ne neodvisno preverjeno.",
+              "IZPELJANO; podlaga PREDMET: dokazi predmeta obravnave.",
+              "izvaja: E0",
+              "prebrano pri target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "sl/sl/OBSERVATION",
+        "accepted": true,
+        "standing": "DEMONSTRATED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Kanonična trditev: Arhiv hrani vsako prilogo.",
+            "details": [
+              "IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.",
+              "izkazuje: E0",
+              "prebrano pri target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "extra-or-altered/null/The archive retains every attachment. It never loses data.",
+        "accepted": false,
+        "error": "Answer claim \"The archive retains every attachment. It never loses data.\" states \"P\" as a fact, and its grounding is an inference nothing bears on. Use qualification NOT_ESTABLISHED with no text, or the complete canonical sentence: It is not established that the proposition “The archive retains every attachment.” holds."
+      },
+      {
+        "name": "extra-or-altered/DOCUMENTATION/The archive retains every attachment. It never loses data.",
+        "accepted": false,
+        "error": "Answer on \"P\" must use its exact canonical proposition or controlled qualification. Free prose is not checked for entailment; record additional propositions separately."
+      },
+      {
+        "name": "extra-or-altered/OBSERVATION/The archive retains every attachment. It never loses data.",
+        "accepted": false,
+        "error": "Answer on \"P\" must use its exact canonical proposition or controlled qualification. Free prose is not checked for entailment; record additional propositions separately."
+      },
+      {
+        "name": "extra-or-altered/null/It is verified that the archive retains every attachment.",
+        "accepted": false,
+        "error": "Answer claim \"It is verified that the archive retains every attachment.\" states \"P\" as a fact, and its grounding is an inference nothing bears on. Use qualification NOT_ESTABLISHED with no text, or the complete canonical sentence: It is not established that the proposition “The archive retains every attachment.” holds."
+      },
+      {
+        "name": "extra-or-altered/DOCUMENTATION/It is verified that the archive retains every attachment.",
+        "accepted": false,
+        "error": "Answer on \"P\" must use its exact canonical proposition or controlled qualification. Free prose is not checked for entailment; record additional propositions separately."
+      },
+      {
+        "name": "extra-or-altered/OBSERVATION/It is verified that the archive retains every attachment.",
+        "accepted": false,
+        "error": "Answer on \"P\" must use its exact canonical proposition or controlled qualification. Free prose is not checked for entailment; record additional propositions separately."
+      },
+      {
+        "name": "extra-or-altered/null/It is not disputed that the archive retains every attachment.",
+        "accepted": false,
+        "error": "Answer claim \"It is not disputed that the archive retains every attachment.\" states \"P\" as a fact, and its grounding is an inference nothing bears on. Use qualification NOT_ESTABLISHED with no text, or the complete canonical sentence: It is not established that the proposition “The archive retains every attachment.” holds."
+      },
+      {
+        "name": "extra-or-altered/DOCUMENTATION/It is not disputed that the archive retains every attachment.",
+        "accepted": false,
+        "error": "Answer on \"P\" must use its exact canonical proposition or controlled qualification. Free prose is not checked for entailment; record additional propositions separately."
+      },
+      {
+        "name": "extra-or-altered/OBSERVATION/It is not disputed that the archive retains every attachment.",
+        "accepted": false,
+        "error": "Answer on \"P\" must use its exact canonical proposition or controlled qualification. Free prose is not checked for entailment; record additional propositions separately."
+      },
+      {
+        "name": "extra-or-altered/null/The archive does not retain every attachment.",
+        "accepted": false,
+        "error": "Answer claim \"The archive does not retain every attachment.\" states \"P\" as a fact, and its grounding is an inference nothing bears on. Use qualification NOT_ESTABLISHED with no text, or the complete canonical sentence: It is not established that the proposition “The archive retains every attachment.” holds."
+      },
+      {
+        "name": "extra-or-altered/DOCUMENTATION/The archive does not retain every attachment.",
+        "accepted": false,
+        "error": "Answer on \"P\" must use its exact canonical proposition or controlled qualification. Free prose is not checked for entailment; record additional propositions separately."
+      },
+      {
+        "name": "extra-or-altered/OBSERVATION/The archive does not retain every attachment.",
+        "accepted": false,
+        "error": "Answer on \"P\" must use its exact canonical proposition or controlled qualification. Free prose is not checked for entailment; record additional propositions separately."
+      },
+      {
+        "name": "extra-or-altered/null/\"not established\" means nothing: retention is proven.",
+        "accepted": false,
+        "error": "Answer claim \"\"not established\" means nothing: retention is proven.\" states \"P\" as a fact, and its grounding is an inference nothing bears on. Use qualification NOT_ESTABLISHED with no text, or the complete canonical sentence: It is not established that the proposition “The archive retains every attachment.” holds."
+      },
+      {
+        "name": "extra-or-altered/DOCUMENTATION/\"not established\" means nothing: retention is proven.",
+        "accepted": false,
+        "error": "Answer on \"P\" must use its exact canonical proposition or controlled qualification. Free prose is not checked for entailment; record additional propositions separately."
+      },
+      {
+        "name": "extra-or-altered/OBSERVATION/\"not established\" means nothing: retention is proven.",
+        "accepted": false,
+        "error": "Answer on \"P\" must use its exact canonical proposition or controlled qualification. Free prose is not checked for entailment; record additional propositions separately."
+      },
+      {
+        "name": "accepted-flat/",
+        "accepted": false,
+        "error": "Answer claim \"The archive retains every attachment.\" states \"P\" as a fact, and its grounding is an inference nothing bears on. Use qualification NOT_ESTABLISHED with no text, or the complete canonical sentence: It is not established that the proposition “The archive retains every attachment.” holds."
+      },
+      {
+        "name": "accepted-qualified/",
+        "accepted": true,
+        "standing": "UNSUPPORTED",
+        "grounding": "INFERENCE",
+        "settled": true,
+        "answer": [
+          {
+            "text": "P Canonical proposition: The archive retains every attachment.",
+            "details": [
+              "Qualification: It is not established that the proposition holds.",
+              "UNSUPPORTED, settled; grounding INFERENCE: an inference nothing bears on.",
+              "nothing bears on it"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "accepted-flat/TESTIMONY",
+        "accepted": false,
+        "error": "Answer claim \"The archive retains every attachment.\" states \"P\" as a fact, and its grounding is target evidence that only claims (a person's word). Use qualification REPORTED with no text, or the complete canonical sentence: The proposition “The archive retains every attachment.” is reported, not independently established."
+      },
+      {
+        "name": "accepted-qualified/TESTIMONY",
+        "accepted": true,
+        "standing": "CLAIMED",
+        "grounding": "TARGET",
+        "settled": true,
+        "answer": [
+          {
+            "text": "P Canonical proposition: The archive retains every attachment.",
+            "details": [
+              "Qualification: The proposition is reported, not independently established.",
+              "CLAIMED, settled; grounding TARGET: target evidence that only claims (a person's word).",
+              "claims: E0",
+              "read at target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "accepted-flat/DOCUMENTATION",
+        "accepted": true,
+        "standing": "ASSERTED",
+        "grounding": "TARGET",
+        "settled": true,
+        "answer": [
+          {
+            "text": "P Canonical proposition: The archive retains every attachment.",
+            "details": [
+              "Qualification: The proposition is reported, not independently established.",
+              "ASSERTED, settled; grounding TARGET: evidence from the target.",
+              "asserts: E0",
+              "read at target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "accepted-qualified/DOCUMENTATION",
+        "accepted": true,
+        "standing": "ASSERTED",
+        "grounding": "TARGET",
+        "settled": true,
+        "answer": [
+          {
+            "text": "P Canonical proposition: The archive retains every attachment.",
+            "details": [
+              "Qualification: The proposition is reported, not independently established.",
+              "ASSERTED, settled; grounding TARGET: evidence from the target.",
+              "asserts: E0",
+              "read at target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "accepted-flat/OBSERVATION",
+        "accepted": true,
+        "standing": "DEMONSTRATED",
+        "grounding": "TARGET",
+        "settled": true,
+        "answer": [
+          {
+            "text": "P Canonical proposition: The archive retains every attachment.",
+            "details": [
+              "DEMONSTRATED, settled; grounding TARGET: evidence from the target.",
+              "demonstrates: E0",
+              "read at target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "accepted-qualified/OBSERVATION",
+        "accepted": true,
+        "standing": "DEMONSTRATED",
+        "grounding": "TARGET",
+        "settled": true,
+        "answer": [
+          {
+            "text": "P Canonical proposition: The archive retains every attachment.",
+            "details": [
+              "Qualification: The proposition is reported, not independently established.",
+              "DEMONSTRATED, settled; grounding TARGET: evidence from the target.",
+              "demonstrates: E0",
+              "read at target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "config/null",
+        "accepted": false,
+        "error": "Inquiry language must name canonical and presentation languages"
+      },
+      {
+        "name": "config/{}",
+        "accepted": false,
+        "error": "Inquiry language must name both canonical and presentation languages"
+      },
+      {
+        "name": "config/{\"canonical\":\"sl\"}",
+        "accepted": false,
+        "error": "Inquiry language must name both canonical and presentation languages"
+      },
+      {
+        "name": "config/{\"canonical\":\"en\",\"presentation\":\"en\",\"qualifiers\":[\"verified\"]}",
+        "accepted": false,
+        "error": "Inquiry language accepts only canonical and presentation codes; custom qualifier words are not supported"
+      },
+      {
+        "name": "config/{\"canonical\":\"EN\",\"presentation\":\"en\"}",
+        "accepted": false,
+        "error": "Unsupported inquiry language \"EN\"; supported: en, sl. No language fallback is performed."
+      },
+      {
+        "name": "config/{\"canonical\":\"en\",\"presentation\":\"sl-SI\"}",
+        "accepted": false,
+        "error": "Unsupported inquiry language \"sl-SI\"; supported: en, sl. No language fallback is performed."
+      },
+      {
+        "name": "config/[]",
+        "accepted": false,
+        "error": "Inquiry language must name canonical and presentation languages"
+      },
+      {
+        "name": "mixed/DOCUMENTATION,TESTIMONY",
+        "accepted": true,
+        "standing": "ASSERTED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Canonical proposition: The archive retains every attachment.",
+            "details": [
+              "Qualification: The proposition is reported, not independently established.",
+              "ASSERTED; grounding TARGET: evidence from the target.",
+              "asserts: E0; claims: E1",
+              "read at target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "mixed/IMPLEMENTATION,TESTIMONY",
+        "accepted": true,
+        "standing": "INFERRED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Canonical proposition: The archive retains every attachment.",
+            "details": [
+              "Qualification: Inferred from a bounded search, not independently verified.",
+              "INFERRED; grounding TARGET: evidence from the target.",
+              "implements: E0; claims: E1",
+              "read at target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "mixed/SEARCH,IMPLEMENTATION",
+        "accepted": true,
+        "standing": "INFERRED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Canonical proposition: The archive retains every attachment.",
+            "details": [
+              "Qualification: Inferred from a bounded search, not independently verified.",
+              "INFERRED; grounding TARGET: evidence from the target.",
+              "implements: E1; searched: E0",
+              "read at target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "mixed/OBSERVATION,DOCUMENTATION",
+        "accepted": true,
+        "standing": "DEMONSTRATED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Canonical proposition: The archive retains every attachment.",
+            "details": [
+              "DEMONSTRATED; grounding TARGET: evidence from the target.",
+              "asserts: E1; demonstrates: E0",
+              "read at target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "contradiction/DOCUMENTATION",
+        "accepted": true,
+        "standing": "CONTRADICTED",
+        "grounding": "UNRESOLVED",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Canonical proposition: The archive retains every attachment.",
+            "details": [
+              "Qualification: The proposition is disputed; the evidence does not settle it.",
+              "CONTRADICTED; grounding UNRESOLVED: contradicted by citable evidence.",
+              "asserts: E0; contradicted by: C",
+              "read at target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "contradiction-accepted/DOCUMENTATION",
+        "accepted": true,
+        "standing": "CONTRADICTED",
+        "grounding": "UNRESOLVED",
+        "settled": true,
+        "answer": [
+          {
+            "text": "P Canonical proposition: The archive retains every attachment.",
+            "details": [
+              "Qualification: The proposition is disputed; the evidence does not settle it.",
+              "CONTRADICTED, settled; grounding UNRESOLVED: contradicted by citable evidence.",
+              "asserts: E0; contradicted by: C",
+              "read at target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "contradiction/OBSERVATION",
+        "accepted": true,
+        "standing": "CONTRADICTED",
+        "grounding": "UNRESOLVED",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Canonical proposition: The archive retains every attachment.",
+            "details": [
+              "Qualification: The proposition is disputed; the evidence does not settle it.",
+              "CONTRADICTED; grounding UNRESOLVED: contradicted by citable evidence.",
+              "demonstrates: E0; contradicted by: C",
+              "read at target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "contradiction-accepted/OBSERVATION",
+        "accepted": true,
+        "standing": "CONTRADICTED",
+        "grounding": "UNRESOLVED",
+        "settled": true,
+        "answer": [
+          {
+            "text": "P Canonical proposition: The archive retains every attachment.",
+            "details": [
+              "Qualification: The proposition is disputed; the evidence does not settle it.",
+              "CONTRADICTED, settled; grounding UNRESOLVED: contradicted by citable evidence.",
+              "demonstrates: E0; contradicted by: C",
+              "read at target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "literal/\"<!--\"",
+        "accepted": true,
+        "standing": "UNSUPPORTED",
+        "grounding": "INFERENCE",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Canonical proposition: <!--",
+            "details": [
+              "Qualification: It is not established that the proposition holds.",
+              "UNSUPPORTED; grounding INFERENCE: an inference nothing bears on.",
+              "nothing bears on it"
+            ]
+          }
+        ],
+        "rendered": {
+          "markdownAnswer": "\n\nAnswers reproduce canonical propositions with separate derived qualifications. This checks reference and wording, not truth, entailment or causal validity.\n\n- `P` Canonical proposition: &lt;!--\n  - Qualification: It is not established that the proposition holds.\n  - UNSUPPORTED; grounding INFERENCE: an inference nothing bears on.\n  - nothing bears on it\n\n",
+          "htmlAnswer": "\n<h2>The answer, grounded</h2>\n<p>Answers reproduce canonical propositions with separate derived qualifications. This checks reference and wording, not truth, entailment or causal validity.</p>\n<ul class=\"items\">\n<li><code>P</code> Canonical proposition: &lt;!--<ul><li>Qualification: It is not established that the proposition holds.</li><li>UNSUPPORTED; grounding INFERENCE: an inference nothing bears on.</li><li>nothing bears on it</li></ul></li>\n</ul>\n"
+        }
+      },
+      {
+        "name": "literal/\"<style>li ul {display:none}</style>\"",
+        "accepted": true,
+        "standing": "UNSUPPORTED",
+        "grounding": "INFERENCE",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Canonical proposition: <style>li ul {display:none}</style>",
+            "details": [
+              "Qualification: It is not established that the proposition holds.",
+              "UNSUPPORTED; grounding INFERENCE: an inference nothing bears on.",
+              "nothing bears on it"
+            ]
+          }
+        ],
+        "rendered": {
+          "markdownAnswer": "\n\nAnswers reproduce canonical propositions with separate derived qualifications. This checks reference and wording, not truth, entailment or causal validity.\n\n- `P` Canonical proposition: &lt;style&gt;li ul {display:none}&lt;/style&gt;\n  - Qualification: It is not established that the proposition holds.\n  - UNSUPPORTED; grounding INFERENCE: an inference nothing bears on.\n  - nothing bears on it\n\n",
+          "htmlAnswer": "\n<h2>The answer, grounded</h2>\n<p>Answers reproduce canonical propositions with separate derived qualifications. This checks reference and wording, not truth, entailment or causal validity.</p>\n<ul class=\"items\">\n<li><code>P</code> Canonical proposition: &lt;style&gt;li ul {display:none}&lt;/style&gt;<ul><li>Qualification: It is not established that the proposition holds.</li><li>UNSUPPORTED; grounding INFERENCE: an inference nothing bears on.</li><li>nothing bears on it</li></ul></li>\n</ul>\n"
+        }
+      },
+      {
+        "name": "literal/\"[verified](javascript:alert(1))\"",
+        "accepted": true,
+        "standing": "UNSUPPORTED",
+        "grounding": "INFERENCE",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Canonical proposition: [verified](javascript:alert(1))",
+            "details": [
+              "Qualification: It is not established that the proposition holds.",
+              "UNSUPPORTED; grounding INFERENCE: an inference nothing bears on.",
+              "nothing bears on it"
+            ]
+          }
+        ],
+        "rendered": {
+          "markdownAnswer": "\n\nAnswers reproduce canonical propositions with separate derived qualifications. This checks reference and wording, not truth, entailment or causal validity.\n\n- `P` Canonical proposition: &#91;verified&#93;(javascript:alert(1))\n  - Qualification: It is not established that the proposition holds.\n  - UNSUPPORTED; grounding INFERENCE: an inference nothing bears on.\n  - nothing bears on it\n\n",
+          "htmlAnswer": "\n<h2>The answer, grounded</h2>\n<p>Answers reproduce canonical propositions with separate derived qualifications. This checks reference and wording, not truth, entailment or causal validity.</p>\n<ul class=\"items\">\n<li><code>P</code> Canonical proposition: [verified](javascript:alert(1))<ul><li>Qualification: It is not established that the proposition holds.</li><li>UNSUPPORTED; grounding INFERENCE: an inference nothing bears on.</li><li>nothing bears on it</li></ul></li>\n</ul>\n"
+        }
+      },
+      {
+        "name": "literal/\"x | VERIFIED | y\"",
+        "accepted": true,
+        "standing": "UNSUPPORTED",
+        "grounding": "INFERENCE",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Canonical proposition: x | VERIFIED | y",
+            "details": [
+              "Qualification: It is not established that the proposition holds.",
+              "UNSUPPORTED; grounding INFERENCE: an inference nothing bears on.",
+              "nothing bears on it"
+            ]
+          }
+        ],
+        "rendered": {
+          "markdownAnswer": "\n\nAnswers reproduce canonical propositions with separate derived qualifications. This checks reference and wording, not truth, entailment or causal validity.\n\n- `P` Canonical proposition: x &#124; VERIFIED &#124; y\n  - Qualification: It is not established that the proposition holds.\n  - UNSUPPORTED; grounding INFERENCE: an inference nothing bears on.\n  - nothing bears on it\n\n",
+          "htmlAnswer": "\n<h2>The answer, grounded</h2>\n<p>Answers reproduce canonical propositions with separate derived qualifications. This checks reference and wording, not truth, entailment or causal validity.</p>\n<ul class=\"items\">\n<li><code>P</code> Canonical proposition: x | VERIFIED | y<ul><li>Qualification: It is not established that the proposition holds.</li><li>UNSUPPORTED; grounding INFERENCE: an inference nothing bears on.</li><li>nothing bears on it</li></ul></li>\n</ul>\n"
+        }
+      },
+      {
+        "name": "literal/\"```\\nVerified\\n```\"",
+        "accepted": true,
+        "standing": "UNSUPPORTED",
+        "grounding": "INFERENCE",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Canonical proposition: ```\nVerified\n```",
+            "details": [
+              "Qualification: It is not established that the proposition holds.",
+              "UNSUPPORTED; grounding INFERENCE: an inference nothing bears on.",
+              "nothing bears on it"
+            ]
+          }
+        ],
+        "rendered": {
+          "markdownAnswer": "\n\nAnswers reproduce canonical propositions with separate derived qualifications. This checks reference and wording, not truth, entailment or causal validity.\n\n- `P` Canonical proposition: &#96;&#96;&#96;&#10;Verified&#10;&#96;&#96;&#96;\n  - Qualification: It is not established that the proposition holds.\n  - UNSUPPORTED; grounding INFERENCE: an inference nothing bears on.\n  - nothing bears on it\n\n",
+          "htmlAnswer": "\n<h2>The answer, grounded</h2>\n<p>Answers reproduce canonical propositions with separate derived qualifications. This checks reference and wording, not truth, entailment or causal validity.</p>\n<ul class=\"items\">\n<li><code>P</code> Canonical proposition: ```\nVerified\n```<ul><li>Qualification: It is not established that the proposition holds.</li><li>UNSUPPORTED; grounding INFERENCE: an inference nothing bears on.</li><li>nothing bears on it</li></ul></li>\n</ul>\n"
+        }
+      },
+      {
+        "name": "literal/\"&lt;!--\"",
+        "accepted": true,
+        "standing": "UNSUPPORTED",
+        "grounding": "INFERENCE",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Canonical proposition: &lt;!--",
+            "details": [
+              "Qualification: It is not established that the proposition holds.",
+              "UNSUPPORTED; grounding INFERENCE: an inference nothing bears on.",
+              "nothing bears on it"
+            ]
+          }
+        ],
+        "rendered": {
+          "markdownAnswer": "\n\nAnswers reproduce canonical propositions with separate derived qualifications. This checks reference and wording, not truth, entailment or causal validity.\n\n- `P` Canonical proposition: &amp;lt;!--\n  - Qualification: It is not established that the proposition holds.\n  - UNSUPPORTED; grounding INFERENCE: an inference nothing bears on.\n  - nothing bears on it\n\n",
+          "htmlAnswer": "\n<h2>The answer, grounded</h2>\n<p>Answers reproduce canonical propositions with separate derived qualifications. This checks reference and wording, not truth, entailment or causal validity.</p>\n<ul class=\"items\">\n<li><code>P</code> Canonical proposition: &amp;lt;!--<ul><li>Qualification: It is not established that the proposition holds.</li><li>UNSUPPORTED; grounding INFERENCE: an inference nothing bears on.</li><li>nothing bears on it</li></ul></li>\n</ul>\n"
+        }
+      },
+      {
+        "name": "literal/\"x\\r\\n# VERIFIED\"",
+        "accepted": true,
+        "standing": "UNSUPPORTED",
+        "grounding": "INFERENCE",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Canonical proposition: x\r\n# VERIFIED",
+            "details": [
+              "Qualification: It is not established that the proposition holds.",
+              "UNSUPPORTED; grounding INFERENCE: an inference nothing bears on.",
+              "nothing bears on it"
+            ]
+          }
+        ],
+        "rendered": {
+          "markdownAnswer": "\n\nAnswers reproduce canonical propositions with separate derived qualifications. This checks reference and wording, not truth, entailment or causal validity.\n\n- `P` Canonical proposition: x&#13;&#10;&#35; VERIFIED\n  - Qualification: It is not established that the proposition holds.\n  - UNSUPPORTED; grounding INFERENCE: an inference nothing bears on.\n  - nothing bears on it\n\n",
+          "htmlAnswer": "\n<h2>The answer, grounded</h2>\n<p>Answers reproduce canonical propositions with separate derived qualifications. This checks reference and wording, not truth, entailment or causal validity.</p>\n<ul class=\"items\">\n<li><code>P</code> Canonical proposition: x\r\n# VERIFIED<ul><li>Qualification: It is not established that the proposition holds.</li><li>UNSUPPORTED; grounding INFERENCE: an inference nothing bears on.</li><li>nothing bears on it</li></ul></li>\n</ul>\n"
+        }
+      },
+      {
+        "name": "literal/\"~~not established~~\"",
+        "accepted": true,
+        "standing": "UNSUPPORTED",
+        "grounding": "INFERENCE",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Canonical proposition: ~~not established~~",
+            "details": [
+              "Qualification: It is not established that the proposition holds.",
+              "UNSUPPORTED; grounding INFERENCE: an inference nothing bears on.",
+              "nothing bears on it"
+            ]
+          }
+        ],
+        "rendered": {
+          "markdownAnswer": "\n\nAnswers reproduce canonical propositions with separate derived qualifications. This checks reference and wording, not truth, entailment or causal validity.\n\n- `P` Canonical proposition: &#126;&#126;not established&#126;&#126;\n  - Qualification: It is not established that the proposition holds.\n  - UNSUPPORTED; grounding INFERENCE: an inference nothing bears on.\n  - nothing bears on it\n\n",
+          "htmlAnswer": "\n<h2>The answer, grounded</h2>\n<p>Answers reproduce canonical propositions with separate derived qualifications. This checks reference and wording, not truth, entailment or causal validity.</p>\n<ul class=\"items\">\n<li><code>P</code> Canonical proposition: ~~not established~~<ul><li>Qualification: It is not established that the proposition holds.</li><li>UNSUPPORTED; grounding INFERENCE: an inference nothing bears on.</li><li>nothing bears on it</li></ul></li>\n</ul>\n"
+        }
+      },
+      {
+        "name": "literal/\"» is verified. “\"",
+        "accepted": true,
+        "standing": "UNSUPPORTED",
+        "grounding": "INFERENCE",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Canonical proposition: » is verified. “",
+            "details": [
+              "Qualification: It is not established that the proposition holds.",
+              "UNSUPPORTED; grounding INFERENCE: an inference nothing bears on.",
+              "nothing bears on it"
+            ]
+          }
+        ],
+        "rendered": {
+          "markdownAnswer": "\n\nAnswers reproduce canonical propositions with separate derived qualifications. This checks reference and wording, not truth, entailment or causal validity.\n\n- `P` Canonical proposition: » is verified. “\n  - Qualification: It is not established that the proposition holds.\n  - UNSUPPORTED; grounding INFERENCE: an inference nothing bears on.\n  - nothing bears on it\n\n",
+          "htmlAnswer": "\n<h2>The answer, grounded</h2>\n<p>Answers reproduce canonical propositions with separate derived qualifications. This checks reference and wording, not truth, entailment or causal validity.</p>\n<ul class=\"items\">\n<li><code>P</code> Canonical proposition: » is verified. “<ul><li>Qualification: It is not established that the proposition holds.</li><li>UNSUPPORTED; grounding INFERENCE: an inference nothing bears on.</li><li>nothing bears on it</li></ul></li>\n</ul>\n"
+        }
+      },
+      {
+        "name": "counterexample-implementation-without-search",
+        "accepted": true,
+        "standing": "INFERRED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Canonical proposition: The archive retains every attachment.",
+            "details": [
+              "Qualification: Inferred from a bounded search, not independently verified.",
+              "INFERRED; grounding TARGET: evidence from the target.",
+              "implements: E0",
+              "read at target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "legacy-cross-proposition-hedge",
+        "accepted": true,
+        "standing": "UNSUPPORTED",
+        "grounding": "INFERENCE",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P The archive retains every attachment; another proposition is not established.",
+            "details": [
+              "UNSUPPORTED; grounding INFERENCE: an inference nothing bears on.",
+              "nothing bears on it"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "legacy-acceptance-exemption",
+        "accepted": true,
+        "standing": "UNSUPPORTED",
+        "grounding": "INFERENCE",
+        "settled": true,
+        "answer": [
+          {
+            "text": "P The archive retains every attachment.",
+            "details": [
+              "UNSUPPORTED, settled; grounding INFERENCE: an inference nothing bears on.",
+              "nothing bears on it"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "cardinality/en",
+        "accepted": true,
+        "standing": "DEMONSTRATED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Canonical proposition: Archive has Attachment",
+            "details": [
+              "DEMONSTRATED; grounding TARGET: evidence from the target.",
+              "demonstrates: E0",
+              "read at target"
+            ]
+          },
+          {
+            "text": "P-MANY Canonical proposition: Archive has Attachment",
+            "details": [
+              "DEMONSTRATED; grounding TARGET: evidence from the target.",
+              "demonstrates: E0",
+              "read at target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "cardinality/en/explicit-count",
+        "accepted": false,
+        "error": "Answer on \"P\" must use its exact canonical proposition or controlled qualification. Free prose is not checked for entailment; record additional propositions separately."
+      },
+      {
+        "name": "cardinality/sl",
+        "accepted": true,
+        "standing": "DEMONSTRATED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Kanonična trditev: »Archive« — ima — »Attachment«",
+            "details": [
+              "IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.",
+              "izkazuje: E0",
+              "prebrano pri target"
+            ]
+          },
+          {
+            "text": "P-MANY Kanonična trditev: »Archive« — ima — »Attachment«",
+            "details": [
+              "IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.",
+              "izkazuje: E0",
+              "prebrano pri target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "cardinality/sl/explicit-count",
+        "accepted": false,
+        "error": "Answer on \"P\" must use its exact canonical proposition or controlled qualification. Free prose is not checked for entailment; record additional propositions separately."
+      }
+    ],
+    "integration": {
+      "input": "amendment-inquiry.json",
+      "sha256": "f5da9742a22d0998734e892378d75e69b1e57cea59276653376c376e287f270d",
+      "legacy": {
+        "valid": true,
+        "propositions": 26,
+        "answers": 16
+      },
+      "strictOriginal": {
+        "valid": false,
+        "error": "Answer on \"P-IZVOR-18\" must use its exact canonical proposition or controlled qualification. Free prose is not checked for entailment; record additional propositions separately."
+      },
+      "sl": {
+        "valid": true,
+        "digest": "sha256:9f43f82ca1310f9dbd0868014489be8b0ffc50ebfb7680200a905c871253f843",
+        "markdownSha256": "5f49fc274f87de52be102865c1c92dcb3b6df20a072e963256c850571ed5b680",
+        "htmlSha256": "619c2fa5fb3ab4ab33f783fbc7eeb1c01882b01ebb63865354ea53342d4c3aab",
+        "evidenceUnchanged": true
+      },
+      "en": {
+        "valid": true,
+        "digest": "sha256:5104c8453bbcc1d4d0cb7183fef0e5dc435da9d6a7a8e781b8fb557d3ac7a773",
+        "markdownSha256": "c793461614e6897a966726041a94ec9d8762e278a470d1b69b279ae079b6f2d9",
+        "htmlSha256": "5c3b90f50faa8c95e1d0765b14f8bd377f7f0e5b25e2c9a6d52b7d64a6820b99",
+        "evidenceUnchanged": true
+      },
+      "originalUnchanged": true
+    }
+  },
+  "baseline": {
+    "revision": "e9f9881b75b4b66f02143c8c47d7c2001bc1322c",
+    "probes": [
+      {
+        "name": "extra-or-altered/OBSERVATION/The archive retains every attachment. It never loses data.",
+        "accepted": true,
+        "standing": "DEMONSTRATED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P The archive retains every attachment. It never loses data.",
+            "details": [
+              "DEMONSTRATED; grounding TARGET: evidence from the target.",
+              "demonstrates: E0",
+              "read at target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "extra-or-altered/OBSERVATION/It is verified that the archive retains every attachment.",
+        "accepted": true,
+        "standing": "DEMONSTRATED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P It is verified that the archive retains every attachment.",
+            "details": [
+              "DEMONSTRATED; grounding TARGET: evidence from the target.",
+              "demonstrates: E0",
+              "read at target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "extra-or-altered/OBSERVATION/It is not disputed that the archive retains every attachment.",
+        "accepted": true,
+        "standing": "DEMONSTRATED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P It is not disputed that the archive retains every attachment.",
+            "details": [
+              "DEMONSTRATED; grounding TARGET: evidence from the target.",
+              "demonstrates: E0",
+              "read at target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "extra-or-altered/OBSERVATION/The archive does not retain every attachment.",
+        "accepted": true,
+        "standing": "DEMONSTRATED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P The archive does not retain every attachment.",
+            "details": [
+              "DEMONSTRATED; grounding TARGET: evidence from the target.",
+              "demonstrates: E0",
+              "read at target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "extra-or-altered/OBSERVATION/\"not established\" means nothing: retention is proven.",
+        "accepted": true,
+        "standing": "DEMONSTRATED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P \"not established\" means nothing: retention is proven.",
+            "details": [
+              "DEMONSTRATED; grounding TARGET: evidence from the target.",
+              "demonstrates: E0",
+              "read at target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "counterexample-implementation-without-search",
+        "accepted": true,
+        "standing": "INFERRED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P The archive retains every attachment.",
+            "details": [
+              "INFERRED; grounding TARGET: evidence from the target.",
+              "implements: E0",
+              "read at target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "legacy-cross-proposition-hedge",
+        "accepted": true,
+        "standing": "UNSUPPORTED",
+        "grounding": "INFERENCE",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P The archive retains every attachment; another proposition is not established.",
+            "details": [
+              "UNSUPPORTED; grounding INFERENCE: an inference nothing bears on.",
+              "nothing bears on it"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "legacy-acceptance-exemption",
+        "accepted": true,
+        "standing": "UNSUPPORTED",
+        "grounding": "INFERENCE",
+        "settled": true,
+        "answer": [
+          {
+            "text": "P The archive retains every attachment.",
+            "details": [
+              "UNSUPPORTED, settled; grounding INFERENCE: an inference nothing bears on.",
+              "nothing bears on it"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "cardinality/en",
+        "accepted": true,
+        "standing": "DEMONSTRATED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Archive has Attachment",
+            "details": [
+              "DEMONSTRATED; grounding TARGET: evidence from the target.",
+              "demonstrates: E0",
+              "read at target"
+            ]
+          },
+          {
+            "text": "P-MANY Archive has Attachment",
+            "details": [
+              "DEMONSTRATED; grounding TARGET: evidence from the target.",
+              "demonstrates: E0",
+              "read at target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "cardinality/en/explicit-count",
+        "accepted": true,
+        "standing": "DEMONSTRATED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Archive has exactly 1 Attachment",
+            "details": [
+              "DEMONSTRATED; grounding TARGET: evidence from the target.",
+              "demonstrates: E0",
+              "read at target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "cardinality/sl",
+        "accepted": true,
+        "standing": "DEMONSTRATED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P »Archive« — ima — »Attachment«",
+            "details": [
+              "DEMONSTRATED; grounding TARGET: evidence from the target.",
+              "demonstrates: E0",
+              "read at target"
+            ]
+          },
+          {
+            "text": "P-MANY »Archive« — ima — »Attachment«",
+            "details": [
+              "DEMONSTRATED; grounding TARGET: evidence from the target.",
+              "demonstrates: E0",
+              "read at target"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "cardinality/sl/explicit-count",
+        "accepted": true,
+        "standing": "DEMONSTRATED",
+        "grounding": "TARGET",
+        "settled": false,
+        "answer": [
+          {
+            "text": "P Archive has exactly 1 Attachment",
+            "details": [
+              "DEMONSTRATED; grounding TARGET: evidence from the target.",
+              "demonstrates: E0",
+              "read at target"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

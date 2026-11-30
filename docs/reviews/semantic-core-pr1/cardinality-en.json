@@ -1,0 +1,82 @@
+{
+  "language": {
+    "canonical": "en",
+    "presentation": "en"
+  },
+  "question": "What supports the retention proposition?",
+  "parties": {
+    "TARGET": [
+      "target"
+    ]
+  },
+  "model": {
+    "concepts": [
+      {
+        "id": "Archive",
+        "name": "Archive",
+        "kind": "ENTITY"
+      },
+      {
+        "id": "Attachment",
+        "name": "Attachment",
+        "kind": "RECORD"
+      }
+    ],
+    "propositions": [
+      {
+        "id": "P",
+        "kind": "RELATIONSHIP",
+        "from": "Archive",
+        "relation": "HAS",
+        "to": "Attachment",
+        "cardinality": "1"
+      },
+      {
+        "id": "P-MANY",
+        "kind": "RELATIONSHIP",
+        "from": "Archive",
+        "relation": "HAS",
+        "to": "Attachment",
+        "cardinality": "0..*"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "E0",
+        "kind": "OBSERVATION",
+        "anchor": "target/Record/0",
+        "provenance": {
+          "source": "target/Record/0",
+          "method": "OBSERVED",
+          "capturedAt": "2026-11-30T10:00:00Z"
+        }
+      }
+    ],
+    "bearings": [
+      {
+        "evidence": "E0",
+        "proposition": "P",
+        "stance": "SUPPORTS"
+      },
+      {
+        "evidence": "E0",
+        "proposition": "P-MANY",
+        "stance": "SUPPORTS"
+      }
+    ]
+  },
+  "scopes": {
+    "P": "TARGET",
+    "P-MANY": "TARGET"
+  },
+  "answer": [
+    {
+      "proposition": "P",
+      "text": "Archive has Attachment"
+    },
+    {
+      "proposition": "P-MANY",
+      "text": "Archive has Attachment"
+    }
+  ]
+}

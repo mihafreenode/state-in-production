@@ -1,5 +1,12 @@
 # Orodja / Tools
 
+Neodvisni pregled semantic-core PR #1 (`docs/reviews/semantic-core-pr1/`) uporablja
+Node.js 24.19.0, npm 11.17.0, Git 2.55.0.windows.3 in GitHub CLI 2.103.3.
+Zaklenjene razvojne odvisnosti pregledovanega projekta so TypeScript 7.0.2,
+Vitest 5.0.0 in @types/node 26.5.0; nameščene so samo v ločenih preglednih kopijah.
+GitHub CLI je namenjen zajemu metapodatkov PR; za ponovitev sintetičnih preizkusov
+zadoščata Node.js in Git, brez omrežja. To ni sprememba pripete različice orodja.
+
 **English abstract.** The external programs this repository needs, why each is needed, and
 how to install them on Windows. Extracted text and OCR output depend on the tool and its
 version, so the same tools must be used by anyone rerunning the work, and the versions
