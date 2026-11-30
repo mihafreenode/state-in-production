@@ -64,7 +64,7 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
 
 ## Status, 30 November 2026
 
-- 113 sources captured: the complete National Assembly file (EPA 15-X), Official Gazette
+- 127 sources captured: the complete National Assembly file (EPA 15-X), Official Gazette
   items (including the official consolidated ZPIZ-2 and ZPIZ-2O), the Constitutional Court decision, Fiscal Council analyses. `sources/README.md`
   lists what is still missing.
 - The adopted text is indexed article by article in `evidence/`. Its README lists five
@@ -87,7 +87,9 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   `model/participants-inquiry.json` does the same for ZZZS and the ZPIZ council
   (`evidence/participants-objections.md`); its sick-leave threshold question is settled
   from the Gazette (current 40.a člen ZPIZ-2: working days; ZIURS deletes it and sets
-  calendar days). Next: the remaining participants (National
-  Council, Fiscal Council, interest groups), then the change manifest with prior law.
+  calendar days). `evidence/timeline.md` reconstructs the procedure from filing to referendum
+  (`tools/timeline.mjs`); the National Council materials are captured and in it.
+  Next: the Fiscal Council and interest groups, the Constitutional Court decision
+  U-I-106/26, then the change manifest with prior law.
 - No conclusions of the research yet, no deliverables.
 - The referendum on the act is called for 6 December 2026.

@@ -1,0 +1,30 @@
+id,date,time,days_from_filing,days_from_previous,event,detail,source,locator,kind
+vlozitev,2026-04-10,,0,0,Predlog zakona vložen (redni postopek),,dz-opendata-pz-20261130,data/derived/dz-epa-0015-x-documents.csv,verified fact
+objava-poslancem,2026-04-13,,3,3,Dopis poslancem o objavi predloga v omrežju DZ,,dz-opendata-pz-20261130,data/derived/dz-epa-0015-x-documents.csv,verified fact
+zahteva-splosna-razprava,2026-04-21,,11,8,Zahteva za splošno razpravo,,dz-opendata-pz-20261130,data/derived/dz-epa-0015-x-documents.csv,verified fact
+zahteva-izredna-4,2026-04-24,,14,3,Zahteva za sklic izredne seje DZ (splošna razprava),,dz-opendata-pz-20261130,data/derived/dz-epa-0015-x-documents.csv,verified fact
+splosna-razprava,2026-04-29,,19,5,"Splošna razprava na 4. izredni seji DZ; sklep, da je predlog primeren za nadaljnjo obravnavo",,dz-15x-e49ceb539fc7-1,"str. 1, preverjeno ob sliki",verified fact
+zahteva-izredna-6,2026-04-30,,20,1,Zahteva za sklic izredne seje DZ (druga in tretja obravnava),,dz-opendata-pz-20261130,data/derived/dz-epa-0015-x-documents.csv,verified fact
+predlog-javne-predstavitve,2026-05-05,,25,5,"Predlog PS Svoboda, SD, Levica in Vesna za sklic javne predstavitve mnenj",,dz-opendata-pz-20261130,data/derived/dz-epa-0015-x-documents.csv,verified fact
+mnenje-zps,2026-05-06,,26,1,Mnenje Zakonodajno-pravne službe,,dz-opendata-pz-20261130,data/derived/dz-epa-0015-x-documents.csv,verified fact
+mnenje-vlade,2026-05-07,,27,1,Mnenje Vlade,,dz-opendata-pz-20261130,data/derived/dz-epa-0015-x-documents.csv,verified fact
+seja-odbora,2026-05-07,09:00,27,0,"Skupni odbor, 3. nujna seja: druga obravnava, amandmaji; razprave časovno omejene (8 ZA, 2 PROTI)",,dz-15x-e49ceb539fc7-1,"str. 1–2, preverjeno ob sliki",verified fact
+seja-komisij-ds,2026-05-07,13:00,27,0,Načrtovana skupna seja komisij Državnega sveta (30 vabljenih deležnikov); odpovedana zaradi sklica seje odbora,,ds-2026-25izr-predlog-veta-isdelojemalcev,str. 2 (navedba Interesne skupine delojemalcev),reported
+dodatno-mnenje-zzzs,2026-05-08,,28,1,Dodatno mnenje ZZZS (izpad prispevkov za dolgotrajno oskrbo),,dz-opendata-pz-20261130,data/derived/dz-epa-0015-x-documents.csv,verified fact
+porocilo-odbora,2026-05-11,08:41,31,3,Poročilo odbora z dopolnjenim predlogom (podpisano ob 8.41),,dz-15x-e49ceb539fc7-1,"str. 1, preverjeno ob sliki",verified fact
+sprejetje,2026-05-11,19:29,31,0,6. izredna seja DZ: druga in tretja obravnava; zakon sprejet,"47 ZA, 35 PROTI, kvorum 83",dz-opendata-pz-20261130,data/derived/dz-epa-0015-x-votes.csv,verified fact
+poslano-ds,2026-05-12,,32,1,Besedilo zakona poslano Državnemu svetu,,dz-opendata-pz-20261130,data/derived/dz-epa-0015-x-documents.csv,verified fact
+predlog-veta,2026-05-15,,35,3,Interesna skupina delojemalcev vloži predlog odložilnega veta,,ds-2026-25izr-predlog-veta-isdelojemalcev,str. 1,verified fact
+pobuda-ksjs,2026-05-18,,38,3,Pobuda volivkam in volivcem za vložitev zahteve za referendum (KSJS),,dz-opendata-pz-20261130,data/derived/dz-epa-0015-x-documents.csv,verified fact
+glasovanje-ds,2026-05-18,17:17,38,0,"Državni svet: zahteva za ponovno odločanje ni sprejeta (kvorum 35, 14 ZA, 21 PROTI)",,ds-2026-25izr-glasovanje,str. 1,verified fact
+rok-podpisi-1,2026-05-22,,42,4,Razpis roka za zbiranje podpisov (začetek 1. 6. 2026),,dz-opendata-pz-20261130,data/derived/dz-epa-0015-x-documents.csv,verified fact
+sklep-nedopustnost,2026-05-27,13:23,47,5,Sklep o nedopustnosti razpisa referenduma sprejet,"48 ZA, 35 PROTI, kvorum 83",dz-opendata-pz-20261130,data/derived/dz-epa-0015-x-votes.csv,verified fact
+objava-sklepa,2026-05-28,,48,1,"Sklep objavljen v Uradnem listu RS, št. 771/2026",,ul-2026-771-dz-sklep-referendum,"str. 1, glava",verified fact
+zadrzanje-podpisov,2026-05-29,,49,1,Zadržanje zbiranja podpisov,,dz-opendata-pz-20261130,data/derived/dz-epa-0015-x-documents.csv,verified fact
+zahteva-us,2026-06-12,,63,14,Zahteva za oceno sklepa pred Ustavnim sodiščem (KSJS in Branimir Štrukelj),,usrs-u-i-106-26,"stran odločbe, »Datum vloge«",verified fact
+odlocba-us,2026-07-24,,105,42,Ustavno sodišče sklep o nedopustnosti odpravi (U-I-106/26),,usrs-u-i-106-26,"stran odločbe, »Datum odločitve«",verified fact
+rok-podpisi-2,2026-08-04,,116,11,Ponoven razpis roka za zbiranje podpisov,,dz-opendata-pz-20261130,data/derived/dz-epa-0015-x-documents.csv,verified fact
+potrdilo-podpisov,2026-10-07,,180,64,Potrdilo ministrstva o številu zbranih podpisov,,dz-opendata-pz-20261130,data/derived/dz-epa-0015-x-documents.csv,verified fact
+zahteva-referendum,2026-10-09,,182,2,Zahteva za razpis referenduma,,dz-opendata-pz-20261130,data/derived/dz-epa-0015-x-documents.csv,verified fact
+odlok,2026-10-16,,189,7,"Odlok o razpisu referenduma objavljen v Uradnem listu RS, št. 1692/2026",,ul-2026-1692-odlok-referendum,"str. 1, glava",verified fact
+referendum,2026-12-06,,240,51,Glasovanje na referendumu,,ul-2026-1692-odlok-referendum,"str. 1, IV. točka",verified fact

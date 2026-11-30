@@ -1,0 +1,107 @@
+# Časovnica postopka
+
+**English abstract.** The bill was filed on 10 April 2026 under the regular procedure and
+adopted 31 days later, on 11 May. The general debate was on 29 April. Twelve days after it,
+the committee stage and the second and third readings were over. The committee met on
+7 May at 9:00. The Legislative Service's opinion was dated the day before, and the
+Government's opinion the same day. The committee limited speaking time and rejected a
+proposal for a public hearing.
+
+The National Council's commissions had planned a joint session at 13:00 that day with 30
+invited stakeholders. According to the workers' interest group, it was cancelled because
+of the committee session. The Council did not adopt a veto (14 for, 21 against).
+
+The Assembly declared a referendum inadmissible. The Constitutional Court annulled that
+decision on 24 July, and the referendum is on 6 December, 209 days after adoption. The
+proposers answered criticism of the short consultation by saying the unions had blocked
+discussion in the Economic and Social Council. That claim is not yet verified.
+
+Stanje: 30. 11. 2026. Datumi so v [`ziurs-timeline-events.csv`](ziurs-timeline-events.csv),
+vsak z virom in mestom v njem. Razmike izračuna [`tools/timeline.mjs`](../tools/timeline.mjs)
+v [`data/derived/ziurs-timeline.csv`](../data/derived/ziurs-timeline.csv). Datum iz odprtih
+podatkov DZ je datum dokumenta v izvozu. Pove dan, ne ure, razen pri glasovanjih.
+
+## Faze
+
+| faza | od | do | dni |
+| --- | --- | --- | --- |
+| vložitev do splošne razprave (4. izredna seja) | 10. 4. | 29. 4. | 19 |
+| splošna razprava do seje matičnega odbora | 29. 4. | 7. 5. | 8 |
+| seja odbora do sprejetja (6. izredna seja, druga in tretja obravnava isti dan) | 7. 5. | 11. 5. | 4 |
+| **splošna razprava do sprejetja** | 29. 4. | 11. 5. | **12** |
+| **vložitev do sprejetja** | 10. 4. | 11. 5. | **31** |
+| sprejetje do glasovanja Državnega sveta | 11. 5. | 18. 5. | 7 |
+| sprejetje do referenduma | 11. 5. | 6. 12. | 209 |
+
+Zakon je bil vložen po rednem postopku. Obe seji DZ sta bili izredni, sklicani na zahtevo
+predlagateljev (zahtevi 24. 4. in 30. 4.).
+
+## Kaj je bilo na voljo ob seji odbora 7. 5. ob 9. uri
+
+Ugotovljeno iz spisa:
+- **Mnenje Zakonodajno-pravne službe** z dne 6. 5. Odbor ga je imel dan prej.
+- **Mnenje Vlade** z dne 7. 5., na dan seje. Poročilo ga našteva med gradivom (str. 1). Ura
+  prejema iz odprtih podatkov ni razvidna.
+- **Amandmaji**, vloženi 6. in 7. 5. Šest amandmajev PS NSi, SLS, FOKUS je bilo
+  spremenjenih 7. 5. (poročilo, str. 2). Glej [`amendment-provenance.md`](amendment-provenance.md).
+- **Mnenja deležnikov** (ZZZS, sindikalne centrale, zdravniške organizacije, občine,
+  Slovenski tehnološki forum in drugi), vložena večinoma 6. 5. Dodatno mnenje ZZZS o izpadu
+  prispevkov za dolgotrajno oskrbo je prišlo 8. 5., po seji odbora in pred glasovanjem
+  ([`participants-objections.md`](participants-objections.md)).
+
+Preverjeno v poročilu ob sliki strani (`dz-15x-e49ceb539fc7-1`):
+- Odbor ni sprejel predloga PS Svoboda, SD in Levica Vesna za javno predstavitev mnenj
+  12. 5. 2026 (str. 2).
+- Razprave vseh govorcev je časovno omejil, z 8 glasovi ZA in 2 PROTI (str. 2).
+- Na seji so sodelovali predstavniki štirih sindikalnih konfederacij in Skupnosti socialnih
+  zavodov (str. 2). Vlado so zastopali ministri, ki opravljajo tekoče posle (str. 2).
+
+## Državni svet
+
+Interesna skupina delojemalcev navaja (predlog veta, `ds-2026-25izr-predlog-veta-isdelojemalcev`,
+str. 1–2) dvoje:
+- komisiji DS sta imeli za 7. 5. ob 13. uri sklicano skupno sejo s 30 vabljenimi deležniki;
+- zaradi seje odbora ob 9. uri sta jo odpovedali, zato DS mnenja ni mogel oblikovati.
+
+To je navedba ene strani, ne ugotovitev. Čas seje odbora potrjuje poročilo. Vabila na sejo
+komisij še niso zajeta.
+
+Državni svet zahteve za ponovno odločanje ni sprejel: kvorum 35, 14 ZA, 21 PROTI, 18. 5. 2026
+ob 17.17 (`ds-2026-25izr-glasovanje`). Pristojna komisija veta ni podprla. Interesna skupina
+delodajalcev je zakon podprla (`ds-2026-25izr-porocilo-komisije`,
+`ds-2026-25izr-stalisce-isdelodajalcev`).
+
+## Referendum
+
+1. Pobuda KSJS volivcem, 18. 5. Rok za zbiranje podpisov je razpisan od 1. 6.
+2. DZ je 27. 5. sprejel sklep o nedopustnosti referenduma (48 ZA, 35 PROTI). Sklep je objavljen
+   v Uradnem listu RS, št. 771/2026, z dne 28. 5. Zbiranje podpisov je zadržano 29. 5.
+3. KSJS in Branimir Štrukelj sta 12. 6. vložila zahtevo za oceno sklepa. Ustavno sodišče ga
+   je odpravilo 24. 7. (U-I-106/26). Odločba in štiri ločena mnenja so zajeti, a še niso
+   analizirani.
+4. Podpisi so bili potrjeni 7. 10., zahteva za razpis vložena 9. 10. Odlok je objavljen
+   v Uradnem listu RS, št. 1692/2026, z dne 16. 10. Glasovanje bo 6. 12. 2026.
+
+Spor o dopustnosti je trajal od sklepa (27. 5.) do odločbe (24. 7.), 58 dni.
+
+## Dve strani istega dejstva
+
+- **Nasprotniki** (Interesna skupina delojemalcev): obravnava je bila po trajanju primerljiva
+  z nujnim postopkom, javnost je bila skoraj izključena, sindikati so imeli pet minut.
+- **Predlagatelji** (poročilo, str. 4, preverjeno ob sliki): splošna razprava je bila
+  opravljena na seji DZ, sindikati pa so možnost razprave zavrnili, ker so na
+  Ekonomsko-socialnem svetu onemogočili obravnavo predloga. To ni preverjeno; odgovor dajo
+  zapisniki Ekonomsko-socialnega sveta iz aprila in maja 2026.
+
+Trajanje je izračunano. Ali je bilo prekratko, je vprašanje meril. Zanj sta potrebna
+Poslovnik DZ (roki rednega postopka) in primerjava z drugimi zakoni podobnega obsega. Oboje
+še ni zajeto.
+
+## Odprto
+
+| vprašanje | kdo ali kaj odgovori |
+| --- | --- |
+| Je ESS obravnavo onemogočil, kot pravijo predlagatelji? | zapisniki in sporočila ESS, april–maj 2026 |
+| Ali je bila seja komisij DS sklicana in odpovedana, kot navaja Interesna skupina delojemalcev? | vabilo in obvestilo o odpovedi (DS) |
+| Kateri roki veljajo v rednem postopku in koliko so bili skrajšani? | Poslovnik DZ; primerjava z zakoni podobnega obsega |
+| Ob kateri uri je odbor prejel mnenje Vlade? | spis DZ (žig prejema), Vlada |
