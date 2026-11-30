@@ -97,8 +97,8 @@ decembra 2026, glasuje se o celotnem zakonu.
 
 ## Kaj smo ugotovili o načinu spreminjanja države
 
-- **Zakon ni enota.** Njegovih 63 členov se razdeli na 14 sklopov, ki pravno ne potrebujejo drug
-  drugega. Povezujejo jih skupni javni denar in politični cilji. Isti cilji bi bili dosegljivi z
+- **Zakon ni enota.** Njegovih 63 členov se razdeli na 12 sklopov, med katerimi raziskava ni našla
+  pravnih vezi. Povezujejo jih skupni javni denar in politični cilji. Isti cilji bi bili dosegljivi z
   več manjšimi zakoni. Nekatere bi lahko sprejeli na isti seji, druge šele po uskladitvi z zakoni o
   socialnih zavarovanjih ali po socialnem dialogu. To bi omogočilo ločeno odločanje. Ugotovitev
   temelji na pregledu dela povezav in jo mora potrditi pravnik.

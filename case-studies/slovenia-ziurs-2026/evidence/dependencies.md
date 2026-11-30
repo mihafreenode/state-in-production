@@ -1,6 +1,6 @@
 # Odvisnosti med ukrepi
 
-**English abstract.** Deliverable F. The 63 articles fall into 14 clusters held together by legal
+**English abstract.** Deliverable F. The 63 articles fall into 12 clusters held together by legal
 or operational dependencies:
 - income tax and the lump-sum regime;
 - the contribution cap;
@@ -11,11 +11,13 @@ or operational dependencies:
 - the temporary energy VAT;
 - health insurance recovery claims;
 - the catering suspension;
-- six small health-sector clusters.
+- four health-sector clusters, the largest joining the new consent rules for outside work of
+  public-institute staff with the director's eligibility and the concession contracts.
 
 Clusters are, by construction, the groups that legal links join, so the substantive finding is
-narrower than "no legal dependency between clusters": within the 30 article pairs an independent
-review examined, no legal link was found that would merge clusters. The remaining ties are shared
+narrower than "no legal dependency between clusters". Two reviews examined 117 article-pair records;
+every one of the 66 pairs of the final clusters has at least one. The second review found two legal
+links that merged three health clusters, so 14 clusters became 12; five records stay open. The remaining ties are shared
 funds (the pension fund, the health insurance fund, VAT revenue) and, among the health clusters, a
 shared stated goal. On this reading the clusters are separable from each other and could have been
 separate acts, possibly entering into force on the same day. This agrees with the Constitutional
@@ -23,8 +25,8 @@ Court's remark that separating the content would have been a simple drafting tas
 
 Separable is not self-contained. Several clusters, the cap above all, depend on statutes the act did
 not amend: the Legislative Service and the Government say the cap needs matching changes in the
-social insurance acts. The dependency judgments are analytical, made by agents and reviewed once by
-another agent; 91 cluster pairs exist and not all were examined; a lawyer specialising in each area
+social insurance acts. The dependency judgments are analytical, made by agents and reviewed by other
+agents; a reviewed pair of articles is not every link between two clusters; a lawyer specialising in each area
 could see links we did not.
 
 Stanje: 30. 11. 2026. Odvisnosti so v stolpcu `dependencies` v
@@ -66,21 +68,50 @@ Pregled je zavrnil povezave, ki bi se lahko zdele očitne:
 
 Pregledovalec je dobil seznam področij, kjer so povezave verjetne (skupne osnove in blagajne,
 samozaposleni, pokojnine in delovno pravo, zdravstvo in regresni zahtevki, datumi uporabe, tokovi
-podatkov, DDV), in sam izbral pare. Pregledal je 30 usmerjenih zapisov parov členov: 7 znotraj istega sklopa, 4 s členom zunaj sklopov
-(63. člen), 19 med sklopi. Teh 19 zadene 11 različnih parov sklopov od 91 možnih
-([`../analysis/dependency-review-coverage.mjs`](../analysis/dependency-review-coverage.mjs) →
+podatkov, DDV), in sam izbral pare. Prvi pregled je zajel 30 usmerjenih zapisov parov členov in segel do 11 od takratnih 91 parov
+sklopov (prva različica je to napačno navajala kot »30 od 91 parov sklopov«; neodvisni pregled Codex,
+R3). Drugi pregled je zato pregledal vse preostale pare sklopov. Zdaj je zapisov 117: 12 znotraj
+istega sklopa, 4 s členom zunaj sklopov (63. člen) in 101 med sklopi; ti zadenejo vseh 66 parov
+končnih sklopov ([`../analysis/dependency-review-coverage.mjs`](../analysis/dependency-review-coverage.mjs) →
 [`../data/derived/dependency-review-coverage.csv`](../data/derived/dependency-review-coverage.csv)).
-Pregled para členov ni pregled vseh povezav med njunima sklopoma. Prva različica je navajala »30 od 91
-parov sklopov« in s tem mešala pare členov s pari sklopov (neodvisni pregled Codex, R3).
+Pregled para členov ni pregled vseh povezav med njunima sklopoma.
 Graf zajema le odvisnosti med členi ZIURS. Odvisnosti od zakonov, ki jih ZIURS ne spreminja, niso v
 grafu, so pa za izvedljivost pomembne. Najjasnejša je kapica: po ZPS in Vladi ni usklajena z
 pravili o osnovah za pravice v ZPIZ-2, ZZVZZ, ZSDP-1 in ZUTD ([`change-manifest.md`](change-manifest.md),
 vrstica 14). Zunanje odvisnosti sistematično še niso popisane.
 
+## Drugi pregled (30. 11. 2026)
+
+Trije pregledovalci (agenti, vsak za svoje področje: zdravstvo, davki in socialna zavarovanja, pari med
+obema) so pregledali 80 parov sklopov, ki jih prvi pregled ni zajel. Vsak zapis je v
+[`dependency-review.csv`](dependency-review.csv) z oznako »review 2«. Izid po sprejetju:
+- **Dve novi pravni vezi.** 30. člen črta pogoj, da direktor javnega zdravstvenega zavoda nima soglasja
+  po prvem odstavku 53.b člena ZZDej (prejšnje besedilo v predlogu, str. 85, preverjeno ob sliki strani);
+  33. člen 53.b člen na novo uredi. 32. člen črta omejitev, da koncesijski program izvajajo le
+  zaposleni pri koncesionarju (prejšnji 44.f člen, predlog, str. 87); zaposleni v javnih zavodih lahko
+  zdaj tak program izvajajo s soglasjem po novem 53.b členu (33. člen). Prva vez sledi iz sklica v
+  besedilu, druga je lastna pravna interpretacija. Sklopi s 30., 32. in 33. členom so se združili.
+- **Tri nove fiskalne vezi.** Kapica in normiranci (dohodnina), kapica in pogodbe v zdravstvu
+  (zdravstvena blagajna), znižana osnova za samozaposlene in regresni zahtevki (zdravstvena blagajna).
+- **Pravilo za fiskalne vezi.** Pregledovalec je predlagal še fiskalne vezi prek skupnega državnega
+  proračuna in prek kritja primanjkljaja pokojninske blagajne (162. člen ZPIZ-2). Teh nismo zapisali:
+  vez šteje le, kadar ukrepa posegata v isto blagajno ali isti davek. Skupni proračun bi povezal vsak
+  ukrep z vsakim in o ločljivosti ne bi povedal ničesar. To je metodološka odločitev, sprejeta pri
+  tem pregledu; zapisi so ohranjeni z razlogom.
+- **Odprto (5 zapisov).** Vez 28. in 47. člena (odgovorni nosilec zdravstvene dejavnosti) je odvisna od
+  besedila 3.a člena ZZDej, ki ni zajeto. Vezi 31. člena z zdravstveno blagajno (pari s kapico, znižano
+  osnovo in regresnimi zahtevki) so odprte, ker učinek 31. člena na izdatke ZZZS ni ocenjen ne po
+  velikosti ne po predznaku.
+- **Brez vezi.** 75 zapisov izrecno potrjuje, da vezi ni.
+
+Pregledovalec za zdravstvo je prejšnje besedilo ZZDej v PISRS prebral v brskalniku le kot napotek;
+odločitve se opirajo na zajete vire.
+
 ## Kaj iz tega sledi in česa ne
 
 - **Ločljivost.** Po tem branju bi bil vsak sklop lahko samostojen zakon. To velja za odvisnosti, ki so
-  zapisane v popisu; da med sklopi ni drugih pravnih povezav, je preverjeno le za 11 od 91 parov sklopov. Dva sklopa bi morala
+  zapisane v popisu; da med sklopi ni drugih pravnih povezav, je preverjeno za vsak par sklopov vsaj z enim
+  zapisom, ne pa za vse pare členov. Dva sklopa bi morala
   veljati hkrati le, če bi si delila javnofinančni okvir, kar je odločitev o fiskalni politiki,
   ne pravna nuja. Sklopi s skupno blagajno, npr. kapica, polna pokojnina in znižana osnova v
   pokojninski blagajni, zahtevajo skupno fiskalno presojo. Ta pa je mogoča tudi pri ločenih
@@ -90,7 +121,7 @@ vrstica 14). Zunanje odvisnosti sistematično še niso popisane.
   naloge, ki ga ta analiza ne razreši.
 - **Ustavno sodišče.** Sodišče je presodilo, da bi bila ločitev referendumsko izvzetih vsebin od
   drugih »nomotehnično relativno enostavno opravilo«. To se nanaša na delitev na izvzeti in
-  neizvzeti del, ne na 14 sklopov tega popisa. Njegovo merilo iz 59. točke, da mora biti omnibus
+  neizvzeti del, ne na 12 sklopov tega popisa. Njegovo merilo iz 59. točke, da mora biti omnibus
   izjema, utemeljena z istovrstnostjo ali neločljivo povezanostjo, je merilo, ki ga ta analiza
   preverja ([`constitutional-court.md`](constitutional-court.md)).
 - **Stališče stranke v sporu.** Sindikati so predlagali, naj se ohrani le DDV. To je politično

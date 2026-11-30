@@ -52,10 +52,10 @@ vsebine) in [`../evidence/fiscal-estimates.md`](../evidence/fiscal-estimates.md)
 | 4 | novela ZPIZ-2 in ZDOsk-1: samozaposleni in dolgotrajna oskrba | sklop 4 (21–23, 54, 55) | dopusten (po presoji US) | – | pokojninska blagajna, blagajna DO |
 | 5 | novela ZDDV-1: DDV na osnovna živila | sklop 5 (25, 26, 57–59) | izvzet | – | proračun (DDV) |
 | 6a | novela ZZDej: odprava ugotovljene protiustavnosti | 33. člen in prvi odstavek 60. člena (prehodna določba za soglasja po 53.b ZZDej) | izvzet (četrta alineja, US 53. točka) | – | zdravstvena blagajna |
-| 6b | novela ZZDej in ZDIUPZ: druge spremembe zdravstvene dejavnosti | sklopi 6–11 brez 33. člena in prvega odstavka 60. člena (27–32, 34–36, 47, drugi odstavek 60, 61) | dopusten | – | zdravstvena blagajna |
-| 7 | novela ZZVZZ: regresni zahtevki | sklop 12 (37, 38, 62) | dopusten | – | zdravstvena blagajna |
-| 8 | interventni zakon: DDV na energente | sklop 13 (39–41) | izvzet | – | proračun (DDV) |
-| 9 | interventni zakon: začasna ureditev gostinstva in kratkotrajnega najema | sklop 14 (42–46) | dopusten | – | – |
+| 6b | novela ZZDej in ZDIUPZ: druge spremembe zdravstvene dejavnosti | sklopi 6–9 brez 33. člena in prvega odstavka 60. člena (27–32, 34–36, 47, drugi odstavek 60, 61) | dopusten | – | zdravstvena blagajna |
+| 7 | novela ZZVZZ: regresni zahtevki | sklop 10 (37, 38, 62) | dopusten | – | zdravstvena blagajna |
+| 8 | interventni zakon: DDV na energente | sklop 11 (39–41) | izvzet | – | proračun (DDV) |
+| 9 | interventni zakon: začasna ureditev gostinstva in kratkotrajnega najema | sklop 12 (42–46) | dopusten | – | – |
 
 Zakoni 2a, 3 in 4 posegajo v pokojninsko blagajno, zakoni 2a, 6a, 6b in 7 v zdravstveno. Zakone, ki si
 delijo blagajno, je smiselno sprejeti ob skupni oceni Fiskalnega sveta ali ministrstva za finance,
@@ -77,11 +77,17 @@ Dva para zakonov delita, kar je v ZIURS pravno povezano. Lastna analitična pres
   čakati na neizvzetega«); po zajetih virih ustavnega vprašanja ne odpira le zaporedje brez pogoja.
 - **6a in 6b (zdravstvo).** Novi 53.b člen ZZDej (33. člen) in njegova prehodna določba (prvi odstavek
   60. člena, sprejeto besedilo str. 22, preverjeno ob sliki strani) gresta v 6a; novi 53.c člen (34. člen)
-  in drugi odstavek 60. člena v 6b. Vez 33–34 iz popisa (oba člena urejata dodatno delo zaposlenih v
-  javnih zavodih, soglasja in podjemne pogodbe) postane vez med zakonoma. V besedilni plasti
+  in drugi odstavek 60. člena v 6b. Vezi 33–34, 30–33 in 32–33 iz popisa postanejo vezi med
+  zakonoma: 34. člen ureja podjemne pogodbe z zaposlenimi v javnih zavodih, 30. člen črta pogoj, da
+  direktor nima soglasja po 53.b členu, 32. člen odpre koncesijske programe zaposlenim v javnih zavodih,
+  ki za to potrebujejo soglasje po 53.b členu (drugi pregled odvisnosti, [`../evidence/dependencies.md`](../evidence/dependencies.md)). V besedilni plasti
   sprejetega besedila (str. 12–15) se nova člena drug na drugega ne sklicujeta, zato lahko 6a pravno
   velja brez 6b; če bi bil 6b zavrnjen, bi ostal v veljavi dosedanji 53.c
   člen ob novem 53.b. Ali je ta kombinacija vsebinsko usklajena, mora presoditi predlagatelj.
+  Enako velja za 30. in 32. člen: če bi bil 6b zavrnjen, bi ostala dosedanja prepoved soglasja za
+  direktorje in omejitev koncesijskih programov na zaposlene pri koncesionarju, ob novem 53.b členu.
+  Drugi pregled odvisnosti kaže, da je zdravstveni del tesneje povezan, kot je predpostavila prva
+  različica; delitev na 6a in 6b je zato dražja, čeprav je po presoji Ustavnega sodišča mogoča.
 
 Prva različica je obe delitvi izvedla brez tega opisa in 60. člen v celoti uvrstila v 6b (neodvisna
 pregleda Codex R4 in Gemini P2-2).

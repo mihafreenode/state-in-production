@@ -38,8 +38,10 @@ from,to,type,declared_both_ways
 13,8,pravna,da
 13,9,pravna,da
 13,51,pravna,da
+14,2,fiskalna,ne
 14,19,fiskalna,ne
 14,21,fiskalna,ne
+14,34,fiskalna,ne
 14,52,pravna,da
 15,16,pravna,da
 15,17,pravna,da
@@ -76,6 +78,7 @@ from,to,type,declared_both_ways
 21,2,cilj,ne
 21,22,fiskalna,ne
 21,23,pravna,ne
+21,38,fiskalna,ne
 21,54,pravna,da
 22,23,fiskalna,da
 22,23,pravna,da
@@ -102,13 +105,15 @@ from,to,type,declared_both_ways
 29,34,pravna,da
 29,35,pravna,da
 29,61,pravna,da
-30,33,cilj,da
+30,33,pravna,da
 31,27,cilj,da
 31,36,pravna,da
+32,33,pravna,da
 32,34,cilj,ne
 32,47,pravna,da
 33,29,cilj,da
-33,30,cilj,da
+33,30,pravna,da
+33,32,pravna,da
 33,34,pravna,da
 33,60,pravna,da
 34,29,pravna,da

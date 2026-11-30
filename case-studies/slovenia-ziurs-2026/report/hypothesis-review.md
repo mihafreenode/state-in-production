@@ -59,8 +59,8 @@ preboja ni, je odvisno od merila za »preboj«, ki ga nismo določili; dokazov o
 ## H2: posamezni ukrepi imajo lahko koristi, kombinacija pa ni koherentna razvojna strategija
 
 **Za.**
-- Analiza odvisnosti: 63 členov tvori 14 sklopov. Zapisane pravne odvisnosti so le znotraj sklopov,
-  med njimi le skupne blagajne in skupni cilji; ciljni pregled je zajel 11 od 91 parov sklopov ([`dependencies.md`](../evidence/dependencies.md)). Ukrepi
+- Analiza odvisnosti: 63 členov tvori 12 sklopov. Zapisane pravne odvisnosti so le znotraj sklopov,
+  med njimi le skupne blagajne in skupni cilji; pregleda sta zajela vse pare sklopov, ne pa vseh parov členov ([`dependencies.md`](../evidence/dependencies.md)). Ukrepi
   segajo od kapice in pokojnin do DDV, zdravstva in gostinstva.
 - Ukrepi so v razmerju do UMAR-jeve diagnoze različno usmerjeni. Nekateri gredo v smer njegovih
   priporočil, drugi proti njim, npr. znižanje davkov na potrošnjo ob priporočilu, naj se njihov
