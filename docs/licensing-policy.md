@@ -3,6 +3,7 @@
 Adopted 30 November 2026 by the repository owner. The decisions are recorded verbatim in
 [`prompts/2026-11-30-licensing-and-citation-policy.md`](../prompts/2026-11-30-licensing-and-citation-policy.md)
 and [`prompts/2026-11-30-conservative-publication-policy.md`](../prompts/2026-11-30-conservative-publication-policy.md).
+The counts below are for the first case study, Slovenia, ZIURS 2026.
 
 **Povzetek (slovensko).** Izvirna raziskovalna vsebina je na voljo pod CC BY 4.0, izvirna
 programska koda pod MIT. Arhivirani viri tretjih oseb in pripeti `semantic-core/` s tem
@@ -19,8 +20,8 @@ This is not legal advice. Where it interprets the law it says so.
 | what | licence | where declared |
 | --- | --- | --- |
 | original research content: documentation, prompts, model, evidence registers, reports, articles, figures, original datasets | CC BY 4.0 | [`LICENSE`](../LICENSE), [`REUSE.toml`](../REUSE.toml) |
-| original software: `tools/`, `analysis/` | MIT | same |
-| archived third-party sources `sources/files/`, and text recognised from them `data/derived/ocr/` | none granted; each keeps its own status | [`LICENSES/LicenseRef-ThirdParty-Sources.txt`](../LICENSES/LicenseRef-ThirdParty-Sources.txt), [`sources/rights.csv`](../sources/rights.csv) |
+| original software: `tools/` and each case study's `tools/` and `analysis/` | MIT | same |
+| archived third-party sources (each case study's `sources/files/`) and text recognised from them (`data/derived/ocr/`) | none granted; each keeps its own status | [`LICENSES/LicenseRef-ThirdParty-Sources.txt`](../LICENSES/LicenseRef-ThirdParty-Sources.txt), [`sources/rights.csv` of the case study](../case-studies/slovenia-ziurs-2026/sources/rights.csv) |
 | `semantic-core/` | Apache-2.0, upstream's | `semantic-core/LICENSE`, unmodified |
 
 No non-commercial, no-derivatives, share-alike or political-use restriction applies to the
@@ -55,9 +56,10 @@ here adds to those conditions.
 **What we recommend, and do not require.** Cite the commit or release you used, so a reader
 can retrieve exactly what you read:
 
-> Miha Pirnat. *Država ni development branch — Raziskava o ZIURS, razvojni politiki in
-> upravljanju sprememb v kompleksnih družbenih sistemih.* [repository URL], commit
-> [hash] or release [version]. CC BY 4.0.
+> Miha Pirnat. *State in Production.* Case study: *Država ni development branch —
+> Raziskava o ZIURS, razvojni politiki in upravljanju sprememb v kompleksnih družbenih
+> sistemih.* https://github.com/mihafreenode/state-in-production, commit [hash] or
+> release [version]. CC BY 4.0.
 
 If you changed it, say so. Machine-readable metadata is in [`CITATION.cff`](../CITATION.cff).
 
@@ -111,9 +113,9 @@ redistribute it is established with reasonable confidence. Everything else stays
 machine that captured it. The same rule applies to anything derived from a source: text
 recognised or extracted from a document follows that document.
 
-[`sources/rights.csv`](../sources/rights.csv) has one row per source: category, class,
+[`sources/rights.csv` of the case study](../case-studies/slovenia-ziurs-2026/sources/rights.csv) has one row per source: category, class,
 whether it is public, conditions, and the basis with the id of the source that supports
-it. `node tools/rights-register.mjs` produces it; the rules in that script are the
+it. `node ../../tools/rights-register.mjs` (run from the case-study directory) produces it; the rules in that script are the
 classification, and a source no rule covers is class 3 and therefore private.
 
 107 sources as of 30 November 2026:
@@ -133,11 +135,11 @@ text. Evidence register entries may cite it by id and locator and quote it brief
 **To retrieve the private sources and check them:**
 
 ```powershell
-node tools/capture-source.mjs --fetch-missing
+node ../../tools/capture-source.mjs --fetch-missing
 ```
 
 It downloads every file that is in the manifest and not on the machine, and keeps a file
-only if its sha256 equals the recorded one. `node tools/capture-source.mjs --verify`
+only if its sha256 equals the recorded one. `capture-source.mjs --verify`
 then reports how many files are present and matching, and fails if a private file is
 found in the public tree. A publisher can take a document offline or change it; the hash
 then shows that, and the private corpus is the only copy.
@@ -158,7 +160,7 @@ then shows that, and the private corpus is the only copy.
 
 ## 6. Personal data
 
-A proportionate screen, not an audit. `node tools/personal-data-scan.mjs` reads the text
+A proportionate screen, not an audit. `tools/personal-data-scan.mjs` reads the text
 of the 83 public sources for private e-mail addresses, mobile numbers, personal
 identification numbers and home addresses. Result on 30 November 2026: no real hit. The
 six reported matches are digit runs inside record identifiers of the open-data export.
@@ -177,38 +179,15 @@ What remains, knowingly:
 
 ## 7. History
 
-The local history was rewritten once, on 30 November 2026, before anything was pushed, on
-the owner's explicit authorisation, for one purpose: to remove the 24 class 3 files so
-that they are absent from every commit intended for publication. Nothing else was
-changed. Commit messages, order, authorship and dates are as they were, and each affected
-message carries a note. The original history and the complete corpus are kept in a
-private backup outside the repository. The old identifiers do not exist in the rewritten history.
+The unpublished history was rewritten once before the first publication, to remove the
+class 3 files and to normalise commit identity. What was done and how it was verified is
+in the [publication policy](publication-policy.md).
 
-| before | after | commit |
-| --- | --- | --- |
-| `ca26999` | `ca26999` | Initialise repository with pinned semantic-core |
-| `5025dd9` | `5025dd9` | Set up as a research repository and save the research prompt |
-| `d88a939` | `f0f5074` | Capture primary sources and index the parliamentary file (21 files removed) |
-| `dee9587` | `d27557d` | Index the adopted text of ZIURS article by article |
-| `2c63572` | `fe1c819` | List the required external tools and add OCR tooling |
-| `37f4b92` | `3272dc7` | Adopt the owner's working principles |
-| `71a5fe8` | `6dcef22` | Adopt CC BY 4.0 and MIT, and audit rights in captured sources (3 files removed) |
-| `13c8465` | `fcb51b7` | Keep only redistributable sources in the public tree |
-| `ed52448` | `052add3` | Add recognised text of the public scanned sources |
+## 8. What this does and does not establish
 
-Commits after the first two changed identifier because each depends on its parent. Text
-written before the rewrite, in commit messages and in earlier versions of documents,
-still names the old identifiers and the original file counts.
-
-## 8. Publication readiness (licensing and copyright only)
-
-Conservative policy implemented and verified. This is not a comprehensive legal
-clearance. Before publishing, the owner should know:
-
-1. The classification rests on the interpretations listed under "Limits of this audit".
-2. The personal-data screen is partial (section 6).
-3. Nothing has been pushed; the owner decides when.
-4. `CITATION.cff` has no repository URL, version, release date or DOI yet.
+A conservative policy, implemented and verified. It is not a comprehensive legal
+clearance: the classification rests on the interpretations listed under "Limits of this
+audit", and the personal-data screen is partial (section 6).
 
 ## 9. Validation, 30 November 2026
 
@@ -220,6 +199,6 @@ clearance. Before publishing, the owner should know:
 | public and private corpus | `capture-source --verify`: 107 rows, all files present and matching on the capturing machine; fails if a private file is in `sources/files/` |
 | manifest integrity and identifier stability | the manifest is append-only: every earlier row is unchanged, ids are never reused |
 | evidence register references | every source id cited in `evidence/` is in the manifest and is public |
-| retrieval | in a clean clone of the rewritten history `--fetch-missing` retrieved 23 of the 24 private files with matching sha256. The 24th, the National Council news page `ds-2026-izredna-25-veto`, is served with different bytes on each request and cannot be reproduced; the private corpus holds the captured copy |
-| restricted material absent from history | none of the 24 private files or the 8 private recognised texts exists as an object in the repository (checked by content hash after pruning), and none of their paths appears in any commit; one branch, no tags, no stash |
+| retrieval | in a clean clone `--fetch-missing` retrieved 23 of the 24 private files with matching sha256. The 24th, a National Council news page, is generated afresh on each request and cannot be reproduced |
+| restricted material absent from history | see the [publication policy](publication-policy.md) |
 | pin | `node semantic-core/tools/check-pin.mjs` passes; `semantic-core/` unmodified |

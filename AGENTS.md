@@ -1,161 +1,96 @@
 # AGENTS.md
 
-## Purpose
+Shared rules for every agent and contributor working in this repository. A case study
+adds its own in `case-studies/<name>/AGENTS.md`; read both. The owner's instructions,
+verbatim, are in `prompts/` and outrank this file.
 
-This is a research repository. Its subject is the Slovenian *Zakon o interventnih ukrepih
-za razvoj Slovenije* (ZIURS) and, through it, how a state should manage change in a complex
-social system that cannot be stopped while it is being reformed.
+## What this is
 
-The assignment is `prompts/2026-11-30-initial-research-prompt.md`, saved verbatim. It
-governs scope, hypotheses, required sources, deliverables and integrity rules. Read it
-before any research task. Do not edit it; a change of direction is a new dated file in
-`prompts/`.
+State in Production is open research on how societies change laws and institutions
+without breaking systems already in operation. Each case study is a directory under
+`case-studies/` that owns its assignment, sources, evidence, data, analysis and outputs.
+The root holds what is shared: principles, policies, tools and the pinned method.
 
-The end product is a Slovenian article with infographics, published on LinkedIn and
-linking back to this repository, where every claim and figure can be traced and rerun.
-
-## Working principles
-
-The owner's instruction, verbatim, is `prompts/2026-11-30-working-principles.md`. In short:
-this repository practises what the research examines.
+## Minimum necessary process
 
 - Small, coherent, independently reviewable changes. One concern per commit.
-- State the scope and what done looks like before starting; say what was not done.
+- State the scope and what done looks like; say what was not done.
 - Evidence before conclusions. Decisions and assumptions are written where they are made.
-- Results are reproducible and independently checkable; corrections are visible.
-- Proportionate rigour. Every file serves a concrete purpose and every rule addresses a
-  risk that can be named. No ceremonial documents, redundant registers, speculative
-  infrastructure or abstractions without a second use. Prefer the simple thing that can
-  be inspected.
+- Every file serves a concrete purpose and every rule addresses a risk that can be named.
+  No ceremonial documents, redundant registers, speculative infrastructure or frameworks
+  for case studies that do not exist. Before adding a file, a tool or a rule, name the
+  risk it addresses; if you cannot, do not add it.
 
-Before adding a file, a tool or a rule, name the risk it addresses. If you cannot, do
-not add it.
+## Research integrity
 
-## Where meaning lives
+1. **Every source is captured, not just cited**: a manifest row with id, title, publisher,
+   date, URL, retrieval time and sha256. A document that cannot be obtained gets a row
+   that says so. A source id is never reused and a captured file is never edited.
+2. **Every claim has a register entry** naming the source id, the exact locator, what the
+   source demonstrates, its limits, and its kind: verified fact, legal interpretation,
+   empirical finding, model result, expert opinion, own analytical conclusion, hypothesis
+   or open question. These kinds are never merged.
+3. **No number without a path.** A figure is quoted from a register entry or computed by a
+   script from stored data. Nothing is typed in or drawn by hand.
+4. **Derivations rerun**: no network at run time, no unseeded randomness, same bytes every
+   run, tool versions recorded.
+5. **Nothing is invented.** What is unknown is recorded as unknown, with who could settle it.
+6. **Model knowledge is not a source.** What an agent recalls is a lead to verify against
+   a captured source, never an entry in a register.
+7. **OCR and extracted text are derivations**, never sources; a quotation or number taken
+   from them is checked against the page image.
 
-This project's semantic model is in `model/`, its evidence in `evidence/`, and its open
-questions and precedents in `model/questions/` and `model/precedents/`. They are ours.
+## Method
 
-The method is in the pinned release below us. Read `semantic-core/AGENTS.md` first; for a
-semantic-modeling task load `semantic-core/.agents/skills/semantic-modeling/SKILL.md` and
-follow its routing. Paths those files name are inside `semantic-core/` and are read, not
-written; anything they tell you to record belongs in this project's locations above.
-For examining source material against expectations or answering from a corpus, the pin's
-`inquiry`, `audit` and `rag` skills apply the same way.
-
-## Layout
-
-Create a directory when there is something to put in it, not before.
-
-| path | holds | rule |
-| --- | --- | --- |
-| `prompts/` | the research assignment and later direction changes, verbatim | append-only |
-| `sources/` | archived primary sources and `sources/manifest.csv` | never edited after capture |
-| `data/raw/` | datasets as downloaded | never edited after capture |
-| `data/derived/` | datasets produced by scripts | regenerated, never hand-edited |
-| `analysis/` | the scripts that produce `data/derived/` and `figures/` | deterministic |
-| `tools/` | source capture (`capture-source.mjs`, the only code that touches the network) and index derivation | capture appends to the manifest; ids are never reused |
-| `evidence/` | the evidence register | every claim in a deliverable resolves here |
-| `model/` | semantic model, open questions, precedents | ours, canonical language Slovenian |
-| `figures/` | infographics and charts | generated from `data/` by `analysis/` |
-| `report/` | deliverables A to I of the assignment | Slovenian, English abstract each |
-| `article/` | the LinkedIn article | derived from `report/` |
-| `docs/` | project decisions such as `docs/language-policy.md` | |
-| `semantic-core/` | the pinned method | read and run, never written |
-
-## Reproducibility and auditability
-
-These are requirements of the owner, not preferences.
-
-1. **Every source is captured, not just cited.** Each row of `sources/manifest.csv`
-   records: an id, title, publisher, document date, URL, retrieval timestamp (UTC), the
-   sha256 of the captured file, its local path, and access limitations. If a document
-   cannot be obtained, it gets a row that says so.
-2. **Respect copyright.** Official texts (laws, parliamentary material, court decisions,
-   official statistics) are archived in full. For media and other copyrighted material,
-   record the URL, retrieval time, hash and short quoted passages only; keep any full
-   capture out of git.
-3. **Every claim has a register entry.** An entry in `evidence/` names the source id, the
-   exact locator (article, page, section, table), what the source actually demonstrates,
-   its limitations, and its kind: verified fact, legal interpretation, empirical finding,
-   model result, expert opinion, own analytical conclusion, hypothesis, or open question.
-   These kinds are never merged.
-4. **No number without a path.** A figure in a deliverable is either quoted from a
-   register entry or computed by a script in `analysis/` from files in `data/`. No number
-   is typed in by hand, and no chart is drawn by hand.
-5. **Derivations rerun.** Scripts take no input from the network at run time, use no
-   randomness without a fixed seed, and write the same bytes on every run. Dependencies
-   are pinned with exact versions.
-6. **Nothing is invented.** No fabricated data, court decisions, studies, quotes or
-   references. What is unknown is recorded as unknown, with who or what could settle it.
-7. **Original proposal and adopted text are different objects.** A comment on one is not
-   attributed to the other.
-8. **Model knowledge is not a source.** What an agent recalls about ZIURS or anything else
-   is a lead to verify against a captured source, never an entry in the register.
-9. **History is the audit trail.** Captured sources and prompts are not rewritten;
-   corrections are new commits that say what was wrong.
-
-## Licensing and third-party rights
-
-`docs/licensing-policy.md` is the policy; `LICENSE` and `REUSE.toml` declare it. Original
-research content is CC BY 4.0, original software (`tools/`, `analysis/`) is MIT, archived
-sources keep their own status, and `semantic-core/` keeps its upstream Apache-2.0 licence.
-
-- **Public only where the right is established.** A source is kept in the public tree
-  only if `sources/rights.csv` classes it 1 or 2. Anything else, and everything derived
-  from it (recognised or extracted text, cached copies), stays in `sources/local/` and
-  `data/local/`, which git ignores. The public repository keeps the manifest row, so the
-  file can be refetched and its hash checked: `node tools/capture-source.mjs --fetch-missing`.
-- **Check redistribution rights when capturing a source.** Capture the publisher's terms
-  as a source too, add a rule to `tools/rights-register.mjs`, and run it with `--apply`.
-  Publicly accessible does not mean redistributable, and a missing copyright notice
-  grants nothing. Converting a document to text does not change its status.
-- **Avoid republishing unnecessary personal data.** Run `node tools/personal-data-scan.mjs`
-  after capturing; private contact details and private persons' signatures do not belong
-  in the public tree.
-- **Preserve third-party licence and copyright notices.** Never strip or alter them, in
-  captured files or in the pin.
-- **Do not put our licence on what is not ours.** A new directory that holds third-party
-  material gets its own entry in `REUSE.toml`.
-- **Check licensing before anything is published or pushed to a public remote**: every
-  source is in `sources/rights.csv`, no class 3 or 4 file is about to be published
-  without the owner's decision, and the readiness section of the policy is current.
-- **AI agents are not authors or copyright holders.**
-
-Nothing is pushed or published without the owner saying so. The policy's sections 5 to 8
-say what was established and what was not; do not describe the repository as legally
-cleared.
+The method is the pinned release in `semantic-core/`; `semantic-core.pin.md` records it.
+Read `semantic-core/AGENTS.md`; for modelling load
+`semantic-core/.agents/skills/semantic-modeling/SKILL.md`, and for examining material or
+answering from a corpus the `inquiry`, `audit` and `rag` skills. Paths those files name
+are inside the pin and are read, never written; what they tell you to record belongs in
+the case study. The pin is read-only and must stay byte for byte what upstream published:
+`node semantic-core/tools/check-pin.mjs`. Updating it is a deliberate change described in
+`semantic-core/docs/adoption.md`.
 
 ## Tools
 
-`docs/tools.md` lists every external program the work depends on (Node.js, Git, Poppler,
-Tesseract with the `slv` and `eng` languages), how to install it, and the rules for OCR.
-`node tools/check-tools.mjs` checks an installation. Do not introduce another external
-tool, or a different build of a listed one, without adding it to both places and recording
-the version; extracted and recognised text differ between tools.
+Shared tools are in `tools/` and are run from a case-study directory, for example
+`node ../../tools/capture-source.mjs --verify`. `docs/tools.md` lists the external
+programs they need; do not introduce another, or a different build, without adding it
+there and recording the version.
 
-OCR output is a derivation in `data/derived/`, never a source. A quotation or number taken
-from recognised text is checked against the page image before it is used.
+## Licensing, third-party rights and privacy
 
-## Language
+`docs/licensing-policy.md`. In short:
 
-`docs/language-policy.md`. Deliverables are Slovenian with an English abstract written
-from the finished Slovenian text. File and directory names are ASCII English.
+- Original research is CC BY 4.0, original software MIT, declared in `REUSE.toml`.
+  Third-party material and the pin keep their own status; never put our licence on them
+  and never strip their notices. AI agents are not authors or copyright holders.
+- **Public only where the right is established.** A source stays in the public tree only
+  if the case study's `sources/rights.csv` classes it 1 or 2. Anything else, and
+  everything derived from it, lives in `sources/local/` and `data/local/`, which git
+  ignores; the manifest row stays public so the file can be refetched and checked.
+- **When capturing a source**, capture the publisher's terms too, add a rule to
+  `tools/rights-register.mjs`, run it with `--apply`, and run
+  `tools/personal-data-scan.mjs`. Publicly accessible is not redistributable.
+- No private contact details, private persons' signatures, secrets or machine-local paths
+  in the public tree.
 
-## The pin
+## Git and publication
 
-`semantic-core/` is the upstream tree recorded in `semantic-core.pin.md`, exactly. It is
-read-only on disk and must stay unmodified: no project file goes inside it, the pin
-record included. Check it with:
+`docs/publication-policy.md`. GitHub `main` is the canonical, permanent history.
 
-    node semantic-core/tools/check-pin.mjs
+- Before starting, check `git status` and fetch `origin`.
+- Every completed unit of work is a focused commit, pushed promptly with an ordinary
+  push. No backlog of finished commits, no completed work left uncommitted.
+- Never force-push, amend, rebase or delete published history. A correction is a new
+  commit; a retraction is explicit. Prompts and source captures are never rewritten.
+- Do not push restricted sources, secrets or unreviewed changes. If something blocks a
+  commit or push, say so; do not claim synchronisation that was not verified.
+- A legal or security incident that seems to need removal from history goes to the owner.
+- At the end of a task report: commit id, what changed, validation results, push status,
+  local and remote HEAD, clean working tree, and blockers.
 
-Machinery runs from inside the pin with project paths passed as arguments. Updating the
-pin is a deliberate change; follow "Updating the pin" in `semantic-core/docs/adoption.md`.
+## Owner authority
 
-## Not yet decided
-
-- **Operating method.** The optional `repository-method` skill in the pin has not been
-  adopted. This file carries the routing and the rules above only.
-- **The public repository URL and the LinkedIn article link.** The owner supplies them
-  later; `README.md` has the placeholders.
+The owner decides scope, direction, publication and anything irreversible. Do not
+describe the repository as legally cleared, and do not present work in progress as findings.

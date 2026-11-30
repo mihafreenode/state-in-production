@@ -1,0 +1,65 @@
+# AGENTS.md — Slovenia, ZIURS 2026
+
+Read [`../../AGENTS.md`](../../AGENTS.md) first; it holds the shared rules on integrity,
+licensing, privacy and Git. This file adds what is specific to this case study. Run tools
+from this directory.
+
+## Scope and assignment
+
+The subject is the Slovenian *Zakon o interventnih ukrepih za razvoj Slovenije* (ZIURS),
+adopted on 11 May 2026, and what it shows about managing change in a system that cannot
+be stopped. The assignment is `prompts/2026-11-30-initial-research-prompt.md`, verbatim.
+It governs scope, hypotheses, required sources, deliverables A to I and integrity
+requirements. Read it before any research task; never edit it.
+
+Two rules from it that are easy to break:
+
+- The original bill and the adopted text are different objects. A comment on one is not
+  attributed to the other.
+- Hypotheses H1 to H10 are to be tested, including for evidence that refutes them.
+
+## Language
+
+`../../docs/language-policy.md`. Deliverables are Slovenian, each with an English abstract
+written from the finished Slovenian text. Established English technical terms stay in
+English. File and directory names are ASCII English.
+
+## Where things are
+
+Create a directory when there is something to put in it.
+
+| path | holds |
+| --- | --- |
+| `prompts/` | the assignment and case-specific owner decisions, verbatim |
+| `sources/manifest.csv`, `sources/files/` | captured sources that may be redistributed |
+| `sources/rights.csv` | redistribution class of every source |
+| `sources/local/`, `data/local/` | private corpus, ignored by git |
+| `evidence/` | the evidence register |
+| `data/raw/`, `data/derived/` | datasets as downloaded; tables and recognised text produced by scripts |
+| `model/` | semantic model, open questions, precedents (canonical language Slovenian) |
+| `analysis/`, `figures/` | scripts and the charts they generate |
+| `report/`, `article/` | deliverables A to I; the public article |
+
+Case-specific scripts go in `tools/` here; none exists yet, the shared ones suffice.
+
+## Commands
+
+```
+node ../../tools/capture-source.mjs --verify          # hashes, public/private separation
+node ../../tools/capture-source.mjs --fetch-missing   # obtain the private sources
+node ../../tools/rights-register.mjs --apply          # reclassify after capturing
+node ../../tools/check-articles.mjs sources/files/dz-15x-2839512cd88e-1.pdf evidence/ziurs-adopted-articles.csv data/derived/ziurs-adopted-article-pages.csv
+node ../../tools/ocr.mjs --scans                      # recognise scanned sources
+```
+
+## Status, 30 November 2026
+
+- 107 sources captured: the complete National Assembly file (EPA 15-X), Official Gazette
+  items, the Constitutional Court decision, Fiscal Council analyses. `sources/README.md`
+  lists what is still missing.
+- The adopted text is indexed article by article in `evidence/`. Its README lists five
+  observations to verify.
+- Scanned documents are recognised; the original bill has not yet been compared with the
+  adopted text. That comparison is the next task.
+- No findings, no model, no deliverables.
+- The referendum on the act is called for 6 December 2026.

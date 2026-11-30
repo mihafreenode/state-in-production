@@ -4,29 +4,30 @@ message: >-
   you used. Original research content is licensed CC BY 4.0 and original software
   MIT; archived third-party sources and the pinned semantic-core tree are not covered
   by either. See LICENSE.
-title: >-
-  Država ni development branch — Raziskava o ZIURS, razvojni politiki in upravljanju
-  sprememb v kompleksnih družbenih sistemih
+title: State in Production
 type: dataset
 authors:
   - given-names: Miha
     family-names: Pirnat
+repository-code: "https://github.com/mihafreenode/state-in-production"
+url: "https://github.com/mihafreenode/state-in-production"
 abstract: >-
-  An independent, interdisciplinary study of Slovenia's Zakon o interventnih ukrepih
-  za razvoj Slovenije (ZIURS), adopted in May 2026, and of how a state should manage
-  change in a complex social system that cannot be stopped while it is reformed. The
-  law is read the way an engineer reviews a very large change set. Every source is
-  archived with its hash, every claim resolves to an evidence register, and every
-  figure is produced by a script. The research is carried out with AI agents under
-  human direction. Work in progress: the repository contains no findings yet.
+  Open, reproducible research on legislative change management through the lens of
+  software engineering: how can societies evolve without compromising the stability
+  of systems already in production? The first case study, Država ni development
+  branch, examines Slovenia's Zakon o interventnih ukrepih za razvoj Slovenije (ZIURS),
+  adopted in May 2026. Every source is archived with its hash, every claim resolves to
+  an evidence register, and every figure is produced by a script. The research is
+  carried out with AI agents under human direction. Work in progress: the repository
+  contains no findings yet.
 keywords:
-  - ZIURS
-  - Slovenia
-  - omnibus legislation
   - legislative change management
+  - omnibus legislation
   - better regulation
   - software engineering
   - reproducible research
+  - Slovenia
+  - ZIURS
 license:
   - CC-BY-4.0
   - MIT

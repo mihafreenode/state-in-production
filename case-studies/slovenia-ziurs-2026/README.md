@@ -1,0 +1,71 @@
+# Država ni development branch
+
+**Slovenija, ZIURS 2026.** Prva študija primera projekta [State in Production](../../README.md).
+
+> **Stanje: raziskava poteka.** Viri so zbrani, sprejeto besedilo zakona je popisano po
+> členih. Ugotovitev še ni; poročilo in članek še nista objavljena.
+
+## Za kaj gre
+
+Državni zbor je 11. maja 2026 sprejel Zakon o interventnih ukrepih za razvoj Slovenije
+(ZIURS). En zakon spreminja deset drugih: dohodnino, socialne prispevke, pokojnine,
+dolgotrajno oskrbo, delovna razmerja, DDV in zdravstvo, ob tem pa začasno posega še v
+gostinstvo in cene energentov. O zakonu je razpisan referendum.
+
+Večina razprave se vrti okoli vprašanja, ali so posamezni ukrepi dobri ali slabi. Ta
+raziskava sprašuje še nekaj drugega:
+
+> Kako naj zrela demokratična država spreminja zapleten družbeni sistem, ki mora med
+> spremembami ves čas delovati?
+
+## Kaj raziskujemo
+
+- **Kaj zakon dejansko spreminja.** Popoln popis sprememb, člen za členom, tudi tistih,
+  o katerih se ni govorilo.
+- **Ali ukrepi sodijo skupaj.** Kateri so med seboj res odvisni in kateri bi lahko bili
+  samostojni zakoni.
+- **Kaj je bilo nujno.** Kateri deli zahtevajo interventno obravnavo in kateri ne.
+- **Kaj pomeni način sprejemanja,** ne glede na vsebino: za kakovost presoje, za volivca,
+  ki odloča o celoti, in za ravnanje prihodnjih vlad.
+- **Kaj se lahko država nauči od inženirjev,** ki spreminjajo sisteme, ki se ne smejo
+  ustaviti, in kje se ta primerjava poruši.
+
+Raziskava preverja deset izhodiščnih hipotez. Obravnava jih kot trditve, ki jih je treba
+preveriti in po potrebi ovreči, ter išče najmočnejše argumente obeh strani. Ne predpisuje
+politične odločitve. Celotna naloga je shranjena dobesedno:
+[raziskovalna naloga](prompts/2026-11-30-initial-research-prompt.md).
+
+## Kaj je na voljo danes
+
+| | stanje |
+| --- | --- |
+| Ugotovitve | še ni |
+| Poročilo, povzetek, članek | še ni |
+| [Popis sprejetega besedila po členih](evidence/README.md) | 63 členov: kaj vsak določa, katero določbo spreminja in od kdaj velja |
+| [Zbrani viri](sources/README.md) | 107 virov, med njimi celoten zakonodajni spis Državnega zbora |
+
+Popis pove, kaj v zakonu piše. O učinkih še ne pove ničesar.
+
+## Preverite sami
+
+Vsak vir je shranjen z naslovom, časom pridobitve in zgoščeno vrednostjo, vsaka trditev
+ima navedeno mesto v viru, vsaka številka nastane s skriptom.
+[Kako preveriti in ponoviti raziskavo](../../docs/reproducibility.md).
+
+Raziskavo izvajajo AI agenti po navodilih človeka; kaj to pomeni za zanesljivost, je
+opisano v [metodi](../../docs/methodology.md). Navodila za delo v tej študiji so v
+[AGENTS.md](AGENTS.md).
+
+## English summary
+
+*Država ni development branch* ("The state is not a development branch") studies
+Slovenia's Act on Intervention Measures for the Development of Slovenia (ZIURS), adopted
+on 11 May 2026: one act amending ten others, now subject to a referendum. Beyond whether
+its measures are good or bad, the study asks how a state should change a complex system
+that must keep running: what the act really changes, whether its parts belong together,
+what was genuinely urgent, and what the manner of its adoption means for scrutiny, for
+voters and for future governments. Ten starting hypotheses are tested, not assumed.
+
+**Status: in progress.** Sources are collected (107, including the complete parliamentary
+file) and the adopted text is indexed article by article. There are no findings, report
+or article yet.

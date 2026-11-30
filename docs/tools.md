@@ -50,7 +50,7 @@ Izpiše najdene različice in se konča z napako, če kaj manjka. Ko je vse name
 uporabljene različice zapišejo:
 
 ```powershell
-node tools/check-tools.mjs --record data/derived/tool-versions.txt
+node ../../tools/check-tools.mjs --record data/derived/tool-versions.txt
 ```
 
 ## Pravila
@@ -63,12 +63,10 @@ node tools/check-tools.mjs --record data/derived/tool-versions.txt
 - **Jezik prepoznave je `slv+eng`**, ker slovenski dokumenti vsebujejo angleške izraze in
   kratice.
 - **Sprememba orodja ali različice** pomeni ponovno izpeljavo prizadetih datotek v
-  `data/derived/` in nov zapis različic, v istem commitu.
+  `data/derived/` študije primera in nov zapis različic, v istem commitu.
 
-## Stanje 30. 11. 2026
+## Opombe
 
-Dosedanje izpeljave (`ziurs-adopted-article-pages.csv`, `source-text-layer.csv`) so
-nastale z `pdftotext` iz paketa xpdf 4.06, ki je priložen Gitu za Windows. Poppler in
-Tesseract še nista nameščena; `node tools/check-tools.mjs` zato trenutno javi napako. Po namestitvi se obe
-datoteki izpeljeta znova s Popplerjem; zgoščene vrednosti besedila členov se bodo pri tem
-predvidoma spremenile, ker orodji besedilo razporedita različno.
+Ukazi z `../../tools/` se poženejo iz mape študije primera. Validatorja `cffconvert` in
+`reuse` sta bila za preverjanje pred objavo pognana v Dockerju in nista potrebna za
+raziskovalno delo.
