@@ -16,11 +16,12 @@ Vse trditve poizvedbe z dokaznim statusom in izvorom dokazov. Dokazni status se 
 | --- | --- | --- | --- | --- | --- |
 | `P-108-CRTANO` | PREDMET | Predlog je v 119.a členu ZDR-1 določal, da delavcu ob prenehanju pogodbe pripada odpravnina po 108. členu ZDR-1; sprejeto besedilo odpravnine ne omenja nikjer. | IZKAZANO | PREDMET | PREDMET |
 | `P-132-VELJA` | PREDMET | Delavcu, ki mu pogodba o zaposlitvi preneha po samem zakonu po novem 119.a členu ZDR-1, pripada odpravnina po 132. členu ZDR-1. | NAVEDENO V VIRU | PREDMET | PREDMET |
+| `P-29-SEDMI` | PREDMET | Sprejeti 29. člen v 5. členu ZZDej črta sedmi do enajsti odstavek, 28. člen predloga pa je črtal osmi do enajsti; sedmi odstavek je dodal amandma PS NSi, SLS, FOKUS k 28. členu predloga, ki ga je odbor sprejel in ki se v obrazložitvi sklicuje na mnenje ZPS. | IZKAZANO | PREDMET | PREDMET |
 | `P-41-PRESTEVILCENJE` | PREDMET | Sklic »(37. člen)« v kazenski določbi je bil pravilen v predlogu in dopolnjenem predlogu in je postal napačen ob preštevilčenju pri pripravi sprejetega besedila. | IZKAZANO | PREDMET | PREDMET |
 | `P-96-CRTANO` | PREDMET | Amandma PS NSi, SLS, FOKUS k 4. členu je to omejitev črtal z obrazložitvijo, da sledi opozorilu ZPS; v sprejetem besedilu je ni. | IZKAZANO | PREDMET | PREDMET |
 | `P-ENERGENTI-LAHKO` | PREDMET | Sprejeti 40. člen Vladi znižano stopnjo DDV za energente dovoljuje, ne nalaga: Vlada »lahko« s sklepom določi enkratno obdobje največ devetih mesecev. | IZKAZANO | PREDMET | PREDMET |
 | `P-ENERGENTI-RAZLOG` | PREDMET | Obrazložitev amandmaja PS NSi, SLS, FOKUS k 37. členu navaja, da bo datum začetka znižane stopnje DDV za energente namesto 1. 7. 2026 določila Vlada s sklepom, ker geopolitična, varnostna in energetska nestabilnost povzroča nepredvidljivost trga in cen energentov. | IZKAZANO | PREDMET | PREDMET |
-| `P-IZVOR-18` | PREDMET | Vseh 18 vsebinskih sprememb med predlogom in sprejetim besedilom je v besedilo prišlo z amandmaji: 16 z amandmaji PS NSi, SLS, FOKUS, ki jih je sprejel odbor, ena z amandmajem Odbora k 45. členu predloga in ena z uskladitvenim amandmajem k 51. členu predloga. | IZKAZANO | PREDMET | PREDMET |
+| `P-IZVOR-18` | PREDMET | Vseh 18 vsebinskih sprememb, ki jih je našla prva primerjava predloga in sprejetega besedila, je v besedilo prišlo z amandmaji: 16 z amandmaji PS NSi, SLS, FOKUS, ki jih je sprejel odbor, ena z amandmajem Odbora k 45. členu predloga in ena z uskladitvenim amandmajem k 51. členu predloga. | IZKAZANO | PREDMET | PREDMET |
 | `P-KAPICA-NESPREMENJENA` | PREDMET | 14. člen (novi 6.a člen ZPSV) je v sprejetem besedilu enak kot v predlogu; odbor amandmaja PS Svoboda, SD in Levica Vesna k 14. členu ni sprejel. | IZKAZANO | PREDMET | PREDMET |
 | `P-NI-GLASOVANO` | PREDMET | Redakcijske spremembe v 4., 17. in 26. členu ter preštevilčenje niso vsebovani v nobenem amandmaju, o katerem sta glasovala odbor ali DZ. | IZPELJANO | PREDMET | PREDMET |
 | `P-NSI-132-NAVEDBA` | PREDMET | Obrazložitev amandmaja PS NSi, SLS, FOKUS k 24. členu navaja, da delavcu tako kot v veljavni ureditvi ob upokojitvi pripada odpravnina v skladu s 132. členom ZDR-1 v višini dveh povprečnih mesečnih plač. | IZKAZANO | PREDMET | PREDMET |
@@ -61,6 +62,7 @@ Pojmi, na katere se nanašajo trditve:
 - Novi 119.a člen ZDR-1: prenehanje pogodbe o zaposlitvi ob izpolnitvi pogojev za starostno pokojnino (sprejeti 24. člen) (ZDR119a)
 - Začasna neuporaba ZGos-1 (sprejeti 42. člen) (ZGos1)
 - Zakonodajno-pravna služba Državnega zbora (ZPS)
+- Črtanje odstavkov 5. člena ZZDej (sprejeti 29. člen) (ZZDej5)
 
 ## Kaj ostaja negotovo
 
@@ -132,15 +134,21 @@ Vloge: dz.
   - izvor: dz/Document/dz-15x-37343fba1187-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:08.000Z
 - `E-NSI-AMANDMAJI` OPAZOVANJE dz/Amendment/dz-15x-37343fba1187-1 @ dz-15x-37343fba1187-1; dz-15x-06a84c61aae7-1 -- Amandmaji PS NSi, SLS, FOKUS z obrazložitvami (prepoznano besedilo; str. 8 preverjena ob sliki): k 4. členu »ZPS je opozorila ... se ta omejitev črta«; k 25. členu »Upošteva se pripomba ZPS«; k 37. členu »datum začetka ... bo določila Vlada s sklepom«; k 39. členu »za preprečitev kolizije«; k 24. členu »Delavcu tako kot v veljavni ureditvi ob upokojitvi pripada odpravnina v skladu s 132. členom ZDR-1«.
   - izvor: dz/Document/dz-15x-37343fba1187-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:08.000Z
+- `E-NSI-K28` OPAZOVANJE dz/Amendment/dz-15x-37343fba1187-1-k28 @ dz-15x-37343fba1187-1 -- Amandmaji PS NSi, SLS, FOKUS, str. 10, preverjeno ob sliki: k 28. členu »se pred besedo »osmi« doda beseda »sedmi,«; obrazložitev »Ob upoštevanju mnenja ZPS se črta tudi sedmi odstavek 5. člena ZZDej.«
+  - izvor: dz/Document/dz-15x-37343fba1187-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:08.000Z
 - `E-POROCILO-ODLOCITVE` OPAZOVANJE dz/Report/dz-15x-e49ceb539fc7-1-p5 @ dz-15x-e49ceb539fc7-1 -- Stran 5, preverjeno ob sliki strani: »Odbor je sprejel amandmaje Poslanske skupine NSi, SLS, FOKUS k 1., 2., 4., 15., 19. ...«; »Odbor ni sprejel amandmajev« PS SD, Levica Vesna, Svoboda; amandma Odbora k 45. členu z obrazložitvijo.
   - izvor: dz/Document/dz-15x-e49ceb539fc7-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:47.000Z
 - `E-POROCILO-SEJA` OPAZOVANJE dz/Report/dz-15x-e49ceb539fc7-1-p1-6 @ dz-15x-e49ceb539fc7-1 -- Str. 1 (slika): seja 7. 5. 2026 ob 9. uri; podpis 08:41, 11.05.2026, DZ Dokumentalist GP. Str. 3 (prepoznano): ZPS »amandmaji ... ne odpravljajo ključnih sistemskih, ustavnopravnih in zakonodajno-tehničnih pomanjkljivosti«. Str. 4: »Po slabih petih urah razprave ... napovedale obstrukcijo«. Str. 6: »z 9 glasovi ZA in 0 PROTI«.
   - izvor: dz/Document/dz-15x-e49ceb539fc7-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:47.000Z
+- `E-PREDLOG-28` OPAZOVANJE dz/Bill/dz-15x-232cf9f433bc-1-p41 @ dz-15x-232cf9f433bc-1 -- Predlog, str. 41, preverjeno ob sliki: 28. člen »V 5. členu se črtajo osmi, deveti, deseti in enajsti odstavek.«
+  - izvor: dz/Document/dz-15x-232cf9f433bc-1; način IZLUŠČENO; zajeto 2026-11-30T08:59:20.000Z
 - `E-PREGLED` OPAZOVANJE dz/Overview/dz-15x-8537077bb6f4-2 @ dz-15x-8537077bb6f4-2 -- Pregled amandmajev, 7. 5. 2026, razčlenjen z tools/amendments-index.mjs: 80 datiranih vnosov, 53 z dne 6. 5., 27 z dne 7. 5. 2026.
   - izvor: dz/Document/dz-15x-8537077bb6f4-2; način IZLUŠČENO; zajeto 2026-11-30T08:59:53.000Z
 - `E-PRIMERJAVA` OPAZOVANJE dz/Comparison/bill-amended-adopted @ data/derived/ziurs-bill-vs-adopted.csv; data/derived/ziurs-amended-vs-adopted.csv; evidence/ziurs-changes-in-procedure.csv -- Primerjava predloga, dopolnjenega predloga in sprejetega besedila po členih (tools/compare-bill.mjs, branje parov). Razlike dopolnjen predlog → sprejeto: 55., 63. člen; redakcijska navodila v 4., 17., 26. členu, preverjena ob slikah str. 11, 13, 17 dopolnjenega predloga.
   - izvor: dz/Document/dz-15x-2839512cd88e-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:49.000Z
 - `E-SPREJETO` OPAZOVANJE dz/Act/dz-15x-2839512cd88e-1 @ dz-15x-2839512cd88e-1 -- 40. člen: »lahko Vlada Republike Slovenije ... s sklepom določi, da se za enkratno obdobje največ 9 mesecev«; 42. člen: ZGos-1 »se ne uporabljajo od uveljavitve tega zakona do 31. decembra 2026«; 41. člen: »(37. člen)«.
+  - izvor: dz/Document/dz-15x-2839512cd88e-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:49.000Z
+- `E-SPREJETO-29` OPAZOVANJE dz/Act/dz-15x-2839512cd88e-1-p12 @ dz-15x-2839512cd88e-1 -- Sprejeto besedilo, str. 12, preverjeno ob sliki: 29. člen »V 5. členu se sedmi, osmi, deveti, deseti in enajsti odstavek črtajo.«
   - izvor: dz/Document/dz-15x-2839512cd88e-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:49.000Z
 - `E-STRUKTURA` OPAZOVANJE dz/Comparison/article-41-three-versions @ evidence/structural-integrity.md -- Predlog str. 44–45 in dopolnjen predlog str. 22–23 (oboje ob slikah strani): znižana stopnja v 37. členu, kazenska določba v 38. členu s sklicem »(37. člen)«; sprejeto: 40. in 41. člen, sklic »(37. člen)«.
   - izvor: dz/Document/dz-15x-e49ceb539fc7-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:47.000Z
@@ -159,9 +167,13 @@ Vloge: dz.
 
 Odgovori ponovijo kanonične trditve, njihove izpeljane opredelitve pa so prikazane ločeno. Preverjena sta sklic in besedilo, ne resničnost, pomensko sledenje ali veljavnost vzročne razlage.
 
-- `P-IZVOR-18` Kanonična trditev: Vseh 18 vsebinskih sprememb med predlogom in sprejetim besedilom je v besedilo prišlo z amandmaji: 16 z amandmaji PS NSi, SLS, FOKUS, ki jih je sprejel odbor, ena z amandmajem Odbora k 45. členu predloga in ena z uskladitvenim amandmajem k 51. členu predloga.
+- `P-IZVOR-18` Kanonična trditev: Vseh 18 vsebinskih sprememb, ki jih je našla prva primerjava predloga in sprejetega besedila, je v besedilo prišlo z amandmaji: 16 z amandmaji PS NSi, SLS, FOKUS, ki jih je sprejel odbor, ena z amandmajem Odbora k 45. členu predloga in ena z uskladitvenim amandmajem k 51. členu predloga.
   - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
   - izkazuje: E-POROCILO-ODLOCITVE, E-PRIMERJAVA, E-USKLADITVENI
+  - prebrano pri dz
+- `P-29-SEDMI` Kanonična trditev: Sprejeti 29. člen v 5. členu ZZDej črta sedmi do enajsti odstavek, 28. člen predloga pa je črtal osmi do enajsti; sedmi odstavek je dodal amandma PS NSi, SLS, FOKUS k 28. členu predloga, ki ga je odbor sprejel in ki se v obrazložitvi sklicuje na mnenje ZPS.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-NSI-K28, E-POROCILO-ODLOCITVE, E-PREDLOG-28, E-SPREJETO-29
   - prebrano pri dz
 - `P-ODBOR-SPREJEL` Kanonična trditev: Odbor je 7. 5. 2026 sprejel amandmaje PS NSi, SLS, FOKUS k 1., 2., 4., 15., 19.–29., 31., 32., 34., 35., 37., 39., 42., 49., 52., 53., 54. in 59. členu ter za nove 27.a, 29.a, 33.a in 43.a člen, in amandma Odbora k 45. členu; nobenega amandmaja PS Svoboda, SD ali Levica Vesna ni sprejel.
   - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
@@ -281,9 +293,13 @@ Izjava v odgovoru, trditev, ki jo izraža, njena podlaga, pripadajoči dokazi z 
 
 | izjava | opredelitev | trditev | podlaga | dokazi | prek | za vprašanje |
 | --- | --- | --- | --- | --- | --- | --- |
-| Kanonična trditev: Vseh 18 vsebinskih sprememb med predlogom in sprejetim besedilom je v besedilo prišlo z amandmaji: 16 z amandmaji PS NSi, SLS, FOKUS, ki jih je sprejel odbor, ena z amandmajem Odbora k 45. členu predloga in ena z uskladitvenim amandmajem k 51. členu predloga. |  | `P-IZVOR-18` | PREDMET | E-POROCILO-ODLOCITVE (PREDMET, OPAZOVANJE, izkazuje) | V-IZVOR PRIDOBI DOKAZE |  |
-| Kanonična trditev: Vseh 18 vsebinskih sprememb med predlogom in sprejetim besedilom je v besedilo prišlo z amandmaji: 16 z amandmaji PS NSi, SLS, FOKUS, ki jih je sprejel odbor, ena z amandmajem Odbora k 45. členu predloga in ena z uskladitvenim amandmajem k 51. členu predloga. |  | `P-IZVOR-18` | PREDMET | E-PRIMERJAVA (PREDMET, OPAZOVANJE, izkazuje) | V-IZVOR PRIDOBI DOKAZE |  |
-| Kanonična trditev: Vseh 18 vsebinskih sprememb med predlogom in sprejetim besedilom je v besedilo prišlo z amandmaji: 16 z amandmaji PS NSi, SLS, FOKUS, ki jih je sprejel odbor, ena z amandmajem Odbora k 45. členu predloga in ena z uskladitvenim amandmajem k 51. členu predloga. |  | `P-IZVOR-18` | PREDMET | E-USKLADITVENI (PREDMET, OPAZOVANJE, izkazuje) |  |  |
+| Kanonična trditev: Vseh 18 vsebinskih sprememb, ki jih je našla prva primerjava predloga in sprejetega besedila, je v besedilo prišlo z amandmaji: 16 z amandmaji PS NSi, SLS, FOKUS, ki jih je sprejel odbor, ena z amandmajem Odbora k 45. členu predloga in ena z uskladitvenim amandmajem k 51. členu predloga. |  | `P-IZVOR-18` | PREDMET | E-POROCILO-ODLOCITVE (PREDMET, OPAZOVANJE, izkazuje) | V-IZVOR PRIDOBI DOKAZE |  |
+| Kanonična trditev: Vseh 18 vsebinskih sprememb, ki jih je našla prva primerjava predloga in sprejetega besedila, je v besedilo prišlo z amandmaji: 16 z amandmaji PS NSi, SLS, FOKUS, ki jih je sprejel odbor, ena z amandmajem Odbora k 45. členu predloga in ena z uskladitvenim amandmajem k 51. členu predloga. |  | `P-IZVOR-18` | PREDMET | E-PRIMERJAVA (PREDMET, OPAZOVANJE, izkazuje) | V-IZVOR PRIDOBI DOKAZE |  |
+| Kanonična trditev: Vseh 18 vsebinskih sprememb, ki jih je našla prva primerjava predloga in sprejetega besedila, je v besedilo prišlo z amandmaji: 16 z amandmaji PS NSi, SLS, FOKUS, ki jih je sprejel odbor, ena z amandmajem Odbora k 45. členu predloga in ena z uskladitvenim amandmajem k 51. členu predloga. |  | `P-IZVOR-18` | PREDMET | E-USKLADITVENI (PREDMET, OPAZOVANJE, izkazuje) |  |  |
+| Kanonična trditev: Sprejeti 29. člen v 5. členu ZZDej črta sedmi do enajsti odstavek, 28. člen predloga pa je črtal osmi do enajsti; sedmi odstavek je dodal amandma PS NSi, SLS, FOKUS k 28. členu predloga, ki ga je odbor sprejel in ki se v obrazložitvi sklicuje na mnenje ZPS. |  | `P-29-SEDMI` | PREDMET | E-PREDLOG-28 (PREDMET, OPAZOVANJE, izkazuje) |  |  |
+| Kanonična trditev: Sprejeti 29. člen v 5. členu ZZDej črta sedmi do enajsti odstavek, 28. člen predloga pa je črtal osmi do enajsti; sedmi odstavek je dodal amandma PS NSi, SLS, FOKUS k 28. členu predloga, ki ga je odbor sprejel in ki se v obrazložitvi sklicuje na mnenje ZPS. |  | `P-29-SEDMI` | PREDMET | E-NSI-K28 (PREDMET, OPAZOVANJE, izkazuje) |  |  |
+| Kanonična trditev: Sprejeti 29. člen v 5. členu ZZDej črta sedmi do enajsti odstavek, 28. člen predloga pa je črtal osmi do enajsti; sedmi odstavek je dodal amandma PS NSi, SLS, FOKUS k 28. členu predloga, ki ga je odbor sprejel in ki se v obrazložitvi sklicuje na mnenje ZPS. |  | `P-29-SEDMI` | PREDMET | E-SPREJETO-29 (PREDMET, OPAZOVANJE, izkazuje) |  |  |
+| Kanonična trditev: Sprejeti 29. člen v 5. členu ZZDej črta sedmi do enajsti odstavek, 28. člen predloga pa je črtal osmi do enajsti; sedmi odstavek je dodal amandma PS NSi, SLS, FOKUS k 28. členu predloga, ki ga je odbor sprejel in ki se v obrazložitvi sklicuje na mnenje ZPS. |  | `P-29-SEDMI` | PREDMET | E-POROCILO-ODLOCITVE (PREDMET, OPAZOVANJE, izkazuje) | V-IZVOR PRIDOBI DOKAZE |  |
 | Kanonična trditev: Odbor je 7. 5. 2026 sprejel amandmaje PS NSi, SLS, FOKUS k 1., 2., 4., 15., 19.–29., 31., 32., 34., 35., 37., 39., 42., 49., 52., 53., 54. in 59. členu ter za nove 27.a, 29.a, 33.a in 43.a člen, in amandma Odbora k 45. členu; nobenega amandmaja PS Svoboda, SD ali Levica Vesna ni sprejel. |  | `P-ODBOR-SPREJEL` | PREDMET | E-POROCILO-ODLOCITVE (PREDMET, OPAZOVANJE, izkazuje) | V-IZVOR PRIDOBI DOKAZE |  |
 | Kanonična trditev: Odbor je o vseh členih skupaj glasoval z 9 glasovi za in 0 proti, potem ko so PS Svoboda, SD in Levica Vesna po slabih petih urah razprave napovedale obstrukcijo. |  | `P-ODBOR-GLASOVANJE` | PREDMET | E-POROCILO-SEJA (PREDMET, OPAZOVANJE, izkazuje) |  |  |
 | Kanonična trditev: Vsi datirani amandmaji v pregledu amandmajev so bili vloženi 6. ali 7. 5. 2026; odbor je zasedal 7. 5. 2026 od 9. ure; poročilo z dopolnjenim predlogom nosi elektronski podpis dokumentalista DZ z dne 11. 5. 2026 ob 8.41; DZ je zakon sprejel 11. 5. 2026 ob 19.29. |  | `P-ROKI` | PREDMET | E-PREGLED (PREDMET, OPAZOVANJE, izkazuje) |  |  |
@@ -322,4 +338,4 @@ Izjava v odgovoru, trditev, ki jo izraža, njena podlaga, pripadajoči dokazi z 
 
 Ustvarjeno iz zapisa poizvedbe z orodjem semantic-core. Če se ta stran in zapis razlikujeta, velja zapis; stran je treba znova ustvariti.
 
-Ustvarjeno iz modela `sha256:1ba69e5a147fe6ee3373fec62d3463a238e0ea2640053d8023d27bb3989e0850` z orodjem nepripeto drevo semantic-core.
+Ustvarjeno iz modela `sha256:8b01167023f4b333229a76805b52161ce95dda21cc1e10f0b917922dbfb01f73` z orodjem nepripeto drevo semantic-core.

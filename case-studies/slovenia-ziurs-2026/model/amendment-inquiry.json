@@ -25,13 +25,15 @@
       { "id": "ZGos1", "name": "Začasna neuporaba ZGos-1 (sprejeti 42. člen)", "kind": "RULE" },
       { "id": "Kapica", "name": "Najvišja osnova za prispevke, novi 6.a člen ZPSV (sprejeti 14. člen)", "kind": "RULE" },
       { "id": "DDVEnergenti", "name": "Znižana stopnja DDV za energente (sprejeti 40. člen)", "kind": "RULE" },
-      { "id": "Kazen41", "name": "Kazenska določba za obračun DDV po nepravilni stopnji (sprejeti 41. člen)", "kind": "RULE" }
+      { "id": "Kazen41", "name": "Kazenska določba za obračun DDV po nepravilni stopnji (sprejeti 41. člen)", "kind": "RULE" },
+      { "id": "ZZDej5", "name": "Črtanje odstavkov 5. člena ZZDej (sprejeti 29. člen)", "kind": "RULE" }
     ],
     "propositions": [
       { "id": "P-ODBOR-SPREJEL", "kind": "STATEMENT", "statement": "Odbor je 7. 5. 2026 sprejel amandmaje PS NSi, SLS, FOKUS k 1., 2., 4., 15., 19.–29., 31., 32., 34., 35., 37., 39., 42., 49., 52., 53., 54. in 59. členu ter za nove 27.a, 29.a, 33.a in 43.a člen, in amandma Odbora k 45. členu; nobenega amandmaja PS Svoboda, SD ali Levica Vesna ni sprejel.", "about": ["Odbor", "PSNSi", "Opozicija", "Amandma"] },
       { "id": "P-ODBOR-GLASOVANJE", "kind": "STATEMENT", "statement": "Odbor je o vseh členih skupaj glasoval z 9 glasovi za in 0 proti, potem ko so PS Svoboda, SD in Levica Vesna po slabih petih urah razprave napovedale obstrukcijo.", "about": ["Odbor", "Opozicija"] },
       { "id": "P-ZPS-NA-ODBORU", "kind": "STATEMENT", "statement": "Po poročilu odbora je predstavnica ZPS na seji ocenila, da vloženi amandmaji ne odpravljajo ključnih sistemskih, ustavnopravnih in zakonodajno-tehničnih pomanjkljivosti predloga.", "about": ["ZPS", "Amandma"] },
-      { "id": "P-IZVOR-18", "kind": "STATEMENT", "statement": "Vseh 18 vsebinskih sprememb med predlogom in sprejetim besedilom je v besedilo prišlo z amandmaji: 16 z amandmaji PS NSi, SLS, FOKUS, ki jih je sprejel odbor, ena z amandmajem Odbora k 45. členu predloga in ena z uskladitvenim amandmajem k 51. členu predloga.", "about": ["Amandma", "Predlog", "SprejetoBesedilo", "PSNSi"] },
+      { "id": "P-IZVOR-18", "kind": "STATEMENT", "statement": "Vseh 18 vsebinskih sprememb, ki jih je našla prva primerjava predloga in sprejetega besedila, je v besedilo prišlo z amandmaji: 16 z amandmaji PS NSi, SLS, FOKUS, ki jih je sprejel odbor, ena z amandmajem Odbora k 45. členu predloga in ena z uskladitvenim amandmajem k 51. členu predloga.", "about": ["Amandma", "Predlog", "SprejetoBesedilo", "PSNSi"] },
+      { "id": "P-29-SEDMI", "kind": "STATEMENT", "statement": "Sprejeti 29. člen v 5. členu ZZDej črta sedmi do enajsti odstavek, 28. člen predloga pa je črtal osmi do enajsti; sedmi odstavek je dodal amandma PS NSi, SLS, FOKUS k 28. členu predloga, ki ga je odbor sprejel in ki se v obrazložitvi sklicuje na mnenje ZPS.", "about": ["ZZDej5", "Predlog", "SprejetoBesedilo", "Amandma", "PSNSi", "ZPS"] },
       { "id": "P-ROKI", "kind": "STATEMENT", "statement": "Vsi datirani amandmaji v pregledu amandmajev so bili vloženi 6. ali 7. 5. 2026; odbor je zasedal 7. 5. 2026 od 9. ure; poročilo z dopolnjenim predlogom nosi elektronski podpis dokumentalista DZ z dne 11. 5. 2026 ob 8.41; DZ je zakon sprejel 11. 5. 2026 ob 19.29.", "about": ["Amandma", "Odbor", "DZ", "DopolnjenPredlog"] },
       { "id": "P-SEJA-DZ", "kind": "STATEMENT", "statement": "Na seji DZ 11. 5. 2026 je bil od amandmajev k dopolnjenemu predlogu sprejet le uskladitveni amandma k 51. in 59. členu (47 za, 35 proti); vsi drugi glasovani amandmaji so bili zavrnjeni, PS NSi, SLS, FOKUS pa je svoje amandmaje k 24., 35., 51. in 59. členu umaknila.", "about": ["DZ", "Amandma", "PSNSi"] },
       { "id": "P-OBRAZLOZITVE-ZPS", "kind": "STATEMENT", "statement": "Obrazložitve amandmajev PS NSi, SLS, FOKUS se pri 2., 4., 23., 24., 25., 26., 27., 28., 29., 31., 34., 39., 42., 53. in 54. členu predloga sklicujejo na mnenje ZPS; pri 1., 15., 19., 20., 21., 22., 32., 35., 37., 49. in 52. členu ter pri novih 27.a, 29.a, 33.a in 43.a členu se nanj ne sklicujejo.", "about": ["Amandma", "PSNSi", "ZPS"] },
@@ -63,6 +65,9 @@
       { "id": "P-41-PRESTEVILCENJE", "kind": "STATEMENT", "statement": "Sklic »(37. člen)« v kazenski določbi je bil pravilen v predlogu in dopolnjenem predlogu in je postal napačen ob preštevilčenju pri pripravi sprejetega besedila.", "about": ["Kazen41", "PripravaBesedila"] }
     ],
     "evidence": [
+      { "id": "E-PREDLOG-28", "kind": "OBSERVATION", "anchor": "dz/Bill/dz-15x-232cf9f433bc-1-p41", "revision": "dz-15x-232cf9f433bc-1", "provenance": { "source": "dz/Document/dz-15x-232cf9f433bc-1", "method": "EXTRACTED", "capturedAt": "2026-11-30T08:59:20Z" }, "excerpt": "Predlog, str. 41, preverjeno ob sliki: 28. člen »V 5. členu se črtajo osmi, deveti, deseti in enajsti odstavek.«" },
+      { "id": "E-NSI-K28", "kind": "OBSERVATION", "anchor": "dz/Amendment/dz-15x-37343fba1187-1-k28", "revision": "dz-15x-37343fba1187-1", "provenance": { "source": "dz/Document/dz-15x-37343fba1187-1", "method": "EXTRACTED", "capturedAt": "2026-11-30T09:00:08Z" }, "excerpt": "Amandmaji PS NSi, SLS, FOKUS, str. 10, preverjeno ob sliki: k 28. členu »se pred besedo »osmi« doda beseda »sedmi,«; obrazložitev »Ob upoštevanju mnenja ZPS se črta tudi sedmi odstavek 5. člena ZZDej.«" },
+      { "id": "E-SPREJETO-29", "kind": "OBSERVATION", "anchor": "dz/Act/dz-15x-2839512cd88e-1-p12", "revision": "dz-15x-2839512cd88e-1", "provenance": { "source": "dz/Document/dz-15x-2839512cd88e-1", "method": "EXTRACTED", "capturedAt": "2026-11-30T09:00:49Z" }, "excerpt": "Sprejeto besedilo, str. 12, preverjeno ob sliki: 29. člen »V 5. členu se sedmi, osmi, deveti, deseti in enajsti odstavek črtajo.«" },
       {
         "id": "E-NALOGA",
         "kind": "TESTIMONY",
@@ -186,6 +191,10 @@
       }
     ],
     "bearings": [
+      { "evidence": "E-PREDLOG-28", "proposition": "P-29-SEDMI", "stance": "SUPPORTS" },
+      { "evidence": "E-NSI-K28", "proposition": "P-29-SEDMI", "stance": "SUPPORTS" },
+      { "evidence": "E-SPREJETO-29", "proposition": "P-29-SEDMI", "stance": "SUPPORTS" },
+      { "evidence": "E-POROCILO-ODLOCITVE", "proposition": "P-29-SEDMI", "stance": "SUPPORTS", "note": "Odbor je sprejel amandma PS NSi, SLS, FOKUS k 28. členu predloga." },
       { "evidence": "E-POROCILO-ODLOCITVE", "proposition": "P-ODBOR-SPREJEL", "stance": "SUPPORTS", "note": "Poročilo je zapis odločitev odbora; seznam prepisan s strani 5, preverjene ob sliki." },
       { "evidence": "E-POROCILO-SEJA", "proposition": "P-ODBOR-GLASOVANJE", "stance": "SUPPORTS", "note": "Strani 4 in 6, prepoznano besedilo." },
       { "evidence": "E-POROCILO-SEJA", "proposition": "P-ZPS-NA-ODBORU", "stance": "SUPPORTS", "note": "Povzetek ZPS v poročilu odbora, ne besedilo ZPS same." },
@@ -229,6 +238,7 @@
     "P-ODBOR-GLASOVANJE": "TARGET",
     "P-ZPS-NA-ODBORU": "TARGET",
     "P-IZVOR-18": "TARGET",
+    "P-29-SEDMI": "TARGET",
     "P-ROKI": "TARGET",
     "P-SEJA-DZ": "TARGET",
     "P-OBRAZLOZITVE-ZPS": "TARGET",
@@ -274,6 +284,7 @@
   ],
   "answer": [
     { "proposition": "P-IZVOR-18" },
+    { "proposition": "P-29-SEDMI" },
     { "proposition": "P-ODBOR-SPREJEL" },
     { "proposition": "P-ODBOR-GLASOVANJE" },
     { "proposition": "P-ROKI" },

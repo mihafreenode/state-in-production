@@ -75,7 +75,7 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   article (19 substantive changes; article 29 was found later, see `evidence/bill-vs-adopted.md`). `evidence/structural-integrity.md` holds the
   reference check. `evidence/amendment-provenance.md` is a first mechanical pass over the
   committee amendments.
-- `model/amendment-inquiry.json` is the semantic-core inquiry tracing 18 of the 19 substantive
+- `model/amendment-inquiry.json` is the semantic-core inquiry tracing all 19 substantive
   changes to their amendments, decisions and stated reasons, with five Legislative
   Service objections followed to the adopted text; `evidence/amendment-tracing.md`
   summarises it. The inquiry declares `language: sl/sl`, so every answer sentence is a
@@ -94,8 +94,7 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   dynamic results. `evidence/cap-study.md` places the 7,500 EUR cap in the SURS pay
   distribution by occupation (`analysis/cap-occupations.mjs`, `tools/px.mjs` reads SiStat
   tables). `evidence/constitutional-court.md` summarises U-I-106/26. `evidence/change-manifest.md` (+ `.csv`, checked by
-  `tools/manifest.mjs`) records all 63 articles. Next: trace article 29 in the
-  amendment inquiry; verify the four unreconciled index notes in the manifest;
+  `tools/manifest.mjs`) records all 63 articles. Next: verify the four unreconciled index notes in the manifest;
   the dependency graph (a cross-scope dependency review is under way), interest groups,
   the literature for the cap and the engineering chapter, then synthesis.
 - No conclusions of the research yet, no deliverables.
