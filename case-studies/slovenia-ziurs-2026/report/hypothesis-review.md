@@ -1,0 +1,219 @@
+# Pregled hipotez (rezultat E)
+
+**English abstract.** The assignment set ten hypotheses to be tested, including against evidence
+that could refute them. This review states for each what the evidence collected so far supports,
+what contradicts it, and what remains uncertain. It distinguishes empirical findings, model results,
+legal findings and our own analytical judgments.
+
+| | verdict |
+| --- | --- |
+| **H4** (the cap misses typical engineers) | supported for the typical engineer, not for the top earners within those occupations |
+| **H2** (legitimate measures, not a coherent strategy) | largely supported |
+| **H6** (bundling adds risk) | supported, though not proven to be caused by bundling as such |
+| **H3** (fiscal scale disproportionate to development effects) | supported in the sense that no Fiscal Council simulation recovers the cost; "disproportionate" remains a value judgment |
+| **H1** (no long-term breakthrough) | supported by the size of the modelled growth effects, with wide model uncertainty |
+| **H7** (small-change principles partly transferable) | supported with explicit limits |
+| **H10** (stability and predictability as development factors) | supported by expert assessment, not by causal evidence |
+| **H5** (resembles a political programme) | partly supported: at least one measure is a coalition-agreement measure enacted early |
+| **H8** (precedent) | not testable yet |
+| **H9** (personal gain is a poor welfare measure) | a conceptual claim that the evidence can illustrate but not settle |
+
+Several findings favour the proposers:
+- the direction of some measures matches IMAD's recommendations;
+- foreign high earners respond strongly to taxes;
+- the cap removes contributions above the point where pension rights stop growing;
+- the Constitutional Court accepts that the choice of legislative technique is within the
+  legislature's discretion.
+
+Stanje: 30. 11. 2026. Ta pregled je sinteza. Vsaka trditev se sklicuje na dokument v `evidence/`, kjer
+so viri in strani. Kjer pišemo »lastni sklep«, gre za presojo raziskave, ne za ugotovitev vira.
+Pregled je narejen po adversarialnem pregledu ugotovitev
+([`../evidence/reviews/2026-11-30-adversarial-review.md`](../evidence/reviews/2026-11-30-adversarial-review.md)).
+
+## H1: ZIURS kljub imenu ne predstavlja pomembnega dolgoročnega razvojnega preboja
+
+**Za.**
+- Fiskalni svet v simulacijah z multiplikatorji ocenjuje, da bi bil realni BDP po desetih letih
+  višji za okoli 0,9 % (razpon 0,2–1,6 %). Model QUEST daje okoli 0,2 %. Model SVAR ob prilagajanju
+  izdatkov kaže padec BDP. To so rezultati modelov ([`fiscal-estimates.md`](../evidence/fiscal-estimates.md)).
+- UMAR kot ključni zaviralec razvoja navaja nizko produktivnost in zaostanek pri naložbah podjetij,
+  zlasti v neopredmetena sredstva. Največji ukrepi ZIURS so razbremenitve dohodka in prispevkov ter
+  znižanje DDV, ne naložbe ali produktivnost ([`development-baseline.md`](../evidence/development-baseline.md)).
+- ZPS je na seji odbora opozorila, da zakon kljub oznaki »interventni« po vsebini tega ne odraža
+  ([`engineering-principles.md`](../evidence/engineering-principles.md), poročilo odbora, str. 3).
+
+**Proti.**
+- UMAR priporoča nižje prispevke za socialno varnost in davčne spodbude za delo po izpolnitvi
+  upokojitvenih pogojev. ZIURS gre v obeh primerih v to smer.
+- Fiskalni svet sam navaja višje multiplikatorje iz literature in za Slovenijo dolgoročni
+  multiplikator davka na dohodek iz dela -1,4. Pri teh vrednostih bi bili dinamični učinki precej
+  večji od povprečja, ki ga uporablja.
+- »Razvojni preboj« ni opredeljen merljivo. Ali 0,9 % BDP v desetih letih šteje za pomembno, je
+  vprašanje merila.
+
+**Negotovost.** Modeli se med seboj razlikujejo celo v predznaku učinka na BDP. Lastni sklep:
+hipotezo podpira velikost modeliranih učinkov, ne pa dokazi o dejanskih učinkih, ki jih še ni.
+
+## H2: posamezni ukrepi imajo lahko koristi, kombinacija pa ni koherentna razvojna strategija
+
+**Za.**
+- Analiza odvisnosti: 63 členov tvori 14 sklopov. Pravne odvisnosti so le znotraj sklopov, med njimi
+  le skupne blagajne in skupni cilji ([`dependencies.md`](../evidence/dependencies.md)). Ukrepi
+  segajo od kapice in pokojnin do DDV, zdravstva in gostinstva.
+- Ukrepi so v razmerju do UMAR-jeve diagnoze različno usmerjeni. Nekateri gredo v smer njegovih
+  priporočil, drugi proti njim, npr. znižanje davkov na potrošnjo ob priporočilu, naj se njihov
+  delež poveča.
+- Ista interesna skupina pogosto podpira en ukrep in nasprotuje drugemu
+  ([`stakeholder-positions.md`](../evidence/stakeholder-positions.md)).
+
+**Proti.**
+- Predlagatelji navajajo skupni cilj: razbremenitev dela in gospodarstva ter večjo konkurenčnost
+  (poročilo odbora, str. 2–4). Koherentnost je lahko politična (program), ne pravna.
+- Več ukrepov ima legitimne cilje, ki jih podpirajo strokovni viri, npr. ohranjanje starejših na trgu
+  dela (UMAR).
+
+**Negotovost.** Kaj je »koherentna razvojna strategija«, je vprašanje opredelitve. Lastni sklep:
+pravno in operativno zakon ni enota. Kot politični paket je lahko koherenten.
+
+## H3: javnofinančni obseg je lahko nesorazmeren s pričakovanimi razvojnimi učinki
+
+**Za.**
+- Statični učinek po Fiskalnem svetu je 1.195 mio EUR v letu 2027 (1,48 % BDP).
+- V nobeni simulaciji Fiskalnega sveta povratni učinki stroška ne pokrijejo v celoti. V povprečju
+  ga pokrijejo okoli četrtino kratkoročno in okoli polovico v desetih letih. Dolg je čez deset let
+  v povprečju višji za dobrih 8 o. t. BDP.
+- Skupaj z ovrednotenimi ukrepi koalicijske pogodbe bi se primanjkljaj lahko povečal na okoli 5,5
+  do 6,5 % BDP ([`fiscal-estimates.md`](../evidence/fiscal-estimates.md)).
+
+**Proti.**
+- Statični znesek vključuje začasne ukrepe (DDV na energente) in ni trajni letni strošek.
+- Ocena ne upošteva, da država kot delodajalec plača manj prispevkov.
+- Pri višjih multiplikatorjih bi se povrnilo več kot polovica stroška.
+- Ocena predlagateljev je bistveno nižja, a večinoma zato, ker ne zajame polne pokojnine ob delu.
+
+**Negotovost.** »Nesorazmerno« je vrednostna sodba. Dejstvo je, da noben model Fiskalnega sveta
+ne kaže samofinanciranja. Lastni sklep: hipoteza je podprta v ožjem smislu, da so razvojni učinki
+po vseh ocenah manjši od javnofinančnega stroška.
+
+## H4: razvojna kapica slabo cilja tipične inženirske in raziskovalne kadre
+
+**Za.** Oktobra 2025 je nad 7.500 EUR zaslužilo 1,34 % zaposlenih. Pri inženirjih strojništva,
+elektrotehnike in elektronike, razvijalcih programske opreme in sistemskih analitikih je prag med
+90. in 99. percentilom skupine, pri 2,0- do 2,4-kratniku mediane
+([`cap-study.md`](../evidence/cap-study.md)).
+
+**Proti.**
+- V vsaki od teh skupin je nad pragom vsaj 1 %. Gre za najbolje plačani rep, na katerega meri
+  argument zagovornikov.
+- Prag je nominalen. Z rastjo plač se bo krog upravičencev širil; Fiskalni svet za leto 2027
+  ocenjuje skoraj 22 tisoč upravičencev.
+- Nad najvišjo pokojninsko osnovo (5.159,12 EUR) prispevki ne povečujejo pravic. Kapica ta del
+  zmanjša, kar je mogoč argument ekvivalence.
+
+**Negotovost.**
+- Števila upravičencev po poklicih ni. Kdo je večina upravičencev, ni ugotovljeno.
+- Empirična literatura kaže velik odziv lokacije na davke pri tujcih in majhnega pri domačih.
+  ZIURS kapice ne omeji na prišleke.
+
+Lastni sklep: hipoteza je podprta za tipičnega inženirja, ne za najbolje plačane v teh poklicih.
+
+## H5: zakon je po strukturi bolj podoben političnemu programu kot zaključeni sistemski reformi
+
+**Za.**
+- Zakon spreminja deset zakonov s področij brez pravnih vezi med sklopi.
+- Vložila ga je skupina poslancev (prvopodpisani Janez Cigler Kralj, Franc Križan, Zoran
+  Stevanović), ko je vlada opravljala tekoče posle ([`timeline.md`](../evidence/timeline.md)).
+- Fiskalni svet navaja, da koalicijska pogodba (KP26) izrecno napoveduje socialno kapico pri
+  2,5-kratniku povprečne plače. Kapica v ZIURS je torej ukrep koalicijske pogodbe, uveden prek
+  interventnega zakona ([`fiscal-estimates.md`](../evidence/fiscal-estimates.md)).
+
+**Proti.** Zakon vsebuje tudi podrobne sistemske rešitve, npr. dvojni status in 119.a ZDR-1, ki so
+več kot programska napoved.
+
+**Negotovost.** Koalicijska pogodba ni zajeta, zato celotne primerjave ni. Lastni sklep: podprto za
+kapico, za ostalo neugotovljeno.
+
+## H6: združevanje heterogenih sprememb ustvarja dodatna institucionalna in operativna tveganja
+
+**Za.** Popis sprememb je našel ([`change-manifest.md`](../evidence/change-manifest.md)):
+- fiksne datume, ki jih je prehitel referendum, npr. kapico od 1. 7. 2026;
+- vrzeli pri uživalcih pokojnine, ki delajo, in pri vdovski pokojnini;
+- morebitno neskladje v ZDOsk-1 in mogočo napako v 145.a členu ZPIZ-2;
+- zastarel sklic v 41. členu in redakcijske spremembe po glasovanju.
+
+Ustavno sodišče je ugotovilo, da je združitev vsebin ogrozila pravico do referenduma
+([`constitutional-court.md`](../evidence/constitutional-court.md)). Sedem členov ima visoko
+zahtevnost izvedbe.
+
+**Proti.**
+- Več teh napak bi se lahko zgodilo tudi v ločenih zakonih: datumi bi bili prehiteni tudi pri
+  ločenem zakonu, ki bi bil predmet referenduma.
+- Primerjave z ločenimi zakoni ni.
+- Ustavno sodišče je potrdilo, da je izbira tehnike noveliranja načeloma v polju presoje
+  zakonodajalca.
+
+**Negotovost.** Lastni sklep: tveganja so dokazana. Da jih povzroča prav združitev, ni dokazano,
+razen pri referendumu, kjer je vzročna zveza pravna.
+
+## H7: načela majhnih, neodvisno preverljivih sprememb so vsaj deloma prenosljiva
+
+**Za.** Inženirski viri utemeljujejo majhne in ločene spremembe s preglednostjo, možnostjo umika in
+jasnim pripisovanjem učinkov. Nujne spremembe naj bodo majhne in naknadno pregledane
+([`engineering-principles.md`](../evidence/engineering-principles.md)). Pri ZIURS:
+- združitev je zmanjšala granularnost končne odločitve, tako v DZ kot na referendumu;
+- zakon nima določbe o vrednotenju učinkov (lastno opažanje).
+
+**Proti in meje.**
+- Dokazi v inženirstvu so večinoma praktične smernice in korelacijske raziskave, ne merjenja na
+  zakonodaji.
+- Pripisovanje učinkov oteži hkratna uveljavitev, ne samo združitev v en zakon.
+- Kanarčka in umika v pravu večinoma ni mogoče uporabiti enako.
+
+**Negotovost.** Lastni sklep: podprto za načela, ki zadevajo granularnost odločanja, nujnost in
+spremljanje. Analogija s testiranjem in umikom ima omejeno veljavo.
+
+## H8: toleriranje obsežne omnibusne interventne zakonodaje lahko ustvari neželene precedense
+
+**Za.** UMAR ugotavlja, da se minimalni standardi sodelovanja javnosti pogosto ne spoštujejo
+(str. 191, 205; [`development-baseline.md`](../evidence/development-baseline.md)). ZIURS je bil po
+rednem postopku sprejet v času, primerljivem z nujnimi postopki ([`timeline.md`](../evidence/timeline.md)).
+
+**Proti.**
+- Ustavno sodišče je referendum dopustilo in postavilo merilo, da mora biti omnibus utemeljena
+  izjema. To je precedens v nasprotni smeri.
+- UMAR navaja, da se je delež zakonov po nujnem postopku v zadnjih dveh letih zmanjšal (str. 191,
+  205), torej trend pred ZIURS ni bil v smeri vse več izrednih postopkov.
+
+**Negotovost.** Ravnanje prihodnjih vlad še ni opazljivo. Hipoteze zdaj ni mogoče preizkusiti.
+
+## H9: neposredna osebna finančna korist ni ustrezno merilo celotne dolgoročne blaginje
+
+**Za.**
+- Vlada ocenjuje razbremenitev potrošnika pri nižjem DDV na hrano na okoli 3 EUR na mesec.
+- Fiskalni svet opozarja, da bi bilo treba poslabšanje javnih financ nasloviti s kompenzacijskimi
+  ukrepi, ki lahko posežejo v javne storitve ([`fiscal-estimates.md`](../evidence/fiscal-estimates.md)).
+
+**Proti.** Večja gospodarska dinamika lahko dolgoročno izboljša javne storitve. Modeli Fiskalnega
+sveta kažejo pozitiven, a majhen učinek na BDP.
+
+**Negotovost.** Hipoteza je konceptualna. Analiza porazdelitve učinkov po gospodinjstvih še ni
+narejena. Lastni sklep: dokazi ponazarjajo napetost med osebno koristjo in javnimi viri, ne
+odločijo pa o njej.
+
+## H10: stabilnost institucij, predvidljivost in kakovost upravljanja sprememb so samostojni razvojni dejavniki
+
+**Za.** UMAR ugotavlja, da se institucionalna konkurenčnost slabša in da podjetja kot ključno
+navajajo predvidljivost. Priporoča predvidljiv regulativni in davčni okvir
+([`development-baseline.md`](../evidence/development-baseline.md)).
+
+**Proti.** To je ocena strokovne institucije in rezultat anket, ne vzročni dokaz o vplivu na razvoj.
+
+**Negotovost.** Lastni sklep: podprto kot strokovna ocena; vzročnost ni dokazana.
+
+## Kaj manjka za trdnejše sklepe
+
+- Koalicijska pogodba (H5) in material zagovornikov za referendum.
+- Stališča delodajalskih organizacij in ekonomistov, naklonjenih davčnim razbremenitvam.
+- Viri OECD, Evropske komisije, IMF in Banke Slovenije (H1, H3).
+- Analiza porazdelitve učinkov po gospodinjstvih (H9).
+- Primerjava z drugimi omnibus zakoni (H6, H8).

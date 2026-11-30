@@ -40,7 +40,8 @@ politične odločitve. Celotna naloga je shranjena dobesedno:
 
 | | stanje |
 | --- | --- |
-| Sklepi raziskave | še ni |
+| [Pregled hipotez](report/hypothesis-review.md) | prvi sintezni rezultat: za vsako od H1–H10 dokazi za in proti ter preostala negotovost |
+| Sklepi raziskave | v nastajanju |
 | Poročilo, povzetek, članek | še ni |
 | [Popis sprejetega besedila po členih](evidence/README.md) | 63 členov: kaj vsak določa, katero določbo spreminja in od kdaj velja |
 | [Primerjava predloga in sprejetega besedila](evidence/bill-vs-adopted.md) | predlog je imel 59 členov, sprejeti zakon 63; popisanih je 19 vsebinskih sprememb med postopkom |
