@@ -44,6 +44,7 @@ politične odločitve. Celotna naloga je shranjena dobesedno:
 | Poročilo, povzetek, članek | še ni |
 | [Popis sprejetega besedila po členih](evidence/README.md) | 63 členov: kaj vsak določa, katero določbo spreminja in od kdaj velja |
 | [Primerjava predloga in sprejetega besedila](evidence/bill-vs-adopted.md) | prvi korak: predlog je imel 59 členov, sprejeti zakon 63; kje se besedili razlikujeta |
+| [Strukturna celovitost besedila](evidence/structural-integrity.md) | strojno preverjeni notranji sklici; ena potrjena redakcijska napaka (sklic v 41. členu) |
 | [Zbrani viri](sources/README.md) | 107 virov, med njimi celoten zakonodajni spis Državnega zbora |
 
 Popis pove, kaj v zakonu piše. O učinkih še ne pove ničesar.

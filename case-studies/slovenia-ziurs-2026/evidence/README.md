@@ -13,6 +13,7 @@ not been compared.
 | datoteka | vsebina | vrsta trditev |
 | --- | --- | --- |
 | [`ziurs-adopted-articles.csv`](ziurs-adopted-articles.csv) | strukturni popis sprejetega besedila, vrstica na člen | preverjeno dejstvo: kaj piše v besedilu |
+| [`structural-integrity.md`](structural-integrity.md) | strojno preverjanje notranjih sklicev; sklic v 41. členu izsleden skozi tri besedila | opažanja, potrjena napaka in odprta vprašanja so ločeni |
 | [`bill-vs-adopted.md`](bill-vs-adopted.md) | strukturna primerjava predloga in sprejetega besedila | dejstva o obeh besedilih; lastni sklepi so označeni |
 
 Vir vseh vrstic: `dz-15x-2839512cd88e-1`, »Besedilo zakona poslano Državnemu svetu«, DZ,

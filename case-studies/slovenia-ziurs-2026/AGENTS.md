@@ -51,6 +51,7 @@ node ../../tools/rights-register.mjs --apply          # reclassify after capturi
 node ../../tools/check-articles.mjs sources/files/dz-15x-2839512cd88e-1.pdf evidence/ziurs-adopted-articles.csv data/derived/ziurs-adopted-article-pages.csv
 node ../../tools/ocr.mjs --scans                      # recognise scanned sources
 node tools/compare-bill.mjs                           # bill against adopted text, per article
+node tools/check-references.mjs                       # the act's references to its own articles
 ```
 
 ## Status, 30 November 2026
