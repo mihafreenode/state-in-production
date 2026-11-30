@@ -4,7 +4,7 @@
   "parties": {
     "ASKER": ["owner"],
     "KNOWLEDGE": [],
-    "TARGET": ["dz"]
+    "TARGET": ["dz", "ul"]
   },
   "model": {
     "concepts": [
@@ -60,7 +60,10 @@
       { "id": "P-NAMENOMA-SPREJETO", "kind": "STATEMENT", "statement": "Sprejeti 38. člen v prvem odstavku 87. člena ZZVZZ namen veže na ravnanje delodajalca, novi drugi odstavek pa se konča s stavkom »Če je povzročena škoda nastala namenoma, jo v celoti povrne delodajalec.«", "about": ["ZZVZZ87", "SprejetoBesedilo"] },
       { "id": "P-VLADA-ZGOS", "kind": "STATEMENT", "statement": "Vlada je začasni neuporabi ZGos-1 nasprotovala zaradi pravne in poslovne negotovosti, izgube pravne podlage za že sprejete občinske akte in zamude pri izvajanju Uredbe (EU) 2024/1028.", "about": ["Vlada", "ZGos1"] },
       { "id": "P-UREDBA-32", "kind": "STATEMENT", "statement": "Vlada v mnenju navaja Uredbo o metodologiji za določitev občin z visokim tveganjem negativnih vplivov kratkotrajnega najema za leti 2027 in 2028 kot objavljeno v »Uradni list RS, št. 32/26«.", "about": ["Vlada", "UredbaSTR"] },
-      { "id": "P-UREDBA-321", "kind": "STATEMENT", "statement": "Sprejeti 45. člen in amandma k 42. členu navajata isto uredbo kot objavljeno v »Uradni list RS, št. 321/26«.", "about": ["UredbaSTR", "SprejetoBesedilo", "Amandma"] }
+      { "id": "P-UREDBA-321", "kind": "STATEMENT", "statement": "Sprejeti 45. člen in amandma k 42. členu navajata isto uredbo kot objavljeno v »Uradni list RS, št. 321/26«.", "about": ["UredbaSTR", "SprejetoBesedilo", "Amandma"] },
+      { "id": "P-UREDBA-OBJAVA", "kind": "STATEMENT", "statement": "Uredba o metodologiji za določitev občin z visokim tveganjem negativnih vplivov kratkotrajnega najema za leti 2027 in 2028 je objavljena v Uradnem listu RS z oznako »ŠT. 321/2026« z dne 17. 4. 2026.", "about": ["UredbaSTR"] },
+      { "id": "P-UL-32", "kind": "STATEMENT", "statement": "Uradni list RS z oznako »ŠT. 32/2026« z dne 6. 3. 2026 je objava Zakona o spremembah in dopolnitvah ZPZR (ZPZR-A), ne uredbe o kratkotrajnem najemu.", "about": ["UredbaSTR"] },
+      { "id": "P-UREDBA-SKLIC", "kind": "STATEMENT", "statement": "Navedba »321/26« v sprejetem 45. členu ustreza objavi uredbe; navedba »32/26« v mnenju Vlade kaže na drugo objavo.", "about": ["UredbaSTR", "SprejetoBesedilo", "MnenjeVlade"] }
     ],
     "evidence": [
       { "id": "E-VLADA", "kind": "OBSERVATION", "anchor": "dz/Opinion/dz-15x-59cf07104085-2", "revision": "dz-15x-59cf07104085-2", "provenance": { "source": "dz/Document/dz-15x-59cf07104085-2", "method": "EXTRACTED", "capturedAt": "2026-11-30T09:00:16Z" }, "excerpt": "Mnenje Vlade, 7. 5. 2026, 51 strani, besedilna plast dokumenta iz urejevalnika besedil: str. 11 (U-I-43/24-17), 12–14 (najemnine; str. 14, preverjena ob sliki: »Vlada oba ukrepa ocenjuje za neprimerna, neučinkovita in ustavnopravno sporna«), 15–18 (kapica), 18–22 in 30–34 (dvojni status, 119.a ZDR-1, Konvencija MOD št. 158, MESL, 54. in 55. člen ZDR-1), 22–29 (145.a ZPIZ-2; str. 27 in 28 preverjeni ob sliki), 29–30 (ZDOsk-1), 34–37 (DDV na živila, sladkor), 37–39 (DDV za energente), 39–44 (ZZDej, str. 43 lastni zaposleni), 44–46 (ZZVZZ; str. 46, preverjena ob sliki: »Dikcija »če povzročena škoda ni nastala namenoma« je neustrezna«), 47–51 (ZGos-1; str. 48 preverjena ob sliki: »Uradni list RS, št. 32/26«); str. 51, preverjena ob sliki: predloga »ne podpira in meni, da ni primeren za nadaljnjo obravnavo«." },
@@ -70,6 +73,8 @@
       { "id": "E-AMANDMAJI", "kind": "OBSERVATION", "anchor": "dz/Amendment/dz-15x-37343fba1187-1", "revision": "dz-15x-37343fba1187-1", "provenance": { "source": "dz/Document/dz-15x-37343fba1187-1", "method": "EXTRACTED", "capturedAt": "2026-11-30T09:00:08Z" }, "excerpt": "Amandmaji PS NSi, SLS, FOKUS z obrazložitvami, prepoznano besedilo: k 2. členu nov štirinajsti odstavek, »sledi mnenju ZPS k 8. členu ter odločitvi Ustavnega sodišča RS, št. U-I-43/24-17«; k 22. členu »da se ta prispevek ne plačuje iz sredstev ZPIZ«; k 32. členu pogoji za lastne zaposlene, »S tem se ohranjajo varovalke«; k 37. členu pooblastilo Vladi zaradi nepredvidljivosti trga in cen energentov; k 42. členu »(Uradni list RS, št. 321/26)«." },
       { "id": "E-SPREJETO", "kind": "OBSERVATION", "anchor": "dz/Act/dz-15x-2839512cd88e-1", "revision": "dz-15x-2839512cd88e-1", "provenance": { "source": "dz/Document/dz-15x-2839512cd88e-1", "method": "EXTRACTED", "capturedAt": "2026-11-30T09:00:49Z" }, "excerpt": "Sprejeto besedilo, besedilna plast: str. 5, 4. člen (15 %, 5 %, 114. člen ZDoh-2); str. 9, preverjeno ob sliki: 145.a(1) »določi največ v višini 45 % minimalne letne plače«; str. 10, 22. člen (od pokojnin se prispevek ne obračunava in ne plačuje); str. 10–11, 119.a(1) po tretjem ali četrtem odstavku 27. člena ZPIZ-2; str. 11, 25. člen »beli sladkor«; str. 14, 53.c (pogoji veljajo tudi za lastne zaposlene); str. 15, preverjeno ob sliki: »Če je povzročena škoda nastala namenoma, jo v celoti povrne delodajalec.«; str. 16, 40. člen »lahko Vlada … s sklepom«; str. 18, preverjeno ob sliki: 45. člen »(Uradni list RS, št. 321/26)«." },
       { "id": "E-PRIMERJAVA", "kind": "OBSERVATION", "anchor": "dz/Comparison/bill-adopted", "revision": "dz-15x-2839512cd88e-1", "provenance": { "source": "dz/Document/dz-15x-2839512cd88e-1", "method": "EXTRACTED", "capturedAt": "2026-11-30T09:00:49Z" }, "excerpt": "Primerjava predloga in sprejetega besedila po členih (evidence/ziurs-changes-in-procedure.csv, tools/compare-bill.mjs): 14. člen (kapica) brez razlik; pri 4. členu je spremenjen le pogoj glede stanovanjske hiše, stopnji nespremenjeni; pri 24. členu črtano nadaljevanje »za določen ali nedoločen čas« (slika str. 40 predloga)." },
+      { "id": "E-UL-321", "kind": "OBSERVATION", "anchor": "ul/Gazette/ul-2026-321-uredba-kratkotrajni-najem", "revision": "ul-2026-321-uredba-kratkotrajni-najem", "provenance": { "source": "ul/Document/ul-2026-321-uredba-kratkotrajni-najem", "method": "EXTRACTED", "capturedAt": "2026-11-30T13:43:10Z" }, "excerpt": "Str. 1, glava preverjena ob sliki strani: »URADNI LIST REPUBLIKE SLOVENIJE«, »ŠT. 321/2026«, »Z DNE 17. 4. 2026«, »2026-01-0981«; naslov: »Uredbo o metodologiji za določitev občin z visokim tveganjem negativnih vplivov kratkotrajnega najema za leti 2027 in 2028«." },
+      { "id": "E-UL-32", "kind": "OBSERVATION", "anchor": "ul/Gazette/ul-2026-32-zpzr-a", "revision": "ul-2026-32-zpzr-a", "provenance": { "source": "ul/Document/ul-2026-32-zpzr-a", "method": "EXTRACTED", "capturedAt": "2026-11-30T13:43:10Z" }, "excerpt": "Str. 1, glava preverjena ob sliki strani: »ŠT. 32/2026«, »Z DNE 6. 3. 2026«, »2026-01-0692«; naslov: Zakon o spremembah in dopolnitvah Zakona o pravici do zimskega regresa ter prenovi ugotavljanja davčne osnove z upoštevanjem normiranih odhodkov (ZPZR-A)." },
       { "id": "E-ISKANJE-VLADA", "kind": "SEARCH", "anchor": "dz/Search/amendment-rationales-government", "revision": "dz-15x-37343fba1187-1", "provenance": { "source": "dz/Document/dz-15x-37343fba1187-1", "method": "EXTRACTED", "capturedAt": "2026-11-30T09:00:08Z" }, "excerpt": "Iskanje »vlad« in »mnenj« v prepoznanem besedilu: vse omembe mnenja se nanašajo na mnenje ZPS; Vlada se pojavi le kot nosilka pooblastila pri energentih, kot zgled pooblastila pri RTV prispevku in kot izdajateljica uredbe pri ZGos-1.", "enumeration": { "set": "prepoznano besedilo amandmajev PS NSi, SLS, FOKUS z obrazložitvami (dz-15x-37343fba1187-1) in sprememb amandmajev z dne 7. 5. 2026 (dz-15x-006b1ead298d-1, dz-15x-06a84c61aae7-1, dz-15x-94f47eb7c618-1)", "by": "TEXT" } }
     ],
     "bearings": [
@@ -111,7 +116,13 @@
       { "evidence": "E-VLADA", "proposition": "P-VLADA-ZGOS", "stance": "SUPPORTS", "note": "Str. 47–51." },
       { "evidence": "E-VLADA", "proposition": "P-UREDBA-32", "stance": "SUPPORTS", "note": "Str. 48, slika." },
       { "evidence": "E-SPREJETO", "proposition": "P-UREDBA-321", "stance": "SUPPORTS", "note": "Str. 18, slika." },
-      { "evidence": "E-AMANDMAJI", "proposition": "P-UREDBA-321", "stance": "SUPPORTS" }
+      { "evidence": "E-AMANDMAJI", "proposition": "P-UREDBA-321", "stance": "SUPPORTS" },
+      { "evidence": "E-UL-321", "proposition": "P-UREDBA-OBJAVA", "stance": "SUPPORTS" },
+      { "evidence": "E-UL-32", "proposition": "P-UL-32", "stance": "SUPPORTS" },
+      { "evidence": "E-UL-321", "proposition": "P-UREDBA-SKLIC", "stance": "SUPPORTS", "note": "Oznaka objave uredbe je 321/2026." },
+      { "evidence": "E-UL-32", "proposition": "P-UREDBA-SKLIC", "stance": "SUPPORTS", "note": "Oznaka 32/2026 pripada ZPZR-A." },
+      { "evidence": "E-SPREJETO", "proposition": "P-UREDBA-SKLIC", "stance": "SUPPORTS", "note": "45. člen, str. 18, slika." },
+      { "evidence": "E-VLADA", "proposition": "P-UREDBA-SKLIC", "stance": "SUPPORTS", "note": "Mnenje, str. 48, slika." }
     ]
   },
   "scopes": {
@@ -126,11 +137,12 @@
     "P-VLADA-ENERGENTI": "TARGET", "P-ENERGENTI-POOBLASTILO": "TARGET",
     "P-VLADA-53C": "TARGET", "P-53C-LASTNI": "TARGET",
     "P-VLADA-NAMENOMA": "TARGET", "P-NAMENOMA-SPREJETO": "TARGET",
-    "P-VLADA-ZGOS": "TARGET", "P-UREDBA-32": "TARGET", "P-UREDBA-321": "TARGET"
+    "P-VLADA-ZGOS": "TARGET", "P-UREDBA-32": "TARGET", "P-UREDBA-321": "TARGET",
+    "P-UREDBA-OBJAVA": "TARGET", "P-UL-32": "TARGET", "P-UREDBA-SKLIC": "TARGET"
   },
   "questions": [
     { "id": "Q-145A", "text": "Kolikšna je zavarovalna osnova po sprejetem 145.a členu ZPIZ-2: 45 % mesečne minimalne plače, kot izhaja iz obrazložitve amandmaja, ali največ 45 % minimalne letne plače, kot se glasi besedilo, in kaj pomeni beseda »največ« pri osnovi, ki je sicer odvisna od dobička?", "about": ["ZPIZ145a", "P-145A-RAZLIKA"], "settledBy": "ZPIZ in FURS (način izvajanja), ministrstvo, pristojno za delo; dokončno sodišče", "exposedBy": ["E-AMANDMA-21", "E-SPREJETO", "E-VLADA"] },
-    { "id": "Q-UREDBA", "text": "V kateri številki Uradnega lista RS je objavljena Uredba o metodologiji za določitev občin z visokim tveganjem negativnih vplivov kratkotrajnega najema za leti 2027 in 2028: 32/26, kot navaja Vlada, ali 321/26, kot navaja sprejeti 45. člen?", "about": ["UredbaSTR", "P-UREDBA-32", "P-UREDBA-321"], "settledBy": "Uradni list RS (zajem objave uredbe)", "exposedBy": ["E-VLADA", "E-SPREJETO"] },
+    { "id": "Q-UREDBA", "text": "V kateri številki Uradnega lista RS je objavljena Uredba o metodologiji za določitev občin z visokim tveganjem negativnih vplivov kratkotrajnega najema za leti 2027 in 2028: 32/26, kot navaja Vlada, ali 321/26, kot navaja sprejeti 45. člen?", "about": ["UredbaSTR", "P-UREDBA-32", "P-UREDBA-321"], "settledBy": "Uradni list RS (zajem objave uredbe)", "exposedBy": ["E-VLADA", "E-SPREJETO"], "answeredBy": "P-UREDBA-SKLIC" },
     { "id": "Q-119A-MOD", "text": "Ali je prenehanje pogodbe o zaposlitvi po samem zakonu ob izpolnitvi pogojev za starostno pokojnino po sprejetem 119.a členu ZDR-1 skladno s 4. členom Konvencije MOD št. 158, 24. členom spremenjene Evropske socialne listine ter z Ustavo?", "about": ["ZDR119a", "P-VLADA-119A", "P-119A-SPREJETO"], "settledBy": "strokovnjak za delovno in ustavno pravo; dokončno Ustavno sodišče", "exposedBy": ["E-VLADA", "E-SPREJETO"] },
     { "id": "Q-NAMENOMA", "text": "Ali stavek »Če je povzročena škoda nastala namenoma« v 87. členu ZZVZZ pomeni isto kot namerna opustitev iz prvega odstavka, ali odpira drugačno razlago?", "about": ["ZZVZZ87", "P-NAMENOMA-SPREJETO"], "settledBy": "strokovnjak za odškodninsko pravo; sodna praksa", "exposedBy": ["E-VLADA", "E-SPREJETO"] }
   ],
@@ -145,7 +157,9 @@
     { "procedure": "V-MNENJE", "evidence": "E-VLADA" },
     { "procedure": "V-SLEDENJE", "evidence": "E-AMANDMA-21" },
     { "procedure": "V-SLEDENJE", "evidence": "E-SPREJETO" },
-    { "procedure": "V-ISKANJE", "evidence": "E-ISKANJE-VLADA" }
+    { "procedure": "V-ISKANJE", "evidence": "E-ISKANJE-VLADA" },
+    { "procedure": "V-UREDBA", "evidence": "E-UL-321" },
+    { "procedure": "V-UREDBA", "evidence": "E-UL-32" }
   ],
   "answer": [
     { "proposition": "P-VLADA-NE-PODPIRA" },
@@ -178,6 +192,9 @@
     { "proposition": "P-SLADKOR-OSTAL" },
     { "proposition": "P-VLADA-ZGOS" },
     { "proposition": "P-UREDBA-32" },
-    { "proposition": "P-UREDBA-321" }
+    { "proposition": "P-UREDBA-321" },
+    { "proposition": "P-UREDBA-OBJAVA" },
+    { "proposition": "P-UL-32" },
+    { "proposition": "P-UREDBA-SKLIC" }
   ]
 }

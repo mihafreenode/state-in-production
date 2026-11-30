@@ -14,7 +14,7 @@ nobene trditve. Ta stran zato ne povzema, kaj dokumenti pravijo.
 ## Javni in zasebni korpus
 
 V repozitoriju (`files/`) so samo viri, za katere je pravica do nadaljnje objave
-ugotovljena z razumno gotovostjo: 83 od 107. Preostalih 24 (stališča tretjih oseb v spisu
+ugotovljena z razumno gotovostjo: 85 od 109. Preostalih 24 (stališča tretjih oseb v spisu
 DZ in štiri spletne strani) je v zasebni lokalni mapi `local/`, ki je git ne sledi.
 Zanje repozitorij hrani vrstico manifesta in vrstico v [`rights.csv`](rights.csv).
 Manifest v stolpcu `path` navaja pot ob zajemu; ali je vir javen, pove `rights.csv`.
@@ -37,13 +37,13 @@ Ponovno izračuna sha256 vsake datoteke in ga primerja z manifestom.
 
 ## Kaj je zajeto
 
-Ob prvem zajemu 99 virov, 35 MB; pozneje dodanih 8 pravnih virov za pregled pravic (skupaj 107).
+Ob prvem zajemu 99 virov, 35 MB; pozneje dodanih 8 pravnih virov za pregled pravic in 2 objavi Uradnega lista za preverbo sklica (skupaj 109).
 
 | sklop | št. | id | opomba |
 | --- | --- | --- | --- |
 | Odprti podatki DZ, vsi predlogi zakonov mandata X | 1 | `dz-opendata-pz-20261130` | posnetek živega izvoza; iz njega je izpeljan indeks spisa |
 | Zakonodajni spis ZIURS, EPA 15-X: vse priloge | 86 | `dz-15x-*` | seznam v [`data/derived/dz-epa-0015-x-attachments.csv`](../data/derived/dz-epa-0015-x-attachments.csv) |
-| Uradni list RS | 2 | `ul-2026-771-*`, `ul-2026-1692-*` | sklep o nedopustnosti referenduma; odlok o razpisu referenduma |
+| Uradni list RS | 4 | `ul-2026-*` | sklep o nedopustnosti referenduma; odlok o razpisu referenduma; uredba o občinah z visokim tveganjem (321/2026) in ZPZR-A (32/2026), za preverbo sklica v 45. členu |
 | Ustavno sodišče | 1 | `usrs-u-i-106-26` | stran z odločbo |
 | Fiskalni svet | 5 | `fs-2026-*` | analiza ZIURS (september 2026), ocena koalicijske pogodbe (junij 2026), dva govora, stran objave |
 | Državni svet | 1 | `ds-2026-izredna-25-veto` | samo novica o seji, ne gradivo |

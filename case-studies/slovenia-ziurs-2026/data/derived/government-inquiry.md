@@ -29,8 +29,11 @@ Vse trditve poizvedbe z dokaznim statusom in izvorom dokazov. Dokazni status se 
 | `P-NI-SKLICA` | PREDMET | Obrazložitve amandmajev PS NSi, SLS, FOKUS in njihovih sprememb z dne 7. 5. 2026 se na mnenje Vlade ne sklicujejo; kadar se sklicujejo na mnenje, je to mnenje ZPS. | IZPELJANO | PREDMET | PREDMET |
 | `P-NORMIRANCI-AMANDMA` | PREDMET | Amandma k 2. členu je novemu 48. členu ZDoh-2 dodal štirinajsti odstavek, po katerem se pet mesecev zavarovanja šteje za izpolnjenih pri najmanj 41 % minimalnega letnega sklada ur, z obrazložitvijo, ki se sklicuje na mnenje ZPS in na odločbo U-I-43/24-17. | IZKAZANO | PREDMET | PREDMET |
 | `P-SLADKOR-OSTAL` | PREDMET | Sprejeti 25. in 26. člen ohranjata »beli sladkor« na seznamu živil s posebno nižjo stopnjo DDV. | IZKAZANO | PREDMET | PREDMET |
+| `P-UL-32` | PREDMET | Uradni list RS z oznako »ŠT. 32/2026« z dne 6. 3. 2026 je objava Zakona o spremembah in dopolnitvah ZPZR (ZPZR-A), ne uredbe o kratkotrajnem najemu. | IZKAZANO | PREDMET | PREDMET |
 | `P-UREDBA-32` | PREDMET | Vlada v mnenju navaja Uredbo o metodologiji za določitev občin z visokim tveganjem negativnih vplivov kratkotrajnega najema za leti 2027 in 2028 kot objavljeno v »Uradni list RS, št. 32/26«. | IZKAZANO | PREDMET | PREDMET |
 | `P-UREDBA-321` | PREDMET | Sprejeti 45. člen in amandma k 42. členu navajata isto uredbo kot objavljeno v »Uradni list RS, št. 321/26«. | IZKAZANO | PREDMET | PREDMET |
+| `P-UREDBA-OBJAVA` | PREDMET | Uredba o metodologiji za določitev občin z visokim tveganjem negativnih vplivov kratkotrajnega najema za leti 2027 in 2028 je objavljena v Uradnem listu RS z oznako »ŠT. 321/2026« z dne 17. 4. 2026. | IZKAZANO | PREDMET | PREDMET |
+| `P-UREDBA-SKLIC` | PREDMET | Navedba »321/26« v sprejetem 45. členu ustreza objavi uredbe; navedba »32/26« v mnenju Vlade kaže na drugo objavo. | IZKAZANO | PREDMET | PREDMET |
 | `P-VLADA-119A` | PREDMET | Vlada je ocenila, da bi prenehanje pogodbe o zaposlitvi po samem zakonu zaradi izpolnitve pogojev za starostno pokojnino nasprotovalo Konvenciji MOD št. 158, spremenjeni Evropski socialni listini in ZDR-1, in da je predlagano nadaljevanje delovnega razmerja za določen čas v neskladju s 54. in 55. členom ZDR-1. | IZKAZANO | PREDMET | PREDMET |
 | `P-VLADA-145A-KMETJE` | PREDMET | Vlada je opozorila, da bi se kmetom, ki so zavarovani za ožji obseg pravic (407. člen ZPIZ-2 in 7. člen prehodnih in končnih določb ZPIZ-2A), z osnovo v višini 45 % minimalne plače mesečni prispevki zvišali. | IZKAZANO | PREDMET | PREDMET |
 | `P-VLADA-145A-MESEC` | PREDMET | Vlada je zapisala, da je osnova, vezana na 45 % minimalne letne plače, veljavne v tekočem davčnem letu, preračunane na mesec, nejasna in neizvedljiva, ker se minimalna plača vedno določa za tekoči mesec in se za prispevke nikoli ne izračunava iz letnega zneska. | IZKAZANO | PREDMET | PREDMET |
@@ -75,10 +78,6 @@ Pojmi, na katere se nanašajo trditve:
   - o: ZPIZ145a, P-145A-RAZLIKA
   - kdo ali kaj lahko razreši vprašanje: ZPIZ in FURS (način izvajanja), ministrstvo, pristojno za delo; dokončno sodišče
   - razkrito z: E-AMANDMA-21, E-SPREJETO, E-VLADA
-- `Q-UREDBA` V kateri številki Uradnega lista RS je objavljena Uredba o metodologiji za določitev občin z visokim tveganjem negativnih vplivov kratkotrajnega najema za leti 2027 in 2028: 32/26, kot navaja Vlada, ali 321/26, kot navaja sprejeti 45. člen?
-  - o: UredbaSTR, P-UREDBA-32, P-UREDBA-321
-  - kdo ali kaj lahko razreši vprašanje: Uradni list RS (zajem objave uredbe)
-  - razkrito z: E-VLADA, E-SPREJETO
 - `Q-119A-MOD` Ali je prenehanje pogodbe o zaposlitvi po samem zakonu ob izpolnitvi pogojev za starostno pokojnino po sprejetem 119.a členu ZDR-1 skladno s 4. členom Konvencije MOD št. 158, 24. členom spremenjene Evropske socialne listine ter z Ustavo?
   - o: ZDR119a, P-VLADA-119A, P-119A-SPREJETO
   - kdo ali kaj lahko razreši vprašanje: strokovnjak za delovno in ustavno pravo; dokončno Ustavno sodišče
@@ -87,6 +86,10 @@ Pojmi, na katere se nanašajo trditve:
   - o: ZZVZZ87, P-NAMENOMA-SPREJETO
   - kdo ali kaj lahko razreši vprašanje: strokovnjak za odškodninsko pravo; sodna praksa
   - razkrito z: E-VLADA, E-SPREJETO
+
+Odgovorjena vprašanja s trditvijo, katere dokazi dajejo odgovor:
+
+- `Q-UREDBA` V kateri številki Uradnega lista RS je objavljena Uredba o metodologiji za določitev občin z visokim tveganjem negativnih vplivov kratkotrajnega najema za leti 2027 in 2028: 32/26, kot navaja Vlada, ali 321/26, kot navaja sprejeti 45. člen? `P-UREDBA-SKLIC`
 
 ## Kako smo iskali odgovore
 
@@ -97,7 +100,7 @@ Vsak postopek (iskanje ali preverjanje) ima namen in navedbo, čemu služi. Post
 | `V-MNENJE` | PRIDOBI DOKAZE | trditev P-VLADA-NE-PODPIRA | Preberi celotno mnenje Vlade (51 strani, besedilna plast UTF-8), izpiši ugovore po zakonih s stranmi in navedbe, ki se citirajo, preveri ob slikah strani. | E-VLADA | aktualno |
 | `V-SLEDENJE` | PRIDOBI DOKAZE | trditev P-145A-RAZLIKA | Za vsak ugovor primerjaj besedilo predloga, amandmaja z obrazložitvijo in sprejetega besedila (evidence/ziurs-changes-in-procedure.csv); navedbe preveri ob slikah strani. | E-AMANDMA-21, E-SPREJETO | aktualno |
 | `V-ISKANJE` | PRIDOBI DOKAZE | trditev P-NI-SKLICA | Preišči prepoznano besedilo vseh amandmajev PS NSi, SLS, FOKUS in njihovih sprememb za »vlad« in »mnenj«. | E-ISKANJE-VLADA | aktualno |
-| `V-UREDBA` | RAZREŠI | vprašanje Q-UREDBA | Zajemi objavo uredbe v Uradnem listu RS in pravila objavljanja ter primerjaj številko z navedbo v 45. členu. | nič zabeleženega | aktualno |
+| `V-UREDBA` | RAZREŠI | vprašanje Q-UREDBA | Zajemi objavo uredbe v Uradnem listu RS in pravila objavljanja ter primerjaj številko z navedbo v 45. členu. | E-UL-321, E-UL-32 | ni več aktualno: vprašanje Q-UREDBA je odgovorjeno s trditvijo P-UREDBA-SKLIC |
 | `V-145A` | RAZREŠI | vprašanje Q-145A | Zajemi navodila ZPIZ ali FURS za izvajanje 145.a člena ZPIZ-2 od 1. 7. 2026 ali vprašaj ZPIZ, kako osnovo določa. | nič zabeleženega | aktualno |
 
 ## Kaj je bilo ugotovljeno
@@ -118,7 +121,7 @@ Nobena sistemska vloga ni pripisana: ZNANJE.
 
 ### Izvor: PREDMET
 
-Vloge: dz.
+Vloge: dz, ul.
 
 - `E-AMANDMA-21` OPAZOVANJE dz/Amendment/dz-15x-37343fba1187-1-k21 @ dz-15x-37343fba1187-1 -- Str. 6, preverjeno ob sliki strani: »V 21. členu se v novem 145.a členu v prvem odstavku za besedo »določi« doda beseda »največ«. Besedilo »v Republiki Sloveniji, veljavne v tekočem davčnem letu, preračunane na mesec« se črta.« Obrazložitev: kmetje po 407. členu ZPIZ-2 in 7. členu prehodnih in končnih določb ZPIZ-2A; »bi plačevali prispevke od osnove v višini 666,85 eurov«; »se črta, saj zadošča dikcija »v višini 45 % minimalne plače««.
   - izvor: dz/Document/dz-15x-37343fba1187-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:08.000Z
@@ -134,6 +137,10 @@ Vloge: dz.
   - izvor: dz/Document/dz-15x-2839512cd88e-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:49.000Z
 - `E-SPREJETO` OPAZOVANJE dz/Act/dz-15x-2839512cd88e-1 @ dz-15x-2839512cd88e-1 -- Sprejeto besedilo, besedilna plast: str. 5, 4. člen (15 %, 5 %, 114. člen ZDoh-2); str. 9, preverjeno ob sliki: 145.a(1) »določi največ v višini 45 % minimalne letne plače«; str. 10, 22. člen (od pokojnin se prispevek ne obračunava in ne plačuje); str. 10–11, 119.a(1) po tretjem ali četrtem odstavku 27. člena ZPIZ-2; str. 11, 25. člen »beli sladkor«; str. 14, 53.c (pogoji veljajo tudi za lastne zaposlene); str. 15, preverjeno ob sliki: »Če je povzročena škoda nastala namenoma, jo v celoti povrne delodajalec.«; str. 16, 40. člen »lahko Vlada … s sklepom«; str. 18, preverjeno ob sliki: 45. člen »(Uradni list RS, št. 321/26)«.
   - izvor: dz/Document/dz-15x-2839512cd88e-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:49.000Z
+- `E-UL-32` OPAZOVANJE ul/Gazette/ul-2026-32-zpzr-a @ ul-2026-32-zpzr-a -- Str. 1, glava preverjena ob sliki strani: »ŠT. 32/2026«, »Z DNE 6. 3. 2026«, »2026-01-0692«; naslov: Zakon o spremembah in dopolnitvah Zakona o pravici do zimskega regresa ter prenovi ugotavljanja davčne osnove z upoštevanjem normiranih odhodkov (ZPZR-A).
+  - izvor: ul/Document/ul-2026-32-zpzr-a; način IZLUŠČENO; zajeto 2026-11-30T13:43:10.000Z
+- `E-UL-321` OPAZOVANJE ul/Gazette/ul-2026-321-uredba-kratkotrajni-najem @ ul-2026-321-uredba-kratkotrajni-najem -- Str. 1, glava preverjena ob sliki strani: »URADNI LIST REPUBLIKE SLOVENIJE«, »ŠT. 321/2026«, »Z DNE 17. 4. 2026«, »2026-01-0981«; naslov: »Uredbo o metodologiji za določitev občin z visokim tveganjem negativnih vplivov kratkotrajnega najema za leti 2027 in 2028«.
+  - izvor: ul/Document/ul-2026-321-uredba-kratkotrajni-najem; način IZLUŠČENO; zajeto 2026-11-30T13:43:10.000Z
 - `E-VLADA` OPAZOVANJE dz/Opinion/dz-15x-59cf07104085-2 @ dz-15x-59cf07104085-2 -- Mnenje Vlade, 7. 5. 2026, 51 strani, besedilna plast dokumenta iz urejevalnika besedil: str. 11 (U-I-43/24-17), 12–14 (najemnine; str. 14, preverjena ob sliki: »Vlada oba ukrepa ocenjuje za neprimerna, neučinkovita in ustavnopravno sporna«), 15–18 (kapica), 18–22 in 30–34 (dvojni status, 119.a ZDR-1, Konvencija MOD št. 158, MESL, 54. in 55. člen ZDR-1), 22–29 (145.a ZPIZ-2; str. 27 in 28 preverjeni ob sliki), 29–30 (ZDOsk-1), 34–37 (DDV na živila, sladkor), 37–39 (DDV za energente), 39–44 (ZZDej, str. 43 lastni zaposleni), 44–46 (ZZVZZ; str. 46, preverjena ob sliki: »Dikcija »če povzročena škoda ni nastala namenoma« je neustrezna«), 47–51 (ZGos-1; str. 48 preverjena ob sliki: »Uradni list RS, št. 32/26«); str. 51, preverjena ob sliki: predloga »ne podpira in meni, da ni primeren za nadaljnjo obravnavo«.
   - izvor: dz/Document/dz-15x-59cf07104085-2; način IZLUŠČENO; zajeto 2026-11-30T09:00:16.000Z
 
@@ -270,11 +277,22 @@ Odgovori ponovijo kanonične trditve, njihove izpeljane opredelitve pa so prikaz
   - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
   - izkazuje: E-AMANDMAJI, E-SPREJETO
   - prebrano pri dz
+- `P-UREDBA-OBJAVA` Kanonična trditev: Uredba o metodologiji za določitev občin z visokim tveganjem negativnih vplivov kratkotrajnega najema za leti 2027 in 2028 je objavljena v Uradnem listu RS z oznako »ŠT. 321/2026« z dne 17. 4. 2026.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-UL-321
+  - prebrano pri ul
+- `P-UL-32` Kanonična trditev: Uradni list RS z oznako »ŠT. 32/2026« z dne 6. 3. 2026 je objava Zakona o spremembah in dopolnitvah ZPZR (ZPZR-A), ne uredbe o kratkotrajnem najemu.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-UL-32
+  - prebrano pri ul
+- `P-UREDBA-SKLIC` Kanonična trditev: Navedba »321/26« v sprejetem 45. členu ustreza objavi uredbe; navedba »32/26« v mnenju Vlade kaže na drugo objavo.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-SPREJETO, E-UL-32, E-UL-321, E-VLADA
+  - prebrano pri dz, ul
 
 Ni ugotovljeno in je tako tudi navedeno:
 
 - Kolikšna je zavarovalna osnova po sprejetem 145.a členu ZPIZ-2: 45 % mesečne minimalne plače, kot izhaja iz obrazložitve amandmaja, ali največ 45 % minimalne letne plače, kot se glasi besedilo, in kaj pomeni beseda »največ« pri osnovi, ki je sicer odvisna od dobička? (ZPIZ in FURS (način izvajanja), ministrstvo, pristojno za delo; dokončno sodišče)
-- V kateri številki Uradnega lista RS je objavljena Uredba o metodologiji za določitev občin z visokim tveganjem negativnih vplivov kratkotrajnega najema za leti 2027 in 2028: 32/26, kot navaja Vlada, ali 321/26, kot navaja sprejeti 45. člen? (Uradni list RS (zajem objave uredbe))
 - Ali je prenehanje pogodbe o zaposlitvi po samem zakonu ob izpolnitvi pogojev za starostno pokojnino po sprejetem 119.a členu ZDR-1 skladno s 4. členom Konvencije MOD št. 158, 24. členom spremenjene Evropske socialne listine ter z Ustavo? (strokovnjak za delovno in ustavno pravo; dokončno Ustavno sodišče)
 - Ali stavek »Če je povzročena škoda nastala namenoma« v 87. členu ZZVZZ pomeni isto kot namerna opustitev iz prvega odstavka, ali odpira drugačno razlago? (strokovnjak za odškodninsko pravo; sodna praksa)
 
@@ -323,9 +341,15 @@ Izjava v odgovoru, trditev, ki jo izraža, njena podlaga, pripadajoči dokazi z 
 | Kanonična trditev: Vlada v mnenju navaja Uredbo o metodologiji za določitev občin z visokim tveganjem negativnih vplivov kratkotrajnega najema za leti 2027 in 2028 kot objavljeno v »Uradni list RS, št. 32/26«. |  | `P-UREDBA-32` | PREDMET | E-VLADA (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJE PRIDOBI DOKAZE |  |
 | Kanonična trditev: Sprejeti 45. člen in amandma k 42. členu navajata isto uredbo kot objavljeno v »Uradni list RS, št. 321/26«. |  | `P-UREDBA-321` | PREDMET | E-SPREJETO (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE |  |
 | Kanonična trditev: Sprejeti 45. člen in amandma k 42. členu navajata isto uredbo kot objavljeno v »Uradni list RS, št. 321/26«. |  | `P-UREDBA-321` | PREDMET | E-AMANDMAJI (PREDMET, OPAZOVANJE, izkazuje) |  |  |
+| Kanonična trditev: Uredba o metodologiji za določitev občin z visokim tveganjem negativnih vplivov kratkotrajnega najema za leti 2027 in 2028 je objavljena v Uradnem listu RS z oznako »ŠT. 321/2026« z dne 17. 4. 2026. |  | `P-UREDBA-OBJAVA` | PREDMET | E-UL-321 (PREDMET, OPAZOVANJE, izkazuje) | V-UREDBA RAZREŠI | Q-UREDBA |
+| Kanonična trditev: Uradni list RS z oznako »ŠT. 32/2026« z dne 6. 3. 2026 je objava Zakona o spremembah in dopolnitvah ZPZR (ZPZR-A), ne uredbe o kratkotrajnem najemu. |  | `P-UL-32` | PREDMET | E-UL-32 (PREDMET, OPAZOVANJE, izkazuje) | V-UREDBA RAZREŠI | Q-UREDBA |
+| Kanonična trditev: Navedba »321/26« v sprejetem 45. členu ustreza objavi uredbe; navedba »32/26« v mnenju Vlade kaže na drugo objavo. |  | `P-UREDBA-SKLIC` | PREDMET | E-UL-321 (PREDMET, OPAZOVANJE, izkazuje) | V-UREDBA RAZREŠI | Q-UREDBA |
+| Kanonična trditev: Navedba »321/26« v sprejetem 45. členu ustreza objavi uredbe; navedba »32/26« v mnenju Vlade kaže na drugo objavo. |  | `P-UREDBA-SKLIC` | PREDMET | E-UL-32 (PREDMET, OPAZOVANJE, izkazuje) | V-UREDBA RAZREŠI | Q-UREDBA |
+| Kanonična trditev: Navedba »321/26« v sprejetem 45. členu ustreza objavi uredbe; navedba »32/26« v mnenju Vlade kaže na drugo objavo. |  | `P-UREDBA-SKLIC` | PREDMET | E-SPREJETO (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE | Q-UREDBA |
+| Kanonična trditev: Navedba »321/26« v sprejetem 45. členu ustreza objavi uredbe; navedba »32/26« v mnenju Vlade kaže na drugo objavo. |  | `P-UREDBA-SKLIC` | PREDMET | E-VLADA (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJE PRIDOBI DOKAZE | Q-UREDBA |
 
 ---
 
 Ustvarjeno iz zapisa poizvedbe z orodjem semantic-core. Če se ta stran in zapis razlikujeta, velja zapis; stran je treba znova ustvariti.
 
-Ustvarjeno iz modela `sha256:454314c84f8529677fa9ad098141693fc2d3506e6b00824be152e6f6cc2bf8ec` z orodjem nepripeto drevo semantic-core.
+Ustvarjeno iz modela `sha256:960a996e7bdf11b41c5582cbe4363754f72adc59f4b0409adc8b3fd130861789` z orodjem nepripeto drevo semantic-core.

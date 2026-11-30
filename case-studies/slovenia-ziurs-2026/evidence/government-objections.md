@@ -17,11 +17,11 @@ objection without citing it:
 
 That last amendment also produced a potential defect. Its rationale assumes a base of 45 %
 of the *monthly* minimum wage and gives an example of EUR 666.85. The adopted text says "at
-most 45 % of the *annual* minimum wage" and no longer converts to a month. Two further
-discrepancies are recorded. The Government and the adopted act cite the same decree under
-different Official Gazette numbers (32/26 and 321/26). And the phrase "damage caused
-intentionally", which the Government called linguistically wrong, survives in the adopted
-text. The four open questions name who could settle them.
+most 45 % of the *annual* minimum wage" and no longer converts to a month. The Government and the adopted act also cite the same decree under different Official
+Gazette numbers. The captured Gazette settles it: 321/2026 is the decree, as the act says,
+and 32/2026 is a different act, so the error is in the Government's opinion. The phrase
+"damage caused intentionally", which the Government called linguistically wrong, survives in
+the adopted text. Three open questions remain, each naming who could settle it.
 
 Stanje: 30. 11. 2026. Vse spodaj je zapisano v [zapisu preiskave](../model/government-inquiry.json),
 ki ga preveri orodje semantic-core (stroga slovenska jezikovna politika); izrisan dokument
@@ -89,13 +89,18 @@ mesec ne vsebuje več.
 vezano na letni znesek. Kako jo bosta uporabljala ZPIZ in FURS, in ali ukrep deluje, kot ga
 opisuje obrazložitev, ni ugotovljeno (`Q-145A`). Člen se uporablja od 1. 7. 2026 (54. člen).
 
-### Uredba o občinah z visokim tveganjem
+### Uredba o občinah z visokim tveganjem: razrešeno
 
 - **Vlada** (str. 48, slika) jo navaja z »Uradni list RS, št. 32/26«.
 - **Sprejeti 45. člen** (str. 18, slika) jo navaja s »št. 321/26«, enako kot amandma k 42. členu.
+- **Uradni list** (zajeto 30. 11. 2026, glavi preverjeni ob slikah strani):
+  - objava uredbe nosi oznako »ŠT. 321/2026« z dne 17. 4. 2026
+    (`ul-2026-321-uredba-kratkotrajni-najem`, `P-UREDBA-OBJAVA`);
+  - »ŠT. 32/2026« z dne 6. 3. 2026 je objava ZPZR-A (`ul-2026-32-zpzr-a`, `P-UL-32`).
 
-Eno od obeh navedb je napačno. Kateri, se ugotovi z zajemom objave v Uradnem listu
-(`Q-UREDBA`). Če je napačna navedba v zakonu, gre za napačen sklic v veljavnem predpisu.
+**Ugotovitev** (`P-UREDBA-SKLIC`): sklic v zakonu je pravilen. Napačna je navedba v mnenju
+Vlade, ki kaže na drugo objavo. Na sprejeto besedilo to ne vpliva; mogoča napaka, ki je bila
+zapisana prej, je s tem ovržena.
 
 ### Regresni zahtevek ZZVZZ
 
@@ -107,7 +112,6 @@ Stavek, ki ga je Vlada označila za jezikovno neustreznega, je v spremenjeni obl
 | | vprašanje | kdo lahko odgovori |
 | --- | --- | --- |
 | `Q-145A` | Kolikšna je osnova po 145.a členu ZPIZ-2 in kaj pomeni »največ«? | ZPIZ, FURS, ministrstvo za delo; sodišče |
-| `Q-UREDBA` | 32/26 ali 321/26? | Uradni list RS |
 | `Q-119A-MOD` | Je prenehanje po samem zakonu skladno s Konvencijo MOD št. 158, MESL in Ustavo? | delovno in ustavno pravo; Ustavno sodišče |
 | `Q-NAMENOMA` | Kako razlagati »škoda nastala namenoma« v 87. členu ZZVZZ? | odškodninsko pravo; sodna praksa |
 

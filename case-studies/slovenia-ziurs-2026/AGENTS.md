@@ -62,7 +62,7 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/governme
 
 ## Status, 30 November 2026
 
-- 107 sources captured: the complete National Assembly file (EPA 15-X), Official Gazette
+- 109 sources captured: the complete National Assembly file (EPA 15-X), Official Gazette
   items, the Constitutional Court decision, Fiscal Council analyses. `sources/README.md`
   lists what is still missing.
 - The adopted text is indexed article by article in `evidence/`. Its README lists five
@@ -80,9 +80,9 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/governme
   canonical proposition or a controlled qualification of one; paraphrases belong in
   `evidence/`, not in the answer. `model/government-inquiry.json` follows the Government's
   objections to the adopted text (`evidence/government-objections.md`); it records a
-  potential defect in the new 145.a člen ZPIZ-2 and a Gazette citation that disagrees with
-  the Government's. Next: other participants' objections (ZZZS, ZPIZ), the Gazette
-  publication of the decree cited in article 45, then the
+  potential defect in the new 145.a člen ZPIZ-2; the Gazette citation in article 45 was
+  checked against the captured publication and is correct (the Government's is not).
+  Next: other participants' objections (ZZZS, ZPIZ), then the
   change manifest with prior law.
 - No conclusions of the research yet, no deliverables.
 - The referendum on the act is called for 6 December 2026.
