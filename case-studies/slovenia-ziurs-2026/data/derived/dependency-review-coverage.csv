@@ -1,0 +1,8 @@
+measure,value
+reviewed_records,30
+within_cluster,7
+outside_clusters,4
+between_clusters,19
+clusters,14
+cluster_pairs_possible,91
+cluster_pairs_touched,11

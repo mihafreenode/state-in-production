@@ -66,7 +66,12 @@ Pregled je zavrnil povezave, ki bi se lahko zdele očitne:
 
 Pregledovalec je dobil seznam področij, kjer so povezave verjetne (skupne osnove in blagajne,
 samozaposleni, pokojnine in delovno pravo, zdravstvo in regresni zahtevki, datumi uporabe, tokovi
-podatkov, DDV), in sam izbral pare. Pregledal je 30 parov; med 14 sklopi je 91 možnih parov sklopov.
+podatkov, DDV), in sam izbral pare. Pregledal je 30 usmerjenih zapisov parov členov: 7 znotraj istega sklopa, 4 s členom zunaj sklopov
+(63. člen), 19 med sklopi. Teh 19 zadene 11 različnih parov sklopov od 91 možnih
+([`../analysis/dependency-review-coverage.mjs`](../analysis/dependency-review-coverage.mjs) →
+[`../data/derived/dependency-review-coverage.csv`](../data/derived/dependency-review-coverage.csv)).
+Pregled para členov ni pregled vseh povezav med njunima sklopoma. Prva različica je navajala »30 od 91
+parov sklopov« in s tem mešala pare členov s pari sklopov (neodvisni pregled Codex, R3).
 Graf zajema le odvisnosti med členi ZIURS. Odvisnosti od zakonov, ki jih ZIURS ne spreminja, niso v
 grafu, so pa za izvedljivost pomembne. Najjasnejša je kapica: po ZPS in Vladi ni usklajena z
 pravili o osnovah za pravice v ZPIZ-2, ZZVZZ, ZSDP-1 in ZUTD ([`change-manifest.md`](change-manifest.md),
@@ -74,7 +79,8 @@ vrstica 14). Zunanje odvisnosti sistematično še niso popisane.
 
 ## Kaj iz tega sledi in česa ne
 
-- **Ločljivost.** Po tem branju bi bil vsak sklop lahko samostojen zakon. Dva sklopa bi morala
+- **Ločljivost.** Po tem branju bi bil vsak sklop lahko samostojen zakon. To velja za odvisnosti, ki so
+  zapisane v popisu; da med sklopi ni drugih pravnih povezav, je preverjeno le za 11 od 91 parov sklopov. Dva sklopa bi morala
   veljati hkrati le, če bi si delila javnofinančni okvir, kar je odločitev o fiskalni politiki,
   ne pravna nuja. Sklopi s skupno blagajno, npr. kapica, polna pokojnina in znižana osnova v
   pokojninski blagajni, zahtevajo skupno fiskalno presojo. Ta pa je mogoča tudi pri ločenih

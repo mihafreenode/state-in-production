@@ -39,8 +39,8 @@ se med spremembami ne sme ustaviti, te spremembe izvaja.
 
 ## Ena odločitev za devet vprašanj
 
-Raziskava je zakon razstavila člen za členom. Njegovih 63 členov se razdeli v 14 sklopov, ki se med
-seboj pravno ne potrebujejo. Kapica na prispevke ne potrebuje nižjega DDV na kruh. Polna pokojnina ob
+Raziskava je zakon razstavila člen za členom. Njegovih 63 členov se razdeli v 14 sklopov. Med njimi
+raziskava ni našla pravnih vezi, čeprav jih ni preverila izčrpno. Kapica na prispevke ne potrebuje nižjega DDV na kruh. Polna pokojnina ob
 delu ne potrebuje sprememb v gostinstvu. Povezujeta jih skupni javni denar in politični cilj, da se
 razbremeni delo in gospodarstvo. To je legitimna vez, vendar ne pravna.
 

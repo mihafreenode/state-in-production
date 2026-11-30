@@ -57,8 +57,8 @@ hipotezo podpira velikost modeliranih učinkov, ne pa dokazi o dejanskih učinki
 ## H2: posamezni ukrepi imajo lahko koristi, kombinacija pa ni koherentna razvojna strategija
 
 **Za.**
-- Analiza odvisnosti: 63 členov tvori 14 sklopov. Pravne odvisnosti so le znotraj sklopov, med njimi
-  le skupne blagajne in skupni cilji ([`dependencies.md`](../evidence/dependencies.md)). Ukrepi
+- Analiza odvisnosti: 63 členov tvori 14 sklopov. Zapisane pravne odvisnosti so le znotraj sklopov,
+  med njimi le skupne blagajne in skupni cilji; ciljni pregled je zajel 11 od 91 parov sklopov ([`dependencies.md`](../evidence/dependencies.md)). Ukrepi
   segajo od kapice in pokojnin do DDV, zdravstva in gostinstva.
 - Ukrepi so v razmerju do UMAR-jeve diagnoze različno usmerjeni. Nekateri gredo v smer njegovih
   priporočil, drugi proti njim, npr. znižanje davkov na potrošnjo ob priporočilu, naj se njihov
@@ -74,7 +74,8 @@ hipotezo podpira velikost modeliranih učinkov, ne pa dokazi o dejanskih učinki
   dela (UMAR).
 
 **Negotovost.** Kaj je »koherentna razvojna strategija«, je vprašanje opredelitve. Lastni sklep:
-pravno in operativno zakon ni enota. Kot politični paket je lahko koherenten.
+po zapisanih odvisnostih zakon pravno ni enota; da ni
+drugih povezav med sklopi, je preverjeno le delno. Kot politični paket je lahko koherenten.
 
 ## H3: javnofinančni obseg je lahko nesorazmeren s pričakovanimi razvojnimi učinki
 

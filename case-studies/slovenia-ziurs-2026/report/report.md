@@ -257,13 +257,14 @@ plačal strošek, zakon ne določa.
 Podrobno v [`../evidence/dependencies.md`](../evidence/dependencies.md) (rezultat F) in
 [`alternative-architecture.md`](alternative-architecture.md) (rezultat G).
 
-63 členov tvori 14 sklopov, povezanih s pravnimi odvisnostmi. Med njimi so po neodvisnem pregledu 30
-parov le skupne blagajne in cilji. Najbolj povezan sklop je polna pokojnina ob delu skupaj s
+63 členov tvori 14 sklopov, povezanih s pravnimi odvisnostmi, ki so v popisu zapisane. Med sklopi so
+zapisane le skupne blagajne in cilji. Ciljni pregled 30 zapisov parov členov je segel le do 11 od 91
+možnih parov sklopov ([`../data/derived/dependency-review-coverage.csv`](../data/derived/dependency-review-coverage.csv)). Najbolj povezan sklop je polna pokojnina ob delu skupaj s
 prenehanjem pogodbe po 119.a ZDR-1.
 
 Alternativa: enajst manjših zakonov. Trije (dohodnina, DDV na živila, DDV na energente) bi lahko šli
-skozi isto sejo kot ZIURS; drugi zahtevajo usklajevanje ali socialni dialog. Ločljivost temelji na
-pregledu 30 od 91 parov sklopov in ne pomeni samozadostnosti. Načela:
+skozi isto sejo kot ZIURS; drugi zahtevajo usklajevanje ali socialni dialog. Ločljivost je predlog na
+podlagi zapisanih odvisnosti in delnega pregleda, ne dokazana samostojnost vseh sklopov. Načela:
 - izvzete vsebine posebej;
 - skupna fiskalna presoja za zakone na isti blagajni;
 - ozek interventni zakon le za začasne ukrepe.
