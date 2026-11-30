@@ -94,14 +94,17 @@ besedilu.
 
 | vrsta | št. | pomen |
 | --- | --- | --- |
-| `substantive` | 18 | spremenjena je vsebina pravila: pogoj, obseg, rok, pristojnost ali upravičenci |
+| `substantive` | 19 | spremenjena je vsebina pravila: pogoj, obseg, rok, pristojnost ali upravičenci |
 | `technical` | 8 | isti poseg, natančneje zapisan, ali posledica druge spremembe |
-| `none-apparent` | 11 | razlika je na ravni napak prepoznave ali razporeditve besedila |
+| `none-apparent` | 10 | razlika je na ravni napak prepoznave ali razporeditve besedila |
 
 Popravek 30. 11. 2026: 23. člen je bil prej označen `none-apparent`. Med pisanjem popisa sprememb
 se je izkazalo, da sprejeto besedilo doda »za posamezen mesec« (predlog str. 39, sprejeto besedilo
 str. 10, oboje ob sliki), kar je zahtevala Zakonodajno-pravna služba. Sprememba treh besed je bila
-pod pragom primerjalnega orodja; zdaj je `technical`.
+pod pragom primerjalnega orodja; zdaj je `technical`. Enako je bil 29. člen označen
+`none-apparent`, čeprav sprejeto besedilo v 5. členu ZZDej črta en odstavek več (sedmi do
+enajsti namesto osmi do enajsti; predlog str. 41, sprejeto besedilo str. 12, ob sliki); zdaj je
+`substantive`.
 
 Razvrstitev je *lasten analitični sklep* o razliki med besediloma. Ne pove, kakšen učinek
 ima sprememba v praksi.

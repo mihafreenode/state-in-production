@@ -14,7 +14,7 @@ not been compared.
 | --- | --- | --- |
 | [`ziurs-adopted-articles.csv`](ziurs-adopted-articles.csv) | strukturni popis sprejetega besedila, vrstica na člen | preverjeno dejstvo: kaj piše v besedilu |
 | [`structural-integrity.md`](structural-integrity.md) | strojno preverjanje notranjih sklicev; sklic v 41. členu izsleden skozi tri besedila | opažanja, potrjena napaka in odprta vprašanja so ločeni |
-| [`amendment-tracing.md`](amendment-tracing.md) | izvor 18 vsebinskih sprememb, upoštevanje pripomb ZPS, spremembe po zadnjem glasovanju; povzetek [zapisa preiskave](../model/amendment-inquiry.json) | opažanja, trditve iz obrazložitev in odprta pravna vprašanja so ločeni |
+| [`amendment-tracing.md`](amendment-tracing.md) | izvor 18 od 19 vsebinskih sprememb, upoštevanje pripomb ZPS, spremembe po zadnjem glasovanju; povzetek [zapisa preiskave](../model/amendment-inquiry.json) | opažanja, trditve iz obrazložitev in odprta pravna vprašanja so ločeni |
 | [`government-objections.md`](government-objections.md) | ugovori iz mnenja Vlade in kaj je z njimi v sprejetem besedilu; povzetek [zapisa preiskave](../model/government-inquiry.json) | »v smeri ugovora« ne pomeni, da je sprememba nastala zaradi Vlade; mogoče napake niso potrjene |
 | [`participants-objections.md`](participants-objections.md) | predlogi ZZZS, dodatno mnenje ZZZS po seji odbora, sklep Sveta ZPIZ in kaj je z njimi v sprejetem besedilu; povzetek [zapisa preiskave](../model/participants-inquiry.json) | zneski so ocene ZZZS; odsotnost analize ZPIZ je ugotovljena le v spisu |
 | [`amendment-provenance.md`](amendment-provenance.md) | amandmaji v odboru in dobesedno ujemanje predlaganega besedila s sprejetim | strojna opažanja; izvor in namen še nista ugotovljena |

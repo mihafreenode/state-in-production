@@ -72,10 +72,10 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
 - Scanned documents are recognised. `evidence/bill-vs-adopted.md` compares the bill with
   the adopted text structurally (59 articles became 63) and says where they differ.
   `evidence/ziurs-changes-in-procedure.csv` records what changed in each differing
-  article (18 substantive changes). `evidence/structural-integrity.md` holds the
+  article (19 substantive changes; article 29 was found later, see `evidence/bill-vs-adopted.md`). `evidence/structural-integrity.md` holds the
   reference check. `evidence/amendment-provenance.md` is a first mechanical pass over the
   committee amendments.
-- `model/amendment-inquiry.json` is the semantic-core inquiry tracing all 18 substantive
+- `model/amendment-inquiry.json` is the semantic-core inquiry tracing 18 of the 19 substantive
   changes to their amendments, decisions and stated reasons, with five Legislative
   Service objections followed to the adopted text; `evidence/amendment-tracing.md`
   summarises it. The inquiry declares `language: sl/sl`, so every answer sentence is a
@@ -93,8 +93,8 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   Government and the Fiscal Council (`tools/fiscal-compare.mjs`) and the Council's
   dynamic results. `evidence/cap-study.md` places the 7,500 EUR cap in the SURS pay
   distribution by occupation (`analysis/cap-occupations.mjs`, `tools/px.mjs` reads SiStat
-  tables). `evidence/constitutional-court.md` summarises U-I-106/26. Next: the change
-  manifest with prior law (from the bill's section IV), interest groups, the
+  tables). `evidence/constitutional-court.md` summarises U-I-106/26. Next: trace article 29 in the amendment inquiry, the change
+  manifest analysis (from the bill's section IV), interest groups, the
   literature for the cap and the engineering chapter, then synthesis.
 - No conclusions of the research yet, no deliverables.
 - The referendum on the act is called for 6 December 2026.

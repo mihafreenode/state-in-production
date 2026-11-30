@@ -1,5 +1,7 @@
 # Od predloga do zakona: kdo je kaj spremenil in zakaj
 
+**Correction, 30 November 2026.** The change register now lists 19 substantive changes: article 29 (ZZDej article 5, paragraph 7 also deleted) was misclassified and is traced, so far, only in the change manifest (`change-manifest.csv`, row 29, to the PS NSi, SLS, FOKUS amendment). The statements below about »18« refer to the changes the inquiry traces.
+
 **English abstract.** All 18 substantive changes between the ZIURS bill and the adopted
 act came through amendments: 16 filed by the PS NSi, SLS, FOKUS parliamentary group and
 adopted by the committee on 7 May 2026, one committee amendment and one reconciling

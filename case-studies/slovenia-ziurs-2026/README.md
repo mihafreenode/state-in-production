@@ -43,8 +43,8 @@ politične odločitve. Celotna naloga je shranjena dobesedno:
 | Sklepi raziskave | še ni |
 | Poročilo, povzetek, članek | še ni |
 | [Popis sprejetega besedila po členih](evidence/README.md) | 63 členov: kaj vsak določa, katero določbo spreminja in od kdaj velja |
-| [Primerjava predloga in sprejetega besedila](evidence/bill-vs-adopted.md) | predlog je imel 59 členov, sprejeti zakon 63; popisanih je 18 vsebinskih sprememb med postopkom |
-| [Od predloga do zakona: kdo je kaj spremenil in zakaj](evidence/amendment-tracing.md) | vseh 18 vsebinskih sprememb izvira iz amandmajev, 16 od PS NSi, SLS, FOKUS; katere pripombe Zakonodajno-pravne službe so bile upoštevane in katere ne |
+| [Primerjava predloga in sprejetega besedila](evidence/bill-vs-adopted.md) | predlog je imel 59 členov, sprejeti zakon 63; popisanih je 19 vsebinskih sprememb med postopkom |
+| [Od predloga do zakona: kdo je kaj spremenil in zakaj](evidence/amendment-tracing.md) | 18 vsebinskih sprememb, izsledenih v preiskavi, izvira iz amandmajev, 16 od PS NSi, SLS, FOKUS; katere pripombe Zakonodajno-pravne službe so bile upoštevane in katere ne |
 | [Pripombe Vlade](evidence/government-objections.md) | Vlada je predlogu nasprotovala; večina ugovorov ni upoštevana, štiri spremembe gredo v smeri ugovora brez sklica nanj; mogoča napaka v osnovi za samozaposlene in kmete (145.a člen ZPIZ-2); navedba Uradnega lista v zakonu je pravilna, v mnenju Vlade ne |
 | [Ocene javnofinančnih učinkov](evidence/fiscal-estimates.md) | predlagatelji okoli 572 mio EUR letno, Fiskalni svet 1.195 mio EUR za 2027 (1,48 % BDP); razliko večinoma pojasnita polna pokojnina ob delu, ki je predlagatelji niso ocenili, in razvojna kapica; povratni učinki rasti po oceni Fiskalnega sveta pokrijejo okoli polovice v desetih letih |
 | [Ustavno sodišče o referendumu](evidence/constitutional-court.md) | 7 : 1 za dopustnost referenduma: davčni deli ZIURS so izvzeti, deli o pokojninah, dolgotrajni oskrbi, delu in zdravstvu ne; delitev na dva zakona bi bila po oceni sodišča »nomotehnično relativno enostavno opravilo« |
