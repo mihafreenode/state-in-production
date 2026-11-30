@@ -1,7 +1,8 @@
 # Proposal: re-pin semantic-core to `7b8b3fe`
 
 **Status: adopted 30 November 2026.** The owner approved decisions 1 and 2 below (pin and
-migration); decisions 3 and 4 are not yet taken. The pin was replaced in its own commit, and
+migration) and then decision 3, the correction of the gloss, which is done in
+`evidence/amendment-tracing.md`. Decision 4 is not yet taken. The pin was replaced in its own commit, and
 the ZIURS inquiry was migrated in the next one. The migrated inquiry has the same content as
 `amendment-inquiry.strict.json` here, with the original file's formatting kept, and it
 renders byte for byte as `amendment-inquiry.strict.md`. The text below is the proposal as

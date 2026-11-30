@@ -51,10 +51,15 @@ Obrazložitve amandmajev se pri 15 členih predloga sklicujejo na mnenje ZPS
 | pripomba ZPS (mnenje, stran) | kaj se je zgodilo | oznaka |
 | --- | --- | --- |
 | Omejitev pri najemninah na hišo z največ dvema stanovanjema je prevzeta iz 96. člena ZDoh-2, ki ureja drugo materijo (str. 7) | upoštevano: omejitev črtana | `P-96-CRTANO` |
-| Vključitev zgolj brezglutenskih izdelkov odpira vprašanje enakosti (14. člen Ustave) (str. 18) | upoštevano: razširjeno na vse izdelke za posebne prehranske potrebe | `P-ZIVILA-RAZSIRJENO` |
+| Vključitev zgolj brezglutenskih izdelkov odpira vprašanje enakosti (14. člen Ustave) (str. 18) | upoštevano: brezglutenske izdelke nadomesti opredelitev »izdelki, ki so prilagojeni specifičnim zdravstvenim, presnovnim ali fiziološkim potrebam posameznika« | `P-ZIVILA-RAZSIRJENO` |
 | Odpravnina po 108. členu ZDR-1 v novem 119.a členu je nerazumljiva in v nasprotju z ZDR-1 (str. 17) | stavek črtan; v zakonu odpravnina ni omenjena | `P-108-CRTANO` |
 | Neuporaba že uporabljanega ZGos-1 je izrazito sporna s stališča pravne varnosti; ni jasno, kateri podzakonski predpisi veljajo (str. 28) | upoštevan drugi del (neuporaba razširjena na podzakonske predpise), prvi ne: neuporaba je ostala | `P-ZGOS-AMANDMA`, `P-ZGOS-JEDRO` |
 | Kapica zahteva usklajene spremembe vseh zakonov o socialnih zavarovanjih, česar v tem postopku ni mogoče zagotoviti (str. 9) | ni spremenjeno; člen je enak kot v predlogu | `P-KAPICA-NESPREMENJENA` |
+
+**Popravek 30. 11. 2026.** Vrstica o seznamu živil je prej trdila »razširjeno na vse izdelke
+za posebne prehranske potrebe«. To je bila naša nenatančna parafraza. Zdaj vrstica navaja
+besedilo amandmaja, kot je zapisano v
+[popisu sprememb](ziurs-changes-in-procedure.csv) (preverjeno ob sliki strani).
 
 »Upoštevano« pomeni, da se je besedilo spremenilo v smeri pripombe. Ne pomeni, da je
 pripomba v celoti razrešena; to bi presodila ZPS ali pravnik.
