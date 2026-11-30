@@ -1,0 +1,68 @@
+# Ustavno sodišče: referendum o ZIURS je dopusten (U-I-106/26)
+
+**English abstract.** On 24 July 2026 the Constitutional Court annulled, by seven votes to
+one, the National Assembly's resolution that a referendum on ZIURS was inadmissible. The
+court held:
+- ZIURS's parts that amend the income tax, VAT and social contributions acts, and the
+  temporary VAT measure, are tax laws exempt from referendum;
+- its parts that amend the pension act and the long-term care act are not, although they
+  touch contributions;
+- of the health provisions, only one article remedies a finding of unconstitutionality;
+- the rest, including labour, pension and health insurance changes, is neither negligible
+  nor subordinate to the act's main content.
+
+Because a referendum can only be held on a whole act, keeping the resolution would have
+excluded matters the Constitution does not exempt. The court added that the legislator, warned
+twice by the Legislative Service, could have put the exempt content in a separate act. It
+called that a technically simple task. The dissent argued that a contribution obligation has
+the same constitutional nature whatever act contains it. What the court held is a verified
+fact; how it bears on omnibus legislation generally is legal interpretation.
+
+Stanje: 30. 11. 2026. Vir je odločba `usrs-u-i-106-26-odlocba` s štirimi ločenimi mnenji
+(`usrs-u-i-106-26-*`). Navedbe so preverjene ob slikah strani; točke so točke obrazložitve.
+
+## Kaj je sodišče odločilo
+
+| | točka, stran | vsebina |
+| --- | --- | --- |
+| izrek | str. 1 | Sklep o nedopustnosti razpisa referenduma (Uradni list RS, št. 771/26) se razveljavi. |
+| davčni del | 36, str. 14 | ZIURS je v delih, ki posegajo v ZDoh-2, ZDDV-1 in ZPSV, ter v začasnem ukrepu za DDV, zakon o davkih (druga alineja drugega odstavka 90. člena Ustave). |
+| pokojnine in dolgotrajna oskrba | 38, str. 14 | Deli, ki posegajo v ZPIZ-2 in ZDOsk-1, niso takšen zakon, čeprav urejajo tudi prispevke. Odločilno je, da gre za sistemska zakona o socialni varnosti. |
+| odprava protiustavnosti | 53, str. 19 | Na ugotovljeno protiustavnost se nanaša le 33. člen ZIURS. |
+| obseg drugih vsebin | 58, str. 21 | Druge vsebine po obsegu niso minimalen del zakona, podreden njegovi pretežni vsebini. |
+| referendum o celoti | 59, str. 21 | Zakon omogoča referendum samo o celotnem besedilu zakona. |
+| opozorilo in alternativa | 60, str. 22 | ZPS je na neustreznost omnibus tehnike opozorila v mnenjih z dne 6. 5. in 26. 5. 2026. Zakonodajalec bi lahko izvzete vsebine umestil v poseben zakon; to je »nomotehnično relativno enostavno opravilo«. |
+| posledica | 61, str. 22 | Vključene so tudi pomembne vsebine (ZDR-1, ZPIZ-2, ZZVZZ). Državni zbor je s sklepom ogrozil uresničevanje pravice do referenduma. |
+| glasovanje | str. 23 | Sedem glasov proti enemu. Proti je glasoval sodnik Starman (odklonilno ločeno mnenje); pritrdilna mnenja so dali sodnica Šugman Stubbs ter sodnika Gorkič in Svetlič. |
+
+## Odklonilno mnenje
+
+Sodnik Starman (`usrs-u-i-106-26-odklonilno-starman`, str. 1) meni, da bi morala presoja biti
+vsebinska in funkcionalna. Če sprememba ZPIZ-2 ali ZDOsk-1 neposredno spreminja bistvene
+elemente obvezne dajatve, sodi v izjemo, ne glede na zakon, v katerega je umeščena. Enaka
+prispevna obveznost po njegovem ne more imeti različne ustavnopravne narave glede na
+umestitev. Pritrdilna mnenja še niso prebrana.
+
+## Kaj to pomeni za raziskavo
+
+Preverjeno dejstvo je, kaj je sodišče odločilo. Pravna interpretacija pa je, kaj odločba
+pomeni za vprašanja naloge:
+
+- **Omnibus in referendum (9. in 14. poglavje naloge).** Odločba opisuje mehanizem iz
+  hipotez H6 in H8 v ustavnem jeziku. Združevanje vsebin, o katerih referendum ni dopusten, z
+  vsebinami, o katerih je, določi, ali volivci lahko odločajo o celoti. Sodišče je odločilo v
+  prid pravici do referenduma, ni pa odločalo o namenu zakonodajalca. Zatrjevane zlorabe ni
+  ugotovilo; odločilo je po obsegu in pomenu nedavčnih vsebin.
+- **Modularna alternativa (17. poglavje).** Sodišče izrecno oceni, da bi bila delitev na
+  izvzeti in neizvzeti zakon tehnično preprosta. To je mnenje ustavnega sodišča o izvedljivosti
+  ene od alternativnih arhitektur, ne empirična ugotovitev.
+- **Binarna odločitev (14. poglavje).** Sodišče potrdi, da je referendum mogoč samo o celem
+  zakonu (59. točka). Volivec bo 6. 12. 2026 o davčnih vsebinah, ki same ne bi smele biti
+  predmet referenduma, odločal skupaj z drugimi.
+
+## Odprto
+
+| vprašanje | kdo ali kaj odgovori |
+| --- | --- |
+| Kaj pravijo pritrdilna ločena mnenja? | `usrs-u-i-106-26-pritrdilno-*`; branje |
+| Kako je US obravnavalo združevanje vsebin v prejšnjih zadevah (U-I-371/22, U-I-109/24, U-I-106/25)? | odločbe, ki jih navaja ta odločba; zajem |
