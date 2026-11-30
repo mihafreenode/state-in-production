@@ -11,7 +11,7 @@
 
 import { execFileSync } from "node:child_process";
 import { readFileSync, writeFileSync } from "node:fs";
-import { poppler } from "./lib-env.mjs";
+import { locate, poppler } from "./lib-env.mjs";
 
 const PDFTOTEXT = poppler("pdftotext");
 if (!PDFTOTEXT) { console.error("Poppler pdftotext not found; see docs/tools.md."); process.exit(2); }
@@ -24,7 +24,9 @@ for (const row of readFileSync("sources/manifest.csv", "utf8").split("\n").slice
   const id = row.split(",")[0];
   const m = row.match(/sources\/files\/[a-z0-9-]+\.pdf/);
   if (!m) continue;
-  const text = execFileSync(PDFTOTEXT, ["-enc", "UTF-8", m[0], "-"], { encoding: "utf8", maxBuffer: 1 << 28 });
+  const file = locate(m[0]);
+  if (file === null) { console.error("text-layer: " + id + " is not on this machine; run capture-source --fetch-missing first."); process.exit(1); }
+  const text = execFileSync(PDFTOTEXT, ["-enc", "UTF-8", file, "-"], { encoding: "utf8", maxBuffer: 1 << 28 });
   const pages = text.split("\f").length - 1 || 1;
   const characters = text.replace(/\s/g, "").length;
   const perPage = Math.round(characters / pages);

@@ -13,7 +13,9 @@
  * The output is a derivation and contains recognition errors. It makes a scan
  * searchable; a quotation or a number taken from it is checked against the page
  * image before it is used. A source that already has an output is skipped; delete
- * the output to redo it.
+ * the output to redo it. Text recognised from a source that is kept out of the public
+ * repository (sources/rights.csv) goes to data/local/ocr/, which git ignores; the
+ * index lists it by hash only.
  */
 
 import { spawn, spawnSync } from "node:child_process";
@@ -21,16 +23,18 @@ import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import os from "node:os";
 import path from "node:path";
-import { poppler, toolEnv } from "./lib-env.mjs";
+import { locate, poppler, privateIds, toolEnv } from "./lib-env.mjs";
 
 const DPI = 300, LANG = "slv+eng", PSM = "3", WORKERS = 4;
-const OUT = "data/derived/ocr";
+const OUT = "data/derived/ocr", PRIVATE_OUT = "data/local/ocr";
+const restricted = privateIds();
+const outFor = (id) => (restricted.has(id) ? PRIVATE_OUT : OUT);
 const env = toolEnv();
 
 const manifest = new Map();
 for (const row of readFileSync("sources/manifest.csv", "utf8").split("\n").slice(1)) {
   const m = row.match(/sources\/files\/([a-z0-9-]+)\.pdf/);
-  if (m) manifest.set(m[1], m[0]);
+  if (m && locate(m[0])) manifest.set(m[1], locate(m[0]));
 }
 
 let ids = process.argv.slice(2);
@@ -51,7 +55,8 @@ mkdirSync(OUT, { recursive: true });
 for (const id of ids) {
   const pdf = manifest.get(id);
   if (!pdf) { console.error(`ocr: ${id} is not a PDF in the manifest.`); process.exitCode = 1; continue; }
-  const target = `${OUT}/${id}.txt`;
+  const target = `${outFor(id)}/${id}.txt`;
+  mkdirSync(outFor(id), { recursive: true });
   if (existsSync(target)) continue;
   const tmp = mkdtempSync(path.join(os.tmpdir(), "ocr-"));
   try {
@@ -73,8 +78,9 @@ for (const id of ids) {
 }
 
 const version = (spawnSync("tesseract", ["--version"], { encoding: "utf8", env }).stdout ?? "").split("\n")[0].trim();
-const rows = readdirSync(OUT).filter((f) => f.endsWith(".txt")).sort().map((f) => {
-  const text = readFileSync(`${OUT}/${f}`);
+const texts = [OUT, PRIVATE_OUT].filter((d) => existsSync(d)).flatMap((d) => readdirSync(d).filter((f) => f.endsWith(".txt")).map((f) => [f, d]));
+const rows = texts.sort((a, b) => a[0].localeCompare(b[0])).map(([f, d]) => {
+  const text = readFileSync(`${d}/${f}`);
   const s = text.toString("utf8");
   return [f.replace(/\.txt$/, ""), s.split("\f").length, s.replace(/\s/g, "").length, LANG, DPI, PSM, createHash("sha256").update(text).digest("hex")].join(",");
 });

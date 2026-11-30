@@ -6,6 +6,9 @@
  *        [--no-git]     keep the captured file out of git (copyrighted material)
  *
  *   node tools/capture-source.mjs --verify      re-hash every captured file against the manifest
+ *   node tools/capture-source.mjs --fetch-missing   download every file that is in the manifest but
+ *                                                   not on this machine, and keep it only if its
+ *                                                   sha256 equals the recorded one
  *
  * The captured bytes are written unchanged to sources/files/<id>.<ext> (or
  * sources/local/ with --no-git, which is gitignored). A source id is never reused:
@@ -20,6 +23,7 @@ import { createHash } from "node:crypto";
 import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { locate, privateIds } from "./lib-env.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const MANIFEST = path.join(ROOT, "sources", "manifest.csv");
@@ -68,20 +72,33 @@ const EXTENSIONS = { "application/pdf": "pdf", "text/html": "html", "application
 
 const opt = options(process.argv.slice(2));
 
-if (opt.verify) {
-  let bad = 0;
-  const rows = readManifest();
+const UA = { "user-agent": "Mozilla/5.0 (research source archiver)", accept: "*/*" };
+
+if (opt.verify || opt["fetch-missing"]) {
+  process.chdir(ROOT);
+  const rows = readManifest(), restricted = privateIds();
+  let bad = 0, present = 0, absent = 0, fetched = 0;
   for (const row of rows) {
     if (row.path === "") continue;
-    const file = path.join(ROOT, row.path);
-    if (!existsSync(file)) {
-      if (row.in_git === "no") { console.log(`absent (not in git): ${row.id}`); continue; }
-      console.error(`MISSING ${row.id}: ${row.path}`); bad++; continue;
+    const priv = restricted.has(row.id) || row.in_git === "no";
+    let file = locate(row.path);
+    if (file === null && opt["fetch-missing"]) {
+      const response = await fetch(row.url, { redirect: "follow", headers: UA });
+      const body = Buffer.from(await response.arrayBuffer());
+      if (response.ok && sha256(body) === row.sha256) {
+        file = priv ? row.path.replace(/^sources\/files\//, "sources/local/") : row.path;
+        mkdirSync(path.dirname(file), { recursive: true }); writeFileSync(file, body); fetched++;
+      } else console.error("NOT RETRIEVED " + row.id + ": " + (response.ok ? "the publisher now serves different bytes" : "HTTP " + response.status));
+      await new Promise((r) => setTimeout(r, 700));
     }
+    if (file === null) { if (priv) absent++; else { console.error("MISSING " + row.id + ": " + row.path); bad++; } continue; }
+    present++;
+    if (!priv && file !== row.path) { console.error("MISPLACED " + row.id + ": public source found in " + file); bad++; }
+    if (priv && file === row.path && row.in_git !== "no") { console.error("EXPOSED " + row.id + ": non-public source is in sources/files/"); bad++; }
     const actual = sha256(readFileSync(file));
-    if (actual !== row.sha256) { console.error(`CHANGED ${row.id}: recorded ${row.sha256}, actual ${actual}`); bad++; }
+    if (actual !== row.sha256) { console.error("CHANGED " + row.id + ": recorded " + row.sha256 + ", actual " + actual); bad++; }
   }
-  console.log(`verify: ${rows.length} rows, ${bad} problems.`);
+  console.log("verify: " + rows.length + " rows, " + present + " files present and matching, " + absent + " non-public files not on this machine" + (opt["fetch-missing"] ? ", " + fetched + " fetched" : "") + ", " + bad + " problems.");
   process.exit(bad === 0 ? 0 : 1);
 }
 
@@ -91,7 +108,7 @@ for (const required of ["id", "url", "title", "publisher"]) {
 if (!/^[a-z0-9][a-z0-9-]*$/.test(opt.id)) { console.error("capture-source: id must be lowercase ASCII letters, digits and hyphens."); process.exit(2); }
 if (readManifest().some((row) => row.id === opt.id)) { console.error(`capture-source: id ${opt.id} is already in the manifest. Ids are never reused.`); process.exit(2); }
 
-const response = await fetch(opt.url, { redirect: "follow", headers: { "user-agent": "Mozilla/5.0 (research source archiver)", accept: "*/*" } });
+const response = await fetch(opt.url, { redirect: "follow", headers: UA });
 const body = Buffer.from(await response.arrayBuffer());
 const contentType = (response.headers.get("content-type") ?? "").split(";")[0].trim().toLowerCase();
 if (!response.ok) { console.error(`capture-source: ${opt.url} answered HTTP ${response.status}; nothing recorded.`); process.exit(1); }

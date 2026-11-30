@@ -114,7 +114,7 @@ temveč kvečjemu sled, ki jo je treba preveriti v shranjenem dokumentu.
 | [docs/language-policy.md](docs/language-policy.md) | jezikovna politika | obstaja |
 | [AGENTS.md](AGENTS.md) | pravila dela za agente in sodelavce | obstaja |
 | [semantic-core/](semantic-core/) | pripeta metoda, samo za branje ([zapis](semantic-core.pin.md)) | obstaja |
-| [sources/](sources/) | shranjeni primarni viri in njihov seznam | 99 virov, prebran eden |
+| [sources/](sources/) | shranjeni primarni viri, njihov seznam in register pravic | 107 virov, 83 javnih; prebran eden |
 | [evidence/](evidence/) | register dokazov: popis sprejetega besedila po členih | prva plast |
 | [data/derived/](data/derived/) | indeks zakonodajnega spisa DZ (dokumenti, priloge, glasovanja) | obstaja |
 | [tools/](tools/) | orodja za zajem virov in izpeljavo indeksa | obstaja |
@@ -145,9 +145,11 @@ spreminjati in uporabljati tudi komercialno, če navedete vir. Navedba vira ne p
 avtor podpira vašo rabo ali vaše sklepe.
 
 Arhivirani viri tretjih oseb v `sources/files/` in pripeti `semantic-core/` s tem **niso**
-zajeti; ohranijo svoj pravni status. Kaj je znanega o pravici do nadaljnje objave vsakega
-vira, je v [sources/rights.csv](sources/rights.csv). Za 30 virov ta pravica še ni
-ugotovljena, zato repozitorij glede avtorskih pravic še ni pripravljen za javno objavo.
+zajeti; ohranijo svoj pravni status. V repozitoriju so samo viri, za katere je pravica do
+nadaljnje objave ugotovljena z razumno gotovostjo (83 od 107). Preostalih 24 je navedenih
+z naslovom, URL-jem, časom pridobitve in sha256; pridobite jih z
+`node tools/capture-source.mjs --fetch-missing`. Razvrstitev je v
+[sources/rights.csv](sources/rights.csv). To ni celovita pravna potrditev.
 
 Podrobnosti: [LICENSE](LICENSE), [docs/licensing-policy.md](docs/licensing-policy.md).
 Navajanje: [CITATION.cff](CITATION.cff); navedite tudi commit ali izdajo.
@@ -155,9 +157,10 @@ Navajanje: [CITATION.cff](CITATION.cff); navedite tudi commit ali izdajo.
 **English.** Original research content is licensed CC BY 4.0 and original software MIT:
 copy, share, translate, adapt and reuse commercially, with attribution. Attribution does
 not imply endorsement. Archived third-party sources and the pinned `semantic-core/` are
-not covered and keep their own status; `sources/rights.csv` records what is known about
-each. For 30 sources the right to redistribute is not established, so the repository is
-not yet cleared for public release on copyright grounds.
+not covered and keep their own status. The repository contains only sources whose
+redistribution right is established with reasonable confidence (83 of 107); the other 24
+are listed by title, URL, retrieval time and sha256 and can be refetched and verified.
+This is not a comprehensive legal clearance.
 
 ## Povezave
 

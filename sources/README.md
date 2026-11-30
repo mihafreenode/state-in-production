@@ -11,6 +11,22 @@ bytes the server returned and are never edited.
 kako jih imenuje izdajatelj. Njihova vsebina še ni prebrana in v registru dokazov še ni
 nobene trditve. Ta stran zato ne povzema, kaj dokumenti pravijo.
 
+## Javni in zasebni korpus
+
+V repozitoriju (`files/`) so samo viri, za katere je pravica do nadaljnje objave
+ugotovljena z razumno gotovostjo: 83 od 107. Preostalih 24 (stališča tretjih oseb v spisu
+DZ in štiri spletne strani) je v zasebni lokalni mapi `local/`, ki je git ne sledi.
+Zanje repozitorij hrani vrstico manifesta in vrstico v [`rights.csv`](rights.csv).
+Manifest v stolpcu `path` navaja pot ob zajemu; ali je vir javen, pove `rights.csv`.
+
+Manjkajoče vire pridobi in preveri:
+
+```powershell
+node tools/capture-source.mjs --fetch-missing
+```
+
+Datoteko obdrži samo, če se njen sha256 ujema z zapisanim.
+
 ## Preverjanje / Verification
 
 ```powershell
@@ -21,7 +37,7 @@ Ponovno izračuna sha256 vsake datoteke in ga primerja z manifestom.
 
 ## Kaj je zajeto
 
-99 virov, 35 MB.
+Ob prvem zajemu 99 virov, 35 MB; pozneje dodanih 8 pravnih virov za pregled pravic (skupaj 107).
 
 | sklop | št. | id | opomba |
 | --- | --- | --- | --- |
@@ -33,7 +49,7 @@ Ponovno izračuna sha256 vsake datoteke in ga primerja z manifestom.
 | Državni svet | 1 | `ds-2026-izredna-25-veto` | samo novica o seji, ne gradivo |
 | Državna volilna komisija | 1 | `dvk-referendum-ziurs` | živa stran, vsebina se bo še spreminjala |
 | Kopije pri tretjih | 2 | `iusinfo-*`, `ozs-*` | glej »Dvojniki« |
-| Dokazi za pregled pravic (dodano pozneje) | 7 | `terms-*`, `pisrs-zasp-npb-36623472` | pogoji uporabe izdajateljev in besedilo ZASP; glej [`rights.csv`](rights.csv) in [`docs/licensing-policy.md`](../docs/licensing-policy.md) |
+| Dokazi za pregled pravic (dodano pozneje) | 8 | `terms-*`, `pisrs-zasp-*`, `pisrs-zdijz-*` | pogoji uporabe izdajateljev ter besedili ZASP in ZDIJZ; glej [`rights.csv`](rights.csv) in [`docs/licensing-policy.md`](../docs/licensing-policy.md) |
 
 ### Ključni dokumenti spisa EPA 15-X
 

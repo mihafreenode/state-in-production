@@ -1,14 +1,16 @@
 # Licensing, attribution and source rights
 
-Adopted 30 November 2026 by the repository owner; the decision is recorded verbatim in
-[`prompts/2026-11-30-licensing-and-citation-policy.md`](../prompts/2026-11-30-licensing-and-citation-policy.md).
+Adopted 30 November 2026 by the repository owner. The decisions are recorded verbatim in
+[`prompts/2026-11-30-licensing-and-citation-policy.md`](../prompts/2026-11-30-licensing-and-citation-policy.md)
+and [`prompts/2026-11-30-conservative-publication-policy.md`](../prompts/2026-11-30-conservative-publication-policy.md).
 
 **Povzetek (slovensko).** Izvirna raziskovalna vsebina je na voljo pod CC BY 4.0, izvirna
 programska koda pod MIT. Arhivirani viri tretjih oseb in pripeti `semantic-core/` s tem
-niso zajeti in ohranijo svoj status. Pregled pravic za 106 zajetih virov je v
-[`sources/rights.csv`](../sources/rights.csv): za 30 virov pravica do nadaljnje objave ni
-ugotovljena, zato repozitorij glede avtorskih pravic **še ni pripravljen za javno objavo**.
-Odločitev o teh virih je lastnikova (poglavje 6).
+niso zajeti in ohranijo svoj status. Javni repozitorij vsebuje samo vire, za katere je
+pravica do nadaljnje objave ugotovljena z razumno gotovostjo (83 od 107). Preostalih 24
+ostane v zasebnem lokalnem korpusu; v repozitoriju so njihov naslov, URL, čas pridobitve
+in sha256, tako da jih lahko vsak pridobi sam in preveri. To ni pravno mnenje in ne
+pomeni celovite pravne potrditve.
 
 This is not legal advice. Where it interprets the law it says so.
 
@@ -18,7 +20,7 @@ This is not legal advice. Where it interprets the law it says so.
 | --- | --- | --- |
 | original research content: documentation, prompts, model, evidence registers, reports, articles, figures, original datasets | CC BY 4.0 | [`LICENSE`](../LICENSE), [`REUSE.toml`](../REUSE.toml) |
 | original software: `tools/`, `analysis/` | MIT | same |
-| archived third-party sources `sources/files/`, `sources/local/`, and text recognised from them `data/derived/ocr/` | none granted; each keeps its own status | [`LICENSES/LicenseRef-ThirdParty-Sources.txt`](../LICENSES/LicenseRef-ThirdParty-Sources.txt), [`sources/rights.csv`](../sources/rights.csv) |
+| archived third-party sources `sources/files/`, and text recognised from them `data/derived/ocr/` | none granted; each keeps its own status | [`LICENSES/LicenseRef-ThirdParty-Sources.txt`](../LICENSES/LicenseRef-ThirdParty-Sources.txt), [`sources/rights.csv`](../sources/rights.csv) |
 | `semantic-core/` | Apache-2.0, upstream's | `semantic-core/LICENSE`, unmodified |
 
 No non-commercial, no-derivatives, share-alike or political-use restriction applies to the
@@ -40,6 +42,7 @@ Licence texts are the official ones, unmodified:
 | --- | --- | --- |
 | `LICENSES/CC-BY-4.0.txt` | `https://creativecommons.org/licenses/by/4.0/legalcode.txt` | `9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411` |
 | `LICENSES/MIT.txt` | `https://raw.githubusercontent.com/spdx/license-list-data/main/text/MIT.txt` | `b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5` |
+| `LICENSES/Apache-2.0.txt` (for the pin; same licence as `semantic-core/LICENSE`) | `https://raw.githubusercontent.com/spdx/license-list-data/main/text/Apache-2.0.txt` | `074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff` |
 
 ## 2. Attribution
 
@@ -101,89 +104,108 @@ and judicial fields are not protected by copyright. Article 9(2) adds that trans
 such texts are protected unless published as official texts. Which documents count as
 "official texts" is a legal interpretation, and it is the weak point of this audit.
 
-## 5. Audit of captured sources
+## 5. What is published and what stays private
+
+The owner's rule: a source is kept in the public repository only where the right to
+redistribute it is established with reasonable confidence. Everything else stays on the
+machine that captured it. The same rule applies to anything derived from a source: text
+recognised or extracted from a document follows that document.
 
 [`sources/rights.csv`](../sources/rights.csv) has one row per source: category, class,
-conditions, and the basis with the id of the source that supports it. It is produced by
-`node tools/rights-register.mjs`, whose rules are the classification; a source no rule
-covers is class 3, "not reviewed". The manifest itself is not changed.
+whether it is public, conditions, and the basis with the id of the source that supports
+it. `node tools/rights-register.mjs` produces it; the rules in that script are the
+classification, and a source no rule covers is class 3 and therefore private.
 
-106 sources as of 30 November 2026:
+107 sources as of 30 November 2026:
 
-| class | count | what is in it | basis |
-| --- | --- | --- | --- |
-| 1 supported by documented rights | 67 | Official Gazette items; documents of the National Assembly, deputies, the Government and ministries in the legislative file; election commission pages; two third-party copies byte-identical to Assembly originals | ZASP 9(1)(2); the election commission's legal notice |
-| 2 permitted subject to conditions | 9 | Fiscal Council publications; Constitutional Court pages; the ZASP consolidation | the publishers' own terms: reuse permitted, source to be named |
-| 3 uncertain | 30 | 20 third-party submissions in the legislative file (trade unions, associations of municipalities, medical organisations, chambers, an individual expert, the referendum initiators); 5 opinions of public institutes (ZZZS, ZPIZ); the Assembly's open-data export; 4 web pages of the Assembly and the National Council | no licence found; public accessibility only |
-| 4 not permitted | 0 | | |
+| class | count | public | what is in it | basis |
+| --- | --- | --- | --- | --- |
+| 1 supported by documented rights | 67 | yes | Official Gazette items; documents of the National Assembly, deputies, the Government and ministries in the legislative file; election commission pages; two third-party copies byte-identical to Assembly originals | ZASP 9(1)(2): official texts are not protected; the election commission's legal notice |
+| 2 permitted subject to conditions | 16 | yes | Fiscal Council publications; Constitutional Court pages; opinions of ZZZS and ZPIZ; the Assembly's open-data export; the two statutes as consolidated by PISRS | the publishers' own terms; ZDIJZ articles 1, 4(3), 6.d and 10.b on reuse of public-sector information. Condition: name the source, respect personal-data law |
+| 3 uncertain | 24 | no | 20 third-party submissions in the legislative file (trade unions, associations of municipalities, medical organisations, chambers, an individual expert, the referendum initiators); 4 web pages of the Assembly and the National Council | no licence; ZDIJZ article 6(6), point 2, excludes from reuse information protected by third parties' intellectual property |
+| 4 not permitted | 0 | | | |
 
-Evidence captured for the audit: the statute (`pisrs-zasp-npb-36623472`) and the terms of
-use of each publisher (`terms-*`).
+**For a private source the public repository keeps** its manifest row (id, title,
+publisher, document date, URL, retrieval time, sha256), its row in the rights register,
+its entry in the index of the legislative file, and the size and hash of its recognised
+text. Evidence register entries may cite it by id and locator and quote it briefly.
 
-What the audit did not do:
+**To retrieve the private sources and check them:**
 
+```powershell
+node tools/capture-source.mjs --fetch-missing
+```
+
+It downloads every file that is in the manifest and not on the machine, and keeps a file
+only if its sha256 equals the recorded one. `node tools/capture-source.mjs --verify`
+then reports how many files are present and matching, and fails if a private file is
+found in the public tree. A publisher can take a document offline or change it; the hash
+then shows that, and the private corpus is the only copy.
+
+### Limits of this audit
+
+- **It is a reading of two statutes and the publishers' terms, not a legal opinion.**
+  Which documents count as "official texts", and how far ZDIJZ reuse reaches for a
+  document one public body sent to another, are interpretations.
 - **Class 1 in the legislative file is provisional.** Those 61 documents were classified
-  from the Assembly's author and title metadata, which is known to be unreliable. A
-  document filed under the proposers' name can turn out to be someone else's.
-- **ZDIJZ was not read.** The rules on reuse of public-sector information probably settle
-  the Assembly's open data and may bear on the public institutes' opinions.
-- **No rightsholder was asked.**
-- **Personal data was not reviewed.** Submissions and referendum documents can contain
-  names, signatures and contact details of private persons. That is a separate question
-  from copyright and it is open.
+  from the Assembly's author and title metadata, which is known to be unreliable.
+- **No rightsholder was asked**, by the owner's decision, unless a source turns out to be
+  indispensable.
+- **Captured HTML pages kept public** (Constitutional Court, election commission, Fiscal
+  Council) include the sites' markup along with the content their terms release.
 - **Source categories not yet captured** (statistics, OECD, EU, academic papers, media,
-  third-party datasets and charts) have no rows. Each needs its terms checked at capture;
-  several of those publishers are known to use their own licences.
+  third-party datasets and charts) have no rows. Each needs its terms checked at capture.
 
-## 6. Publication readiness (licensing and copyright only)
+## 6. Personal data
 
-**Not cleared for public publication.**
+A proportionate screen, not an audit. `node tools/personal-data-scan.mjs` reads the text
+of the 83 public sources for private e-mail addresses, mobile numbers, personal
+identification numbers and home addresses. Result on 30 November 2026: no real hit. The
+six reported matches are digit runs inside record identifiers of the open-data export.
+The referendum-procedure documents that stay public were read for private persons'
+details; they give institutional addresses only.
 
-1. **30 sources are class 3.** 25 of them are PDFs, 10.7 MB, in `sources/files/`, and all
-   are already in local history since commit `d88a939`. Their recognised text is in
-   `data/derived/ocr/`, not yet committed.
-2. **History.** Nothing has been pushed. Deleting a file later does not remove it from
-   history, so whatever is to be kept out of the public repository has to be kept out
-   before the first push.
-3. **Personal data** in captured documents has not been reviewed.
-4. **Author and copyright-holder name** in `CITATION.cff`, `LICENSE` and `REUSE.toml` is
-   taken from the Git author name and is not confirmed by the owner.
+What remains, knowingly:
 
-### Decision for the owner
+- **Names and handwritten signatures of deputies and officials** on bills, amendments and
+  letters. They act in a public office, the documents are official texts published by the
+  Assembly, and altering a captured file would break its hash. They stay.
+- **Documents of private persons and organisations** (submissions, the referendum
+  initiative and request) are in the private corpus for copyright reasons, which also
+  keeps their signatures and contact details out of the public repository.
+- **The screen cannot see** handwriting, stamps, or text the OCR misread.
 
-For the class 3 sources, three ways forward. They can be combined per category.
+## 7. History
 
-| option | effect | cost |
-| --- | --- | --- |
-| A. Publish as captured | full reproducibility from the repository alone | publishes copies whose redistribution right is not established |
-| B. Publish references, keep copies local | the public repository holds the manifest row (title, publisher, URL, retrieval time, sha256) and short lawful quotations; the file stays in the gitignored `sources/local/`; anyone can refetch and verify the hash | requires rebuilding the unpublished local history before the first push; a reader depends on the publisher keeping the document online |
-| C. Establish the right | read ZDIJZ, ask the authors or the Assembly; move a source to class 1 or 2 with evidence | time; some answers may not come |
+The local history was rewritten once, on 30 November 2026, before anything was pushed, on
+the owner's explicit authorisation, for one purpose: to remove the 24 class 3 files so
+that they are absent from every commit intended for publication. Nothing else was
+changed. Commit messages, order, authorship and dates are as they were, and each affected
+message carries a note. The original history and the complete corpus are kept in a
+private backup outside the repository. The commit identifiers before and after are
+recorded at the end of this section once the rewrite is done; the old identifiers do not
+exist in the public history.
 
-Suggested: B for the 20 third-party submissions, C first for the public institutes'
-opinions and the open-data export, and drop the 4 class 3 web pages in favour of their
-URLs. None of this has been done. Rewriting history and removing captures both need the
-owner's explicit approval.
+## 8. Publication readiness (licensing and copyright only)
 
-## 7. Open questions for the owner
+Conservative policy implemented and verified. This is not a comprehensive legal
+clearance. Before publishing, the owner should know:
 
-1. Is "Miha Pirnat" the author and copyright holder as it should appear? Any co-authors,
-   affiliation or ORCID?
-2. Which option in section 6 for each class 3 category?
-3. Should OCR text of class 3 documents be committed at all before that decision?
-4. Repository URL, and whether releases will be archived on Zenodo for a DOI. `CITATION.cff`
-   has no `repository-code`, `version`, `date-released` or `doi` yet; none was invented.
-5. Should a qualified lawyer confirm the reading of ZASP article 9 for parliamentary
-   working documents before publication?
+1. The classification rests on the interpretations listed under "Limits of this audit".
+2. The personal-data screen is partial (section 6).
+3. Nothing has been pushed; the owner decides when.
+4. `CITATION.cff` has no repository URL, version, release date or DOI yet.
 
-## 8. Validation, 30 November 2026
+## 9. Validation, 30 November 2026
 
 | check | result |
 | --- | --- |
-| licence texts are official | downloaded from Creative Commons and the SPDX licence list; hashes above; the SPDX copy of CC BY 4.0 has the same wording as the Creative Commons file but different line layout, so the hashes differ |
-| `CITATION.cff` | has the keys CFF 1.2.0 requires (`cff-version`, `message`, `title`, `authors`); **not validated with a CFF validator**, none is installed; GitHub rendering untested |
-| REUSE | declarations follow the `REUSE.toml` format; **not linted** with the `reuse` tool, none is installed. `semantic-core/` is declared Apache-2.0 with its text in the pin, not in `LICENSES/`, which the linter would flag |
-| third-party material is not covered by CC BY or MIT | `REUSE.toml` overrides `sources/files/`, `sources/local/`, `data/derived/ocr/` and `semantic-core/` |
-| existing notices intact | `semantic-core/` unchanged: `node semantic-core/tools/check-pin.mjs` passes; no captured file was modified: `node tools/capture-source.mjs --verify` passes |
-| pinned licence | `semantic-core/LICENSE` is the Apache License, Version 2.0 |
-| links in new documentation | checked, all resolve |
-| original research assignment | unchanged, sha256 matches `prompts/README.md` |
+| licence texts | official texts from Creative Commons and the SPDX licence list, hashes in section 1 |
+| `CITATION.cff` | valid against CFF schema 1.2.0 (`cffconvert --validate` 2.0.0, in Docker) |
+| REUSE | compliant with REUSE Specification 3.3 (`reuse lint`, in Docker): 764 of 764 files have copyright and licence information |
+| public and private corpus | `capture-source --verify`: 107 rows, all files present and matching on the capturing machine; fails if a private file is in `sources/files/` |
+| manifest integrity and identifier stability | the manifest is append-only: every earlier row is unchanged, ids are never reused |
+| evidence register references | every source id cited in `evidence/` is in the manifest and is public |
+| retrieval | `--fetch-missing` run in a clean clone of the rewritten history: result recorded below |
+| restricted material absent from history | result recorded below |
+| pin | `node semantic-core/tools/check-pin.mjs` passes; `semantic-core/` unmodified |

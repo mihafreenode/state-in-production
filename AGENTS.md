@@ -101,10 +101,18 @@ These are requirements of the owner, not preferences.
 research content is CC BY 4.0, original software (`tools/`, `analysis/`) is MIT, archived
 sources keep their own status, and `semantic-core/` keeps its upstream Apache-2.0 licence.
 
+- **Public only where the right is established.** A source is kept in the public tree
+  only if `sources/rights.csv` classes it 1 or 2. Anything else, and everything derived
+  from it (recognised or extracted text, cached copies), stays in `sources/local/` and
+  `data/local/`, which git ignores. The public repository keeps the manifest row, so the
+  file can be refetched and its hash checked: `node tools/capture-source.mjs --fetch-missing`.
 - **Check redistribution rights when capturing a source.** Capture the publisher's terms
-  as a source too, add a rule to `tools/rights-register.mjs`, and rerun it. Publicly
-  accessible does not mean redistributable, and a missing copyright notice grants nothing.
-  When the right is not established, capture with `--no-git` so the copy stays local.
+  as a source too, add a rule to `tools/rights-register.mjs`, and run it with `--apply`.
+  Publicly accessible does not mean redistributable, and a missing copyright notice
+  grants nothing. Converting a document to text does not change its status.
+- **Avoid republishing unnecessary personal data.** Run `node tools/personal-data-scan.mjs`
+  after capturing; private contact details and private persons' signatures do not belong
+  in the public tree.
 - **Preserve third-party licence and copyright notices.** Never strip or alter them, in
   captured files or in the pin.
 - **Do not put our licence on what is not ours.** A new directory that holds third-party
@@ -114,8 +122,9 @@ sources keep their own status, and `semantic-core/` keeps its upstream Apache-2.
   without the owner's decision, and the readiness section of the policy is current.
 - **AI agents are not authors or copyright holders.**
 
-As of 2026-11-30 the repository is not cleared for public publication; the policy's
-section 6 says why and what the owner has to decide.
+Nothing is pushed or published without the owner saying so. The policy's sections 5 to 8
+say what was established and what was not; do not describe the repository as legally
+cleared.
 
 ## Tools
 
@@ -148,7 +157,5 @@ pin is a deliberate change; follow "Updating the pin" in `semantic-core/docs/ado
 
 - **Operating method.** The optional `repository-method` skill in the pin has not been
   adopted. This file carries the routing and the rules above only.
-- **What to do with the 30 sources whose redistribution right is not established**, and
-  the author name for citation. `docs/licensing-policy.md`, sections 6 and 7.
 - **The public repository URL and the LinkedIn article link.** The owner supplies them
   later; `README.md` has the placeholders.

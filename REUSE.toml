@@ -16,7 +16,7 @@ SPDX-FileCopyrightText = "2026 Miha Pirnat"
 SPDX-License-Identifier = "MIT"
 
 [[annotations]]
-path = ["sources/files/**", "sources/local/**", "data/derived/ocr/**"]
+path = ["sources/files/**", "data/derived/ocr/**"]
 precedence = "override"
 SPDX-FileCopyrightText = "The respective publishers and authors; see sources/manifest.csv"
 SPDX-License-Identifier = "LicenseRef-ThirdParty-Sources"

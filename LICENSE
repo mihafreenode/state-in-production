@@ -18,8 +18,8 @@ Details, attribution and the audit of third-party sources: docs/licensing-policy
 
 3. Third-party material: not licensed by this project
    Notice: LICENSES/LicenseRef-ThirdParty-Sources.txt
-   Covers the archived sources in sources/files/ and sources/local/ and the text
-   recognised from them in data/derived/ocr/. Each keeps the copyright status and
+   Covers the archived sources in sources/files/ and the text recognised from them
+   in data/derived/ocr/. Each keeps the copyright status and
    reuse terms it had. sources/rights.csv records, source by source, what is known
    about redistribution. Nothing in this repository grants rights in that material.
 

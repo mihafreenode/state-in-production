@@ -2,6 +2,14 @@
  * Classify every captured source by redistribution status.
  *
  *   node tools/rights-register.mjs            writes sources/rights.csv
+ *   node tools/rights-register.mjs --apply    also moves every non-public file from
+ *                                             sources/files/ to sources/local/ and its
+ *                                             recognised text to data/local/ocr/
+ *
+ * Classes 1 and 2 are kept in the public repository (column public = yes). Class 3
+ * and 4 files stay on the machine that captured them, in directories git ignores;
+ * the public repository keeps their manifest row, so anyone can refetch them with
+ * "node tools/capture-source.mjs --fetch-missing" and check the hash.
  *
  * The manifest is never edited; this register sits beside it, keyed by source id.
  * Classes (docs/licensing-policy.md explains each and its evidence):
@@ -17,7 +25,7 @@
  * class 1 there is provisional until the document itself has been read.
  */
 
-import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from "node:fs";
 
 function parseCsv(text) {
   const rows = []; let row = [], field = "", quoted = false;
@@ -38,6 +46,7 @@ const csv = (v) => { const t = String(v ?? ""); return /[",\r\n]/.test(t) ? `"${
 const ZASP = "ZASP, 9. člen, prvi odstavek, 2. točka (pisrs-zasp-npb-36623472)";
 const OFFICIAL = { status: 1, category: "official text", basis: `Official text of the legislative, administrative or judicial field: not protected by copyright. ${ZASP}. Legal interpretation.`, conditions: "" };
 
+const ZDIJZ = "ZDIJZ, 1., 4.(3) in 10.b člen (pisrs-zdijz-npb-282644811)";
 const THIRD_PARTY = /sindikal|sindikat|združenje|skupnost|koordinacija|zbornic|forum|zdravstveni dom|prof\.\s?dr|ksjs|predlagatelj referenduma|reprezentativne/i;
 const PUBLIC_INSTITUTE = /zavod za zdravstveno|zavod za pokojninsko/i;
 
@@ -48,15 +57,15 @@ if (existsSync(index)) for (const a of parseCsv(readFileSync(index, "utf8"))) at
 function classify(s) {
   const id = s.id;
   if (id.startsWith("ul-")) return OFFICIAL;
-  if (id === "pisrs-zasp-npb-36623472") return { ...OFFICIAL, basis: OFFICIAL.basis + " The unofficial consolidation is compiled by PISRS; its reuse terms were not checked." , status: 2, conditions: "Consolidation by PISRS: terms not checked; the statute text itself is an official text." };
+  if (id.startsWith("pisrs-z")) return { ...OFFICIAL, basis: OFFICIAL.basis + " The unofficial consolidation is compiled by PISRS; its reuse terms were not checked." , status: 2, conditions: "Consolidation by PISRS: terms not checked; the statute text itself is an official text." };
   if (id.startsWith("dz-15x-")) {
     const a = attachments.get(id) ?? { author: "", title: s.title };
     const who = `${a.author} ${a.title}`;
-    if (THIRD_PARTY.test(who)) return { status: 3, category: "third-party submission in a parliamentary file", basis: "Written by a non-state author and published by the National Assembly in the legislative file. No licence found. Public accessibility is not a redistribution right; the author's copyright presumably subsists. May contain personal data.", conditions: "" };
-    if (PUBLIC_INSTITUTE.test(who)) return { status: 3, category: "opinion of a public institute", basis: `Opinion of a public institute sent to the National Assembly. Probably an official text under ${ZASP}, but whether an institute's opinion on a bill is one has not been established.`, conditions: "" };
+    if (THIRD_PARTY.test(who)) return { status: 3, category: "third-party submission in a parliamentary file", basis: "Written by a non-state author and published by the National Assembly in the legislative file. No licence found. Public accessibility is not a redistribution right; the author's copyright presumably subsists, and ZDIJZ excludes from reuse information protected by third parties' intellectual property rights (6. člen, šesti odstavek, 2. točka; pisrs-zdijz-npb-282644811). May contain personal data.", conditions: "" };
+    if (PUBLIC_INSTITUTE.test(who)) return { status: 2, category: "opinion of a public institute", basis: `Document made by a body governed by public law in its field and published by the National Assembly: public information whose reuse the law provides for (${ZDIJZ}); no third-party rights apparent. Possibly also an official text under ${ZASP}. Legal interpretation.`, conditions: "Name the source; comply with personal-data law." };
     return { ...OFFICIAL, category: "parliamentary document", basis: OFFICIAL.basis + " Provisional: classified from the publisher's metadata, not from the document." };
   }
-  if (id === "dz-opendata-pz-20261130") return { status: 3, category: "official dataset", basis: "Published by the National Assembly as open data. No licence statement found on the captured page (terms-dz-opendata). Facts are not protected; a database right is possible. ZDIJZ reuse rules probably apply but were not read.", conditions: "" };
+  if (id === "dz-opendata-pz-20261130") return { status: 2, category: "official dataset", basis: `Published by a state body on the web in a machine-readable format for reuse (${ZDIJZ}); a body may not refuse reuse on the ground of its own database right (6.d člen). No separate licence statement on the page (terms-dz-opendata). Legal interpretation.`, conditions: "Name the source; comply with personal-data law (conditions the law states for the national open-data portal, applied here by analogy)." };
   if (id === "ozs-interventni-zakon-2026" || id.startsWith("iusinfo-")) return { ...OFFICIAL, category: "copy of a parliamentary document", basis: OFFICIAL.basis + " Byte-identical to a National Assembly original (sources/README.md); the host adds nothing." };
   if (id.startsWith("usrs-") || id === "terms-usrs-pogoji-uporabe") return { status: 2, category: "court website", basis: `Court decisions are official texts (${ZASP}). The court's terms state that content on its pages is free of special copyright protection and free to use (terms-usrs-pogoji-uporabe).`, conditions: "Cite source and authorship on every use (court's terms)." };
   if (id.startsWith("dvk-") || id === "terms-dvk-pravno-obvestilo") return { status: 1, category: "election commission website", basis: "The commission's legal notice states that documents published on its website may be reproduced, communicated to the public, distributed and adapted (terms-dvk-pravno-obvestilo).", conditions: "" };
@@ -68,11 +77,22 @@ function classify(s) {
 
 const LABEL = { 1: "supported by documented rights", 2: "permitted subject to conditions", 3: "uncertain", 4: "not permitted" };
 const manifest = parseCsv(readFileSync("sources/manifest.csv", "utf8"));
-const columns = ["id", "publisher", "category", "status", "status_label", "conditions", "basis"];
-const rows = manifest.map((s) => { const c = classify(s); return { id: s.id, publisher: s.publisher, ...c, status_label: LABEL[c.status] }; });
+const columns = ["id", "publisher", "category", "status", "status_label", "public", "conditions", "basis"];
+const rows = manifest.map((s) => { const c = classify(s); return { id: s.id, publisher: s.publisher, ...c, status_label: LABEL[c.status], public: c.status <= 2 ? "yes" : "no", path: s.path }; });
 writeFileSync("sources/rights.csv", [columns.join(","), ...rows.map((r) => columns.map((c) => csv(r[c])).join(","))].join("\n") + "\n");
 
 const count = {}; for (const r of rows) count[r.status] = (count[r.status] ?? 0) + 1;
 console.log(`${rows.length} sources: ` + Object.entries(count).map(([k, v]) => `class ${k} (${LABEL[k]}): ${v}`).join("; "));
 const by = {}; for (const r of rows.filter((r) => r.status === 3)) by[r.category] = (by[r.category] ?? 0) + 1;
 console.log("class 3 by category: " + JSON.stringify(by));
+
+if (process.argv.includes("--apply")) {
+  let moved = 0;
+  for (const r of rows.filter((r) => r.public === "no")) {
+    const local = r.path.replace(/^sources\/files\//, "sources/local/");
+    if (existsSync(r.path)) { mkdirSync("sources/local", { recursive: true }); renameSync(r.path, local); moved++; }
+    const text = "data/derived/ocr/" + r.id + ".txt";
+    if (existsSync(text)) { mkdirSync("data/local/ocr", { recursive: true }); renameSync(text, "data/local/ocr/" + r.id + ".txt"); moved++; }
+  }
+  console.log("applied: " + moved + " files moved out of the public tree.");
+}

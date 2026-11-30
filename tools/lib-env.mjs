@@ -8,7 +8,7 @@
  */
 
 import { spawnSync } from "node:child_process";
-import { existsSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 
 /**
@@ -40,4 +40,38 @@ export function toolEnv() {
     if (m) env.TESSDATA_PREFIX = m[1].trim();
   }
   return env;
+}
+
+/** Minimal CSV reader for the repository's own tables (quoted fields, doubled quotes). */
+export function parseCsv(text) {
+  const rows = []; let row = [], field = "", quoted = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (quoted) { if (c === '"' && text[i + 1] === '"') { field += '"'; i++; } else if (c === '"') quoted = false; else field += c; }
+    else if (c === '"') quoted = true;
+    else if (c === ",") { row.push(field); field = ""; }
+    else if (c === "\n") { row.push(field); rows.push(row); row = []; field = ""; }
+    else if (c !== "\r") field += c;
+  }
+  if (field !== "" || row.length > 0) { row.push(field); rows.push(row); }
+  const [header, ...body] = rows;
+  return body.map((r) => Object.fromEntries(header.map((h, i) => [h, r[i] ?? ""])));
+}
+
+/**
+ * Where a captured file is. The manifest records the path a file was captured to
+ * (sources/files/). A source whose redistribution right is not established is kept
+ * in sources/local/ instead, which git ignores; sources/rights.csv says which.
+ * Returns the existing path, or null when the file is not on this machine.
+ */
+export function locate(manifestPath) {
+  if (existsSync(manifestPath)) return manifestPath;
+  const local = manifestPath.replace(/^sources\/files\//, "sources/local/");
+  return existsSync(local) ? local : null;
+}
+
+/** Source ids that sources/rights.csv keeps out of the public repository. */
+export function privateIds() {
+  if (!existsSync("sources/rights.csv")) return new Set();
+  return new Set(parseCsv(readFileSync("sources/rights.csv", "utf8")).filter((r) => r.public === "no").map((r) => r.id));
 }
