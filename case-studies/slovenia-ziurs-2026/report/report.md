@@ -355,7 +355,7 @@ Pregled je v [`hypothesis-review.md`](hypothesis-review.md) (rezultat E). Na kra
 | hipoteza | ocena |
 | --- | --- |
 | H2, H4, H6, H7 | večinoma podprte, z mejami |
-| H1, H3 | podprti z rezultati modelov, z veliko negotovostjo |
+| H1, H3 | neodločeni: modelirani učinki na BDP so majhni in negotovi, samofinanciranja ni v nobeni simulaciji; merila za »preboj« in primerjave z alternativami ni |
 | H10 | podprta kot strokovna ocena |
 | H5 | deloma podprta: oba najdražja ukrepa sta v koalicijski pogodbi kot usmeritev, več drugih ni najdenih (iskanje po ključnih besedah) |
 | H8 | še ni preizkusljiva |

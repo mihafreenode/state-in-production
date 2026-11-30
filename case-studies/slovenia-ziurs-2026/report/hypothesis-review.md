@@ -10,8 +10,8 @@ legal findings and our own analytical judgments.
 | **H4** (the cap misses typical engineers) | supported for the typical engineer, not for the top earners within those occupations |
 | **H2** (legitimate measures, not a coherent strategy) | largely supported |
 | **H6** (bundling adds risk) | supported, though not proven to be caused by bundling as such |
-| **H3** (fiscal scale disproportionate to development effects) | supported in the sense that no Fiscal Council simulation recovers the cost; "disproportionate" remains a value judgment |
-| **H1** (no long-term breakthrough) | supported by the size of the modelled growth effects, with wide model uncertainty |
+| **H3** (fiscal scale disproportionate to development effects) | undecided: no Fiscal Council simulation recovers the cost, but proportionality would need a comparison with alternatives at equal cost, which was not made |
+| **H1** (no long-term breakthrough) | undecided: "breakthrough" has no measurable definition; the modelled GDP effects are small and widely uncertain |
 | **H7** (small-change principles partly transferable) | supported with explicit limits |
 | **H10** (stability and predictability as development factors) | supported by expert assessment, not by causal evidence |
 | **H5** (resembles a political programme) | partly supported: the two costliest measures are in the coalition agreement in general form, several others are not |
@@ -51,8 +51,10 @@ Pregled je narejen po adversarialnem pregledu ugotovitev
 - »Razvojni preboj« ni opredeljen merljivo. Ali 0,9 % BDP v desetih letih šteje za pomembno, je
   vprašanje merila.
 
-**Negotovost.** Modeli se med seboj razlikujejo celo v predznaku učinka na BDP. Lastni sklep:
-hipotezo podpira velikost modeliranih učinkov, ne pa dokazi o dejanskih učinkih, ki jih še ni.
+**Negotovost.** Modeli se med seboj razlikujejo celo v predznaku učinka na BDP. Lastni sklep: H1 je
+neodločena. Preverjeno je ožje: modelirani učinki na BDP so majhni in zelo negotovi. Ali to pomeni, da
+preboja ni, je odvisno od merila za »preboj«, ki ga nismo določili; dokazov o dejanskih učinkih še ni.
+(Prva različica je H1 označila kot podprto; neodvisni pregled Codex, R2.)
 
 ## H2: posamezni ukrepi imajo lahko koristi, kombinacija pa ni koherentna razvojna strategija
 
@@ -95,8 +97,9 @@ drugih povezav med sklopi, je preverjeno le delno. Kot politični paket je lahko
 
 **Negotovost.** »Nesorazmerno« je vrednostna sodba. Dejstvo je, da noben model Fiskalnega sveta
 ne kaže samofinanciranja. Samofinanciranje pa ni merilo sorazmernosti: tudi upravičen ukrep se
-redko sam financira. Lastni sklep: podprto je le, da ukrepi niso samofinancirani; o sorazmernosti
-bi odločila primerjava z alternativami pri enakem strošku, ki je nismo naredili.
+redko sam financira. Lastni sklep: H3 je neodločena. Podprto je le, da ukrepi v nobeni simulaciji niso
+samofinancirani; o sorazmernosti bi odločila primerjava koristi in stroškov z alternativami pri enakem
+strošku, ki je nismo naredili. (Prva različica je H3 označila kot podprto; neodvisni pregled Codex, R2.)
 
 ## H4: razvojna kapica slabo cilja tipične inženirske in raziskovalne kadre
 
