@@ -107,13 +107,14 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   review with a response table; all 20 items addressed), `article/essay.md` (I). Two agentic
   reviews were run (evidence and synthesis); none by a lawyer, an economist or the external
   reviewers (Codex, Gemini).
-- Done since: distributional reading (`evidence/distribution.md`); the cap lowers pension rights
-  in a simplified comparison (`analysis/cap-pension-base.mjs`).
-- Done since: coalition agreement compared (`evidence/coalition-agreement.md`).
-- Next, in order of value: (3) employer
-  organisations' positions (GZS, ZDS, OZS) and the proposers' referendum material; (4) OECD,
-  EC, IMF and Bank of Slovenia material on Slovenia (EUR-Lex, OECD and the Venice Commission
-  block automated fetching; try the browser or record as blocked); (5) Poslovnik DZ and
-  whether ReNDej consultation norms apply to MPs' bills; (7) revise the report,
-  summary and essay with these; then the owner decides on independent review.
+- Done since version 1: distributional reading (`evidence/distribution.md`); the cap lowers
+  pension rights in a simplified comparison (`analysis/cap-pension-base.mjs`); coalition agreement
+  compared (`evidence/coalition-agreement.md`); the new government's support and the employer
+  organisations' position recorded (`evidence/government-objections.md`,
+  `evidence/stakeholder-positions.md`).
+- Next: (1) Poslovnik DZ (regular-procedure deadlines) and whether ReNDej norms apply to MPs' bills;
+  (2) OECD, EC, IMF and Bank of Slovenia material (EUR-Lex, OECD and the Venice Commission block
+  automated fetching); (3) the proposers' referendum material; (4) a second pass of the report,
+  summary and essay for consistency with the additions above; then the owner decides on
+  independent review (Codex, Gemini).
 - The referendum on the act is called for 6 December 2026.
