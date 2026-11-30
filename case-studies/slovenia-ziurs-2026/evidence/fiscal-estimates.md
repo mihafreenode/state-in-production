@@ -128,9 +128,8 @@ Fiskalni svet je junija 2026 ocenil koalicijsko pogodbo za mandat 2026–2030 (K
 
 Opomba 11 na isti strani pove, da KP26 izrecno napoveduje uvedbo socialne kapice pri 2,5-kratniku
 povprečne plače v roku enega leta. Zato je Fiskalni svet učinek kapice iz ZIURS v tej simulaciji
-izločil. Kapica v ZIURS je torej ukrep koalicijske pogodbe, uveden pred oblikovanjem vlade. Za
-hipotezo H5 to velja za en ukrep. Celotne vsebine ZIURS s koalicijsko pogodbo še nismo primerjali,
-ker pogodba ni zajeta.
+izločil. Kapica v ZIURS je torej ukrep koalicijske pogodbe, uveden pred oblikovanjem vlade. Celotno
+primerjavo ZIURS s koalicijsko pogodbo vsebuje [`coalition-agreement.md`](coalition-agreement.md).
 
 ## Česar nobena ocena ne zajame
 

@@ -14,7 +14,7 @@ legal findings and our own analytical judgments.
 | **H1** (no long-term breakthrough) | supported by the size of the modelled growth effects, with wide model uncertainty |
 | **H7** (small-change principles partly transferable) | supported with explicit limits |
 | **H10** (stability and predictability as development factors) | supported by expert assessment, not by causal evidence |
-| **H5** (resembles a political programme) | partly supported: at least one measure is a coalition-agreement measure enacted early |
+| **H5** (resembles a political programme) | partly supported: the two costliest measures are in the coalition agreement in general form, several others are not |
 | **H8** (precedent) | not testable yet |
 | **H9** (personal gain is a poor welfare measure) | a conceptual claim that the evidence can illustrate but not settle |
 
@@ -134,13 +134,16 @@ porazdelitve; o tem cilju brez števil upravičencev ni mogoče odločiti.
 več kot programska napoved.
 
 **Primerjava s koalicijsko pogodbo** ([`coalition-agreement.md`](../evidence/coalition-agreement.md)): kapica,
-normiranci, dohodnina od dolgoročnega najema, ukinitev prispevka za DO za upokojence in sobivanje javnega in
-zasebnega zdravstva so v pogodbi. Znižanje DDV, polna pokojnina ob delu s prenehanjem pogodbe, znižana osnova
-za samozaposlene, ZGos-1 in regresni zahtevki v njej niso najdeni.
+normiranci, dohodnina od dolgoročnega najema, ukinitev prispevka za DO za upokojence, sobivanje javnega in
+zasebnega zdravstva ter hkratno prejemanje pokojnine in plače (kot usmeritev, brez višine) so v pogodbi.
+Znižanje DDV, prenehanje pogodbe o zaposlitvi po samem zakonu, znižana osnova za samozaposlene, ZGos-1 in
+regresni zahtevki v njej niso najdeni.
 
 **Negotovost.** Primerjava je iskanje po ključnih besedah. Lastni sklep: zakon je deloma programski (ukrepi
-pogodbe, sprejeti pred oblikovanjem vlade), deloma pa vsebuje ukrepe, ki jih pogodba ne omenja, med njimi
-največjega po strošku. H5 je zato podprta le deloma.
+pogodbe, sprejeti pred oblikovanjem vlade, med njimi oba po oceni Fiskalnega sveta največja po strošku, a s
+parametri, ki jih pogodba ne določa), deloma pa vsebuje ukrepe, ki jih pogodba ne omenja. H5 je zato podprta
+le deloma. Prva različica je pokojnino ob delu napačno štela med ukrepe, ki jih v pogodbi ni (neodvisni
+pregled Gemini, P1-1).
 
 ## H6: združevanje heterogenih sprememb ustvarja dodatna institucionalna in operativna tveganja
 
