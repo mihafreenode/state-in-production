@@ -103,6 +103,9 @@ decembra 2026, glasuje se o celotnem zakonu.
 - **V zakonu so napake in vrzeli.** Raziskava je našla roke, ki jih je prehitel referendum, vrzeli
   pri upokojencih, ki delajo, in redakcijske napake. Ali so posledica obsega in hitrosti, ni
   dokazano: drugih zakonov nismo pregledali enako natančno.
+- **Pravila imajo luknjo, ki ni odvisna od vlade.** Po Poslovniku DZ mora le vladni predlog zakona
+  vsebovati presojo posledic in prikaz sodelovanja javnosti. ZIURS so predlagali poslanci, zato tega ni
+  bil dolžan vsebovati. To pot lahko uporabi vsaka večina.
 - **Programsko inženirstvo pomaga, a le deloma.** Ločevanje sprememb, disciplina pri nujnih
   spremembah in spremljanje učinkov so prenosljivi. Država pa ni program: zakona ni mogoče preizkusiti
   na delu ljudi in razveljavitev ne povrne prenehanih zaposlitev.

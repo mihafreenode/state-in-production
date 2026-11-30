@@ -109,7 +109,11 @@ Kaj bi lahko država prevzela, ne da bi reforme ohromila? Nič od tega ni novo. 
 Resolucija o normativni dejavnosti iz leta 2009, Evropska komisija pa zahteva podobno za svoje predloge.
 Novo bi bilo, da veljajo enako za vsakega predlagatelja in vsako vlado:
 
-1. Kdor v enem zakonu spreminja več zakonov, v obrazložitvi pokaže, zakaj so deli neločljivi.
+0. Predlogi poslancev imajo enake obvezne sestavine kot vladni. Danes mora po Poslovniku DZ le vladni
+   predlog vsebovati presojo posledic in prikaz sodelovanja javnosti. Zakon, ki ga predlaga skupina
+   poslancev in podpre večina, ju lahko zakonito obide, ne glede na to, katera večina je na oblasti.
+1. Kdor v enem zakonu spreminja več zakonov, v obrazložitvi pokaže, zakaj so deli istovrstni ali
+   neločljivi.
 2. Vsebine, o katerih referendum ni dovoljen, so v svojem zakonu.
 3. Vsak ukrep ima javnofinančno oceno za isto leto, z navedenimi predpostavkami, preden se o njem
    glasuje.

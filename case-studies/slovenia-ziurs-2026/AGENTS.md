@@ -112,8 +112,9 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   compared (`evidence/coalition-agreement.md`); the new government's support and the employer
   organisations' position recorded (`evidence/government-objections.md`,
   `evidence/stakeholder-positions.md`).
-- Next: (1) Poslovnik DZ (regular-procedure deadlines) and whether ReNDej norms apply to MPs' bills;
-  (2) OECD, EC, IMF and Bank of Slovenia material (EUR-Lex, OECD and the Venice Commission block
+- Poslovnik DZ read (`evidence/timeline.md`): impact assessment and public-participation account are
+  required only in Government bills (art. 115(4)).
+- Next: (2) OECD, EC, IMF and Bank of Slovenia material (EUR-Lex, OECD and the Venice Commission block
   automated fetching); (3) the proposers' referendum material; (4) a second pass of the report,
   summary and essay for consistency with the additions above; then the owner decides on
   independent review (Codex, Gemini).
