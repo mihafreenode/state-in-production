@@ -96,6 +96,20 @@ reading), **C** reusable reasoning procedure, **D** human expert judgment.
   recognition noise alone. Every difference it reported was checked against the page
   images.
 
+## 6. Candidate method compatibility — built, case-specific
+
+- **Problem.** An upstream language fix needs to be tested on the actual inquiry
+  without changing its pinned method or original evidence.
+- **What exists.** `case-studies/slovenia-ziurs-2026/tools/semantic-core-compatibility.mjs`
+  runs baseline/candidate validation and rendering in isolated checkouts. Its
+  assertions check refusals, language combinations, complete output, unchanged
+  evidence and hashes. It uses existing Node and Git only.
+- **Limits.** This checks software compatibility, not the truth or legal standing
+  of research claims. The synthetic unsupported probe is not research evidence.
+  Rendered copies remain under ignored `data/local/`; the public result contains
+  identities, output hashes and exit codes. See the
+  [candidate review](semantic-core-candidate-review.md).
+
 ## What is not here
 
 Dependency graphs, regression scenarios, fiscal consistency checks and review coverage

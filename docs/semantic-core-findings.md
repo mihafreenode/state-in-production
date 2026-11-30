@@ -49,3 +49,13 @@ DOCUMENTATION, which only asserts.
 committee decided X" and "an observer saw X" is carried only by our notes, not by the
 model. ZIURS is a witness for the open question the method already holds; it does not yet
 justify a change.
+
+## Upstream candidate, 30 November 2026
+
+The [candidate review and integration record](semantic-core-candidate-review.md)
+documents the implementation at upstream `87fe25e9444a2e42fb8518416851c873a1a1ab32`.
+It supersedes the suggested caller-supplied qualifier list in finding 1 with
+controlled, language-aware qualification tied to derived standing. Both findings
+have neutral upstream witnesses; conferred standing remains open. The original
+findings above, pinned method, inquiry and evidence are preserved. Adoption awaits
+owner review.
