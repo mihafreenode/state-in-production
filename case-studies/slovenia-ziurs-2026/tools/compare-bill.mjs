@@ -23,7 +23,7 @@
 
 import { execFileSync } from "node:child_process";
 import { readFileSync, writeFileSync } from "node:fs";
-import { poppler } from "../../../tools/lib-env.mjs";
+import { requirePoppler } from "../../../tools/lib-env.mjs";
 
 const ADDED = [28, 31, 36, 47];
 const BILL = "data/derived/ocr/dz-15x-232cf9f433bc-1.txt";
@@ -63,7 +63,7 @@ if (first === 0 || last === 0) throw new Error("the bill's article section was n
 const billText = billPages.map((p, i) => (i + 1 === last ? p.split(/III\. OBRAZLOŽITEV/)[0] : p));
 const bill = articles(billText, 59, first, last);
 
-const adoptedPages = execFileSync(poppler("pdftotext"), ["-enc", "UTF-8", ADOPTED, "-"], { encoding: "utf8", maxBuffer: 1 << 28 }).replaceAll("\r", "").split("\f");
+const adoptedPages = execFileSync(requirePoppler("pdftotext"), ["-enc", "UTF-8", ADOPTED, "-"], { encoding: "utf8", maxBuffer: 1 << 28 }).replaceAll("\r", "").split("\f");
 const adopted = articles(adoptedPages, 63, 1, adoptedPages.length);
 
 const rows = ["adopted_article,adopted_page,bill_article,bill_page,adopted_words,bill_words,similarity,status"];

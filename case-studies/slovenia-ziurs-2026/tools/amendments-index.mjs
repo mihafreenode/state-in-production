@@ -24,9 +24,9 @@
 
 import { execFileSync } from "node:child_process";
 import { writeFileSync } from "node:fs";
-import { poppler } from "../../../tools/lib-env.mjs";
+import { requirePoppler } from "../../../tools/lib-env.mjs";
 
-const read = (f) => execFileSync(poppler("pdftotext"), ["-enc", "UTF-8", f, "-"], { encoding: "utf8", maxBuffer: 1 << 28 }).replaceAll("\r", "").replaceAll("\f", "\n");
+const read = (f) => execFileSync(requirePoppler("pdftotext"), ["-enc", "UTF-8", f, "-"], { encoding: "utf8", maxBuffer: 1 << 28 }).replaceAll("\r", "").replaceAll("\f", "\n");
 const norm = (s) => s.toLowerCase().replace(/[^a-zčšžćđ0-9%]+/g, " ").trim();
 const csv = (v) => { const t = String(v ?? ""); return /[",\n]/.test(t) ? `"${t.replaceAll('"', '""')}"` : t; };
 

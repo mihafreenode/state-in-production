@@ -11,9 +11,9 @@
 
 import { execFileSync } from "node:child_process";
 import { readFileSync, writeFileSync } from "node:fs";
-import { locate, poppler } from "./lib-env.mjs";
+import { locate, requirePoppler } from "./lib-env.mjs";
 
-const PDFTOTEXT = poppler("pdftotext");
+const PDFTOTEXT = requirePoppler("pdftotext");
 if (!PDFTOTEXT) { console.error("Poppler pdftotext not found; see docs/tools.md."); process.exit(2); }
 
 const out = process.argv[2];

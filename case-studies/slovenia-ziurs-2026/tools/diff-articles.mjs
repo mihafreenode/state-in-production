@@ -12,7 +12,7 @@
 
 import { execFileSync } from "node:child_process";
 import { readFileSync } from "node:fs";
-import { parseCsv, poppler } from "../../../tools/lib-env.mjs";
+import { parseCsv, requirePoppler } from "../../../tools/lib-env.mjs";
 
 const MIN = Number(process.argv[2] ?? 3);
 const split = (pages, n, first, last) => {
@@ -28,7 +28,7 @@ const key = (w) => w.toLowerCase().replace(/[.,]/g, "");
 const billPages = readFileSync("data/derived/ocr/dz-15x-232cf9f433bc-1.txt", "utf8").split("\f");
 const first = billPages.findIndex((p) => /II\. BESEDILO ČLENOV/.test(p)) + 1, last = billPages.findIndex((p) => /III\. OBRAZLOŽITEV/.test(p)) + 1;
 const bill = split(billPages.map((p, i) => (i + 1 === last ? p.split(/III\. OBRAZLOŽITEV/)[0] : p)), 59, first, last);
-const adoptedPages = execFileSync(poppler("pdftotext"), ["-enc", "UTF-8", "sources/files/dz-15x-2839512cd88e-1.pdf", "-"], { encoding: "utf8", maxBuffer: 1 << 28 }).replaceAll("\r", "").split("\f");
+const adoptedPages = execFileSync(requirePoppler("pdftotext"), ["-enc", "UTF-8", "sources/files/dz-15x-2839512cd88e-1.pdf", "-"], { encoding: "utf8", maxBuffer: 1 << 28 }).replaceAll("\r", "").split("\f");
 const adopted = split(adoptedPages, 63, 1, adoptedPages.length);
 
 for (const row of parseCsv(readFileSync("data/derived/ziurs-bill-vs-adopted.csv", "utf8"))) {

@@ -107,6 +107,17 @@ reading), **C** reusable reasoning procedure, **D** human expert judgment.
   and a source outside the manifest (the owner's prompt) is listed but is not an error.
 - **Limits.** It checks the id and the time, not that the excerpt is in the source.
 
+## 7. A missing Poppler is named, not a crash — built, shared
+
+- **Problem.** On a new machine, a shell opened before Poppler was installed ran
+  `personal-data-scan.mjs`; `poppler()` found nothing and the tool died with
+  `ERR_INVALID_ARG_TYPE` from `spawnSync`, which does not say what is missing.
+- **What exists.** `requirePoppler()` in `tools/lib-env.mjs`, with a test; every tool that
+  runs `pdftotext` or `pdftoppm` uses it and stops with a message naming the program.
+  `check-tools.mjs` keeps `poppler()`, which reports rather than stops.
+- **Limits.** It checks PATH when the tool starts; it does not check the Poppler version
+  (`check-tools.mjs` does).
+
 ## What is not here
 
 Dependency graphs, regression scenarios, fiscal consistency checks and review coverage

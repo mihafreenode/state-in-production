@@ -17,14 +17,14 @@
 
 import { execFileSync } from "node:child_process";
 import { readFileSync, writeFileSync } from "node:fs";
-import { parseCsv, poppler } from "../../../tools/lib-env.mjs";
+import { parseCsv, requirePoppler } from "../../../tools/lib-env.mjs";
 import { internalReferences } from "../../../tools/law-references.mjs";
 
 const table = parseCsv(readFileSync("evidence/ziurs-adopted-articles.csv", "utf8"));
 const row = (n) => table.find((r) => Number(r.article) === n);
 const actOf = (n) => row(n)?.target_act.replace(/ \(.*\)$/, "") ?? "";
 
-const text = execFileSync(poppler("pdftotext"), ["-enc", "UTF-8", "sources/files/dz-15x-2839512cd88e-1.pdf", "-"], { encoding: "utf8", maxBuffer: 1 << 28 }).replaceAll("\r", "");
+const text = execFileSync(requirePoppler("pdftotext"), ["-enc", "UTF-8", "sources/files/dz-15x-2839512cd88e-1.pdf", "-"], { encoding: "utf8", maxBuffer: 1 << 28 }).replaceAll("\r", "");
 const lines = text.replaceAll("\f", "\n").split("\n").map((l) => l.trim()).filter((l) => l !== "" && !/^\d+$/.test(l));
 const starts = []; let from = 0;
 for (let a = 1; a <= table.length; a++) {

@@ -14,9 +14,9 @@
 
 import { execFileSync } from "node:child_process";
 import { existsSync, readFileSync } from "node:fs";
-import { parseCsv, poppler, privateIds } from "./lib-env.mjs";
+import { parseCsv, requirePoppler, privateIds } from "./lib-env.mjs";
 
-const PDFTOTEXT = poppler("pdftotext");
+const PDFTOTEXT = requirePoppler("pdftotext");
 const restricted = privateIds();
 const INSTITUTIONAL = /@(dz-rs|gov|ds-rs|us-rs|fs-rs|dvk-rs|zzzs|zpiz|sodisce|ajpes|pisrs|uradni-list|nsi|sds|svoboda|levica|socialnidemokrati|ks-ks|[a-z-]+\.gov)\.?[a-z.]*\b/i;
 const CHECKS = [

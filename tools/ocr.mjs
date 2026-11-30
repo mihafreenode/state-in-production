@@ -23,7 +23,7 @@ import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import os from "node:os";
 import path from "node:path";
-import { locate, poppler, privateIds, toolEnv } from "./lib-env.mjs";
+import { locate, requirePoppler, privateIds, toolEnv } from "./lib-env.mjs";
 
 const DPI = 300, LANG = "slv+eng", PSM = "3", WORKERS = 4;
 const OUT = "data/derived/ocr", PRIVATE_OUT = "data/local/ocr";
@@ -60,7 +60,7 @@ for (const id of ids) {
   if (existsSync(target)) continue;
   const tmp = mkdtempSync(path.join(os.tmpdir(), "ocr-"));
   try {
-    const r = spawnSync(poppler("pdftoppm"), ["-r", String(DPI), "-gray", "-png", pdf, path.join(tmp, "p")], { encoding: "utf8", env });
+    const r = spawnSync(requirePoppler("pdftoppm"), ["-r", String(DPI), "-gray", "-png", pdf, path.join(tmp, "p")], { encoding: "utf8", env });
     if (r.status !== 0) throw new Error(`pdftoppm failed: ${r.stderr}`);
     const pngs = readdirSync(tmp).filter((f) => f.endsWith(".png")).sort((a, b) => Number(a.match(/(\d+)\.png$/)[1]) - Number(b.match(/(\d+)\.png$/)[1]));
     const pages = new Array(pngs.length);

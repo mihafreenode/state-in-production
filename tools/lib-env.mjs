@@ -32,6 +32,16 @@ export function poppler(name) {
   return null;
 }
 
+/**
+ * The Poppler build of a PDF tool, or a clear error when there is none. For tools that
+ * run it; check-tools uses poppler() so that it can report what is missing.
+ */
+export function requirePoppler(name) {
+  const found = poppler(name);
+  if (found) return found;
+  throw new Error(`Poppler's ${name} is not on PATH (an xpdf build, such as Git's, is not used). Install Poppler (docs/tools.md); a shell opened before the installation needs restarting.`);
+}
+
 export function toolEnv() {
   const env = { ...process.env };
   if (!env.TESSDATA_PREFIX && process.platform === "win32") {
