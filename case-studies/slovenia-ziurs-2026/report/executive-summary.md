@@ -32,25 +32,27 @@ drugih in uvaja tri začasne ukrepe. Najpomembnejše spremembe:
   mesecev.
 - **Zdravstvo.** Delna odprava lanske reforme zdravstvene dejavnosti, več prostora za zasebne
   izvajalce in pogodbe.
-- **Gostinstvo.** Začasna neuporaba novega zakona o gostinstvu in s tem omejitev kratkoročnega
-  oddajanja.
+- **Gostinstvo.** Začasna neuporaba novega zakona o gostinstvu in s tem začasna odprava njegovih
+  omejitev kratkoročnega oddajanja.
 
 ## Kako hitro je bil sprejet
 
 Od vložitve do sprejetja je minilo 31 dni, od prve razprave v Državnem zboru 12. Zakon je šel po
 rednem postopku. Edini drug zakon, sprejet po rednem postopku v tem mandatu, je potreboval 149 dni,
-zakoni po nujnem postopku pa okoli 28. Mnenji Vlade in Zakonodajno-pravne službe sta prišli dan pred
-sejo odbora oziroma na dan seje. Sindikati in Državni svet so trdili, da niso imeli priložnosti za
+zakoni po nujnem postopku pa okoli 28. Mnenje Zakonodajno-pravne službe je prišlo dan pred
+sejo odbora, mnenje Vlade na dan seje. Sindikati in interesna skupina delojemalcev v Državnem svetu
+so trdili, da niso imeli priložnosti za
 sodelovanje. Predlagatelji odgovarjajo, da so sindikati razpravo zavrnili.
 
 ## Koliko stane
 
 Neodvisni Fiskalni svet ocenjuje neposredni strošek za leto 2027 na okoli 1,2 milijarde EUR, kar je
-1,5 % bruto domačega proizvoda. Največja dela sta kapica in polna pokojnina ob delu. Predlagatelji so
-ocenili manj kot polovico tega, predvsem ker polne pokojnine ob delu niso ovrednotili.
+1,5 % bruto domačega proizvoda; vsota vključuje začasne ukrepe in ni trajni letni strošek. Največja dela
+sta kapica in polna pokojnina ob delu. Predlagatelji so ocenili manj kot polovico tega, za predlog in
+za drugo leto, predvsem ker polne pokojnine ob delu niso ovrednotili.
 
-Gospodarska rast, ki jo ukrepi spodbudijo, po vseh izračunih Fiskalnega sveta povrne le del stroška:
-v povprečju okoli polovico v desetih letih. Javni dolg bi bil čez deset let višji. Izračuni so modeli
+Gospodarska rast, ki jo ukrepi spodbudijo, povrne le del stroška: v povprečju simulacij Fiskalnega
+sveta okoli polovico v desetih letih, eden od modelov pa kaže celo padec BDP. Javni dolg bi bil čez deset let višji. Izračuni so modeli
 z veliko negotovostjo, ne napoved.
 
 ## Koga doseže kapica
@@ -65,7 +67,8 @@ ne zadeva tipične plače:
 Za kapico govorita dva argumenta:
 - pokojnina je že zdaj omejena navzgor, zato prispevki nad določeno plačo ne povečujejo pokojnine;
   ali je ta meja pod 7.500 EUR ali nad njo, ni ugotovljeno;
-- tuji visoko plačani strokovnjaki se po raziskavah močno odzivajo na davke.
+- raziskave o tujih nogometaših, izumiteljih in visoko plačanih priseljencih na Danskem kažejo, da se
+  tujci močno odzivajo na davke na dohodek; za prispevke in za Slovenijo tega ne vemo.
 
 Proti govori, da je odziv domačih strokovnjakov majhen in da kapica ni omejena na prišleke.
 

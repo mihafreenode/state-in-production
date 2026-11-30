@@ -552,3 +552,25 @@ Največ jih je v povzetku. Težave niso v izmišljenih podatkih.
 | 18 | `report/report.md:198-212`; `report/report.md:67-76` | kapica brez mednarodne primerjave | predlog primerja kapico z Avstrijo, Nemčijo in Češko (zajeto, OCR); indeksacija proti nominalnemu pragu ni obravnavana | Preveriti stran ob sliki, vnesti v register in v poročilo z razliko v indeksaciji. Drugače navesti kot manjkajoče. | srednja |
 | 19 | `report/report.md:261-263`; `report/executive-summary.md:88-89` | delni preizkus »trči ob načelo enakega obravnavanja« | prestrogo; postopnost po času in parametrih enakosti ne krši | Dodati postopno uvajanje (indeksacija, stopnjevanje) kot pravni analog progressive delivery. | nizka |
 | 20 | `report/report.md:64-65`, `:133-134`, `:327`, `:29`; `report/hypothesis-review.md:124-128`, `:164` | »preveril neodvisni pregled«; »dvakrat opozorjen«; ReNDej »zahteva«; »Defects«; imena prvopodpisanih in »ukrep koalicijske pogodbe«; »zakon nima določbe o vrednotenju« | pregled je bil agentni in je zajel dokaz, ne sinteze; drugo opozorilo je bilo po sprejetju; resolucija ne zavezuje; opažanja niso ugotovljene napake; imena za H5 niso relevantna; KP26 predvideva 2,5-kratnik povprečne plače, ZIURS nominalni znesek; izpuščen pridržek »treba preveriti« | Popraviti besedilo: »agentni pregled dokaza«; »enkrat pred sprejetjem, drugič pred sklepom o nedopustnosti«; »priporoča«; »opažanja«; imena izpustiti; »podoben ukrep iz KP26 z drugačnim parametrom«; vrniti »treba preveriti«. | nizka |
+
+---
+
+## Odziv raziskave (30. 11. 2026)
+
+| # | odziv |
+| --- | --- |
+| 1 | popravljeno: najvišja pokojninska osnova je neto vrednost (30. člen ZPIZ-2 v besedilu ZPIZ-2O, preverjeno v zajetem Uradnem listu); ali kapica zniža pravice, je odprto v vseh dokumentih |
+| 2 | popravljeno: trije zakoni bi lahko šli skozi isto sejo, drugi zahtevajo usklajevanje; dodana pridržka o obsegu pregleda in samozadostnosti |
+| 3 | popravljeno: v povzetku ni več vzročne trditve |
+| 4 | popravljeno: kapica ločena od usklajenih sprememb osnov za pravice (2a, 2b), 33. člen ločen (6a, 6b); enoletna prepoved po 25. členu ZRLI dodana v primerjavo |
+| 5, 6 | popravljeno: enako označevanje trditev za in proti; upoštevane pripombe ZPS; ogrožanje pravice do referenduma pripisano sklepu DZ |
+| 7 | popravljeno: samofinanciranje ni merilo sorazmernosti; KP26 kot kontekst; manjkajoča primerjava pri enakem strošku navedena |
+| 8 | popravljeno: potrditev H4 ne preizkusi cilja predlagateljev |
+| 9 | delno: alinea o ZPS pri H1 odstranjena, H2 preoblikovana; H1 ostaja z opozorilom, da »razvojni preboj« ni merljivo opredeljen |
+| 10, 11, 12, 13, 14 | popravljeno |
+| 15 | popravljeno: celotno merilo US v okviru in odgovoru 4 |
+| 16 | popravljeno: kontekst vlade, ki je opravljala tekoče posle |
+| 17 | popravljeno: enoletna prepoved v 10. poglavju in v primerjavi arhitektur |
+| 18 | odprto: primerjava kapice z Avstrijo, Nemčijo in Češko v predlogu še ni preverjena ob sliki |
+| 19 | popravljeno: pravni analogi postopnega uvajanja |
+| 20 | popravljeno, razen imen v H5, ki so odstranjena |

@@ -21,7 +21,8 @@ legal findings and our own analytical judgments.
 Several findings favour the proposers:
 - the direction of some measures matches IMAD's recommendations;
 - foreign high earners respond strongly to taxes;
-- the cap removes contributions above the point where pension rights stop growing;
+- pension rights are already capped, so part of the contributions above the cap may buy no rights
+  (whether the cap also lowers rights depends on a conversion rate we have not captured);
 - the Constitutional Court accepts that the choice of legislative technique is within the
   legislature's discretion.
 
@@ -39,8 +40,6 @@ Pregled je narejen po adversarialnem pregledu ugotovitev
 - UMAR kot ključni zaviralec razvoja navaja nizko produktivnost in zaostanek pri naložbah podjetij,
   zlasti v neopredmetena sredstva. Največji ukrepi ZIURS so razbremenitve dohodka in prispevkov ter
   znižanje DDV, ne naložbe ali produktivnost ([`development-baseline.md`](../evidence/development-baseline.md)).
-- ZPS je na seji odbora opozorila, da zakon kljub oznaki »interventni« po vsebini tega ne odraža
-  ([`engineering-principles.md`](../evidence/engineering-principles.md), poročilo odbora, str. 3).
 
 **Proti.**
 - UMAR priporoča nižje prispevke za socialno varnost in davčne spodbude za delo po izpolnitvi
@@ -64,7 +63,8 @@ hipotezo podpira velikost modeliranih učinkov, ne pa dokazi o dejanskih učinki
   priporočil, drugi proti njim, npr. znižanje davkov na potrošnjo ob priporočilu, naj se njihov
   delež poveča.
 - Ista interesna skupina pogosto podpira en ukrep in nasprotuje drugemu
-  ([`stakeholder-positions.md`](../evidence/stakeholder-positions.md)).
+  ([`stakeholder-positions.md`](../evidence/stakeholder-positions.md)). To ne dokazuje nekoherentnosti,
+  kaže pa, da deležniki ukrepov ne obravnavajo kot celote.
 
 **Proti.**
 - Predlagatelji navajajo skupni cilj: razbremenitev dela in gospodarstva ter večjo konkurenčnost
@@ -92,8 +92,9 @@ pravno in operativno zakon ni enota. Kot politični paket je lahko koherenten.
 - Ocena predlagateljev je bistveno nižja, a večinoma zato, ker ne zajame polne pokojnine ob delu.
 
 **Negotovost.** »Nesorazmerno« je vrednostna sodba. Dejstvo je, da noben model Fiskalnega sveta
-ne kaže samofinanciranja. Lastni sklep: hipoteza je podprta v ožjem smislu, da so razvojni učinki
-po vseh ocenah manjši od javnofinančnega stroška.
+ne kaže samofinanciranja. Samofinanciranje pa ni merilo sorazmernosti: tudi upravičen ukrep se
+redko sam financira. Lastni sklep: podprto je le, da ukrepi niso samofinancirani; o sorazmernosti
+bi odločila primerjava z alternativami pri enakem strošku, ki je nismo naredili.
 
 ## H4: razvojna kapica slabo cilja tipične inženirske in raziskovalne kadre
 
@@ -117,16 +118,17 @@ elektrotehnike in elektronike, razvijalcih programske opreme in sistemskih anali
   ZIURS kapice ne omeji na prišleke.
 
 Lastni sklep: hipoteza je podprta za tipičnega inženirja, ne za najbolje plačane v teh poklicih.
+Potrditev je skoraj aritmetična in ne preizkusi cilja predlagateljev, ki meri prav na rep
+porazdelitve; o tem cilju brez števil upravičencev ni mogoče odločiti.
 
 ## H5: zakon je po strukturi bolj podoben političnemu programu kot zaključeni sistemski reformi
 
 **Za.**
 - Zakon spreminja deset zakonov s področij brez pravnih vezi med sklopi.
-- Vložila ga je skupina poslancev (prvopodpisani Janez Cigler Kralj, Franc Križan, Zoran
-  Stevanović), ko je vlada opravljala tekoče posle ([`timeline.md`](../evidence/timeline.md)).
+- Vložila ga je skupina poslancev, ko je vlada opravljala tekoče posle ([`timeline.md`](../evidence/timeline.md)).
 - Fiskalni svet navaja, da koalicijska pogodba (KP26) izrecno napoveduje socialno kapico pri
-  2,5-kratniku povprečne plače. Kapica v ZIURS je torej ukrep koalicijske pogodbe, uveden prek
-  interventnega zakona ([`fiscal-estimates.md`](../evidence/fiscal-estimates.md)).
+  2,5-kratniku povprečne plače. KP26 torej predvideva podoben ukrep z drugačnim parametrom
+  (2,5-kratnik povprečne plače namesto nominalnega zneska) ([`fiscal-estimates.md`](../evidence/fiscal-estimates.md)).
 
 **Proti.** Zakon vsebuje tudi podrobne sistemske rešitve, npr. dvojni status in 119.a ZDR-1, ki so
 več kot programska napoved.
@@ -163,7 +165,7 @@ razen pri referendumu, kjer je vzročna zveza pravna.
 jasnim pripisovanjem učinkov. Nujne spremembe naj bodo majhne in naknadno pregledane
 ([`engineering-principles.md`](../evidence/engineering-principles.md)). Pri ZIURS:
 - združitev je zmanjšala granularnost končne odločitve, tako v DZ kot na referendumu;
-- zakon nima določbe o vrednotenju učinkov (lastno opažanje).
+- zakon nima določbe o vrednotenju učinkov (lastno opažanje, treba preveriti).
 
 **Proti in meje.**
 - Dokazi v inženirstvu so večinoma praktične smernice in korelacijske raziskave, ne merjenja na

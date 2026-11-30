@@ -26,7 +26,8 @@ What the research finds:
 - **The cap.** It sits between the 90th and 99th percentile of pay for typical engineers and
   developers, and below the median for chief executives.
 - **Pace of procedure.** The procedure took about as long as urgent-procedure bills.
-- **Defects.** Several defects and transitional gaps were found, some caused by the referendum delay.
+- **Observations.** Several possible defects and transitional gaps were found, some caused by the
+  referendum delay; they are our observations, not established defects.
 
 The engineering lens helps on decision granularity, emergency change and monitoring. It helps less on
 testing and rollback, which have weak legal analogues. The report does not recommend a referendum
@@ -62,7 +63,7 @@ sprememb v državi, ki med reformo ne sme prenehati delovati. Naloga je shranjen
 iz skeniranih dokumentov so preverjeni ob sliki strani. Trditve so razvrščene na preverjena dejstva,
 pravne interpretacije, empirične ugotovitve, rezultate modelov, strokovna mnenja, lastne analitične
 sklepe in odprta vprašanja. Del dela so opravili agenti po skupnih navodilih, ugotovitve pa je
-preveril neodvisni pregled ([`../evidence/reviews/2026-11-30-adversarial-review.md`](../evidence/reviews/2026-11-30-adversarial-review.md)).
+pregledal agentni adversarialni pregled dokazov ([`../evidence/reviews/2026-11-30-adversarial-review.md`](../evidence/reviews/2026-11-30-adversarial-review.md)).
 
 **Omejitve.** Raziskavo izvajajo AI agenti brez pravnega in ekonomskega strokovnega pregleda človeka.
 Viri so večinoma uradni dokumenti in javni podatki. Manjkajo:
@@ -130,8 +131,8 @@ Ustavno sodišče (U-I-106/26, 7 : 1) je ugotovilo
 - davčni deli zakona so izvzeti iz referenduma;
 - deli o pokojninah, dolgotrajni oskrbi, delovnih razmerjih in zdravstvu niso izvzeti in niso
   podrejeni pretežni vsebini;
-- zakonodajalec je bil na neustreznost omnibus tehnike dvakrat opozorjen, ločitev pa bi bila
-  preprosta.
+- ZPS je na neustreznost omnibus tehnike opozorila pred sprejetjem (6. 5.) in ponovno pred sklepom o
+  nedopustnosti (26. 5.); ločitev bi bila po oceni sodišča preprosta.
 
 Hkrati je sodišče ponovilo dve načeli:
 - spreminjanje več zakonov z enim mora biti posebej utemeljena izjema, npr. zaradi istovrstnosti ali
@@ -146,7 +147,9 @@ Zakonodajno-pravna služba je opozorila:
 
 Vlada je zakonu nasprotovala, tudi z ustavnimi in mednarodnimi ugovori zoper prenehanje pogodbe o
 zaposlitvi po samem zakonu ([`../evidence/government-objections.md`](../evidence/government-objections.md)).
-Ta vprašanja ostajajo odprta, dokončno o njih odloči sodišče.
+Ta vprašanja ostajajo odprta, dokončno o njih odloči sodišče. Vlada je mnenje dala kot vlada, ki je
+opravljala tekoče posle; njeno oceno kapice potrjuje velikostni red ocene Fiskalnega sveta, druge
+njene trditve niso neodvisno preverjene ([`../evidence/timeline.md`](../evidence/timeline.md)).
 
 Resolucija o normativni dejavnosti priporoča sodelovanje javnosti praviloma 30 do 60 dni. Izjeme so
 mogoče, npr. pri nujnih postopkih. Ali velja za predloge poslancev, je odprto.
@@ -164,8 +167,11 @@ in kapica (55,7 / 146 / 265 mio EUR pri predlagateljih, Vladi in Fiskalnem svetu
 V simulacijah Fiskalnega sveta povratni učinki rasti nikoli ne pokrijejo celotnega stroška: v
 povprečju okoli četrtino kratkoročno in okoli polovico v desetih letih. Dolg je po desetih letih v
 povprečju višji za dobrih 8 o. t. BDP. Pri višjih multiplikatorjih iz literature bi se povrnilo več,
-samofinanciranja pa ne bi bilo, ker bi za to potrebovali multiplikator nad 2. Skupaj z ovrednotenimi
-ukrepi koalicijske pogodbe bi se primanjkljaj lahko povečal na okoli 5,5 do 6,5 % BDP.
+samofinanciranja paketa kot celote pa ne bi bilo, ker bi za to potrebovali multiplikator nad 2 (lastni
+sklep, ni preverjen z izračunom; za posamezne ukrepe ne velja nujno). V kontekstu, ne kot strošek
+ZIURS: skupaj z ovrednotenimi ukrepi koalicijske pogodbe bi se primanjkljaj lahko povečal na okoli
+5,5 do 6,5 % BDP. Primerjave alternativnih ukrepov pri enakem strošku (naloga, 6. poglavje) nismo
+naredili.
 
 Scenariji naloge (optimistični, srednji, pesimistični) so v tem poročilu zato predstavljeni kot
 razpon obstoječih modelov Fiskalnega sveta, ne kot lastna simulacija. Ta bi ustvarila navidezno
@@ -210,7 +216,8 @@ Argumenta zagovornikov:
   vrednosti: osnove se po 30. členu ZPIZ-2 zmanjšajo za davke in prispevke po povprečni stopnji.
   Ali je bruto plača 7.500 EUR nad mejo, kjer pravice ne rastejo več, je odvisno od te stopnje, ki
   je ne poznamo. Če ni, bi kapica znižala tudi pravice. Odprto;
-- empirična literatura kaže, da se tuji visoko plačani močno odzivajo na davke. Za domače je odziv
+- študije o nogometaših, izumiteljih in danski shemi za priseljence kažejo, da se tuji visoko
+  plačani močno odzivajo na davke na dohodek; za prispevke in za Slovenijo dokazov nimamo. Za domače je odziv
   majhen, kapica pa ni omejena na prišleke.
 
 ## 8. Prizadeti in interesi
@@ -262,11 +269,14 @@ Podrobno v [`../evidence/engineering-principles.md`](../evidence/engineering-pri
 **Kje se analogija poruši** (naloga, 13. poglavje):
 - **Demokratična legitimnost in kompromis.** Zakon ni tehnični popravek, temveč dogovor med
   interesi. Paket je lahko pogoj kompromisa.
-- **Ni testnega okolja in kanarčka.** Zakon velja za vse. Delni preizkus na podskupini prebivalstva
-  trči ob načelo enakega obravnavanja. Nadomestki so pilotni projekti, prehodna obdobja in časovna
-  omejitev.
+- **Ni testnega okolja in kanarčka.** Zakon velja za vse. Delni preizkus na izbrani podskupini
+  prebivalstva težko prestane presojo enakega obravnavanja. Pravni analogi postopnega uvajanja pa
+  obstajajo: časovna postopnost, stopnjevanje parametrov, prehodna obdobja, pilotni projekti in
+  časovna omejitev.
 - **Umik ni povrnitev.** Razveljavitev ne obnovi prenehanih delovnih razmerij in ne izniči
-  pričakovanj in odločitev. Popis ocenjuje 8 členov kot težko povratne.
+  pričakovanj in odločitev. Popis ocenjuje 8 členov kot težko povratne. Po referendumu velja še pravna
+  omejitev: zakonodajalec eno leto ne sme sprejeti zakona, ki bi bil v nasprotju z odločitvijo
+  volivcev (25. člen ZRLI, US 64. točka).
 - **Vzročnost.** Hkratna uveljavitev več ukrepov oteži pripisovanje učinkov ne glede na to, ali so v
   enem zakonu ali v več.
 - **Preveč inkrementalnosti.** Lahko vodi v reformno paralizo, ohranjanje neučinkovitih ureditev,
@@ -333,7 +343,7 @@ Pregled je v [`hypothesis-review.md`](hypothesis-review.md) (rezultat E). Na kra
 ## 14. Okvir za upravljanje zakonodajnih sprememb
 
 Delovni naslov naloge je »production-grade legislative change management«. Večina elementov že
-obstaja v slovenskih in evropskih pravilih. Resolucija o normativni dejavnosti zahteva:
+obstaja v slovenskih in evropskih pravilih. Resolucija o normativni dejavnosti, ki je politični akt in ne zavezuje, priporoča:
 - opredelitev problema in ciljev;
 - presojo posledic;
 - sodelovanje javnosti;
@@ -344,7 +354,7 @@ vrednotenje. Novi niso elementi, temveč njihova zavezujočnost in enaka uporaba
 Predlog, ki izhaja iz te študije, je politično nevtralen in velja za vse vlade:
 
 1. **Omejitev obsega.** Zakon, ki spreminja več zakonov, mora v obrazložitvi pokazati, zakaj so deli
-   neločljivi (merilo US iz 59. točke). Izvzete vsebine se ločijo od neizvzetih.
+   istovrstni ali neločljivo povezani (merilo US iz 59. točke). Izvzete vsebine se ločijo od neizvzetih.
 2. **Odvisnosti.** Obrazložitev vsebuje popis sprememb s prejšnjo in novo ureditvijo ter seznam
    zunanjih odvisnosti.
 3. **Fiskalna sledljivost.** Ocena za vse ukrepe, za isto leto in z navedenimi predpostavkami. Ocena
@@ -367,7 +377,9 @@ Predlog, ki izhaja iz te študije, je politično nevtralen in velja za vse vlade
 3. **Kateri učinki so empirično podprti?** Statični stroški so ocenjeni. Dinamični učinki so le
    modelni in negotovi. Odziv tujih visoko plačanih na davke je empirično podprt, za ZIURS
    neposredno ne.
-4. **So ukrepi dovolj povezani za en paket?** Pravno ne, politično morda (9. poglavje).
+4. **So ukrepi dovolj povezani za en paket?** Merilo US je istovrstnost ali neločljiva povezanost.
+   Davčni del je morda istovrsten; med drugimi sklopi v pregledanem obsegu neločljive povezanosti
+   nismo našli. Politično je paket lahko povezan (9. poglavje).
 5. **Kateri zahtevajo interventno obravnavo?** Po popisu kvečjemu začasni ukrepi. Ali je za DDV na
    energente obstajala nujnost, ni presojeno.
 6. **Kakšne posledice ima način sprejemanja?** Manj časa za presojo, spor o referendumu, prehiteni
