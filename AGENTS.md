@@ -14,6 +14,23 @@ before any research task. Do not edit it; a change of direction is a new dated f
 The end product is a Slovenian article with infographics, published on LinkedIn and
 linking back to this repository, where every claim and figure can be traced and rerun.
 
+## Working principles
+
+The owner's instruction, verbatim, is `prompts/2026-11-30-working-principles.md`. In short:
+this repository practises what the research examines.
+
+- Small, coherent, independently reviewable changes. One concern per commit.
+- State the scope and what done looks like before starting; say what was not done.
+- Evidence before conclusions. Decisions and assumptions are written where they are made.
+- Results are reproducible and independently checkable; corrections are visible.
+- Proportionate rigour. Every file serves a concrete purpose and every rule addresses a
+  risk that can be named. No ceremonial documents, redundant registers, speculative
+  infrastructure or abstractions without a second use. Prefer the simple thing that can
+  be inspected.
+
+Before adding a file, a tool or a rule, name the risk it addresses. If you cannot, do
+not add it.
+
 ## Where meaning lives
 
 This project's semantic model is in `model/`, its evidence in `evidence/`, and its open
