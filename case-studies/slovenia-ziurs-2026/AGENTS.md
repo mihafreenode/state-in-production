@@ -170,7 +170,11 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   U-I-146/12 (6:3 vote, two-month delay and special severance). Still open as before: 4za.si, three
   dependency records, the referendum result. The three U-I-146/12 dissents were captured and summarised
   later the same day; the decision does not assess ILO C158 or Article 24 of the revised Social Charter
-  separately (`evidence/zujf-precedent.md`). 4za.si became reachable later on 1 December 2026 and was
+  separately (`evidence/zujf-precedent.md`). Later on 1 December 2026 the deliverables (report,
+  summary, hypothesis review, alternative architecture, essay) were consolidated with the day's evidence
+  and given a fresh-context adversarial review (`evidence/reviews/2026-12-01-consolidation-review.md`;
+  17 findings, all applied); no hypothesis verdict changed. Next: the referendum result (6 December),
+  then a v4 candidate for independent review is the owner's decision. 4za.si became reachable later on 1 December 2026 and was
   captured (SDS named as sponsor; 14 claim rows, none contradicted; its food list follows the bill, not
   the adopted text: `evidence/supporters-material.md`).
 - semantic-core re-pinned to 655e82e (PR #3) on 1 December 2026. `P-PRAG-SPREMENJEN` in
