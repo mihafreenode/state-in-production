@@ -6,10 +6,12 @@ Povzetek raziskave (rezultat B), 30. 11. 2026, dopolnjen 1. 12. 2026. Podrobnost
 **English abstract.** A plain-language summary of the research for readers without a legal, economic or
 technical background:
 - what the act changes;
-- how fast it was adopted;
+- how fast it was adopted, and how little of the Government's and interest groups' objections reached
+  the adopted text;
 - what it costs according to independent estimates;
 - whom the contribution cap reaches;
-- why the Constitutional Court allowed a referendum;
+- why the Constitutional Court allowed a referendum, and what a rejection would mean;
+- which drafting defects the adopted text contains;
 - what software engineering can and cannot teach about changing a state that must keep running.
 
 It does not tell readers how to vote.
@@ -25,7 +27,14 @@ drugih in uvaja tri začasne ukrepe. Najpomembnejše spremembe:
   dolgotrajno oskrbo, je odprto.
 - **Polna pokojnina ob delu.** Kdor izpolni pogoje za starostno pokojnino in dela naprej, lahko
   dobi celo pokojnino. Hkrati mu pogodba o zaposlitvi takrat preneha po samem zakonu, razen če se z
-  delodajalcem dogovorita za nadaljevanje.
+  delodajalcem dogovorita za nadaljevanje. Podobno je za javne uslužbence že določil ZUJF leta 2012,
+  a z izrecno odpravnino; ZIURS odpravnine ne določa. Ali delavcu ob takem prenehanju pripada splošna
+  odpravnina ob upokojitvi po zakonu o delovnih razmerjih, je odprto pravno vprašanje. Ustavno sodišče
+  je ureditev iz ZUJF, razen za ženske, štelo za skladno z ustavo. V prid ZIURS je, da tistim, ki pogoje
+  že izpolnjujejo, daje leto dni prehodnega obdobja, da lahko delavec sam predlaga nadaljevanje in molk
+  delodajalca šteje kot soglasje, ter da so pogoji za oba spola enaki. Ali presoja iz ZUJF velja tudi za
+  ZIURS, ki zajema tudi zasebne delodajalce, je pravno vprašanje
+  ([precedens](../evidence/zujf-precedent.md)).
 - **Nižji davki in prispevki za nekatere.** Za samostojne podjetnike z normiranimi odhodki, za
   oddajanje v najem in za samozaposlene in kmete z nizkimi prihodki.
 - **Ukinitev prispevka za dolgotrajno oskrbo** od pokojnin in pri postranskem poklicu.
@@ -41,13 +50,25 @@ drugih in uvaja tri začasne ukrepe. Najpomembnejše spremembe:
 Od vložitve do sprejetja je minilo 31 dni, od prve razprave v Državnem zboru 12. Zakon je šel po
 rednem postopku. Edini drug zakon, sprejet po rednem postopku v tem mandatu, je potreboval 149 dni,
 zakoni po nujnem postopku pa okoli 28. Mnenje Zakonodajno-pravne službe je prišlo dan pred
-sejo odbora, mnenje Vlade na dan seje. Sindikati in interesna skupina delojemalcev v Državnem svetu
-so trdili, da niso imeli priložnosti za
-sodelovanje. Predlagatelji odgovarjajo, da so sindikati razpravo zavrnili.
+sejo odbora, mnenje Vlade na dan seje; po metapodatkih datoteke največ približno uro pred začetkom.
+Na seji je odbor časovno omejil razprave, govorci so imeli po pet minut. Komisiji Državnega sveta sta
+imeli isti dan sklicano skupno sejo z vabljenimi deležniki in sta jo zaradi seje odbora odpovedali
+([časovnica](../evidence/timeline.md)).
 
-Vlada, ki je maja opravljala tekoče posle, je zakonu nasprotovala. Nova vlada strank, ki so 21. maja
-podpisale koalicijsko pogodbo, ga je oktobra podprla. Gospodarske organizacije pozivajo h glasovanju za
-zakon, hkrati pa priznavajo, da način njegovega sprejemanja ni bil takšen, kot bi si ga želele, in
+Sindikati in interesna skupina delojemalcev v Državnem svetu so trdili, da niso imeli priložnosti za
+sodelovanje. Predlagatelji odgovarjajo, da so sindikati razpravo zavrnili na Ekonomsko-socialnem svetu.
+Po poročilu Slovenske tiskovne agencije tam vsebinske razprave ni bilo in sindikati niso pristali na
+predlagano obliko. Večino časa je svet porabil za dnevni red, predstavnik predlagateljev ni prišel do
+besede. Po našem sklepu ni pokazano, da so razpravo onemogočili sami, saj obe strani navajata tudi
+pravila sveta. Zapisnika nismo našli ([časovnica](../evidence/timeline.md)).
+
+Vlada, ki je maja opravljala tekoče posle (po našem sklepu koalicija Gibanja Svoboda, SD in Levice), je
+zakonu nasprotovala. Večina njenih ugovorov v sprejeto besedilo ni prišla. Pet sprememb gre v smer
+posameznih njenih ugovorov, čeprav se nanje ne sklicujejo ([pripombe Vlade](../evidence/government-objections.md)).
+Od konkretnih zahtev interesnih skupin, vloženih pred sprejetjem, je v zakon prišla le zahteva zdravniških organizacij,
+prek amandmajev predlagateljev, ki teh organizacij ne omenjajo ([deležniki](../evidence/stakeholder-positions.md)).
+Nova vlada strank, ki so 21. maja podpisale koalicijsko pogodbo, ga je oktobra podprla. Gospodarske
+organizacije pozivajo h glasovanju za zakon, hkrati pa priznavajo, da način njegovega sprejemanja ni bil takšen, kot bi si ga želele, in
 napovedujejo predloge popravkov po referendumu.
 
 ## Koliko stane
@@ -91,7 +112,11 @@ Proti govori, da je odziv domačih strokovnjakov majhen in da kapica ni omejena 
 skupinah, bi gospodinjstva z najvišjimi dohodki v evrih pridobila okoli dvakrat več kot tista z
 najnižjimi, ker porabijo več; glede na celotno porabo pa največ gospodinjstva z najnižjimi dohodki.
 Podatki teh predpostavk ne preverijo. Kapica zadeva zavezance za prispevke z osnovo nad 7.500 EUR; med zaposlenimi so to tisti z najvišjimi plačami. Kdo bo plačal strošek, ki ga rast ne povrne,
-zakon ne določa.
+zakon ne določa. Tudi kako bo pokrit izpad v blagajni za dolgotrajno oskrbo, ni znano. Opozicija je nanj
+opozorila pred glasovanjem, amandma Levice Vesne in Svobode k 22. členu je bil zavrnjen, iskanje po
+zapisu seje pa ne najde izjave predlagateljev, kako bo izpad pokrit. Zakon o dolgotrajni oskrbi sicer določa, da
+primanjkljaj tega zavarovanja krije državni proračun do 190 mio EUR letno; koliko tega okvira je že porabljenega, ni
+znano ([pripombe ZZZS in drugih](../evidence/participants-objections.md)).
 
 ## Zakaj referendum
 
@@ -99,7 +124,12 @@ Državni zbor je referendum razglasil za nedopusten, ker zakon vsebuje davke, o 
 dovoljen. Ustavno sodišče je to odločitev odpravilo s sedmimi glasovi proti enemu. Ugotovilo je, da
 zakon poleg davkov vsebuje pomembne vsebine o pokojninah, delovnih razmerjih in zdravstvu, o katerih
 referendum je dovoljen. Ločitev v dva zakona bi bila po njegovi oceni preprosta. Referendum bo 6.
-decembra 2026, glasuje se o celotnem zakonu.
+decembra 2026, glasuje se o celotnem zakonu. Do konca referendumskega postopka zakon ni objavljen.
+Zavrnjen je, če proti glasuje večina veljavnih glasov in najmanj petina vseh volivcev
+([časovnica](../evidence/timeline.md)). Po zavrnitvi DZ eno leto ne sme sprejeti vsebinsko nasprotnega
+zakona. Kako daleč ta prepoved seže, sodišče ni presojalo; dva sodnika v ločenih mnenjih odgovarjata
+nasprotno na vprašanje, ali zajame tudi davčne vsebine. Sodnica, po kateri jih zajame, to izpelje iz
+svojega pristopa, ki se razlikuje od sodiščevega ([Ustavno sodišče](../evidence/constitutional-court.md)).
 
 ## Kaj smo ugotovili o načinu spreminjanja države
 
@@ -108,10 +138,15 @@ decembra 2026, glasuje se o celotnem zakonu.
   več manjšimi zakoni. Nekatere bi lahko sprejeli na isti seji, druge šele po uskladitvi z zakoni o
   socialnih zavarovanjih ali po socialnem dialogu. To bi omogočilo ločeno odločanje. Ugotovitev
   temelji na pregledu dela povezav in jo mora potrditi pravnik.
-- **V zakonu so mogoče napake in vrzeli.** Raziskava je našla roke, ki jih je prehitel referendum,
-  mogoče vrzeli pri upokojencih, ki delajo, in redakcijske napake. Razen napačnega sklica in prehitenih
-  datumov gre za lastno analitično presojo, ki jo mora potrditi pristojni organ. Ali so posledica obsega in hitrosti, ni
-  dokazano: drugih zakonov nismo pregledali enako natančno.
+- **V zakonu so napake in mogoče vrzeli.** Raziskava je našla roke, ki jih je prehitel referendum, in
+  mogoče vrzeli pri upokojencih, ki delajo. Potrjenih je več napak v sklicih: kazenska določba v 41.
+  členu kaže na napačen člen, 6. člen spreminja odstavek zakona, ki ga ni, v ZDOsk-1 in ZZDej pa sklici
+  po preštevilčenju kažejo na druge določbe; v enem primeru se s tem spremeni, kateri pogoji veljajo.
+  Na napako v 88. členu ZZDej je Vlada opozorila, pa ni bila popravljena. Pomen je večinoma jasen iz
+  namena; pravni učinek mora presoditi pristojni organ ali sodišče
+  ([strukturna celovitost](../evidence/structural-integrity.md)). Vrzeli so lastna analitična presoja.
+  Ali so napake posledica obsega in hitrosti, ni dokazano: drugih zakonov nismo pregledali enako
+  natančno.
 - **Pravila imajo luknjo, ki ni odvisna od vlade.** Po Poslovniku DZ mora le vladni predlog zakona
   vsebovati presojo posledic in prikaz sodelovanja javnosti. ZIURS so predlagali poslanci, zato tega ni
   bil dolžan vsebovati. To pot lahko uporabi vsaka večina.
