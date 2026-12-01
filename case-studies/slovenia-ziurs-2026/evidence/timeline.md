@@ -74,8 +74,16 @@ str. 1–2) dvoje:
 - komisiji DS sta imeli za 7. 5. ob 13. uri sklicano skupno sejo s 30 vabljenimi deležniki;
 - zaradi seje odbora ob 9. uri sta jo odpovedali, zato DS mnenja ni mogel oblikovati.
 
-To je navedba ene strani, ne ugotovitev. Čas seje odbora potrjuje poročilo. Vabila na sejo
-komisij še niso zajeta.
+Potrjeno 1. 12. 2026 iz dokumentov Državnega sveta (zasebni korpus):
+- Sklic z dne 30. 4. 2026 sklicuje skupno sejo komisij za 7. 5. ob 13. uri z edino točko ZIURS
+  (`ds-2026-05-07-komisiji-sklic`). Seznam vabljenih ima 26 vnosov; eden zajema sedem sindikalnih
+  central, skupaj torej 32 organizacij ali oseb. Navedba »30 vabljenih« je približno pravilna.
+- Odpoved z dne 5. 5. 2026 kot razlog navaja sklic 3. nujne seje Skupnega odbora DZ za 7. 5. ob 9. uri in
+  »nezmožnost zagotovitve ustreznega nadomestnega termina« (`ds-2026-05-07-komisiji-odpoved`).
+- Stran dogodka sejo vodi kot »ODPOVEDANA« (`ds-2026-05-07-komisiji-odpovedana`).
+
+Da DS zato mnenja ni mogel oblikovati, je sklep Interesne skupine delojemalcev; dokumenti povedo le,
+da seja ni bila.
 
 Državni svet zahteve za ponovno odločanje ni sprejel: kvorum 35, 14 ZA, 21 PROTI, 18. 5. 2026
 ob 17.17 (`ds-2026-25izr-glasovanje`). Pristojna komisija veta ni podprla. Interesna skupina
@@ -204,7 +212,6 @@ Meje primerjave:
 | vprašanje | kdo ali kaj odgovori |
 | --- | --- |
 | Je ESS obravnavo onemogočil, kot pravijo predlagatelji? | zapisniki in sporočila ESS, april–maj 2026 |
-| Ali je bila seja komisij DS sklicana in odpovedana, kot navaja Interesna skupina delojemalcev? | vabilo in obvestilo o odpovedi (DS) |
 | Ob kateri uri je odbor prejel mnenje Vlade? (Dobesedni zapis seje odbora tega ne pove.) | spis DZ (žig prejema), Vlada |
 | Katere stranke so sestavljale vlado, ki je opravljala tekoče posle? | sklepi DZ o izvolitvi vlade, Uradni list |
 | Ali so bili pri tretji obravnavi na isti seji izpolnjeni pogoji 138. člena PoDZ-1, in ali veljajo standardi ReNDej za predloge poslancev? (Roki Poslovnika so povzeti zgoraj.) | glasovanja in amandmaji v spisu DZ; ReNDej (`ul-2009-95-rendej`) |

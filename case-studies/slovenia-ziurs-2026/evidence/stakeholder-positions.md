@@ -1,6 +1,6 @@
 # Stališča interesnih skupin
 
-**English abstract.** Twenty documents from non-state participants are recorded in
+**English abstract.** Twenty-one documents from non-state participants are recorded in
 `stakeholder-positions.csv`: trade union confederations, pensioners, doctors' organisations,
 municipalities, social care institutions, a health centre, the technology forum, craft and
 small business unions, the chamber of agriculture, short-term rental hosts, the National
@@ -46,6 +46,10 @@ povzema z lastnimi besedami in kratkimi navedki.
   dialoga: ZIURS posega v deset zakonov, od tega osem sistemskih, ki jih obravnava ESS. Predlagajo
   umik ali ohranitev le DDV na hrano in energente, ostalo pa obravnavo v socialnem dialogu.
 - **Sindikat upokojencev** nasprotuje.
+- **Zveza društev upokojencev (ZDUS)** v dopisu komisijama DS (5. 5. 2026, zajet 1. 12. 2026) ne nasprotuje
+  ukinitvi prispevka upokojencev in kapici, če je v dohodninski zakonodaji. Pozdravlja nižji DDV, če
+  koristi potrošnikom. Nasprotuje prenehanju pogodbe po samem zakonu in opozarja na naravo prvega
+  pokojninskega stebra.
 - **Lokalne in zdravstvene ustanove.** Zdravstveni dom Ljubljana z Mestno občino Ljubljana in
   Skupnost občin opozarjajo na neenako obravnavo presežkov koncesionarjev in na prenos stroškov
   poškodb na ZZZS. Skupnost občin opozarja, da začasna neuporaba ZGos-1 pusti občine v pravni
@@ -101,6 +105,7 @@ zahteve, vložene pred sprejetjem, ki predlagajo določeno spremembo. Pripombe Z
 | Slovenski razvojni svet: splošna stopnja DDV 26 % (2) | ni upoštevano |
 | Slovenski tehnološki forum: javna objava letnih poročil normirancev v AJPES (39) | ni upoštevano |
 | SOPS: postopna ali časovno omejena uvedba polne pokojnine ob delu (51) | ni upoštevano kot časovna omejitev; krog upravičencev je zožen na pogoje iz tretjega in četrtega odstavka 27. člena ZPIZ-2 (19. člen) |
+| ZDUS: brez prenehanja pogodbe po samem zakonu (zadnja vrstica CSV) | ni upoštevano (24. člen) |
 | Skupnost socialnih zavodov: nadomestni vir za dolgotrajno oskrbo (43) | ni upoštevano; zakon vira ne določa |
 | KGZS: ugodnost za nosilce dopolnilne dejavnosti na kmetiji (150.000 EUR, devet mesecev) (55) | ni upoštevano v predlagani obliki; meja 150.000 EUR za kmečko gospodinjstvo je bila že v predlogu |
 | KGZS: pavšalno nadomestilo 10 %, brez časovne omejitve nižje stopnje za gnojila in FFS (56) | ni upoštevano; seznam DDV za semena, sadike in gnojila živalskega ali rastlinskega izvora je bil že v predlogu |
