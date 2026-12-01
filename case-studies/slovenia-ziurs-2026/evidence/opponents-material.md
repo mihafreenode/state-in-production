@@ -48,6 +48,8 @@ pregledu, so naštete spodaj. Primerjava obeh strani: [`campaign-claims.md`](cam
 Ni zajeto: kalkulator ZSSS in igra zakonzabogate.si (delujeta le v brskalniku), Pergam in KSJS
 (1. 12. 2026 se njuni strani prek varne povezave nista odzvali; pri Pergamu je bil prej potekel
 certifikat, povezave brez preverjanja certifikata nismo uporabili) in druge nevladne organizacije.
+Stališča Pergama, KSJS in drugih organizatorjev so zajeta v njihovih odgovorih v referendumskih klepetih
+RTV ([`campaign-chats.md`](campaign-chats.md)).
 
 ## Glavne teme nasprotnikov (povzetek)
 

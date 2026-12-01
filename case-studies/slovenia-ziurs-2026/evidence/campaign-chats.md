@@ -5,7 +5,7 @@ chose a set of broad ones and sent the same questions to every registered campai
 published the answers of 33 organisers on 25 November 2026. Because every organiser answered the same
 questions, this is the most comparable material the research has from the two sides. All 33 pages are
 captured, and every factual claim was checked against the evidence register by the rules used for the
-campaign pages ([`campaign-claims.md`](campaign-claims.md)): 881 claim rows.
+campaign pages ([`campaign-claims.md`](campaign-claims.md)): 880 claim rows after review.
 
 By their own answers, 17 organisers support the act and 16 oppose it. The pattern is the one seen on the
 campaign pages:
@@ -39,9 +39,9 @@ mesto, povzetek trditve, navedek do 15 besed, presoja, sklic na register, opomba
 - Stran organizatorja je razbrana iz njegovih odgovorov (npr. »glasujte ZA«, »smo odločno PROTI«). Pri
   dveh združenjih (lastniki nepremičnin, sobodajalci) je opora šibka: podpirata posamezen ukrep, ne
   izrecno zakona; uvrščena sta med zagovornike.
-- Pri pregledu so popravljene štiri presoje (spodaj). Vseh 881 vrstic ni ročno pregledanih; pregledane so
-  vse vrstice »v nasprotju« in vrstice s ponavljajočimi se trditvami (milijarda, število upravičencev kapice,
-  prenehanje pogodbe, pripisi ZPIZ in Fiskalnemu svetu).
+- Pri pregledu so popravljene štiri presoje (spodaj). Ročno so pregledane vse vrstice »v nasprotju« in
+  vrstice s ponavljajočimi se trditvami (milijarda, število upravičencev kapice, prenehanje pogodbe, pripisi
+  ZPIZ in Fiskalnemu svetu); naključni vzorec 60 vrstic je slepo presodil še en agent (spodaj).
 
 ## Organizatorji
 
@@ -86,6 +86,24 @@ Lastni sklepi na podlagi [`campaign-chats-claims.csv`](campaign-chats-claims.csv
   ([`timeline.md`](timeline.md)), zato drži jedro trditve o hitrosti. Enako za oba organizatorja.
 - »Pogodba avtomatično preneha« brez pridržka (Slovenska filantropija, SZS Alternativa): agent je označil
   »podprto«. Popravljeno v »deloma«, enako kot pri drugih organizatorjih in na straneh kampanje (pravilo 5).
+
+## Slepi pregled vzorca (1. 12. 2026)
+
+Agent, ki presoj ni videl, je ob registru znova presodil naključni vzorec 60 vrstic (seme 20261201;
+30 zagovornikov, 30 nasprotnikov). Ujemal se je v 51 vrsticah. Od devetih razlik:
+- **Popravljene (4).** 91 % razvitosti EU je v registru (UMAR), zato »podprto«. Ugodnejše vrednotenje
+  dodatne dobe je v 37. členu ZPIZ-2, ki je bil že zajet, zato »podprto«. Trditev, da prejšnja vlada ni
+  poskrbela za podzakonske akte ZGos-1, je »deloma«, ker register navaja uredbo in nove pravilnike. Trditev
+  o davkih, ki »favorizirajo bogate«, je vrednostna sodba in je odstranjena.
+- **Razrešena z novim virom (1).** »Doslej je bila to odločitev delavca«: po zajetem ZDR-1 je »deloma«. Z
+  istim virom je popravljenih še pet vrstic o prejšnji ureditvi, tudi zrcalna trditev zagovornikov na
+  straneh kampanje (»delodajalec ni imel nobene besede«).
+- **Ohranjene (4).** Navedbe tujih zgornjih mej prispevkov register hrani le kot navedbo predlagateljev
+  (»ni obravnavano«). Pri 7-odstotni olajšavi za tuje strokovnjake je v registru le obstoj ukrepov. »Samo
+  najbolj premožnim« ostane »podprto« kot druge enake trditve (pravilo 5). Za priznanje, da omejitev
+  regresa ne omejuje odškodnine delavca, je presoja »deloma« zrcalna presoji zagovornikov.
+
+Ujemanje 51 od 60 pove, da so presoje v večini ponovljive; ne pove, da so vse pravilne.
 
 ## Česa ne vemo
 

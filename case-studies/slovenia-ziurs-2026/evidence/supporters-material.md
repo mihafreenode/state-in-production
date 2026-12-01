@@ -109,6 +109,9 @@ Lastni sklepi na podlagi [`supporters-claims.csv`](supporters-claims.csv):
   (`pisrs-zddv1-npb-184270641`, 41. člen, drugi odstavek) določa 9,5 % za Prilogo I in 5 % za Prilogo IV,
   zato so 1. 12. 2026 popravljene v »podprto« (trikrat; enako zrcalna trditev nasprotnikov o 15
   skupinah živil).
+- »Delodajalec ni imel nobene besede« (dvakrat): ko ZDR-1 ni bil zajet, »ni obravnavano«. Po zajetem ZDR-1
+  (77., 114. in 119. člen) pogodba ob izpolnitvi pogojev ni prenehala sama, delodajalec pa jo je po izpolnitvi
+  pogojev lahko odpovedal iz običajnih razlogov; 1. 12. 2026 popravljeno v »deloma«.
 
 ## Česa ne vemo
 
