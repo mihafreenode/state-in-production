@@ -14,8 +14,9 @@ farmers, the abolition of the long-term care contribution on pensions, lower VAT
 temporarily, energy, changes to the 2025 health reform, and the suspension of a new catering act.
 
 What the research finds:
-- **Structure.** The articles form 14 legally linked clusters. Between them, as far as an independent
-  review examined, there are only shared funds and shared goals.
+- **Structure.** The articles form 12 legally linked clusters. Two reviews covered all 66 pairs of
+  clusters (117 article-pair records, not every pair of articles); between clusters they found only
+  shared funds and shared goals, with five records left open.
 - **Constitutional Court.** It held that the act mixed referendum-exempt tax content with non-exempt
   content that is neither negligible nor subordinate. It said separating them would have been a
   simple drafting task, while recognising that the legislative technique is in principle the
@@ -72,7 +73,8 @@ pregledal agentni adversarialni pregled dokazov ([`../evidence/reviews/2026-11-3
 Viri so večinoma uradni dokumenti in javni podatki. Stanje dokazov:
 - ni zajeto: jesenski sveženj Komisije 2026; morebitne poznejše objave IMF;
 - zajeto in uporabljeno z omejitvami: koalicijska pogodba (primerjava po ključnih besedah); Poslovnik DZ
-  (neuradno prečiščeno besedilo); stališče delodajalskih organizacij (le iz novinarskega poročila);
+  (neuradno prečiščeno besedilo); stališče delodajalskih organizacij (novinarsko poročilo o konferenci 5. 11. 2026 ter skupna izjava petih
+  organizacij in pismo ZDS, zajeta s kampanjskim gradivom);
 - analizirano le delno: porazdelitev (scenarij za DDV na hrano; za druge ukrepe le, kdo je upravičen),
   celovite analize po gospodinjstvih ni.
 

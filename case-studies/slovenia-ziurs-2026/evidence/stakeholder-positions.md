@@ -79,8 +79,9 @@ povzema z lastnimi besedami in kratkimi navedki.
 
 ## Omejitve
 
-- Register zajema samo dokumente v spisu DZ in na straneh Državnega sveta. Stališča zunaj spisa
-  (javni odzivi, mediji, referendumska kampanja) niso zajeta.
+- Register zajema samo dokumente v spisu DZ in na straneh Državnega sveta ter spodnja stališča
+  gospodarskih organizacij. Gradiva referendumske kampanje so v [`supporters-material.md`](supporters-material.md)
+  in [`opponents-material.md`](opponents-material.md); drugi javni odzivi in mediji niso zajeti.
 - Prilog k pozivu sobodajalcev na strani Državnega sveta ni zajetih.
 - Šestnajst vrstic ni preverjenih ob sliki. Nimajo številk ali so iz besedilne plasti; to je
   označeno v CSV.
@@ -89,7 +90,10 @@ povzema z lastnimi besedami in kratkimi navedki.
 
 Glavne delodajalske organizacije v zakonodajnem spisu niso zastopane. Njihovo stališče je zajeto iz
 novinarskega poročila RTV Slovenija z dne 5. 11. 2026 (`news-rtv-799103-delodajalci`, zasebni korpus).
-To je sekundarni vir: poročilo novinarja o novinarski konferenci, ne izjava organizacij same.
+To je sekundarni vir: poročilo novinarja o novinarski konferenci, ne izjava organizacij same. Poznejši
+izjavi organizacij sta zajeti neposredno: skupna izjava OZS, GZS, TZS, ZDS in ZDOPS z dne 24. 11. 2026
+(`camp-ozs-skupna-izjava`) in pismo ZDS članom z dne 30. 11. 2026 (`camp-zds-prvi-korak`), obe v
+[`supporters-material.md`](supporters-material.md).
 
 - GZS, OZS, TZS, ZDS in ZDOPS so na skupni novinarski konferenci pozvali k udeležbi na referendumu in
   glasovanju za zakon; po poročilu so zatrdili, da »ne prihajajo zaradi podpore vladi« in da je zakon

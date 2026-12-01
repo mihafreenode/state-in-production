@@ -7,7 +7,7 @@ natančno to, kar je vrnil strežnik, in se ne urejajo.
 Captured primary sources. Each has a row in `manifest.csv`. Files under `files/` are the
 bytes the server returned and are never edited.
 
-**Stanje 30. 11. 2026.** 169 virov. Ta stran jih razvršča po tem, kako jih imenuje izdajatelj, in ne
+**Stanje 1. 12. 2026.** 199 virov. Ta stran jih razvršča po tem, kako jih imenuje izdajatelj, in ne
 povzema, kaj pravijo; to je v registru dokazov ([`../evidence/`](../evidence/)). (Prva različica te
 strani je opisovala stanje ob prvem zajemu, ko vsebina še ni bila prebrana; posodobljeno po neodvisnem
 pregledu Gemini, P2-6.)
@@ -15,9 +15,10 @@ pregledu Gemini, P2-6.)
 ## Javni in zasebni korpus
 
 V repozitoriju (`files/`) so samo viri, za katere je pravica do nadaljnje objave
-ugotovljena z razumno gotovostjo: 114 od 169. Preostalih 55 (med njimi stališča tretjih oseb v
+ugotovljena z razumno gotovostjo: 118 od 199. Preostalih 81 (med njimi stališča tretjih oseb v
 spisu DZ, gradiva in strani Državnega sveta, druge spletne strani, neuradna prečiščena besedila iz PISRS,
-Nomotehnične smernice, koalicijska pogodba in novinarsko poročilo) je v zasebni lokalni mapi `local/`,
+Nomotehnične smernice, koalicijska pogodba, novinarsko poročilo, gradiva Ministrstva za finance in Banke
+Slovenije, poročilo IMF in gradiva referendumske kampanje) je v zasebni lokalni mapi `local/`,
 ki je git ne sledi.
 Zanje repozitorij hrani vrstico manifesta in vrstico v [`rights.csv`](rights.csv).
 Manifest v stolpcu `path` navaja pot ob zajemu; ali je vir javen, pove `rights.csv`.
@@ -43,10 +44,14 @@ Ponovno izračuna sha256 vsake datoteke in ga primerja z manifestom.
 Ob prvem zajemu 99 virov, 35 MB; pozneje dodanih 8 pravnih virov za pregled pravic in 2 objavi Uradnega lista za preverbo sklica (skupaj 109); nato 2 številki Uradnega lista in prečiščeno besedilo ZPIZ-2 za veljavni 40.a člen ter pogoji uporabe PISRS (skupaj 113); nato gradiva 25. izredne seje Državnega sveta, odločba US U-I-106/26 z ločenimi mnenji in Nomotehnične smernice (skupaj 127); nato analize Fiskalnega sveta, statistični podatki SURS in Eurostat,
 poročilo UMAR, literatura, objave Uradnega lista o povprečni stopnji, mnenje nove vlade, koalicijska
 pogodba, novinarsko poročilo in Poslovnik DZ (skupaj 157); nato dokumenti evropskega semestra, ocene OECD,
-IMF in Banke Slovenije, osnutek proračunskega načrta za 2027 in pogoji uporabe (skupaj 169). Štirje viri
+IMF in Banke Slovenije, osnutek proračunskega načrta za 2027 in pogoji uporabe (skupaj 169); nato ZRLI in
+Ustava iz PISRS, ocena in novice Ministrstva za finance ter gradiva obeh strani referendumske kampanje
+(skupaj 199). Štirje viri
 razreda 1 ali 2 (dokumenti Komisije in Sveta 2026, poročilo OECD) so bili zajeti kot zasebni; po
 neodvisnem pregledu različice 2 (Gemini P2-3) so z nespremenjenimi bajti premaknjeni v `files/`.
 Njihova vrstica manifesta še navaja pot ob zajemu (`sources/local/`).
+
+Tabela razvršča prvih 127 virov; poznejši so našteti po skupinah v odstavku zgoraj.
 
 | sklop | št. | id | opomba |
 | --- | --- | --- | --- |
@@ -139,7 +144,7 @@ Glede na seznam v raziskovalni nalogi, 3. poglavje. Nič od tega še ni bilo isk
 | magnetogrami sej Skupnega odbora in DZ | ni zajeto |
 | spis odloka o razpisu referenduma (EPA 341-X) | delno: mnenje nove vlade k predlogu odloka (`dz-15x-72e107f18b4b-1`, `-2`) in odlok (`ul-2026-1692-odlok-referendum`) |
 | mnenja posameznih ministrstev | v spisu je samo mnenje Vlade |
-| ocene Ministrstva za finance kot samostojni dokumenti | ni zajeto |
+| ocene Ministrstva za finance kot samostojni dokumenti | zajeto: ocena učinkov sprejetega besedila (`mf-2026-11-ocena-ucinkov-ziurs`) in osnutek proračunskega načrta 2027 (`mf-draft-budgetary-plan-2027`), zasebni korpus |
 | koalicijska pogodba | zajeto (`kp26-koalicijska-pogodba`, kopija na gov.si, zasebni korpus) |
 | referendumska gradiva kampanje | obe strani zajeti (`camp-*`, zasebni korpus); kalkulator ZSSS in zakonzabogate.si ne (delujeta le v brskalniku); seznam organizatorjev DVK ne (osebni podatki) |
 | analize neodvisnih ekonomistov in pravnikov | ni zajeto |

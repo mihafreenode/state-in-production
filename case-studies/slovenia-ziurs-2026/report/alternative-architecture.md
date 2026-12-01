@@ -1,7 +1,7 @@
 # Alternativna arhitektura zakonodajnega paketa (rezultat G)
 
 **English abstract.** How the same political goals could have been organised as smaller, self-contained
-acts, without slowing them down. The proposal starts from the 14 legally linked clusters of the change
+acts, without slowing them down. The proposal starts from the 12 legally linked clusters of the change
 manifest and groups them into eleven acts (revised after the critical review, which found that two
 proposed acts again mixed referendum-exempt and non-exempt content). Its organising principles:
 - separate legal fields;

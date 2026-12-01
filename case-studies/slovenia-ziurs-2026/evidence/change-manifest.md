@@ -59,7 +59,7 @@ besedilo preverjeno še v uradnem prečiščenem besedilu ([`participants-object
 | vrste členov | vsebinska 29, tehnična 9, začasni ukrep 9, prehodna 15, končna 1 |
 | zahtevnost izvedbe | nizka 32, srednja 24, visoka 7 |
 | povratnost | lahka 21, srednja 34, težka 8 |
-| odvisnosti | 213: pravnih 179, fiskalnih 15, skupnega cilja 19 (izpis `node tools/manifest.mjs`) |
+| odvisnosti | 218: pravnih 183, fiskalnih 18, skupnega cilja 17 (izpis `node tools/manifest.mjs`) |
 
 Večina pravnih odvisnosti je med členi istega zakona ali med vsebinskim členom in njegovo prehodno
 določbo. Kako je zakon razdeljen na sklope, ki so med seboj povezani le fiskalno ali s ciljem, pokaže

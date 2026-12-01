@@ -243,7 +243,8 @@ ki jih predlaga izvršilna oblast ([`international-assessments.md`](../evidence/
 ## Kaj manjka za trdnejše sklepe
 
 - Primerjava s koalicijsko pogodbo je le po ključnih besedah (H5).
-- Neposredni viri delodajalskih organizacij (zdaj le novinarsko poročilo) in stališča ekonomistov,
+- Širše neposredno gradivo delodajalskih organizacij (zajeti sta skupna izjava petih organizacij in
+  pismo ZDS, sicer novinarsko poročilo) in stališča ekonomistov,
   naklonjenih davčnim razbremenitvam.
 - Jesenski sveženj Komisije 2026 in morebitne poznejše objave IMF (H3); viri OECD, Komisije, IMF in Banke Slovenije so zajeti.
 - Celovita analiza porazdelitve učinkov po gospodinjstvih; narejen je le scenarij za DDV na hrano (H9).

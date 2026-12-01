@@ -22,9 +22,9 @@ of each claim. The table below lists them.
 | [`ziurs-changes-in-procedure.csv`](ziurs-changes-in-procedure.csv) | kaj se je spremenilo v vsakem različnem členu | lasten analitični sklep o razliki besedil |
 | [`bill-vs-adopted.md`](bill-vs-adopted.md) | strukturna primerjava predloga in sprejetega besedila | dejstva o obeh besedilih; lastni sklepi so označeni |
 | [`change-manifest.md`](change-manifest.md) (+ `.csv`) | popis vseh 63 členov: prejšnja ureditev, namen, učinki, odvisnosti, izvedba, povratnost (rezultat C) | dejstva iz besedil; presoje so analitične |
-| [`dependencies.md`](dependencies.md) | sklopi pravno povezanih členov in delni pregled odvisnosti (rezultat F) | lasten analitični sklep z omejeno pokritostjo |
+| [`dependencies.md`](dependencies.md) | sklopi pravno povezanih členov in pregled vseh parov sklopov (rezultat F) | lasten analitični sklep; pregledani so pari sklopov, ne vsi pari členov |
 | [`timeline.md`](timeline.md) | potek postopka od vložitve do referenduma, Poslovnik DZ | dejstva iz spisa; trajanje izračunano |
-| [`fiscal-estimates.md`](fiscal-estimates.md) | ocene predlagateljev, Vlade in Fiskalnega sveta | navedbe virov in rezultati modelov |
+| [`fiscal-estimates.md`](fiscal-estimates.md) | ocene predlagateljev, odhajajoče vlade, Fiskalnega sveta, Ministrstva za finance nove vlade in Komisije | navedbe virov in rezultati modelov |
 | [`constitutional-court.md`](constitutional-court.md) | odločba U-I-106/26 in odklonilno mnenje | dejstva o odločbi; pravne interpretacije označene |
 | [`cap-study.md`](cap-study.md) | kapica v porazdelitvi plač po poklicih, pokojninska osnova, literatura | empirične ugotovitve, rezultati raziskav, lastni sklepi |
 | [`stakeholder-positions.md`](stakeholder-positions.md) | stališča deležnikov | navedbe deležnikov, ne ugotovitve |
