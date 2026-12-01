@@ -147,7 +147,17 @@ iskanja po naslovih in avtorjih, zato analiza lahko obstaja zunaj spisa (`Q-ANAL
 Pripombe drugih udeležencev (Državni svet, Fiskalni svet, interesna združenja) še niso
 izsledene.
 
-Sled za seznam sprememb s prejšnjim pravom: 15. člen sprejetega besedila med predpisi, ki
-spreminjajo ZPIZ-2, navaja »109/24 – ZMEPIZ-1«. Uradni list RS, št. 109/2024, objavlja
-ZMEPIZ-1B. Navedba PISRS za ZPIZ-2 te objave ne navaja, prav tako ne uvod NPB 27. Uradni
-list 109/2024 še ni zajet; ali ZMEPIZ-1B spreminja ZPIZ-2, ni preverjeno.
+Sled za seznam sprememb s prejšnjim pravom: sprejeto besedilo med predpisi, ki spreminjajo ZPIZ-2,
+navaja »109/24 – ZMEPIZ-1« (1. člen, str. 1, in str. 7). Navedba PISRS za ZPIZ-2 te objave ne navaja,
+prav tako ne uvod NPB 27. Preverjeno 1. 12. 2026 ob zajetem Uradnem listu RS, št. 109/2024
+(`ul-2024-109-zmepiz1b`, str. 12613), vse ob slikah strani:
+- **Opažanje.** ZMEPIZ-1B besedila ZPIZ-2 ne spreminja. Njegov 40. člen spreminja 21. člen ZPIZ-2N, tj.
+  prehodno določbo noveliranega zakona: rok za zahtevo za zagotovljeno vdovsko pokojnino podaljša do
+  31. 12. 2026 in doda dva odstavka.
+- **Opažanje.** ZPIZ-2O (Uradni list RS, št. 90/2025, str. 1) pri navedbi ZPIZ-2 objave 109/24 ne
+  navaja; vrsta se konča s »133/23«.
+- **Opažanje.** ZIURS objavo navaja s kratico »ZMEPIZ-1«, ki je kratica osnovnega zakona; novela nosi
+  kratico ZMEPIZ-1B.
+- Ali je navedba spremembe prehodne določbe noveliranega zakona v vrsti predpisov, ki spreminjajo ZPIZ-2,
+  pravilna nomotehnična praksa, je vprašanje za Službo Vlade za zakonodajo ali Zakonodajno-pravno službo
+  DZ. Na vsebino ZIURS ne vpliva. Raziskava ga ne šteje med napake v sklicih.
