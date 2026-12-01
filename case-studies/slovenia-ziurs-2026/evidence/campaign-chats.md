@@ -90,6 +90,10 @@ Lastni sklepi na podlagi [`campaign-chats-claims.csv`](campaign-chats-claims.csv
   opomba navede trajanje posebej, ne da bi ga presojala.
 - »Pogodba avtomatično preneha« brez pridržka (Slovenska filantropija, SZS Alternativa): agent je označil
   »podprto«. Popravljeno v »deloma«, enako kot pri drugih organizatorjih in na straneh kampanje (pravilo 5).
+- Kategorični trditvi (GZS: del izpada se bo »zagotovo« vrnil; ZSSS: država »nima prav nobenega
+  izračuna«): obe sta bili »podprto«. Po neodvisnem pregledu različice 3 (Codex N2) sta »deloma«: rezultat
+  modela ni gotova napoved, odsotnost samofinanciranja v zajetih ocenah pa ne dokaže, da drugega izračuna
+  ni ali da sistemov ni mogoče financirati. Enaka presoja kot pri drugih trditvah »denar se vrne«.
 
 ## Slepi pregled vzorca (1. 12. 2026)
 
