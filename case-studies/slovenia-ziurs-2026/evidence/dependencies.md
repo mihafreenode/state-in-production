@@ -105,7 +105,10 @@ obema) so pregledali 80 parov sklopov, ki jih prvi pregled ni zajel. Vsak zapis 
   zdravstvene dejavnosti) je bila odvisna od besedila 3.a člena ZZDej; razrešena je 1. 12. 2026 (spodaj).
   Vezi 31. člena z zdravstveno blagajno (pari s kapico, znižano osnovo in regresnimi zahtevki) ostajajo
   odprte, ker učinek 31. člena na izdatke ZZZS ni ocenjen ne po velikosti ne po predznaku; besedilo
-  zakona tega ne more razrešiti.
+  zakona tega ne more razrešiti. Iskanje 1. 12. 2026 (letno poročilo ZZZS 2025, uredba o programih za
+  2026) ocene ni našlo. Zožitev: 32. člen ZDIUPZ, ki ga 36. člen ZIURS črta, velja le do 31. 12. 2026
+  (`pisrs-zdiupz-npb-486207407`), zato bi trajni učinek imel le 31. člen (črtanje četrtega odstavka 42.
+  člena ZZDej). Odgovor bi dala ocena ZZZS ali ministrstva za zdravje.
 - **Brez vezi.** 75 zapisov izrecno potrjuje, da vezi ni.
 
 Pregledovalec za zdravstvo je prejšnje besedilo ZZDej v PISRS prebral v brskalniku le kot napotek;

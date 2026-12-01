@@ -133,9 +133,11 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   prior wording of 13 change rows checked; art. 6 refers to a missing paragraph of ZPZR
   (`evidence/structural-integrity.md`); blind audit of 60 chat rows (51 agreed); ZSSS calculator and
   zakonzabogate.si checked (374 opponents' rows, 4 contradicted); Kaučič on the post-referendum bar
-  (`evidence/constitutional-court.md`). Still open: 4za.si (no verified connection), the three open
-  dependency records (effect of art. 31 on ZZZS spending, needs ZZZS data), the outcome of the referendum
-  on 6 December 2026.
+  (`evidence/constitutional-court.md`). Still open: 4za.si (certificate fails; the name resolves to
+  what appears to be a network web-filter address, so it is likely blocked on this network; not bypassed),
+  the three open dependency records (effect of art. 31 on ZZZS spending; no estimate found on 1 December
+  2026, only ZZZS or the health ministry could give one), the outcome of the referendum on 6 December
+  2026. Nothing else on the list can be advanced from public sources before the referendum.
 - Independent review of version 2 (candidate 6e300b5) prepared in `docs/reviews/ziurs-research-v2/`
   (brief and identical prompt for Codex and Gemini; each writes only to its own subfolder). Both reviews
   are in (16 of 21 version-1 corrections hold, 5 partly; 13 new findings, no P1). All were corrected in
