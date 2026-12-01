@@ -11,7 +11,7 @@ the research had lacked. Captured:
 - the SDS campaign site 4za.si (home page and advertising notice), which first could not be reached from
   this network and was captured on 1 December 2026.
 
-Every factual claim in the campaign pages was checked against the evidence register: 165 claim rows.
+Every factual claim in the campaign pages was checked against the evidence register: 163 claim rows.
 
 Descriptions of what the act does are mostly accurate. Most qualifications are lost in headline tables
 and household calculators:
@@ -90,13 +90,15 @@ Lastni sklepi na podlagi [`supporters-claims.csv`](supporters-claims.csv):
 - **Ustavno sodišče.** Trditev, da je jedro zakona davčno, je delna: sodišče je presodilo, da
   pokojninski, delovnopravni, zdravstveni deli in dolgotrajna oskrba niso izvzeti in niso
   podrejenega pomena ([`constitutional-court.md`](constitutional-court.md)).
-- **4za.si opisuje predlog, ne sprejetega besedila.** Seznam živil v razdelku o DDV navaja »pšenično belo
-  moko« in »brezglutenska živila«, kot je bilo v predlogu. Sprejeto besedilo ima »pšenično moko« in širšo
-  skupino izdelkov, prilagojenih posebnim zdravstvenim, presnovnim ali fiziološkim potrebam
-  ([`ziurs-changes-in-procedure.csv`](ziurs-changes-in-procedure.csv), 25. člen). Presoja je »deloma«.
-  Pri DDV na energente stran v razdelku o DDV pravilno navede, da gre za možnost vlade za devet mesecev.
-  V razdelku o zakonu tega ne pove. Na strani so tudi trije posvetovalni referendumi; ti niso predmet
-  raziskave. Zajete so le trditve, ki opisujejo ZIURS.
+- **4za.si: le razdelek o zakonodajnem referendumu.** Na strani so poleg razdelka »Zakonodajni referendum
+  ZA interventni zakon« trije posvetovalni referendumi; ti niso predmet raziskave. Zajete so le trditve iz
+  razdelka o ZIURS. Prvotno sta bili zajeti tudi dve trditvi iz razdelka »Posvetovalni referendum ZA nižji
+  DDV« (seznam 15 živil po predlogu in možnost vlade, da za devet mesecev zniža DDV na energente), iz
+  neujemanja seznama s sprejetim besedilom pa sklep, da stran opisuje predlog, ne sprejetega besedila.
+  Razdelek govori o »predlagani« stopnji v okviru posvetovalnega referenduma, ne o sprejetem ZIURS, zato
+  sta vrstici izločeni in sklep umaknjen (pregled v4, Codex N6). Ali je seznam prepisan iz predloga ZIURS
+  ali je predmet posvetovalnega vprašanja, iz strani ni razvidno. V razdelku o zakonu stran ne pove, da je
+  DDV na energente le začasna možnost vlade.
 - **Socialni dialog.** Trditev, da so sindikati onemogočili obravnavo na ESS, je »deloma«. Poročilo STA
   s seje 17. 4. 2026 kaže, da sindikati niso pristali na obliko obravnave iz dnevnega reda. Predsedujoči
   in predsednik ZSSS pa navajata tudi pravila ESS in položaj vlade ([`timeline.md`](timeline.md)).
