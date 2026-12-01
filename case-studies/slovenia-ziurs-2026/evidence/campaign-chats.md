@@ -99,6 +99,12 @@ Lastni sklepi na podlagi [`campaign-chats-claims.csv`](campaign-chats-claims.csv
   vrednotenje dodatne dobe »3 % letno« za prejemnike 100 % pokojnine (SZS Alternativa) iz »deloma« v
   »podprto«, ker ga določa že zajeti 37. člen ZPIZ-2 (1,5 % za šest mesecev). Opombe še šestih vrstic, ki
   so navajale, da pravila ZPIZ-2 niso zajeta, so popravljene; presoje ostanejo.
+- Po zajemu zakonov 1. 12. 2026 je neodvisni pregled različice 3 (Codex N3) pokazal, da so nekatere
+  presoje še navajale, da zakon ni zajet. Popravljene so ob zajetih besedilih: sodelovanje koncesionarjev v
+  24-urnem varstvu (ZZDej 51.a, 44.f in 5. člen; obveznost ostane, črtana sta pogodbena podlaga in zgornja
+  meja plačila, zato »deloma«, tudi na straneh kampanje), omejitve kratkotrajnega najema (ZGos-1, 22. člen),
+  obseg dohodka iz oddajanja premoženja (ZDoh-2, 75. in 76. člen) in plačnik prispevka za poškodbo pri
+  delu (ZZVZZ, 47. in 49. člen).
 
 ## Slepi pregled vzorca (1. 12. 2026)
 

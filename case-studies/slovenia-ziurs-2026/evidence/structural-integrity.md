@@ -14,6 +14,12 @@ A second defect, found on 1 December 2026, concerns a reference to another act: 
 and was not amended since. The wording was already in the bill and was never corrected. The meaning
 is clear (the first paragraph), so it is a drafting defect, not a substantive one.
 
+A third observation, made on 1 December 2026 after independent review v3: article 29 deletes paragraphs 7
+to 11 of article 5 of ZZDej, but four ZZDej articles that the act leaves unchanged still refer to them
+(51.a, 53.e, 83.a and 88). One of them, 51.a, says how health workers of concessionaires are brought into
+24-hour continuous care. Whether the remaining duty works without the deleted contract basis is a legal
+question, left open.
+
 Stanje: 1. 12. 2026.
 
 ## Kako beremo spodnje oznake
@@ -100,6 +106,35 @@ sliki strani). Namen je jasen: 5. člen črta polni navedek ZDoh-2 z uvedbo krat
 Lasten sklep: 6. člen se nanaša na odstavek, ki ga ni. Če se ne izvede, ostane kratica ZDoh-2 v ZPZR po
 črtanju v 1. členu brez uvedbe. Pomen je kljub temu jasen, zato gre za nomotehnično napako, ne za
 vsebinsko. Ali jo bo popravila objava ali prečiščeno besedilo, ni znano.
+
+## Sklici na črtane odstavke: 29. člen (ZZDej)
+
+29. člen sprejetega besedila: »V 5. členu se sedmi, osmi, deveti, deseti in enajsti odstavek črtajo«
+(sprejeto besedilo, str. 12, preverjeno ob sliki strani). V neuradnem prečiščenem besedilu ZZDej
+(`pisrs-zzdej-npb-427581289`, NPB 36) se na te odstavke sklicujejo štirje členi, ki jih ZIURS ne spreminja
+(ZIURS spreminja 3., 3.a, 5., 29., 42., 44.f, 53.b in 53.c člen; `change-manifest.csv`, vrstice 28–35):
+
+| člen ZZDej | sklic | kaj ureja |
+| --- | --- | --- |
+| 51.a | »v skladu s prvo alinejo točke a) osmega odstavka 5. člena« | s pogodbo med delodajalcem zdravstvenega delavca in izvajalcem neprekinjenega zdravstvenega varstva se uredijo podrobnejši pogoji vključevanja v neprekinjeno varstvo |
+| 53.e | »iz osmega odstavka 5. člena« | sredstva po pogodbi o sodelovanju med javnimi zdravstvenimi zavodi |
+| 83.a | »desetega odstavka 5. člena« | nadzor zdravstvene inšpekcije |
+| 88 | »v skladu z desetim odstavkom 5. člena« | prekršek, če zavod ne vodi evidence sklenjenih pogodb |
+
+- **Opažanje.** Osmi odstavek 5. člena je v točki e) urejal tudi pogodbo izvajalca neprekinjenega
+  zdravstvenega varstva s koncesionarjem za vključevanje njegovih zdravstvenih delavcev, deveti pa zgornjo
+  mejo plačila po takih pogodbah (do višine, do katere bi bil zavod upravičen sam, oziroma po ceniku ZZZS).
+- **Opažanje.** Obveznost koncesionarja in njegovih zdravstvenih delavcev, da se vključijo v neprekinjeno
+  zdravstveno varstvo, ostane v prvem odstavku 51.a člena in v 14. točki prvega odstavka 44.f člena (po
+  32. členu ZIURS 13. točka).
+- **Možna napaka.** Po črtanju kažejo štirje sklici na odstavke, ki jih ni več. Pri 83.a in 88 sta
+  nadzor in prekršek brez predmeta; pri 51.a ostane obveznost brez pogodbene podlage, na katero se
+  sklicuje.
+
+Lasten sklep: sklici so ostali neusklajeni. Ali je bilo to namerno (s črtanjem naj bi se vrnila ureditev
+pred ZZDej-N) in kako se obveznost iz 51.a izvaja brez črtane pogodbene podlage, je pravno vprašanje; odgovor
+bi lahko dalo ministrstvo, pristojno za zdravje, ali sodna praksa. Ugotovitev se opira na neuradno
+prečiščeno besedilo; uradnih objav vseh novel ZZDej nismo rekonstruirali.
 
 ## Uporaben stranski podatek
 
