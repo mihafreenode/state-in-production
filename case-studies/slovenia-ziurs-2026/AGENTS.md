@@ -127,6 +127,8 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   (`evidence/opponents-material.md`, `evidence/campaign-claims.md`). Next: the Commission's autumn 2026 package; capture ZZDej and ZDDV-1 consolidations to settle the open
   dependency records and the 5 % food rate.
 - Independent review of version 2 (candidate 6e300b5) prepared in `docs/reviews/ziurs-research-v2/`
-  (brief and identical prompt for Codex and Gemini; each writes only to its own subfolder). Respond to
-  each finding in separate commits, as for version 1.
+  (brief and identical prompt for Codex and Gemini; each writes only to its own subfolder). Both reviews
+  are in (16 of 21 version-1 corrections hold, 5 partly; 13 new findings, no P1). All were corrected in
+  commits e2cbfbe to 637e929, with a response table in `docs/reviews/ziurs-research-v2/response.md`
+  (including what was not done). A third review is the owner's decision.
 - The referendum on the act is called for 6 December 2026.
