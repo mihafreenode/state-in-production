@@ -155,7 +155,8 @@ socialnih prispevkov, davkov na proizvode in socialnih transferjev. Komisija oce
 strošek na 0,5 do 1,0 % BDP v letu 2026. Večina ukrepov po njeni oceni ni začasnih in bi primanjkljaj
 povečala v letu 2026 in pozneje. Ker sta obseg in sprejetje negotova, jih v izračunih ne upošteva.
 
-ZIURS v priporočilu ni imenovan. Da gre zanj, je lasten sklep: je edini zakon tega mandata, sprejet 11. 5.
+ZIURS v priporočilu ni imenovan. Da gre zanj, je lasten sklep; podpira ga jesensko mnenje Komisije, ki
+ukrepe, ki jih je sprejel DZ, imenuje ZIURS (spodaj). Zakon je edini tega mandata, sprejet 11. 5.
 2026 ([`../data/derived/procedure-durations.csv`](../data/derived/procedure-durations.csv)), področja pa
 se ujemajo z njegovimi ukrepi. Ocena Komisije velja za leto 2026, ocena Fiskalnega sveta (1,48 % BDP) za
 leto 2027 in vključuje začasne ukrepe. Ker se razlikujeta po letu in metodi, ju ne primerjamo neposredno.

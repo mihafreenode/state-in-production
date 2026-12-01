@@ -64,7 +64,7 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
 
 ## Status, 30 November 2026
 
-- 204 sources captured (127 at the first layer; 119 public): the complete National Assembly file (EPA 15-X), Official Gazette
+- 205 sources captured (127 at the first layer; 119 public): the complete National Assembly file (EPA 15-X), Official Gazette
   items (including the official consolidated ZPIZ-2 and ZPIZ-2O), the Constitutional Court decision, Fiscal Council analyses. `sources/README.md`
   lists what is still missing.
 - The adopted text is indexed article by article in `evidence/`. Its README lists five
@@ -124,8 +124,13 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   clusters after ZZDej was captured on 1 December 2026); conditioning law 2a on 2b examined as an open legal question
   (`evidence/constitutional-court.md`). IMF, OECD and Council terms pages need a browser
   (`capture-source.mjs --from-file`). The opponents' claims are checked the same way
-  (`evidence/opponents-material.md`, `evidence/campaign-claims.md`). Next: the Commission's autumn 2026 package; capture ZZDej and ZDDV-1 consolidations to settle the open
-  dependency records and the 5 % food rate.
+  (`evidence/opponents-material.md`, `evidence/campaign-claims.md`). Done on 1 December 2026: ZDDV-1, ZZDej and ZDOsk-1 consolidations captured (5 % food rate verified, no
+  new rate; 28-47 legal link, 11 clusters, 3 open records; 58 ZDOsk-1 budget backstop up to EUR 190
+  million); the Commission's opinion on the 2027 draft budgetary plan captured (ZIURS about 1.2 % of
+  GDP, deficit 4.5 % in 2027, risk of material non-compliance); Levica's page captured. Still open: the
+  ZSSS calculator and zakonzabogate.si (browser only), Pergam, KSJS and 4za.si (no verified connection),
+  the three open dependency records (effect of art. 31 on ZZZS spending), the ZZVZZ consolidation
+  (ZDoh-2 captured: 135.a 20 % verified), the outcome of the referendum on 6 December 2026.
 - Independent review of version 2 (candidate 6e300b5) prepared in `docs/reviews/ziurs-research-v2/`
   (brief and identical prompt for Codex and Gemini; each writes only to its own subfolder). Both reviews
   are in (16 of 21 version-1 corrections hold, 5 partly; 13 new findings, no P1). All were corrected in
