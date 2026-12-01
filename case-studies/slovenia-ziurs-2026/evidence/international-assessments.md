@@ -51,7 +51,9 @@ ne zajeti, ker spletno mesto ne dovoli prenosa iz strani.
 | IMF | 2025 Article IV, Country Report 26/15, januar 2026 (`imf-cr-26-15-slovenia-article-iv-2025`) | ZIURS ne obravnava (pred predlogom) | – |
 
 Banka Slovenije je izdala dve datoteki junijskega pregleda (16. in 19. 6. 2026); obe sta zajeti, navedki
-so iz poznejše. Ali se razlikujeta v kakšnem navedenem mestu, ni preverjeno.
+so iz poznejše. Primerjava 1. 12. 2026: na navedenih straneh (29, 45, 46) je besedilo o ZIURS v obeh enako.
+Razlika na str. 29 je le prelom strani: stavek o deležu dolga se v poznejši datoteki začne na str. 28.
+Str. 29 obeh datotek je preverjena ob sliki.
 
 **Opažanje.** OECD znižanje DDV za osnovna živila opiše kot začasno. V ZIURS je znižanje za osnovna
 živila trajno (25. in 26. člen, popis sprememb), začasno je le znižanje za energente (39. in 40. člen).
