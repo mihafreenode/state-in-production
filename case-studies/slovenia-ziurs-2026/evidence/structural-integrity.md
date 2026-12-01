@@ -19,6 +19,9 @@ to 11 of article 5 of ZZDej, but four ZZDej articles that the act leaves unchang
 (51.a, 53.e, 83.a and 88). One of them, 51.a, says how health workers of concessionaires are brought into
 24-hour continuous care. Whether the remaining duty works without the deleted contract basis is a legal
 question, left open.
+Article 30 renumbers the points of article 29(2) ZZDej but leaves the references to them in 29.a and
+29.c unchanged, as the Legislative Service and the Government had warned; the captured ZZDej confirms
+that they now point to other points or to one that no longer exists.
 
 Stanje: 1. 12. 2026.
 
@@ -46,8 +49,10 @@ zakonov) in za vsakega preveri, ali ciljni člen obstaja in ali sodi v isti odde
 - 1 je označen: 41. člen (začasni ukrep DDV) → 37. člen (ZZVZZ).
 
 Skript ne presoja, ali je sklic napačen. Označi le, da člena obravnavata različno snov.
-Sklicev znotraj navedenega besedila (na člene spremenjenih zakonov) ne preverja; za to so
-potrebna veljavna besedila teh zakonov, ki še niso zajeta.
+Sklicev znotraj navedenega besedila (na člene spremenjenih zakonov) ne preverja. Veljavna besedila
+spremenjenih zakonov so zajeta od 1. 12. 2026 (neuradna prečiščena besedila iz PISRS in uradne objave,
+navedene v `change-manifest.csv`), sistematično pa ti sklici niso preverjeni. Ob branju so najdene tri
+neusklajenosti (ZPZR, dvakrat ZZDej; spodaj).
 
 ## Sklic v 41. členu
 
@@ -135,6 +140,22 @@ Lasten sklep: sklici so ostali neusklajeni. Ali je bilo to namerno (s črtanjem 
 pred ZZDej-N) in kako se obveznost iz 51.a izvaja brez črtane pogodbene podlage, je pravno vprašanje; odgovor
 bi lahko dalo ministrstvo, pristojno za zdravje, ali sodna praksa. Ugotovitev se opira na neuradno
 prečiščeno besedilo; uradnih objav vseh novel ZZDej nismo rekonstruirali.
+
+## Sklici na preštevilčene točke: 30. člen (ZZDej)
+
+30. člen sprejetega besedila v drugem odstavku 29. člena ZZDej črta 7. točko, dosedanje 8. do 11. točko
+preštevilči v 7. do 10. in uskladi sklice v tretjem in četrtem odstavku 29. člena (sprejeto besedilo,
+str. 12, preverjeno ob sliki strani). Sklicev v 29.a in 29.c členu ZZDej ne spremeni. Ta se po zajetem
+besedilu (`pisrs-zzdej-npb-427581289`, NPB 36) glasita:
+
+| člen ZZDej | sklic na drugi odstavek 29. člena | po preštevilčenju |
+| --- | --- | --- |
+| 29.a (sanacijska uprava) | »2., 3., 5., 6., 7., 8., 9., 10. in 11. točke« | 7. točka zdaj pomeni prejšnjo 8., 11. točke ni |
+| 29.c (vodje organizacijskih enot) | »6., 7., 8. in 11. točke« in »9. točke« | 7., 8. in 9. pomenijo prejšnjo 8., 9. in 10., 11. točke ni |
+
+- **Potrjena napaka.** Sklica nista usklajena s preštevilčenjem. Na to sta opozorili ZPS in Vlada
+  (`dz-15x-20aa4c2676bd-1`, str. 20; `dz-15x-59cf07104085-2`, str. 40). O pravnem učinku to ne pove ničesar; pomen bi lahko razjasnila
+  razlaga po namenu.
 
 ## Uporaben stranski podatek
 

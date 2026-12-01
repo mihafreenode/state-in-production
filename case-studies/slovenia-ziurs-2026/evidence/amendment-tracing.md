@@ -15,7 +15,7 @@ reference in article 41 arose in that step. Whether a worker whose contract ends
 under the new article 119.a ZDR-1 is still entitled to retirement severance is asserted in
 an amendment's rationale but not in the act, and is left open as a legal question.
 
-Stanje: 30. 11. 2026. Vse spodaj je zapisano v [zapisu preiskave](../model/amendment-inquiry.json),
+Stanje: 1. 12. 2026. Vse spodaj je zapisano v [zapisu preiskave](../model/amendment-inquiry.json),
 ki ga preveri orodje semantic-core; izrisan dokument z vsemi dokazi in sledjo je
 [`data/derived/amendment-inquiry.md`](../data/derived/amendment-inquiry.md).
 
@@ -85,8 +85,11 @@ da »ni povsem jasno«, ali delavec dobi odpravnino po 132. členu (str. 31).
 - **Opažanje:** trditev o odpravnini je v obrazložitvi, ne v zakonu (`P-NSI-132-NAVEDBA`,
   `P-108-CRTANO`).
 - **Odprto pravno vprašanje:** ali 132. člen ZDR-1 velja tudi, kadar pogodba preneha po
-  samem zakonu ob izpolnitvi pogojev, delavec pa se ne upokoji nujno (`Q-132`). Odgovor
-  zahteva veljavno besedilo ZDR-1 in presojo strokovnjaka za delovno pravo.
+  samem zakonu ob izpolnitvi pogojev, delavec pa se ne upokoji nujno (`Q-132`). Veljavno besedilo
+  je zajeto (`pisrs-zdr1-npb-347057165`): prvi odstavek 132. člena daje odpravnino delavcu, ki je bil
+  pri delodajalcu zaposlen najmanj pet let »in se upokoji, ob prenehanju pogodbe o zaposlitvi«.
+  Ali je pogoj izpolnjen, kadar pogodba preneha po 119.a členu, delavec pa se ne upokoji, besedilo ne
+  pove; odgovor zahteva presojo strokovnjaka za delovno pravo ali sodno prakso.
 
 ## Kar se je zgodilo po zadnjem glasovanju
 

@@ -3,7 +3,7 @@
 **English abstract.** The assignment asks for OECD, European Commission, IMF and Bank of Slovenia
 material. This register records what each says about ZIURS or about the policies its measures touch.
 
-Three of them address the act after its adoption:
+Four of them address the act after its adoption:
 - The Council's recommendation of July 2026, on a Commission proposal, puts the cost of the measures
   adopted on 11 May 2026 at 0.5 to 1.0 % of GDP in 2026, mostly not temporary.
 - The OECD Economic Survey of June 2026 calls the package expansionary, says it adds to the fiscal
@@ -33,7 +33,7 @@ Procedure show.
 Each body's statements are its expert opinion or model result. Comparing them with ZIURS is our own
 conclusion.
 
-Stanje: 30. 11. 2026. Viri so v manifestu; vsi navedki so preverjeni ob slikah strani. Viri IMF, OECD in
+Stanje: 1. 12. 2026. Viri so v manifestu; vsi navedki so preverjeni ob slikah strani. Viri IMF, OECD in
 pogoji Sveta EU so bili zajeti prek brskalnika, ker strežniki avtomatiziran prenos zavrnejo
 (`capture-source.mjs --from-file`; vrstica manifesta to navaja). Pogoji uporabe IMF so bili prebrani, a
 ne zajeti, ker spletno mesto ne dovoli prenosa iz strani.

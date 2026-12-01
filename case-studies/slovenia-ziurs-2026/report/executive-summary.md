@@ -1,6 +1,6 @@
 # ZIURS na kratko: kaj zakon spreminja in kaj nas uči o spreminjanju države
 
-Povzetek raziskave (rezultat B), 30. 11. 2026. Podrobnosti in viri so v
+Povzetek raziskave (rezultat B), 30. 11. 2026, dopolnjen 1. 12. 2026. Podrobnosti in viri so v
 [raziskovalnem poročilu](report.md).
 
 **English abstract.** A plain-language summary of the research for readers without a legal, economic or

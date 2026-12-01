@@ -25,7 +25,7 @@ table nets static costs against some second-round revenue. All figures are model
 authors, not facts. The table lines them up
 but does not reconcile them.
 
-Stanje: 30. 11. 2026. Vsaka številka je v [`fiscal-estimates.csv`](fiscal-estimates.csv) z virom in
+Stanje: 1. 12. 2026. Vsaka številka je v [`fiscal-estimates.csv`](fiscal-estimates.csv) z virom in
 stranjo. Vse so preverjene ob slikah strani. Primerjavo izračuna [`tools/fiscal-compare.mjs`](../tools/fiscal-compare.mjs)
 v [`data/derived/fiscal-comparison.csv`](../data/derived/fiscal-comparison.csv).
 
@@ -148,7 +148,7 @@ primerjavo ZIURS s koalicijsko pogodbo vsebuje [`coalition-agreement.md`](coalit
 ## Evropska komisija, Svet EU in Ministrstvo za finance
 
 **Evropska komisija.** Svet je 3. 7. 2026 sprejel priporočilo za Slovenijo (`eu-council-2026-slovenia-csr`,
-zasebni korpus; enako besedilo je v predlogu Komisije z dne 4. 6. 2026, `eu-com-2026-224-slovenia-csr-proposal`,
+javni vir; enako besedilo je v predlogu Komisije z dne 4. 6. 2026, `eu-com-2026-224-slovenia-csr-proposal`,
 str. 6). V uvodni izjavi 11 (str. 7, preverjeno ob sliki strani) navaja, da je DZ 11. 5. 2026, po presečnem
 datumu pomladanske napovedi, sprejel dodatne ukrepe, ki povečujejo primanjkljaj, s področij dohodnine,
 socialnih prispevkov, davkov na proizvode in socialnih transferjev. Komisija ocenjuje njihov proračunski

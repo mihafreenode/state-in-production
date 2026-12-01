@@ -1,6 +1,6 @@
 # Država ni development branch: ZIURS in upravljanje sprememb v delujočem sistemu
 
-Raziskovalno poročilo (rezultat A), različica 1, 30. 11. 2026.
+Raziskovalno poročilo (rezultat A), različica 1, 30. 11. 2026, dopolnjena 1. 12. 2026.
 
 **English abstract.** Slovenia's Act on Intervention Measures for the Development of Slovenia (ZIURS) was
 adopted on 11 May 2026, 31 days after it was filed as a bill by a group of MPs while the outgoing

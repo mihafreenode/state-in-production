@@ -18,7 +18,7 @@ The pattern is similar on both sides:
   the opponents on the Fiscal Council's, which they set against the proposers' to discredit it; neither
   mentions the new Ministry of Finance's estimate, which lies between them.
 
-Stanje: 30. 11. 2026. Presoje so lastne analitične presoje raziskave, ne ugotovitve organa.
+Stanje: 1. 12. 2026. Presoje so lastne analitične presoje raziskave, ne ugotovitve organa.
 
 ## Pravila, ki veljajo za obe strani
 

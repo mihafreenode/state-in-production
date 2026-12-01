@@ -93,7 +93,7 @@ Premisa P-NI-GLASOVANO: Redakcijske spremembe v 4., 17. in 26. členu ter prešt
 
 - `Q-132` Ali delavcu, ki mu pogodba o zaposlitvi preneha po samem zakonu po novem 119.a členu ZDR-1, pripada odpravnina po 132. členu ZDR-1, ali je ta člen vezan na upokojitev, ki se ob takem prenehanju ne zgodi nujno?
   - o: P-132-VELJA, Odpravnina132, ZDR119a
-  - kdo ali kaj lahko razreši vprašanje: veljavno besedilo ZDR-1 in strokovnjak za delovno pravo; dokončno delovno sodišče
+  - kdo ali kaj lahko razreši vprašanje: strokovnjak za delovno pravo; dokončno delovno sodišče (besedilo 132. člena ZDR-1 je zajeto: pisrs-zdr1-npb-347057165)
   - razkrito z: E-ZPS, E-NSI-132
 - `Q-ZGOS` Ali je začasna neuporaba že uporabljanega ZGos-1 z vrnitvijo k prejšnjemu zakonu skladna z načeloma pravne varnosti in zaupanja v pravo (2. člen Ustave)?
   - o: ZGos1, P-ZPS-ZGOS, P-ZGOS-JEDRO
@@ -105,7 +105,7 @@ Premisa P-NI-GLASOVANO: Redakcijske spremembe v 4., 17. in 26. členu ter prešt
   - razkrito z: E-ZPS
 - `Q-REDAKCIJA` Kdo je pripravil redakcijske spremembe in preštevilčenje po zadnjem glasovanju, na kateri podlagi Poslovnika in ali jih je kdo pregledal pred pošiljanjem besedila Državnemu svetu?
   - o: PripravaBesedila, P-NI-GLASOVANO, P-41-PRESTEVILCENJE
-  - kdo ali kaj lahko razreši vprašanje: Poslovnik Državnega zbora; služba DZ, ki je pripravila besedilo (ZPS ali sektor za zakonodajo)
+  - kdo ali kaj lahko razreši vprašanje: služba DZ, ki je pripravila besedilo (po 141. členu PoDZ-1 zakonodajno-pravna služba)
   - razkrito z: E-PRIMERJAVA, E-ISKANJE-REDAKCIJA
 - `Q-41-UCINEK` Kakšen je pravni učinek kazenske določbe, katere sklic kaže na člen, ki ne ureja stopnje DDV, in ali bo sklic v objavljenem besedilu popravljen?
   - o: Kazen41, P-41-PRESTEVILCENJE
@@ -124,8 +124,8 @@ Vsak postopek (iskanje ali preverjanje) ima namen in navedbo, čemu služi. Post
 | --- | --- | --- | --- | --- | --- |
 | `V-IZVOR` | PRIDOBI DOKAZE | trditev P-IZVOR-18 | Preberi seznam sprejetih in nesprejetih amandmajev v poročilu odbora (str. 5, slika strani) in ga primerjaj s 18 vsebinskimi spremembami iz evidence/ziurs-changes-in-procedure.csv; primerjaj dopolnjen predlog s sprejetim besedilom (tools/compare-bill.mjs). | E-POROCILO-ODLOCITVE, E-PRIMERJAVA | aktualno |
 | `V-ZPS` | PRIDOBI DOKAZE | trditev P-OBRAZLOZITVE-ZPS | Za vsako obrazložitev, ki se sklicuje na ZPS, poišči ustrezno mesto v mnenju ZPS (besedilna plast) in ga navedi s stranjo. | E-ZPS | aktualno |
-| `V-ODPRAVNINA` | PREIZKUS | trditev P-132-VELJA | Zajemi veljavno besedilo 132. člena ZDR-1 in preveri, ali je pravica vezana na upokojitev ali na prenehanje pogodbe; poišči sodno prakso o odpravnini ob prenehanju po samem zakonu. | nič zabeleženega | aktualno |
-| `V-REDAKCIJA` | RAZREŠI | vprašanje Q-REDAKCIJA | Zajemi Poslovnik DZ in poišči določbo o pripravi besedila sprejetega zakona in redakcijskih popravkih; če je ni, vprašaj DZ. | nič zabeleženega | aktualno |
+| `V-ODPRAVNINA` | PREIZKUS | trditev P-132-VELJA | Zajemi veljavno besedilo 132. člena ZDR-1 in preveri, ali je pravica vezana na upokojitev ali na prenehanje pogodbe; poišči sodno prakso o odpravnini ob prenehanju po samem zakonu. Delno izvedeno 1. 12. 2026: besedilo je zajeto (pisrs-zdr1-npb-347057165), prvi odstavek veže odpravnino na delavca, ki »se upokoji, ob prenehanju pogodbe o zaposlitvi«; sodna praksa ni iskana. | nič zabeleženega | aktualno |
+| `V-REDAKCIJA` | RAZREŠI | vprašanje Q-REDAKCIJA | Zajemi Poslovnik DZ in poišči določbo o pripravi besedila sprejetega zakona in redakcijskih popravkih; če je ni, vprašaj DZ. Delno izvedeno: Poslovnik je zajet (pisrs-podz1-npb-67965328); po tretjem odstavku 141. člena končno besedilo pripravi zakonodajno-pravna služba. Kdo je pri ZIURS spremembe pripravil in ali jih je kdo pregledal, ni ugotovljeno; vprašati je treba DZ. | nič zabeleženega | aktualno |
 | `V-OCENA` | RAZREŠI | vprašanje Q-OCENA-AMANDMAJEV | Preberi celotne obrazložitve amandmajev k 19., 24. in 37. členu in poišči oceno finančnih posledic; zajemi magnetogram 3. nujne seje odbora. | nič zabeleženega | aktualno |
 
 ## Kaj je bilo ugotovljeno
@@ -320,10 +320,10 @@ Odgovori ponovijo kanonične trditve, njihove izpeljane opredelitve pa so prikaz
 
 Ni ugotovljeno in je tako tudi navedeno:
 
-- Ali delavcu, ki mu pogodba o zaposlitvi preneha po samem zakonu po novem 119.a členu ZDR-1, pripada odpravnina po 132. členu ZDR-1, ali je ta člen vezan na upokojitev, ki se ob takem prenehanju ne zgodi nujno? (veljavno besedilo ZDR-1 in strokovnjak za delovno pravo; dokončno delovno sodišče)
+- Ali delavcu, ki mu pogodba o zaposlitvi preneha po samem zakonu po novem 119.a členu ZDR-1, pripada odpravnina po 132. členu ZDR-1, ali je ta člen vezan na upokojitev, ki se ob takem prenehanju ne zgodi nujno? (strokovnjak za delovno pravo; dokončno delovno sodišče (besedilo 132. člena ZDR-1 je zajeto: pisrs-zdr1-npb-347057165))
 - Ali je začasna neuporaba že uporabljanega ZGos-1 z vrnitvijo k prejšnjemu zakonu skladna z načeloma pravne varnosti in zaupanja v pravo (2. člen Ustave)? (ustavnopravni strokovnjak; dokončno Ustavno sodišče)
 - V katerih zakonih o socialnih zavarovanjih nastane neskladje med omejeno osnovo za prispevke in osnovo za odmero pravic, in kdo bo neskladje razreševal? (ZPIZ, ZZZS, Zavod za zaposlovanje, FURS in pristojna ministrstva; veljavna besedila prizadetih zakonov)
-- Kdo je pripravil redakcijske spremembe in preštevilčenje po zadnjem glasovanju, na kateri podlagi Poslovnika in ali jih je kdo pregledal pred pošiljanjem besedila Državnemu svetu? (Poslovnik Državnega zbora; služba DZ, ki je pripravila besedilo (ZPS ali sektor za zakonodajo))
+- Kdo je pripravil redakcijske spremembe in preštevilčenje po zadnjem glasovanju, na kateri podlagi Poslovnika in ali jih je kdo pregledal pred pošiljanjem besedila Državnemu svetu? (služba DZ, ki je pripravila besedilo (po 141. členu PoDZ-1 zakonodajno-pravna služba))
 - Kakšen je pravni učinek kazenske določbe, katere sklic kaže na člen, ki ne ureja stopnje DDV, in ali bo sklic v objavljenem besedilu popravljen? (strokovnjak za prekrškovno pravo; objava zakona v Uradnem listu)
 - Ali so amandmaji z največjimi vsebinskimi spremembami (115.a člen ZPIZ-2, 119.a člen ZDR-1, DDV za energente) imeli oceno finančnih ali drugih posledic, in ali sta jo Vlada ali ZPS pred glasovanjem presodili? (celotne obrazložitve amandmajev; magnetogram seje odbora 7. 5. 2026)
 
@@ -421,4 +421,4 @@ P-41-PRESTEVILCENJE: NEPODPRTO; podlaga SKLEPANJE: analitični sklep; premisam j
 
 Ustvarjeno iz zapisa poizvedbe z orodjem semantic-core. Če se ta stran in zapis razlikujeta, velja zapis; stran je treba znova ustvariti.
 
-Ustvarjeno iz modela `sha256:83c3890f035917b9ce25edd6198572db3636fdd0e7afe09c15b7c7cbe753fa64` z orodjem nepripeto drevo semantic-core.
+Ustvarjeno iz modela `sha256:6f61290c635a784f154862a044a3ab99c3a85299231b8c911181ba86e25fa168` z orodjem nepripeto drevo semantic-core.

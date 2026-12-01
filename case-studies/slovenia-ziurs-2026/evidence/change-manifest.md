@@ -23,7 +23,7 @@ Building the manifest found new problems:
 Prior rules come from the bill's own quotation of the amended articles. That is the law as the
 proposer quoted it in April 2026, not a consolidated text. Each row says where it comes from.
 
-Stanje: 30. 11. 2026. Popis je [`change-manifest.csv`](change-manifest.csv), ena vrstica na člen
+Stanje: 1. 12. 2026. Popis je [`change-manifest.csv`](change-manifest.csv), ena vrstica na člen
 sprejetega besedila. [`tools/manifest.mjs`](../tools/manifest.mjs) preveri popolnost in lestvice
 ter iz stolpca odvisnosti izpelje
 [`data/derived/manifest-dependencies.csv`](../data/derived/manifest-dependencies.csv).

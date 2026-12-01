@@ -25,7 +25,7 @@ million. The provision was not changed before the vote on 11 May.
 All three measures the ZPIZ council opposed are in the act. The legislative file contains no
 ZPIZ analysis and no IER calculation of the kind the council requested.
 
-Stanje: 30. 11. 2026. Vse spodaj je v [zapisu preiskave](../model/participants-inquiry.json)
+Stanje: 1. 12. 2026. Vse spodaj je v [zapisu preiskave](../model/participants-inquiry.json)
 (semantic-core, stroga slovenska politika); izrisan dokument je
 [`data/derived/participants-inquiry.md`](../data/derived/participants-inquiry.md). Viri:
 - mnenje ZZZS z dne 6. 5. 2026 (`dz-15x-81b0572696ad-1`, preglednica `-2`);
