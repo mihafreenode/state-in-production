@@ -120,7 +120,8 @@ Ne vemo, koliko ljudi v posameznem poklicu bi kapica dejansko zajela, kako bi se
 delavci, in kako bi se učinki porazdelili po gospodinjstvih. Trditve obeh strani v kampanji so
 zajete in preverjene ob registru po istem postopku; obe opisujeta ukrepe večinoma pravilno in obe
 izgubita pridržke tam, kjer najbolj prepričujeta. Manjka
-jesenski sveženj Evropske komisije. Ocene OECD, Komisije, IMF in Banke Slovenije so zajete; vse
-štejejo ZIURS za ukrep, ki povečuje primanjkljaj, in priporočajo nižje davke na delo, financirane z
-drugimi davki, ne z nižjim DDV. Raziskava ni pravno mnenje in ne pove, kako
+jesenski sveženj Evropske komisije. Ocene OECD, Komisije, IMF in Banke Slovenije so zajete. Komisija,
+OECD in Banka Slovenije, ki so ZIURS obravnavale, ga štejejo za ukrep, ki povečuje primanjkljaj; poročilo
+IMF je iz januarja 2026, pred zakonom. OECD, Komisija in IMF priporočajo nižje davke na delo,
+financirane iz drugih virov. Raziskava ni pravno mnenje in ne pove, kako
 glasovati.

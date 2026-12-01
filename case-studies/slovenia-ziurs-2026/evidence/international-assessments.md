@@ -13,13 +13,15 @@ Three of them address the act after its adoption:
 
 The IMF report predates the act; its advice is a baseline.
 
-The four international bodies share one line of advice:
-- reduce the high tax on labour;
-- finance that with broader VAT and personal income tax bases and with property tax;
-- narrow the reduced VAT rates.
+The OECD, the Commission and Council, and the IMF share one line of advice: reduce the high tax on
+labour and finance it from other sources. The details differ by body:
+- the OECD: higher consumption and property taxes, simpler VAT rates;
+- the Commission and Council: a shift to more growth-friendly sources, including property tax;
+- the IMF (before the act): broader VAT and personal income tax bases, property tax, fewer goods at
+  reduced VAT rates.
 
-ZIURS follows the first part only for the top of the pay scale (the cap). It goes against the second
-and third: it adds a reduced VAT rate and offsets nothing. The OECD also finds regulatory impact
+ZIURS follows the first part only for the top of the pay scale (the cap). It replaces the lost
+revenue with nothing, and it adds a reduced VAT rate, against the OECD's and the IMF's VAT advice. The OECD also finds regulatory impact
 assessment weak in Slovenia. Its indicator covers only laws initiated by the executive, which are 83 %
 of primary laws, so members' bills such as ZIURS fall outside it. That matches what the Rules of
 Procedure show.
@@ -69,8 +71,10 @@ Lastni sklepi:
 - **Fiskalno.** Vse ustanove, ki so ZIURS obravnavale, ga štejejo za ukrep, ki povečuje primanjkljaj
   brez nadomestnih virov. Velikost ocenjujejo različno in za različna leta. Nobena ne trdi, da bi se
   ukrepi sami financirali. To podpira ožjo ugotovitev pri H3 ([`../report/hypothesis-review.md`](../report/hypothesis-review.md)).
-- **Smer ukrepov.** Mednarodne ustanove priporočajo nižjo obremenitev dela, a financirano z drugimi
-  davki. ZIURS gre v smer prvega dela le za ozko skupino, drugemu delu pa nasprotuje: znižuje DDV in
+- **Smer ukrepov.** OECD, Komisija s Svetom in IMF priporočajo nižjo obremenitev dela, a financirano
+  iz drugih virov; podrobnosti se razlikujejo (tabela zgoraj): širše osnove DDV in dohodnine ter manj
+  znižanih stopenj DDV priporoča IMF, poenostavitev stopenj DDV OECD, Komisija in Svet pa o znižanih
+  stopnjah DDV ne govorita. ZIURS gre v smer prvega dela le za ozko skupino, drugemu delu pa nasprotuje: znižuje DDV in
   izpada ne nadomesti. To je isti vzorec kot pri UMAR ([`development-baseline.md`](development-baseline.md)).
   Zagovornik bi lahko odgovoril, da je razbremenitev dela sama po sebi cilj in da se financiranje lahko
   uredi pozneje; tega v virih ni.

@@ -211,9 +211,11 @@ Proti njim pa gre:
 - pri odpravi omejitev kratkoročnega oddajanja;
 - pri neciljanih energetskih ukrepih.
 
-Enako sliko dajo OECD, Komisija s Svetom in IMF ([`../evidence/international-assessments.md`](../evidence/international-assessments.md)): vsi priporočajo nižjo obremenitev dela,
-financirano s širšimi osnovami DDV in dohodnine ter z davkom na nepremičnine, in zožitev znižanih
-stopenj DDV. ZIURS sledi prvemu delu le za ozko skupino, drugima nasprotuje (lastni sklep).
+Podobno sliko dajo OECD, Komisija s Svetom in IMF ([`../evidence/international-assessments.md`](../evidence/international-assessments.md)): vsi priporočajo nižjo obremenitev dela,
+financirano iz drugih virov. Podrobnosti so različne: davek na nepremičnine omenjajo vsi trije, širše
+osnove DDV in dohodnine ter manj znižanih stopenj DDV IMF (januar 2026, pred zakonom), poenostavitev
+stopenj DDV OECD. ZIURS sledi prvemu delu le za ozko skupino, izpada ne nadomesti in uvede novo
+znižano stopnjo DDV (lastni sklep).
 
 Lastni sklep: največji ukrepi ZIURS so prerazporeditev in povečanje razpoložljivega dohodka. Le deloma
 naslavljajo vzroke nizke produktivnosti; nekateri bi lahko spodbudili ponudbo dela starejših in
