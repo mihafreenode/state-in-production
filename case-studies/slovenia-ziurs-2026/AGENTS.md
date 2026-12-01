@@ -65,7 +65,7 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
 
 ## Status, 30 November 2026
 
-- 272 sources captured (127 at the first layer; 130 public): the complete National Assembly file (EPA 15-X), Official Gazette
+- 274 sources captured (127 at the first layer; 130 public): the complete National Assembly file (EPA 15-X), Official Gazette
   items (including the official consolidated ZPIZ-2 and ZPIZ-2O), the Constitutional Court decision, Fiscal Council analyses. `sources/README.md`
   lists what is still missing.
 - The adopted text is indexed article by article in `evidence/`. Its README lists five
@@ -136,7 +136,7 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   ZDavP-2, ZGos-1, ZDIUPZ, ZZDej-N, ZPZR, ZDR-1, ZDDV-1 annexes and the pre-2013 Constitution captured;
   prior wording of 13 change rows checked; art. 6 refers to a missing paragraph of ZPZR
   (`evidence/structural-integrity.md`); blind audit of 60 chat rows (51 agreed); ZSSS calculator and
-  zakonzabogate.si checked (374 opponents' rows, 4 contradicted); Kaučič on the post-referendum bar
+  zakonzabogate.si checked (374 opponents' rows, 4 contradicted; 380 after Pergam was added later that day); Kaučič on the post-referendum bar
   (`evidence/constitutional-court.md`). Still open: 4za.si (certificate fails; the name resolves to
   what appears to be a network web-filter address, so it is likely blocked on this network; not bypassed),
   the three open dependency records (effect of art. 31 on ZZZS spending; no estimate found on 1 December

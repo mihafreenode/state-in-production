@@ -11,7 +11,7 @@ the method applied to the supporters ([`supporters-material.md`](supporters-mate
 - CNVOS and Danes je nov dan;
 - the ZSSS calculator and the zakonzabogate.si game (1 December 2026).
 
-The claims were checked against the evidence register: 374 claim rows.
+The claims were checked against the evidence register: 380 claim rows (Pergam added on 1 December 2026).
 
 Descriptions of what the act does are mostly accurate, and most Fiscal Council citations are exact.
 Qualifications are lost mainly in the fiscal headline and on who gains:
@@ -49,9 +49,13 @@ pregledu, so naštete spodaj. Primerjava obeh strani: [`campaign-claims.md`](cam
 | `camp-zsss-kalkulator` | ZSSS | – (zajem 1. 12. 2026) | kalkulator učinkov po skupinah; pravila in številke v vidnem besedilu in vgrajeni skripti |
 | `camp-zakonzabogate-domov`, `-kapica`, `-dvozivka` | zakonzabogate.si; izdajatelj ni naveden, povezava na protiunicevanju.si | – (zajem 1. 12. 2026) | igra o kapici in izmišljenem zdravniku; ukrepi predstavljeni kot resnični |
 
-Ni zajeto: Pergam in KSJS
-(1. 12. 2026 se njuni strani prek varne povezave nista odzvali; pri Pergamu je bil prej potekel
-certifikat, povezave brez preverjanja certifikata nismo uporabili) in druge nevladne organizacije.
+Pergam je zajet pozneje 1. 12. 2026, ko je stran odgovorila z veljavnim certifikatom
+(`camp-pergam-kampanja`, 6. 11. 2026, razlogi za glas proti; `camp-pergam-preglednost`, naročnik
+Pergam, proračun do 25.000 EUR, kampanja od 6. 11. do 4. 12. 2026). Šest trditev, pet podprtih, ena
+delno: »odpravlja ločevanje javnega in zasebnega zdravstva« pretirava, ker delo zunaj zavoda še vedno
+zahteva soglasje direktorja in je omejeno. Pripombe sindikalnih central DZ (6. 5. 2026), ki jih Pergam
+objavlja, so že v registru iz spisa DZ (`stakeholder-positions.csv`). Ni zajeto: KSJS (ime ksjs.si se
+1. 12. 2026 ni razrešilo) in druge nevladne organizacije.
 Stališča Pergama, KSJS in drugih organizatorjev so zajeta v njihovih odgovorih v referendumskih klepetih
 RTV ([`campaign-chats.md`](campaign-chats.md)).
 
