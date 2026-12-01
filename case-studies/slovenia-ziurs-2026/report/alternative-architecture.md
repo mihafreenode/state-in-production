@@ -17,12 +17,15 @@ systemic acts; sequencing; and systemic acts plus a narrow intervention act. Eac
 benefits, costs, risks and the conditions under which it fits.
 
 This is our analytical proposal, not a finding. It takes the measures' goals as given and does not
-judge whether they are desirable.
+judge whether they are desirable. In our judgment it would not have prevented most of the reference
+defects found in the act; it bears only on the one in article 41.
 
-Stanje: 30. 11. 2026. Podlaga so [`../evidence/dependencies.md`](../evidence/dependencies.md) (sklopi in vezi),
+Stanje: 1. 12. 2026. Podlaga so [`../evidence/dependencies.md`](../evidence/dependencies.md) (sklopi in vezi),
 [`../evidence/change-manifest.md`](../evidence/change-manifest.md) (zahtevnost, povratnost, datumi),
 [`../evidence/constitutional-court.md`](../evidence/constitutional-court.md) (izvzete in neizvzete
-vsebine) in [`../evidence/fiscal-estimates.md`](../evidence/fiscal-estimates.md).
+vsebine, ločena mnenja), [`../evidence/fiscal-estimates.md`](../evidence/fiscal-estimates.md),
+[`../evidence/structural-integrity.md`](../evidence/structural-integrity.md) (napake v sklicih) in
+[`../evidence/timeline.md`](../evidence/timeline.md) (postopek).
 
 ## Načela razdelitve
 
@@ -103,7 +106,13 @@ Lastna analitična presoja na podlagi popisa:
   njih je po ZPS in Vladi neizvedljiv. To je razlog za več časa, ne za omnibus.
 - **Socialni dialog.** Zakona 3 in 4 posegata v pokojninski sistem in delovna razmerja, ki ju
   obravnava Ekonomsko-socialni svet. Tam je časovno najzahtevnejši korak socialni dialog. Ali bi ta
-  potekal, je politično vprašanje; zakonodajna arhitektura ga ne nadomesti.
+  potekal, je politično vprašanje; zakonodajna arhitektura ga ne nadomesti. Za 119.a člen ZDR-1 (zakon
+  3) obstaja domači precedens: ZUJF (2012) in ZUPPJS17 sta pogodbe javnih uslužbencev ob
+  izpolnitvi pogojev za pokojnino končala po zakonu, a izrecno z odpravnino; ZIURS je ne določa
+  ([`../evidence/zujf-precedent.md`](../evidence/zujf-precedent.md)). Ali ob prenehanju po 119.a pripada
+  splošna odpravnina ob upokojitvi po 132. členu ZDR-1, je odprto pravno vprašanje (`Q-132`). Ali presoja U-I-146/12 velja tudi za
+  ureditev, ki zajema zasebne delodajalce, je pravno vprašanje. Ločen zakon 3 bi imel svojo
+  obrazložitev, v kateri bi bilo to razliko mogoče pojasniti; to je lasten sklep.
 - **Zdravstvo.** Zakona 6a in 6b popravljata nedavno reformo (ZZDej-N, 2025). Prehodne roke je treba
   uskladiti z datumi te reforme, ki so po popisu deloma že potekli.
 
@@ -111,7 +120,7 @@ Lastna analitična presoja na podlagi popisa:
 
 | arhitektura | koristi | stroški in tveganja | kdaj je primerna |
 | --- | --- | --- | --- |
-| **en omnibus zakon (dejansko stanje)** | en postopek, en politični dogovor, ena seja; omogoča pakete kompromisov; ob zavrnitvi na referendumu velja enoletna prepoved sprejetja vsebinsko nasprotnega zakona (25. člen ZRLI); v kolikšnem obsegu bi vezala DZ pri zakonu z mnogimi vsebinami, je odprto, Ustavno sodišče tega ni presojalo (US 64. točka) | volivec in poslanec odločata o celoti; referendum o izvzetih vsebinah skupaj z drugimi; napake se lahko skrijejo v obsegu; težje pripisovanje odgovornosti za posamezen ukrep | ko so deli res pravno ali operativno neločljivi, ali ko je paket pogoj političnega dogovora in to izrecno povemo |
+| **en omnibus zakon (dejansko stanje)** | en postopek, en politični dogovor, ena seja; omogoča pakete kompromisov; ob zavrnitvi na referendumu velja enoletna prepoved sprejetja vsebinsko nasprotnega zakona (25. člen ZRLI); v kolikšnem obsegu bi vezala DZ pri zakonu z mnogimi vsebinami, je odprto, Ustavno sodišče tega ni presojalo (US 64. točka); pritrdilni ločeni mnenji odgovarjata nasprotno (po Svetliču prepoved ne zajema davčnih vsebin in vsebin, ki odpravljajo protiustavnost, po Šugman Stubbs bi po njenem pristopu zavrnitev imela vse posledice, tudi to prepoved), Gorkič vprašanje pušča odprto | volivec in poslanec odločata o celoti; referendum o izvzetih vsebinah skupaj z drugimi; napake se lahko skrijejo v obsegu (po našem sklepu je preštevilčenje celotnega zakona ob vstavljenih členih pustilo napačen sklic v 41. členu); težje pripisovanje odgovornosti za posamezen ukrep | ko so deli res pravno ali operativno neločljivi, ali ko je paket pogoj političnega dogovora in to izrecno povemo |
 | **vzporedni sistemski zakoni** (tabela zgoraj) | granularno glasovanje; ločeni referendumi; zavrnitev zadene le zakon, o katerem se je odločalo, zato je obseg enoletne prepovedi (25. člen ZRLI) predvidoma ožji in jasnejši; to je lasten sklep, ne stališče sodišča; jasna odgovornost; vsak zakon dobi svojo obrazložitev in oceno | več dokumentov in mnenj ZPS; tveganje, da se politični paket razpade, ko so glasovanja ločena | ko so deli ločljivi in ko je politični dogovor dovolj trden, da prenese ločena glasovanja |
 | **postopno zaporedje** | čas za učenje med koraki, spremljanje učinkov prvih ukrepov | počasneje; izguba političnega momenta; tveganje, da se kasnejši koraki ne zgodijo | ko so učinki negotovi in ko so na voljo kazalniki za spremljanje |
 | **sistemski zakoni in ozek interventni zakon** | nujni in začasni ukrepi (DDV na energente) gredo hitro, sistemske spremembe v redne postopke | dve hitrosti; interventni zakon se lahko spet razširi | ko obstaja dokazana časovna nujnost za del ukrepov; pri ZIURS po popisu le za začasne ukrepe |
@@ -128,4 +137,14 @@ preveriti: ločena glasovanja v DZ bi verjetno dala podoben izid. Za referendum 
 
 - Ali bi bili ukrepi s to arhitekturo boljši, ni predmet predloga. Ta zadeva način, ne vsebine.
 - Pravna izvedljivost ločitve zunaj meje izvzeto/neizvzeto ni preverjena s pravnikom.
-- Časovni okvir posameznih korakov (socialni dialog, mnenja) ni ocenjen.
+- Časovni okvir posameznih korakov (socialni dialog, mnenja) ni ocenjen. Arhitektura sama ne zagotovi
+  časa za mnenja: pri ZIURS je mnenje Vlade prišlo na dan seje odbora, komisiji Državnega sveta pa sta
+  skupno sejo o zakonu odpovedali zaradi sklica te seje
+  ([`../evidence/timeline.md`](../evidence/timeline.md)). Enak razpored bi enako prizadel več manjših
+  zakonov.
+- Večine ugotovljenih napak v sklicih ne bi preprečila. Sklici v drugih zakonih na črtane ali
+  preštevilčene enote (ZZDej, ZDOsk-1, ZPIZ-2) in sklic 6. člena na neobstoječi odstavek ZPZR bi lahko
+  nastali tudi v ločenem zakonu. Arhitektura vpliva le na napako v 41. členu, ki je nastala ob
+  preštevilčenju celotnega zakona; v ločenem zakonu 8 je vstavljeni členi drugih sklopov ne bi
+  premaknili. To je lasten sklep
+  ([`../evidence/structural-integrity.md`](../evidence/structural-integrity.md)).
