@@ -8,9 +8,10 @@ the method applied to the supporters ([`supporters-material.md`](supporters-mate
 - the SVIZ report of the unions' launch;
 - Gibanje Svoboda's call to vote against;
 - the SD rebuttal of ten coalition claims and its transparency notice;
-- CNVOS and Danes je nov dan.
+- CNVOS and Danes je nov dan;
+- the ZSSS calculator and the zakonzabogate.si game (1 December 2026).
 
-The claims were checked against the evidence register: 291 claim rows.
+The claims were checked against the evidence register: 374 claim rows.
 
 Descriptions of what the act does are mostly accurate, and most Fiscal Council citations are exact.
 Qualifications are lost mainly in the fiscal headline and on who gains:
@@ -18,12 +19,13 @@ Qualifications are lost mainly in the fiscal headline and on who gains:
   annual cost, yet the campaign says "1.2 billion every year";
 - "forced retirement" and "dismissal without a reason" omit the continuation procedure.
 
-Three claims are contradicted:
+Four claims are contradicted:
 - the exit threshold for side-activity lump-sum filers was 30,000 or 50,000 EUR, not 12,500;
 - doctors' pay would not stay the same: a quarter to a half of doctors earn above the cap;
-- sole traders under 80,000 EUR are not all left without gain.
+- sole traders under 80,000 EUR are not all left without gain;
+- the 5 % rental tax is not for non-profit lets (ZSSS calculator): it depends on the tenant.
 
-Stanje: 30. 11. 2026. Zapisi: [`opponents-claims.csv`](opponents-claims.csv) (enaki stolpci kot pri
+Stanje: 1. 12. 2026. Zapisi: [`opponents-claims.csv`](opponents-claims.csv) (enaki stolpci kot pri
 zagovornikih); štetje obeh strani: [`../analysis/campaign-claims-summary.mjs`](../analysis/campaign-claims-summary.mjs)
 → [`../data/derived/campaign-claims-summary.csv`](../data/derived/campaign-claims-summary.csv). Viri so v
 zasebnem korpusu (`camp-*`). Trditve je izluščil in presodil agent po istem navodilu kot pri zagovornikih,
@@ -44,8 +46,10 @@ pregledu, so naštete spodaj. Primerjava obeh strani: [`campaign-claims.md`](cam
 | `camp-cnvos-zacenja-se` | CNVOS | 10. 11. 2026 | pridružitev kampanji nevladnih organizacij |
 | `camp-djnd-zakaj-smo-proti` | Danes je nov dan | 16. 11. 2026 | razlogi proti »zakonu za bogate« |
 | `camp-levica-referendum-interventni-zakon` | Levica | 12. 5. 2026 | pridružitev zbiranju podpisov; na spletni strani Levice drugega gradiva o ZIURS ni (iskanje 1. 12. 2026) |
+| `camp-zsss-kalkulator` | ZSSS | – (zajem 1. 12. 2026) | kalkulator učinkov po skupinah; pravila in številke v vidnem besedilu in vgrajeni skripti |
+| `camp-zakonzabogate-domov`, `-kapica`, `-dvozivka` | zakonzabogate.si; izdajatelj ni naveden, povezava na protiunicevanju.si | – (zajem 1. 12. 2026) | igra o kapici in izmišljenem zdravniku; ukrepi predstavljeni kot resnični |
 
-Ni zajeto: kalkulator ZSSS in igra zakonzabogate.si (delujeta le v brskalniku), Pergam in KSJS
+Ni zajeto: Pergam in KSJS
 (1. 12. 2026 se njuni strani prek varne povezave nista odzvali; pri Pergamu je bil prej potekel
 certifikat, povezave brez preverjanja certifikata nismo uporabili) in druge nevladne organizacije.
 Stališča Pergama, KSJS in drugih organizatorjev so zajeta v njihovih odgovorih v referendumskih klepetih
@@ -92,6 +96,24 @@ Lastni sklepi na podlagi [`opponents-claims.csv`](opponents-claims.csv):
   večletne osnove in prehodnih pravil, prenos kapice v odmero pa je po ZPS odprt
   ([`cap-study.md`](cap-study.md)).
 
+## Kalkulator ZSSS in zakonzabogate.si (dopolnitev 1. 12. 2026)
+
+Strani sta bili prej vodeni kot dostopni le v brskalniku; njuna pravila in številke so v zajetem HTML.
+Trditve je izluščil in presodil agent po istih pravilih; vsak navedek je strojno preverjen. Navedbe o plačah
+imenovanih posameznikov (predsednik uprave banke, predsednik DZ) niso izluščene. Lastni sklepi:
+- **Pravila pred ZIURS so večinoma pravilno opisana**: normirani odhodki 80 % do 60.000 EUR za polne in
+  80/40/0 % do 12.500 in 30.000 EUR za popoldanske normirance (59. člen ZDoh-2), dohodnina 20 % do
+  72.000 oziroma 33.000 EUR osnove in nato 35 % (7. člen ZPZR), splošna stopnja DDV 22 %, pogoji 27. člena
+  ZPIZ-2. Meja 12.500 EUR, ki jo protirazkroju.si navaja kot izstopni prag popoldanskih normirancev, je v
+  59. členu ZDoh-2 meja stopnje normiranih odhodkov; da gre za zamenjavo, je verjetno, ni pa potrjeno.
+- **V nasprotju z registrom**: stopnja 5 % pri najemu po kalkulatorju velja za »neprofitne najeme«, zakon pa
+  jo veže na najemnika.
+- **Deloma**: znižanje prispevka za DO pri popoldanskem s.p. je prikazano »od julija 2026«, uporablja pa se
+  od prvega dne meseca po uveljavitvi; davek pri najemu je izračunan od celotne najemnine brez 10 %
+  normiranih stroškov (77. člen ZDoh-2); delež poklicev nad pragom je pri zdravnikih specialistih podcenjen.
+- **Številke nasprotnikov se med stranmi razlikujejo**: povprečna plača 2.519 ali 2.751 EUR, korist kapice
+  pri 10.000 EUR bruto 221 EUR na mesec ali 3.465 EUR na leto.
+
 ## Popravljene presoje
 
 - »Delodajalci lahko brez navedbe razloga odslovijo«: agent je označil kot v nasprotju z registrom.
@@ -107,3 +129,6 @@ Lastni sklepi na podlagi [`opponents-claims.csv`](opponents-claims.csv):
   240 mio EUR za polno pokojnino ob delu, »delovno razmerje bo avtomatično prekinjeno«, »samo plače
   13.000 najbogatejših« in »nikogar, ki bi plačeval več, kot se mu odraža v pravicah« iz »podprto« v
   »deloma«. Razlogi so v opombah vrstic in v [`campaign-claims.md`](campaign-claims.md).
+- Kalkulator ZSSS, »pavšalni prispevek … od julija 2026 (odpade DO del)«: agent je označil »v nasprotju«.
+  Popravljeno v »deloma«: del za DO pri popoldanskem s.p. res odpade, a od prvega dne meseca po
+  uveljavitvi zakona, ne od julija 2026; jedro drži, datum ne (1. 12. 2026).

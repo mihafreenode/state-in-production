@@ -61,7 +61,7 @@ Fiskalnem svetu; vsaka opomba navaja rast na skoraj 22 tisoč v letu 2027.
 | kapica | strošek 50 do 60 mio EUR; zadrži razvojni kader | koristi le bogatim; zdravniki nič |
 | starejši delavci | »se sami odločijo« | »prisilno upokojevanje«, »brez navedbe razloga« |
 | DDV na hrano | izračuni s popolnim prenosom v cene | dvom o prenosu v cene |
-| v nasprotju z registrom (iz `campaign-claims-summary.csv`) | 0 | 3 |
+| v nasprotju z registrom (iz `campaign-claims-summary.csv`) | 0 | 4 |
 
 Število trditev v nasprotju je za presojo strani premajhno; pomembnejše je, kje se pridržki izgubijo.
 
