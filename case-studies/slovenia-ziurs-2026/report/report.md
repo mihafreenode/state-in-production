@@ -108,7 +108,11 @@ organ:
   pokojnine;
 - morebitno neskladje v ZDOsk-1;
 - mogoča napaka v 145.a členu ZPIZ-2 (mesečna proti letni minimalni plači);
-- zastarel sklic v 41. členu.
+- zastarel sklic v 41. členu;
+- sklic 6. člena na četrti odstavek 4. člena ZPZR, ki ga ni (nomotehnična napaka, prevzeta iz predloga;
+  [`../evidence/structural-integrity.md`](../evidence/structural-integrity.md));
+- 32. člen ZDIUPZ, ki ga ZIURS črta, velja le do 31. 12. 2026, zato črtanje po referendumu nima
+  dolgega učinka.
 
 ## 3. Postopek in časovnica
 

@@ -9,7 +9,12 @@ and in the committee's amended bill, where four inserted articles were numbered 
 reference was left unchanged. That is a confirmed drafting defect. What it means legally
 is a separate, open question.
 
-Stanje: 30. 11. 2026.
+A second defect, found on 1 December 2026, concerns a reference to another act: article 6 amends the
+"fourth paragraph" of article 4 of ZPZR, which has only three paragraphs in the Official Gazette text
+and was not amended since. The wording was already in the bill and was never corrected. The meaning
+is clear (the first paragraph), so it is a drafting defect, not a substantive one.
+
+Stanje: 1. 12. 2026.
 
 ## Kako beremo spodnje oznake
 
@@ -77,6 +82,24 @@ dokumenta, ki bi preštevilčenje opisal, nismo našli.
   objavljeno besedilo sklic ohranilo ali popravilo, ni znano.
 - **Je kdo napako opazil?** V mnenju Zakonodajno-pravne službe in mnenju Vlade izraza
   »nepravilni stopnji« ni; obe mnenji sta nastali pred preštevilčenjem.
+
+## Sklic na neobstoječi odstavek: 6. člen (ZPZR)
+
+6. člen sprejetega besedila določa: »V 4. členu se v četrtem odstavku v prvem stavku beseda »ZDoh-2«
+nadomesti z besedilom« s polnim navedkom Zakona o dohodnini (sprejeto besedilo, str. 5, preverjeno ob
+sliki strani). Namen je jasen: 5. člen črta polni navedek ZDoh-2 z uvedbo kratice iz prvega odstavka
+1. člena ZPZR, 6. člen pa naj bi ga prenesel na mesto, kjer se kratica nato prvič pojavi.
+
+- 4. člen ZPZR ima v objavi v Uradnem listu tri odstavke; kratica ZDoh-2 se prvič pojavi v prvem stavku
+  prvega odstavka (`ul-2025-91-zpzr`, str. 10273–10274, preverjeno ob sliki strani).
+- ZPZR-A (`ul-2026-32-zpzr-a`) spreminja 5., 6. in 20. člen ZPZR, 4. člena ne. Tudi neuradno prečiščeno
+  besedilo (`pisrs-zpzr-npb-486187352`) ima v 4. členu tri odstavke.
+- Enako besedilo je imel že predlog (`dz-15x-232cf9f433bc-1`, str. 36, preverjeno ob sliki strani).
+  ZPS je k temu poglavju pripomnila glede 5. in 8. člena (str. 8), napake v 6. členu pa ne omenja.
+
+Lasten sklep: 6. člen se nanaša na odstavek, ki ga ni. Če se ne izvede, ostane kratica ZDoh-2 v ZPZR po
+črtanju v 1. členu brez uvedbe. Pomen je kljub temu jasen, zato gre za nomotehnično napako, ne za
+vsebinsko. Ali jo bo popravila objava ali prečiščeno besedilo, ni znano.
 
 ## Uporaben stranski podatek
 
