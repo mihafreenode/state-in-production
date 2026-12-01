@@ -58,8 +58,9 @@ sta kapica in polna pokojnina ob delu. Predlagatelji so ocenili manj kot polovic
 za drugo leto, predvsem ker polne pokojnine ob delu niso ovrednotili. Ministrstvo za finance nove vlade
 je novembra 2026 sprejeto besedilo ocenilo na 647 mio EUR letno (0,8 % BDP), po odštetju nekaterih
 povratnih učinkov na prihodke; pri vsakem ukrepu je njegova ocena nižja od ocene Fiskalnega sveta.
-Evropska komisija ocenjuje ukrepe za leto 2026 na 0,5–1,0 % BDP. Ocene so izračunane z različnimi
-metodami in za različna leta, zato niso neposredno primerljive.
+Evropska komisija je ukrepe za leto 2026 ocenila na 0,5–1,0 % BDP, novembra pa za leto 2027 na okoli
+1,2 % BDP; z njimi napoveduje primanjkljaj 4,5 % BDP v letu 2027, vladni načrt brez njih 2,5 %. Ocene
+so izračunane z različnimi metodami in za različna leta, zato niso neposredno primerljive.
 
 Gospodarska rast, ki jo ukrepi spodbudijo, povrne le del stroška: v povprečju simulacij Fiskalnega
 sveta okoli polovico v desetih letih, eden od modelov pa kaže celo padec BDP. Javni dolg bi bil čez deset let višji. Izračuni so modeli
@@ -123,8 +124,8 @@ decembra 2026, glasuje se o celotnem zakonu.
 Ne vemo, koliko ljudi v posameznem poklicu bi kapica dejansko zajela, kako bi se odzvali podjetja in
 delavci, in kako bi se učinki porazdelili po gospodinjstvih. Trditve obeh strani v kampanji so
 zajete in preverjene ob registru po istem postopku; obe opisujeta ukrepe večinoma pravilno in obe
-izgubita pridržke tam, kjer najbolj prepričujeta. Manjka
-jesenski sveženj Evropske komisije. Ocene OECD, Komisije, IMF in Banke Slovenije so zajete. Komisija,
+izgubita pridržke tam, kjer najbolj prepričujeta. Ocene OECD, Komisije, IMF in Banke Slovenije so
+zajete, tudi jesensko mnenje Komisije. Komisija,
 OECD in Banka Slovenije, ki so ZIURS obravnavale, ga štejejo za ukrep, ki povečuje primanjkljaj; poročilo
 IMF je iz januarja 2026, pred zakonom. OECD, Komisija in IMF priporočajo nižje davke na delo,
 financirane iz drugih virov. Raziskava ni pravno mnenje in ne pove, kako

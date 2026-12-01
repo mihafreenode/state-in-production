@@ -7,7 +7,7 @@ natančno to, kar je vrnil strežnik, in se ne urejajo.
 Captured primary sources. Each has a row in `manifest.csv`. Files under `files/` are the
 bytes the server returned and are never edited.
 
-**Stanje 1. 12. 2026.** 202 vira. Ta stran jih razvršča po tem, kako jih imenuje izdajatelj, in ne
+**Stanje 1. 12. 2026.** 203 viri. Ta stran jih razvršča po tem, kako jih imenuje izdajatelj, in ne
 povzema, kaj pravijo; to je v registru dokazov ([`../evidence/`](../evidence/)). (Prva različica te
 strani je opisovala stanje ob prvem zajemu, ko vsebina še ni bila prebrana; posodobljeno po neodvisnem
 pregledu Gemini, P2-6.)
@@ -15,7 +15,7 @@ pregledu Gemini, P2-6.)
 ## Javni in zasebni korpus
 
 V repozitoriju (`files/`) so samo viri, za katere je pravica do nadaljnje objave
-ugotovljena z razumno gotovostjo: 118 od 202. Preostalih 84 (med njimi stališča tretjih oseb v
+ugotovljena z razumno gotovostjo: 119 od 203. Preostalih 84 (med njimi stališča tretjih oseb v
 spisu DZ, gradiva in strani Državnega sveta, druge spletne strani, neuradna prečiščena besedila iz PISRS,
 Nomotehnične smernice, koalicijska pogodba, novinarsko poročilo, gradiva Ministrstva za finance in Banke
 Slovenije, poročilo IMF in gradiva referendumske kampanje) je v zasebni lokalni mapi `local/`,
@@ -46,7 +46,7 @@ poročilo UMAR, literatura, objave Uradnega lista o povprečni stopnji, mnenje n
 pogodba, novinarsko poročilo in Poslovnik DZ (skupaj 157); nato dokumenti evropskega semestra, ocene OECD,
 IMF in Banke Slovenije, osnutek proračunskega načrta za 2027 in pogoji uporabe (skupaj 169); nato ZRLI in
 Ustava iz PISRS, ocena in novice Ministrstva za finance ter gradiva obeh strani referendumske kampanje
-(skupaj 199); nato neuradna prečiščena besedila ZDDV-1, ZZDej in ZDOsk-1 iz PISRS (skupaj 202).
+(skupaj 199); nato neuradna prečiščena besedila ZDDV-1, ZZDej in ZDOsk-1 iz PISRS (skupaj 202); nato mnenje Komisije o osnutku proračunskega načrta 2027 (skupaj 203).
 Štirje viri
 razreda 1 ali 2 (dokumenti Komisije in Sveta 2026, poročilo OECD) so bili zajeti kot zasebni; po
 neodvisnem pregledu različice 2 (Gemini P2-3) so z nespremenjenimi bajti premaknjeni v `files/`.
@@ -149,7 +149,7 @@ Glede na seznam v raziskovalni nalogi, 3. poglavje. Nič od tega še ni bilo isk
 | koalicijska pogodba | zajeto (`kp26-koalicijska-pogodba`, kopija na gov.si, zasebni korpus) |
 | referendumska gradiva kampanje | obe strani zajeti (`camp-*`, zasebni korpus); kalkulator ZSSS in zakonzabogate.si ne (delujeta le v brskalniku); seznam organizatorjev DVK ne (osebni podatki) |
 | analize neodvisnih ekonomistov in pravnikov | ni zajeto |
-| UMAR, OECD, Evropska komisija, Eurostat, SURS, Banka Slovenije, IMF | vsi zajeti; OECD, IMF in pogoji Sveta EU prek brskalnika (`--from-file`); jesenski sveženj Komisije 2026 ne |
+| UMAR, OECD, Evropska komisija, Eurostat, SURS, Banka Slovenije, IMF | vsi zajeti; OECD, IMF in pogoji Sveta EU prek brskalnika (`--from-file`); jesensko mnenje Komisije o osnutku proračunskega načrta 2027 zajeto (`eu-com-2026-9515-slovenia-dbp-opinion`) |
 | podatki o porazdelitvi plač (SURS, FURS) | SURS zajet (`surs-0782584s`, `surs-0711359s`); FURS ne |
 | sodna praksa US o omnibusnih in interventnih zakonih | zajeta odločba U-I-106/26 z ločenimi mnenji; prejšnje odločbe, ki jih navaja, ne |
 | inženirska literatura | delno: Google (pregled kode, SRE), DORA, Herzig in Zeller 2013; Sadowski in sod. 2018 ni zajet (ni neposredne povezave na PDF) |

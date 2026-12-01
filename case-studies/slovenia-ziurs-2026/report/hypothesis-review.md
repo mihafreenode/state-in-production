@@ -89,7 +89,9 @@ drugih povezav med sklopi, je preverjeno le delno. Kot politični paket je lahko
 - Skupaj z ovrednotenimi ukrepi koalicijske pogodbe bi se primanjkljaj lahko povečal na okoli 5,5
   do 6,5 % BDP ([`fiscal-estimates.md`](../evidence/fiscal-estimates.md)).
 - Komisija ocenjuje strošek ukrepov, sprejetih 11. 5. 2026, na 0,5–1,0 % BDP v letu 2026, večinoma
-  trajno; Banka Slovenije in OECD jih štejeta za tveganje za javne finance
+  trajno, novembra pa ZIURS za leto 2027 na okoli 1,2 % BDP; z njim napoveduje primanjkljaj 4,5 % BDP
+  in tveganje bistvenega neskladja s fiskalnimi pravili. Banka Slovenije in OECD ga štejeta za tveganje
+  za javne finance
   ([`international-assessments.md`](../evidence/international-assessments.md)).
 
 **Proti.**
@@ -246,6 +248,6 @@ ki jih predlaga izvršilna oblast ([`international-assessments.md`](../evidence/
 - Širše neposredno gradivo delodajalskih organizacij (zajeti sta skupna izjava petih organizacij in
   pismo ZDS, sicer novinarsko poročilo) in stališča ekonomistov,
   naklonjenih davčnim razbremenitvam.
-- Jesenski sveženj Komisije 2026 in morebitne poznejše objave IMF (H3); viri OECD, Komisije, IMF in Banke Slovenije so zajeti.
+- Morebitne poznejše objave IMF (H3); viri OECD, Komisije (tudi jesensko mnenje 2026), IMF in Banke Slovenije so zajeti.
 - Celovita analiza porazdelitve učinkov po gospodinjstvih; narejen je le scenarij za DDV na hrano (H9).
 - Primerjava z drugimi omnibus zakoni (H6, H8).

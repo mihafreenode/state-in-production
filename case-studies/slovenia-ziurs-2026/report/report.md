@@ -25,7 +25,8 @@ What the research finds:
   (1.48 % of GDP), including temporary measures. Growth recovers about a quarter in the short run and
   about half over ten years in its average simulations, with wide model uncertainty. The new
   government's Ministry of Finance puts the annual effect at EUR 647 million (0.8 % of GDP), lower on
-  every measure, and the European Commission puts the measures at 0.5 to 1.0 % of GDP in 2026; the
+  every measure. The European Commission put the measures at 0.5 to 1.0 % of GDP in 2026 and, in
+  November, at around 1.2 % of GDP in 2027, forecasting a 2027 deficit of 4.5 % of GDP with them; the
   estimates differ in method and year.
 - **The cap.** It sits between the 90th and 99th percentile of pay for typical engineers and
   developers, and below the median for chief executives.
@@ -71,7 +72,7 @@ pregledal agentni adversarialni pregled dokazov ([`../evidence/reviews/2026-11-3
 
 **Omejitve.** Raziskavo izvajajo AI agenti brez pravnega in ekonomskega strokovnega pregleda človeka.
 Viri so večinoma uradni dokumenti in javni podatki. Stanje dokazov:
-- ni zajeto: jesenski sveženj Komisije 2026; morebitne poznejše objave IMF;
+- ni zajeto: morebitne poznejše objave IMF;
 - zajeto in uporabljeno z omejitvami: koalicijska pogodba (primerjava po ključnih besedah); Poslovnik DZ
   (neuradno prečiščeno besedilo); stališče delodajalskih organizacij (novinarsko poročilo o konferenci 5. 11. 2026 ter skupna izjava petih
   organizacij in pismo ZDS, zajeta s kampanjskim gradivom);
@@ -191,8 +192,11 @@ Druge ustanove ([`../evidence/international-assessments.md`](../evidence/interna
   večina ni začasnih (priporočilo Sveta, julij 2026). ZIURS ni imenovan; da gre zanj, je lasten sklep.
 - OECD (junij 2026) in Banka Slovenije (junij in september 2026) zakon štejeta za dodatno tveganje za
   javne finance; Banka Slovenije pravi, da nevtralizacijskih ukrepov »(še) ni«.
-- Projekcije Komisije, Banke Slovenije in osnutek proračunskega načrta nove vlade za 2027 učinkov ZIURS
-  ne vsebujejo.
+- Projekcije Banke Slovenije in osnutek proračunskega načrta nove vlade za 2027 učinkov ZIURS ne
+  vsebujejo. Komisija ga je v mnenju o tem osnutku (24. 11. 2026) imenovala, ocenila na okoli 1,2 % BDP
+  in vključila v jesensko napoved: primanjkljaj 2027 4,5 % BDP namesto 2,5 % iz osnutka, osnutek pa v
+  tveganju bistvenega neskladja s priporočeno rastjo neto izdatkov. Vlada je Komisiji napovedala
+  delno nadomestitev izpada, brez podrobnosti.
 
 Scenariji naloge (optimistični, srednji, pesimistični) so v tem poročilu zato predstavljeni kot
 razpon obstoječih modelov Fiskalnega sveta, ne kot lastna simulacija. Ta bi ustvarila navidezno

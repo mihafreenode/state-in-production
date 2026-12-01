@@ -10,6 +10,9 @@ Three of them address the act after its adoption:
   risk, and calls its VAT cuts temporary, although the food cut in the act is permanent.
 - The Bank of Slovenia leaves the act out of its projections, as does the new government's 2027
   draft budgetary plan.
+- The Commission's opinion on that plan, of 24 November 2026, names ZIURS and includes it in its
+  forecast at around 1.2 % of GDP: a 2027 deficit of 4.5 % of GDP instead of the plan's 2.5 %, and a
+  risk of material non-compliance with the recommended net expenditure path.
 
 The IMF report predates the act; its advice is a baseline.
 
@@ -41,6 +44,7 @@ ne zajeti, ker spletno mesto ne dovoli prenosa iz strani.
 | --- | --- | --- | --- |
 | Svet EU na predlog Komisije | priporočilo Sloveniji, 3. 7. 2026 (`eu-council-2026-slovenia-csr`, str. 7, uvodna izjava 11; predlog `eu-com-2026-224-slovenia-csr-proposal`, str. 6) | ukrepi, ki jih je DZ sprejel 11. 5. 2026, povečujejo primanjkljaj; Komisija jih ocenjuje na 0,5–1,0 % BDP v letu 2026; večina ni začasnih; v napovedi niso upoštevani | rezultat modela Komisije; da gre za ZIURS, je lasten sklep ([`fiscal-estimates.md`](fiscal-estimates.md)) |
 | OECD | Economic Survey of Slovenia 2026, 16. 6. 2026 (`oecd-economic-survey-slovenia-2026`, tiskana str. 29, str. 31 PDF) | »paket ukrepov, ki ga je parlament izglasoval maja«, vključuje začasna znižanja DDV za energijo in osnovna živila, znižanje davka na najemnine ter znižanje pokojninskih prispevkov in prispevkov za dolgotrajno oskrbo za nekatere zavezance; nadaljevanje ekspanzivne politike v 2027 bi poslabšalo javne finance; učinek na proračun 2026 je zaradi političnih in pravnih izzivov negotov | strokovna ocena |
+| Evropska komisija | mnenje o osnutku proračunskega načrta Slovenije za 2027, C(2026) 9515, 24. 11. 2026 (`eu-com-2026-9515-slovenia-dbp-opinion`, str. 5–7 PDF) | ZIURS imenuje; ukrepe na področju DDV, dohodnine, socialnih prispevkov in pokojnin ocenjuje na okoli 1,2 % BDP in jih vključi v jesensko napoved (primanjkljaj 2027: 4,5 % BDP, osnutek načrta brez ZIURS: 2,5 %); osnutek načrta je v tveganju bistvenega neskladja s priporočeno rastjo neto izdatkov; vlada je napovedala delno nadomestitev izpada brez podrobnosti | rezultat modela Komisije; ocena skladnosti |
 | Banka Slovenije | Pregled makroekonomskih gibanj z napovedmi, junij 2026 (`bs-2026-06-pregled-z-napovedmi`, str. 29 in 46) | tveganja za javne finance so se povečala, na novo zaradi morebitne uveljavitve ZIURS; ukrepi zmanjšujejo prihodke, nevtralizacije »(še) ni«; v napovedih ZIURS ni upoštevan, ker je izvajanje negotovo zaradi referenduma; ukrepi bi lahko spodbujali rast, a povečali primanjkljaj in stroške financiranja; po opombi 67 bi po ocenah Fiskalnega sveta in Komisije ZIURS lahko zvišal primanjkljaj za okoli odstotno točko BDP | strokovna ocena; opomba 67 povzema druge ustanove |
 | Banka Slovenije | Pregled makroekonomskih gibanj, september 2026 (`bs-2026-09-pregled`, str. 5 in 56) | uveljavitev ZIURS ostaja negotova in bi po Fiskalnem svetu poslabšala saldo; opis ukrepov in postopka referenduma | strokovna ocena |
 | Ministrstvo za finance (nova vlada) | osnutek proračunskega načrta 2027, oktober 2026 (`mf-draft-budgetary-plan-2027`, str. 15 PDF) | ZIURS ne omenja; med diskrecijskimi ukrepi ga ni | dejstvo o dokumentu ([`fiscal-estimates.md`](fiscal-estimates.md)) |
@@ -82,12 +86,14 @@ Lastni sklepi:
 - **Postopek.** Ugotovitev OECD, da kazalnik presoje posledic zajema le vladne predloge, potrjuje z
   druge strani, kar kaže Poslovnik DZ: zakoni, ki jih ne predlaga izvršilna oblast, med
   njimi zakoni poslancev, so zunaj sistema presoje posledic. To je del H10.
-- **Projekcije brez ZIURS.** Banka Slovenije, Komisija in nova vlada so svoje projekcije pripravile brez
-  učinkov ZIURS. Če bo zakon na referendumu potrjen, bodo projekcije vseh treh treba popraviti.
+- **Projekcije z ZIURS in brez njega.** Banka Slovenije in nova vlada sta projekcije pripravili brez
+  učinkov ZIURS. Komisija ga je spomladi izpustila, v jesenski napovedi pa ga vključi in zato napove
+  primanjkljaj 4,5 % BDP za 2027 namesto 2,5 % iz vladnega načrta. Razlika med vladnim načrtom in
+  napovedjo Komisije za 2027 izvira po Komisiji iz dveh virov: ZIURS (okoli 1,2 % BDP) in vladnih ukrepov
+  za omejevanje izdatkov, ki jih Komisija upošteva le, kolikor so dovolj podrobno opredeljeni.
 
 ## Česa ne vemo
 
-- Ali je Komisija v jesenskem svežnju 2026 predlagala postopek v zvezi s čezmernim primanjkljajem in
-  kako je ocenila osnutek proračunskega načrta za 2027.
+- Katere ukrepe bo vlada sprejela, da bi deloma nadomestila izpad ZIURS, kot je napovedala Komisiji.
 - Ali je IMF po maju 2026 o ZIURS kaj objavil; misija za leto 2026 v iskanju ni bila najdena.
 - Ali se junijski datoteki Banke Slovenije razlikujeta.

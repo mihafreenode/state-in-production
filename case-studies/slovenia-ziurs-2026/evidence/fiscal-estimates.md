@@ -17,7 +17,9 @@ percentage points of GDP higher after ten years; full self-financing would need 
 above 2. The European Commission, in the Council's recommendation of July 2026, puts the cost of the
 measures adopted on 11 May 2026 at 0.5 to 1.0 % of GDP in 2026, mostly not temporary; it does
 not name ZIURS. The new government's draft budgetary plan for 2027 does not mention ZIURS and its
-projections do not include it. In November 2026 the new government's Ministry of Finance put the
+projections do not include it. In its opinion of 24 November 2026 the Commission names ZIURS, puts it at
+around 1.2 % of GDP and includes it in its forecast: a 2027 deficit of 4.5 % of GDP against the plan's
+2.5 %, and a risk of material non-compliance with the fiscal rules. In November 2026 the new government's Ministry of Finance put the
 annual effect at EUR 647 million (0.8 % of GDP), below the Fiscal Council on every measure; its own
 table nets static costs against some second-round revenue. All figures are model results of their
 authors, not facts. The table lines them up
@@ -35,6 +37,7 @@ v [`data/derived/fiscal-comparison.csv`](../data/derived/fiscal-comparison.csv).
 | Vlada | predlog zakona | letno, po ukrepih | mnenje Vlade, 7. 5. 2026 |
 | Fiskalni svet | sprejeto besedilo (63 členov) | 2027 | analiza, september 2026, Tabela 1.1 |
 | Evropska komisija | ukrepi, sprejeti 11. 5. 2026 (ZIURS ni imenovan) | 2026 | priporočilo Sveta, 3. 7. 2026, uvodna izjava 11 |
+| Evropska komisija | ZIURS (imenovan) | 2027 | mnenje o osnutku proračunskega načrta, 24. 11. 2026, uvodni izjavi 13 in 16 |
 | Ministrstvo za finance (nova vlada) | sprejeto besedilo | letno | ocena, november 2026 (`mf-2026-11-ocena-ucinkov-ziurs`) |
 
 Predlog in sprejeto besedilo nista isti predmet. Primer: sprejeto besedilo prispevek za
@@ -157,6 +160,27 @@ ZIURS v priporočilu ni imenovan. Da gre zanj, je lasten sklep: je edini zakon t
 se ujemajo z njegovimi ukrepi. Ocena Komisije velja za leto 2026, ocena Fiskalnega sveta (1,48 % BDP) za
 leto 2027 in vključuje začasne ukrepe. Ker se razlikujeta po letu in metodi, ju ne primerjamo neposredno.
 
+**Evropska komisija, jesenski sveženj (24. 11. 2026).** V mnenju o osnutku proračunskega načrta Slovenije
+za 2027 (`eu-com-2026-9515-slovenia-dbp-opinion`, javni korpus; preverjeno ob slikah strani 5–7 PDF)
+Komisija ZIURS imenuje in ga vključi v svojo jesensko napoved. Navaja:
+- ukrepe ZIURS na področju DDV, dohodnine, socialnih prispevkov in pokojnin ocenjuje na okoli 1,2 % BDP;
+  zaradi njih in zaradi rasti plač v javnem sektorju in obrambnih izdatkov napoveduje primanjkljaj
+  4,5 % BDP v letu 2027, osnutek načrta pa 2,5 % (uvodna izjava 13, str. 5 PDF);
+- osnutek načrta ukrepov ZIURS ne vsebuje, ne na prihodkovni strani ne polne pokojnine ob delu; vlada je
+  napovedala, da bo izpad, če zakon začne veljati, deloma nadomestila z ukrepi, a podrobnosti ni dala
+  (uvodna izjava 16, str. 6 PDF);
+- znižanje DDV na energente za devet mesecev v 2027 šteje med neusmerjene ukrepe zaradi cen energije
+  (uvodna izjava 18);
+- osnutek je v tveganju bistvenega neskladja s priporočeno rastjo neto izdatkov; potrditev na podlagi
+  podatkov spomladi 2027 bi sprožila poročilo po členu 126(3) PDEU glede merila dolga (uvodna izjava 20,
+  str. 7 PDF).
+
+Lastni sklepi. Komisija predpostavlja, da se ukrepi, ki jih je sprejel DZ, izvajajo v 2027 (uvodna izjava
+11); na referendumu 6. 12. 2026 se to lahko spremeni. Znižanje DDV na energente je po 40. členu ZIURS
+pooblastilo vladi, Komisija pa ga obravnava kot ukrep. Ocena okoli 1,2 % BDP za 2027 je višja od ocene
+Ministrstva za finance (0,8 % BDP) in nižja od statične ocene Fiskalnega sveta (1,48 % BDP); vse tri
+veljajo za 2027, metode pa niso enake in niso pojasnjene enako podrobno.
+
 Svet hkrati ugotavlja, da neto izdatki Slovenije v letu 2026 po projekciji presegajo priporočeno rast in da
 merilo primanjkljaja ni izpolnjeno. Postopka v zvezi s čezmernim primanjkljajem Komisija zaradi
 nacionalne odstopne klavzule za obrambne izdatke takrat ni predlagala. Opozarja pa, da ga brez
@@ -168,7 +192,8 @@ energetsko intenzivnim podjetjem.
 Primerjava z ZIURS je lasten sklep. Znižanje DDV na energente je začasno, ni pa usmerjeno: velja za vse
 porabnike. Znižanje prispevkov s kapico deloma sledi ugotovitvi, da Slovenija močno obremenjuje delo
 (uvodna izjava 19, str. 11). Hkrati pa zmanjša prihodke, Komisija pa predlaga drugačne vire, predvsem
-davke na nepremičnine. Ali je bil postopek jeseni 2026 začet, ni preverjeno.
+davke na nepremičnine. Postopka v zvezi s čezmernim primanjkljajem Komisija v jesenskem svežnju ni
+predlagala; opozorila je na tveganje bistvenega neskladja (zgoraj).
 
 **Ministrstvo za finance.** Nova vlada je oktobra 2026 predložila osnutek proračunskega načrta za 2027
 (`mf-draft-budgetary-plan-2027`, zasebni korpus). Dokument ZIURS ne omenja. V tabeli diskrecijskih
@@ -202,8 +227,8 @@ Lastni sklepi:
   a ni številka iz analize Fiskalnega sveta.
 - Pojasnilo o izvrševanju proračuna v letu 2026 ne pove ničesar o učinku zakona, ki še ne velja.
 - Ocena nove vlade, ki zakon podpira, je nižja od ocene Fiskalnega sveta in višja od ocene
-  predlagateljev. Z 0,8 % BDP je znotraj razpona Komisije (0,5–1,0 % BDP), ki velja za leto 2026 in je
-  izračunan z drugo metodo, zato razvrstitev glede na Komisijo ni mogoča. Razlike po ukrepih so v tabeli; največji sta pri kapici in DDV na energente. Viri razlik niso pojasnjeni.
+  predlagateljev. Z 0,8 % BDP je znotraj razpona Komisije za leto 2026 (0,5–1,0 % BDP) in nižja od
+  jesenske ocene Komisije za leto 2027 (okoli 1,2 % BDP); metode se razlikujejo. Razlike po ukrepih so v tabeli; največji sta pri kapici in DDV na energente. Viri razlik niso pojasnjeni.
 
 ## Česar nobena ocena ne zajame
 
@@ -222,5 +247,5 @@ Lastni sklepi:
 | Kakšni sta oceni ZPIZ in ZZZS, na kateri se sklicuje Fiskalni svet? | ZPIZ, ZZZS (odgovor Fiskalnemu svetu po ZFisP-1) |
 | Kako je Ministrstvo za finance prišlo do statične ocene 848 mio EUR, ki jo navaja novica z dne 2. 11. 2026, in na kateri dokument IMF se opira navedba o 0,85 % BDP? | Ministrstvo za finance |
 | Zakaj osnutek proračunskega načrta za 2027 ne vsebuje učinkov ZIURS, in kako bi se projekcije spremenile, če bi bil zakon na referendumu potrjen? | Ministrstvo za finance |
-| Ali je Komisija v jesenskem svežnju 2026 predlagala postopek v zvezi s čezmernim primanjkljajem za Slovenijo? | Evropska komisija, Svet EU (jesenski sveženj 2026) |
+| Katere ukrepe bo vlada sprejela, da bi deloma nadomestila izpad ZIURS, kot je napovedala Komisiji? | Ministrstvo za finance |
 | Koliko bi kapica znižala stroške dela v sektorju država? | portal plač; Ministrstvo za javno upravo |
