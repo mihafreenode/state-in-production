@@ -26,6 +26,12 @@ and 32/2026 is a different act, so the error is in the Government's opinion. The
 "damage caused intentionally", which the Government called linguistically wrong, survives in
 the adopted text. Three open questions remain, each naming who could settle it.
 
+Traced on 1 December 2026: the lump-sum thresholds, the care contribution from side
+occupations, and the ZZDej and ZDIUPZ objections all stayed as in the bill. The Government
+had warned that the 44.f renumbering was not carried into article 88 ZZDej, which is now a
+confirmed defect. Tracing them also found an amendment to article 33 (53.b ZZDej) that the
+comparison tool had missed; it is a drafting change only.
+
 Stanje: 30. 11. 2026. Vse spodaj je zapisano v [zapisu preiskave](../model/government-inquiry.json),
 ki ga preveri orodje semantic-core (stroga slovenska jezikovna politika); izrisan dokument
 z dokazi in sledjo je [`data/derived/government-inquiry.md`](../data/derived/government-inquiry.md).
@@ -53,14 +59,23 @@ sprememb; napaka prepoznave bi lahko skrila kakšno omembo (`P-NI-SKLICA`).
 | osnova 45 % minimalne letne plače, preračunane na mesec, je nejasna in neizvedljiva; kmetom z ožjim obsegom pravic bi se prispevki zvišali (27–28) | dodana beseda »največ«, črtano »preračunane na mesec«; glej spodaj | `P-VLADA-145A-MESEC`, `P-VLADA-145A-KMETJE`, `P-145A-*` |
 | prispevek za dolgotrajno oskrbo: predlog le prenese plačilo na ZPIZ in breme na proračun (30) | od pokojnin se prispevek ne obračunava in ne plačuje, ZPIZ nima obveznosti | `P-VLADA-DOSK`, `P-DOSK-SPREJETO` |
 | dvojni status ni sistemsko celovit: ob polnem dvojnem statusu je treba urediti ali ukiniti ugodnejše vrednotenje dobe po 40 letih; Vlada predlogu nasprotuje (21–22) | dvojni status je ostal; nov deveti odstavek 115.a člena: čas zavarovanja med izplačilom 100 % pokojnine se ne upošteva za ugodnejše vrednotenje (str. 8); obrazložitev amandmaja (str. 5) Vlade ne navaja | `P-VLADA-DVOJNI`, `P-VLADA-DVOJNI-NASPROTUJE`, `P-DVOJNI-SPREJETO`, `P-DVOJNI-AMANDMA-NAMEN` |
+| dvig prihodkovnih pragov pri normirancih odpravlja usmerjanje v osnovni sistem in varovalke proti zlorabi (10–11, 14) | pragovi in deleži ostali; edina vsebinska sprememba je štirinajsti odstavek 48. člena ZDoh-2 | `P-VLADA-NORMIRANCI-PRAGOVI`, `P-NORMIRANCI-PRAGOVI-OSTALI` |
+| ukinitev prispevka za dolgotrajno oskrbo iz postranskega poklica: neenaka obravnava, po oceni ZZZS okoli 6,3 mio EUR manj (29–30) | ukinitev ostala; dodano le »za posamezen mesec« | `P-VLADA-DOSK-POSTRANSKI`, `P-DOSK-POSTRANSKI-OSTALO` |
+| pogodbeno sodelovanje v 5. členu ZZDej in 7. členu ZDIUPZ s cenovnimi omejitvami je treba ohraniti (39–40, 44) | črtano, v ZZDej en odstavek več kot v predlogu | `P-VLADA-ZZDEJ5`, `P-ZZDEJ5-SPREJETO` |
+| črtanje nezdružljivosti direktorja; ni usklajeno z 29.(10), 29.a(4) in 29.c(2) ZZDej (40) | črtanje ostalo; usklajena le tretji in četrti odstavek 29. člena | `P-VLADA-ZZDEJ29`, `P-ZZDEJ29-SPREJETO` |
+| črtanje 7. točke 44.f(1); preštevilčenju ne sledijo druge določbe, »npr. 88. člen« (40–41) | črtanje in preštevilčenje ostala; 88. člen ni spremenjen, kar je potrjena napaka ([`structural-integrity.md`](structural-integrity.md)) | `P-VLADA-44F`, `P-44F-SPREJETO` |
+| 53.b ZZDej: skladen z U-I-79/25, a naj ostanejo natančnejši pogoji, nadzor, vsebina soglasja, preklic in delo v tujini (41–42) | le redakcijska sprememba; varovalke niso dodane | `P-VLADA-53B`, `P-53B-SPREJETO` |
 | sladkor ne sodi na seznam živil z nižjo stopnjo (37) | »beli sladkor« je ostal | `P-VLADA-SLADKOR`, `P-SLADKOR-OSTAL` |
 | DDV za energente le ciljno, začasno in pogojno (38–39) | uporaba je prepuščena sklepu Vlade, največ 9 mesecev; obrazložitev navaja nepredvidljivost trga | `P-VLADA-ENERGENTI`, `P-ENERGENTI-POOBLASTILO` |
 | podjemne pogodbe z lastnimi zaposlenimi so manj regulirane (43) | pogoji za podjemne pogodbe veljajo tudi za lastne zaposlene; obrazložitev: »ohranjajo varovalke« | `P-VLADA-53C`, `P-53C-LASTNI` |
 | dikcija »če povzročena škoda ni nastala namenoma« je jezikovno neustrezna (46) | prvi odstavek namen veže na ravnanje, drugi pa se konča s »Če je povzročena škoda nastala namenoma« | `P-VLADA-NAMENOMA`, `P-NAMENOMA-SPREJETO` |
 | začasna neuporaba ZGos-1 povzroča negotovost in zamuja izvajanje uredbe EU (47–51) | neuporaba je ostala | `P-VLADA-ZGOS` |
 
-Tabela ni popolna. Ugovori o fiskalnih posledicah, o zavezah iz načrta za okrevanje in
-odpornost in o drugih členih ZZDej niso izsledeni posamično (dvojni status je izsleden 1. 12. 2026).
+Tabela ni popolna. Ugovori o fiskalnih posledicah in o zavezah iz načrta za okrevanje in
+odpornost niso izsledeni posamično; zakon jih ne more »upoštevati« v enem členu. Dvojni status,
+normiranci, postranski poklic ter ZZDej in ZDIUPZ so izsledeni 1. 12. 2026. Opozorilo Vlade (str. 44),
+da spremembe 53.b in 53.c niso usklajene s 53.č, 83.a, 88. in 89. členom ZZDej, ni posebej
+preverjeno; kritični pregled 1. 12. 2026 je sklice na zamenjana člena pregledal ročno in napake ni našel.
 Za te člene popis sprememb ne kaže vsebinske razlike, ki bi jih lahko povezala z ugovorom.
 
 »Ostalo« pomeni, da se besedilo v tej točki ni spremenilo. »V smeri ugovora« pomeni le,
@@ -130,9 +145,9 @@ Stavek, ki ga je Vlada označila za jezikovno neustreznega, je v spremenjeni obl
 
 ## Česa še ni
 
-- **Neizsledeni ugovori Vlade:** posamično niso izsledeni ugovori o
-  normiranih odhodkih na splošno, prispevku za dolgotrajno oskrbo pri popoldanskem s.p. in
-  drugih členih ZZDej in ZDIUPZ.
+- **Neizsledeni ugovori Vlade:** ugovori k posameznim členom, ki jih mnenje navaja po poglavjih, so
+  izsledeni 1. 12. 2026; ostajajo splošni ugovori o fiskalnih posledicah in o načrtu za okrevanje in
+  odpornost.
 - **Fiskalne ocene:** ocen Vlade nismo preverjali. Ocena izpada prihodkov je Vladina
   trditev, ne naša ugotovitev.
 - **Drugi udeleženci:** pripombe ZZZS in Sveta ZPIZ so v

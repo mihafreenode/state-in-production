@@ -252,6 +252,9 @@ odhodkov iz javnih sredstev in zasebne zdravstvene dejavnosti iz 10. točke prve
 tega zakona«; 10. točka je obveznost voditi ločene računovodske evidence (osnovno besedilo ZZDej-N v
 PISRS, `pisrs-zzdejn-osnovni-270002954`, in NPB 36). ZIURS 88. člena ne spreminja.
 
+- **Kdo je opozoril.** Vlada je v mnenju opozorila, da preštevilčenju točk 44.f člena »ne sledijo ostale
+  določbe ZZDej (npr. 88. člen)« (`dz-15x-59cf07104085-2`, str. 41, preverjeno ob sliki strani). Sprejeti
+  32. člen je enak predlogu.
 - **Potrjena napaka.** Po preštevilčenju je obveznost ločenih evidenc 9. točka, sklic v kazenski določbi
   pa kaže na 10., tj. dosedanjo 11. točko (notranji nadzor in sistem kakovosti). Gre za isti vzorec kot
   v 41. členu ZIURS in v 29.a in 29.c členu ZZDej, tokrat v kazenski določbi drugega zakona.

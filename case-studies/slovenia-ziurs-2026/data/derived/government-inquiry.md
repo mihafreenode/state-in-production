@@ -21,7 +21,10 @@ Vse trditve poizvedbe z dokaznim statusom in izvorom dokazov. Dokazni status se 
 | `P-145A-PREDLOG` | PREDMET | Predlog je v novem 145.a členu ZPIZ-2 določal zavarovalno osnovo »v višini 45 % minimalne letne plače v Republiki Sloveniji, veljavne v tekočem davčnem letu, preračunane na mesec«. | IZKAZANO | PREDMET | PREDMET |
 | `P-145A-RAZLIKA` | PREDMET | Obrazložitev amandmaja k 21. členu izhaja iz dikcije »v višini 45 % minimalne plače« in mesečne osnove, sprejeto besedilo pa se sklicuje na minimalno letno plačo in preračuna na mesec ne vsebuje več. | IZKAZANO | PREDMET | PREDMET |
 | `P-145A-SPREJETO` | PREDMET | Sprejeti 145.a člen ZPIZ-2 določa, da se zavarovalna osnova »določi največ v višini 45 % minimalne letne plače«. | IZKAZANO | PREDMET | PREDMET |
+| `P-44F-SPREJETO` | PREDMET | Sprejeti 32. člen omejitev črta in točke preštevilči kot predlog; 88. člena ZZDej sprejeto besedilo ne spreminja. | IZKAZANO | PREDMET | PREDMET |
+| `P-53B-SPREJETO` | PREDMET | Sprejeti 33. člen, ki nadomešča 53.b člen ZZDej, se od 31. člena predloga razlikuje le v redakciji: namesto naštevanja javnih zavodov uporablja okrajšavo »javni zavod«, ki jo že določa 3. člen ZZDej; zahtevanih varovalk ne dodaja. | IZKAZANO | PREDMET | PREDMET |
 | `P-53C-LASTNI` | PREDMET | Sprejeti 53.c člen ZZDej določa, da pogoji za podjemno pogodbo z drugim zdravstvenim delavcem oziroma sodelavcem veljajo tudi za lastne zaposlene; obrazložitev amandmaja to utemeljuje z ohranjanjem varovalk. | IZKAZANO | PREDMET | PREDMET |
+| `P-DOSK-POSTRANSKI-OSTALO` | PREDMET | Sprejeti 23. člen ukinitev prispevka iz postranskega poklica ohranja; amandma je dodal le besedi »za posamezen mesec«. | IZKAZANO | PREDMET | PREDMET |
 | `P-DOSK-SPREJETO` | PREDMET | Sprejeti 22. člen določa, da se od pokojnin prispevek za dolgotrajno oskrbo ne obračunava in ne plačuje ter da ZPIZ nima obveznosti obračunavanja, odtegovanja ali poročanja o tem prispevku; obrazložitev amandmaja navaja, da se prispevek ne plačuje iz sredstev ZPIZ. | IZKAZANO | PREDMET | PREDMET |
 | `P-DVOJNI-AMANDMA-NAMEN` | PREDMET | Obrazložitev amandmaja PS NSi, SLS, FOKUS k 19. členu deveti odstavek utemeljuje s tem, da se pokojninska doba po izpolnitvi pogojev ne vrednoti ugodneje, temveč po splošni odmeri; na mnenje Vlade se ne sklicuje. | IZKAZANO | PREDMET | PREDMET |
 | `P-DVOJNI-SPREJETO` | PREDMET | Sprejeti 115.a člen ZPIZ-2 v devetem odstavku določa, da se čas zavarovanja med izplačilom 100 % pokojnine ne upošteva za ugodnejše vrednotenje pokojninske dobe po drugem in dvanajstem odstavku 37. člena ZPIZ-2 in po prehodnih določbah novel iz let 2019 in 2025; dvojni status je v sprejetem besedilu ostal. | IZKAZANO | PREDMET | PREDMET |
@@ -31,6 +34,7 @@ Vse trditve poizvedbe z dokaznim statusom in izvorom dokazov. Dokazni status se 
 | `P-NAMENOMA-SPREJETO` | PREDMET | Sprejeti 38. člen v prvem odstavku 87. člena ZZVZZ namen veže na ravnanje delodajalca, novi drugi odstavek pa se konča s stavkom »Če je povzročena škoda nastala namenoma, jo v celoti povrne delodajalec.« | IZKAZANO | PREDMET | PREDMET |
 | `P-NI-SKLICA` | PREDMET | Obrazložitve amandmajev PS NSi, SLS, FOKUS in njihovih sprememb z dne 7. 5. 2026 se na mnenje Vlade ne sklicujejo; kadar se sklicujejo na mnenje, je to mnenje ZPS. | IZPELJANO | PREDMET | PREDMET |
 | `P-NORMIRANCI-AMANDMA` | PREDMET | Amandma k 2. členu je novemu 48. členu ZDoh-2 dodal štirinajsti odstavek, po katerem se pet mesecev zavarovanja šteje za izpolnjenih pri najmanj 41 % minimalnega letnega sklada ur, z obrazložitvijo, ki se sklicuje na mnenje ZPS in na odločbo U-I-43/24-17. | IZKAZANO | PREDMET | PREDMET |
+| `P-NORMIRANCI-PRAGOVI-OSTALI` | PREDMET | Sprejeti 2., 3. in 5. do 13. člen imajo enake prihodkovne prage in deleže normiranih odhodkov kot predlog; edina vsebinska sprememba je štirinajsti odstavek 48. člena ZDoh-2. | IZKAZANO | PREDMET | PREDMET |
 | `P-SLADKOR-OSTAL` | PREDMET | Sprejeti 25. in 26. člen ohranjata »beli sladkor« na seznamu živil s posebno nižjo stopnjo DDV. | IZKAZANO | PREDMET | PREDMET |
 | `P-UL-32` | PREDMET | Uradni list RS z oznako »ŠT. 32/2026« z dne 6. 3. 2026 je objava Zakona o spremembah in dopolnitvah ZPZR (ZPZR-A), ne uredbe o kratkotrajnem najemu. | IZKAZANO | PREDMET | PREDMET |
 | `P-UREDBA-32` | PREDMET | Vlada v mnenju navaja Uredbo o metodologiji za določitev občin z visokim tveganjem negativnih vplivov kratkotrajnega najema za leti 2027 in 2028 kot objavljeno v »Uradni list RS, št. 32/26«. | IZKAZANO | PREDMET | PREDMET |
@@ -41,8 +45,11 @@ Vse trditve poizvedbe z dokaznim statusom in izvorom dokazov. Dokazni status se 
 | `P-VLADA-145A-KMETJE` | PREDMET | Vlada je opozorila, da bi se kmetom, ki so zavarovani za ožji obseg pravic (407. člen ZPIZ-2 in 7. člen prehodnih in končnih določb ZPIZ-2A), z osnovo v višini 45 % minimalne plače mesečni prispevki zvišali. | IZKAZANO | PREDMET | PREDMET |
 | `P-VLADA-145A-MESEC` | PREDMET | Vlada je zapisala, da je osnova, vezana na 45 % minimalne letne plače, veljavne v tekočem davčnem letu, preračunane na mesec, nejasna in neizvedljiva, ker se minimalna plača vedno določa za tekoči mesec in se za prispevke nikoli ne izračunava iz letnega zneska. | IZKAZANO | PREDMET | PREDMET |
 | `P-VLADA-145A-ZNESKI` | PREDMET | Vlada v mnenju navaja, da kmetje, zavarovani za ožji obseg pravic, plačujejo prispevke od osnove 398,15 oziroma 761,67 eura (prispevka 61,71 in 118,06 eura), ki se usklajuje s stopnjami rasti minimalne plače. | IZKAZANO | PREDMET | PREDMET |
+| `P-VLADA-44F` | PREDMET | Vlada je nasprotovala črtanju omejitve, da koncesionar izvaja koncesijski program le z zaposlenimi, in opozorila, da preštevilčenju točk 44.f člena ne sledijo druge določbe ZZDej, na primer 88. člen. | IZKAZANO | PREDMET | PREDMET |
+| `P-VLADA-53B` | PREDMET | Vlada je novi 53.b člen ZZDej ocenila kot skladen z delno odločbo U-I-79/25, a zahtevala ohranitev natančnejših pogojev za soglasje, nadzora in poročanja, celotne vsebine soglasja, dodatnih razlogov za preklic in ureditve dela v tujini. | IZKAZANO | PREDMET | PREDMET |
 | `P-VLADA-53C` | PREDMET | Vlada je med varovalkami, ki jih opušča novi 53.c člen ZZDej, navedla, da je sklepanje podjemnih pogodb z lastnimi zaposlenimi manj regulirano. | IZKAZANO | PREDMET | PREDMET |
 | `P-VLADA-DOSK` | PREDMET | Vlada je ocenila, da predlog pri upokojencih spreminja le zavezanca za prispevek za dolgotrajno oskrbo, tako da bi ZPIZ za upokojenca plačeval dva prispevka, s čimer se breme prenaša na državni proračun. | IZKAZANO | PREDMET | PREDMET |
+| `P-VLADA-DOSK-POSTRANSKI` | PREDMET | Vlada je ukinitvi prispevka za dolgotrajno oskrbo iz postranskega poklica in iz drugega pravnega razmerja nasprotovala zaradi neenake obravnave znotraj sistemov socialne varnosti in navedla oceno ZZZS, da bi to zmanjšalo prihodke blagajne za okoli 6,3 milijona evrov. | IZKAZANO | PREDMET | PREDMET |
 | `P-VLADA-DVOJNI` | PREDMET | Vlada je opozorila, da ureditev dvojnega statusa v predlogu ni sistemsko celovita, ker ob uvedbi polnega dvojnega statusa ne uredi ali ne ukine ugodnejšega vrednotenja pokojninske dobe po dopolnitvi 40 let. | IZKAZANO | PREDMET | PREDMET |
 | `P-VLADA-DVOJNI-NASPROTUJE` | PREDMET | Vlada je predlogom, vezanim na polni dvojni status in prenehanje pogodbe o zaposlitvi po samem zakonu, nasprotovala in jih ocenila kot neprimerne za nadaljnjo obravnavo. | IZKAZANO | PREDMET | PREDMET |
 | `P-VLADA-ENERGENTI` | PREDMET | Vlada je zapisala, da je ukrep znižanja DDV za energente smiselno uporabiti ciljno, začasno in pogojno, praviloma šele ob bistvenem in dolgoročnem poslabšanju razmer, in ukrepa v tistem trenutku ni podprla. | IZKAZANO | PREDMET | PREDMET |
@@ -51,9 +58,14 @@ Vse trditve poizvedbe z dokaznim statusom in izvorom dokazov. Dokazni status se 
 | `P-VLADA-NAJEM` | PREDMET | Vlada je znižanje stopnje dohodnine od najemnin na 15 % in 5-odstotno stopnjo za oddajo družinam z otrokom in mladim do 30. leta ocenila kot neprimerna, neučinkovita in ustavnopravno sporna. | IZKAZANO | PREDMET | PREDMET |
 | `P-VLADA-NAMENOMA` | PREDMET | Vlada je opozorila, da je dikcija »če povzročena škoda ni nastala namenoma« neustrezna, ker se namen lahko nanaša le na ravnanje povzročitelja, ne na škodo. | IZKAZANO | PREDMET | PREDMET |
 | `P-VLADA-NE-PODPIRA` | PREDMET | Vlada je v mnenju z dne 7. 5. 2026 zapisala, da predloga ZIURS ne podpira in da ni primeren za nadaljnjo obravnavo. | IZKAZANO | PREDMET | PREDMET |
+| `P-VLADA-NORMIRANCI-PRAGOVI` | PREDMET | Vlada je opozorila, da predlog z dvigom prihodkovnih pragov za vstop in obstoj v sistemu normiranih odhodkov odpravlja elemente, ki zavezance z višjimi prihodki usmerjajo v osnovni sistem, in elemente proti zlorabi, ter prinaša neutemeljene davčne ugodnosti zavezancem z visokimi prihodki. | IZKAZANO | PREDMET | PREDMET |
 | `P-VLADA-SLADKOR` | PREDMET | Vlada je opozorila, da znižanje stopnje DDV na sladkor ni skladno s prizadevanji zdravstvene stroke niti s prakso drugih držav, ki so uvedle takšne ukrepe. | IZKAZANO | PREDMET | PREDMET |
 | `P-VLADA-U-I-43` | PREDMET | Vlada je opozorila, da predlagana določba o obveznem zavarovanju na podlagi samozaposlitve neprekinjeno za polni delovni čas pet mesecev ne dosega ustavnega standarda iz odločbe Ustavnega sodišča U-I-43/24-17. | IZKAZANO | PREDMET | PREDMET |
 | `P-VLADA-ZGOS` | PREDMET | Vlada je začasni neuporabi ZGos-1 nasprotovala zaradi pravne in poslovne negotovosti, izgube pravne podlage za že sprejete občinske akte in zamude pri izvajanju Uredbe (EU) 2024/1028. | IZKAZANO | PREDMET | PREDMET |
+| `P-VLADA-ZZDEJ29` | PREDMET | Vlada je nasprotovala črtanju pogoja nezdružljivosti za direktorja in strokovnega direktorja javnega zdravstvenega zavoda in opozorila, da črtanje ni upoštevano v desetem odstavku 29. člena, četrtem odstavku 29.a člena in drugem odstavku 29.c člena ZZDej. | IZKAZANO | PREDMET | PREDMET |
+| `P-VLADA-ZZDEJ5` | PREDMET | Vlada je ocenila, da je ohranitev ureditve pogodbenega sodelovanja v 5. členu ZZDej s cenovnimi omejitvami in evidencami nujna, in na ZDIUPZ prenesla iste razloge. | IZKAZANO | PREDMET | PREDMET |
+| `P-ZZDEJ29-SPREJETO` | PREDMET | Sprejeti 30. člen pogoj nezdružljivosti črta kot predlog; dodal je le preštevilčenje točk in sklicev v tretjem in četrtem odstavku 29. člena, ne pa v 29.a in 29.c členu. | IZKAZANO | PREDMET | PREDMET |
+| `P-ZZDEJ5-SPREJETO` | PREDMET | Sprejeti 29. člen črta sedmi do enajsti odstavek 5. člena ZZDej, en odstavek več kot predlog, sprejeti 35. člen pa tretji do osmi odstavek 7. člena ZDIUPZ enako kot predlog. | IZKAZANO | PREDMET | PREDMET |
 
 Pojmi, na katere se nanašajo trditve:
 
@@ -61,6 +73,7 @@ Pojmi, na katere se nanašajo trditve:
 - Znižana stopnja DDV za energente (DDVEnergenti)
 - Posebna nižja stopnja DDV za osnovna živila (DDVZivila)
 - Prispevek za dolgotrajno oskrbo od pokojnin (DOskPokojnine)
+- Prispevek za dolgotrajno oskrbo iz postranskega poklica, 56. člen ZDOsk-1 (DOskPostranski)
 - Najvišja osnova za prispevke, novi 6.a člen ZPSV (Kapica)
 - Mnenje Vlade o predlogu ZIURS z dne 7. 5. 2026 (MnenjeVlade)
 - Dohodnina od oddajanja premoženja v najem (Najemnine)
@@ -71,11 +84,16 @@ Pojmi, na katere se nanašajo trditve:
 - Sprejeto besedilo ZIURS z dne 11. 5. 2026 (SprejetoBesedilo)
 - Uredba o metodologiji za določitev občin z visokim tveganjem negativnih vplivov kratkotrajnega najema za leti 2027 in 2028 (UredbaSTR)
 - Vlada Republike Slovenije, ki opravlja tekoče posle (Vlada)
+- Pogodbeno sodelovanje javnih zavodov, 7. člen ZDIUPZ (ZDIUPZ7)
 - Prenehanje pogodbe o zaposlitvi po novem 119.a členu ZDR-1 (ZDR119a)
 - Začasna neuporaba ZGos-1 (ZGos1)
 - Dvojni status in izplačilo 100 % pokojnine, novi 115.a člen ZPIZ-2 (ZPIZ115a)
 - Najnižja osnova za samozaposlene in kmete, novi 145.a člen ZPIZ-2 (ZPIZ145a)
 - Zakonodajno-pravna služba DZ (ZPS)
+- Nezdružljivost položaja direktorja javnega zdravstvenega zavoda, 29. člen ZZDej (ZZDej29)
+- Izvajanje koncesijskega programa z zaposlenimi pri koncesionarju, 7. točka prvega odstavka 44.f člena ZZDej (ZZDej44f)
+- Pogodbeno sodelovanje javnega zavoda z drugimi izvajalci, 5. člen ZZDej (ZZDej5)
+- Delo zaposlenih v javnem zavodu pri drugem izvajalcu, 53.b člen ZZDej (ZZDej53b)
 - Podjemne pogodbe, novi 53.c člen ZZDej (ZZDej53c)
 - Regresni zahtevek ZZZS do delodajalca, 87. člen ZZVZZ (ZZVZZ87)
 
@@ -284,6 +302,54 @@ Odgovori ponovijo kanonične trditve, njihove izpeljane opredelitve pa so prikaz
   - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
   - izkazuje: E-AMANDMA-19
   - prebrano pri dz
+- `P-VLADA-NORMIRANCI-PRAGOVI` Kanonična trditev: Vlada je opozorila, da predlog z dvigom prihodkovnih pragov za vstop in obstoj v sistemu normiranih odhodkov odpravlja elemente, ki zavezance z višjimi prihodki usmerjajo v osnovni sistem, in elemente proti zlorabi, ter prinaša neutemeljene davčne ugodnosti zavezancem z visokimi prihodki.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-VLADA
+  - prebrano pri dz
+- `P-NORMIRANCI-PRAGOVI-OSTALI` Kanonična trditev: Sprejeti 2., 3. in 5. do 13. člen imajo enake prihodkovne prage in deleže normiranih odhodkov kot predlog; edina vsebinska sprememba je štirinajsti odstavek 48. člena ZDoh-2.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-PRIMERJAVA
+  - prebrano pri dz
+- `P-VLADA-DOSK-POSTRANSKI` Kanonična trditev: Vlada je ukinitvi prispevka za dolgotrajno oskrbo iz postranskega poklica in iz drugega pravnega razmerja nasprotovala zaradi neenake obravnave znotraj sistemov socialne varnosti in navedla oceno ZZZS, da bi to zmanjšalo prihodke blagajne za okoli 6,3 milijona evrov.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-VLADA
+  - prebrano pri dz
+- `P-DOSK-POSTRANSKI-OSTALO` Kanonična trditev: Sprejeti 23. člen ukinitev prispevka iz postranskega poklica ohranja; amandma je dodal le besedi »za posamezen mesec«.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-PRIMERJAVA
+  - prebrano pri dz
+- `P-VLADA-ZZDEJ5` Kanonična trditev: Vlada je ocenila, da je ohranitev ureditve pogodbenega sodelovanja v 5. členu ZZDej s cenovnimi omejitvami in evidencami nujna, in na ZDIUPZ prenesla iste razloge.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-VLADA
+  - prebrano pri dz
+- `P-ZZDEJ5-SPREJETO` Kanonična trditev: Sprejeti 29. člen črta sedmi do enajsti odstavek 5. člena ZZDej, en odstavek več kot predlog, sprejeti 35. člen pa tretji do osmi odstavek 7. člena ZDIUPZ enako kot predlog.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-PRIMERJAVA
+  - prebrano pri dz
+- `P-VLADA-ZZDEJ29` Kanonična trditev: Vlada je nasprotovala črtanju pogoja nezdružljivosti za direktorja in strokovnega direktorja javnega zdravstvenega zavoda in opozorila, da črtanje ni upoštevano v desetem odstavku 29. člena, četrtem odstavku 29.a člena in drugem odstavku 29.c člena ZZDej.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-VLADA
+  - prebrano pri dz
+- `P-ZZDEJ29-SPREJETO` Kanonična trditev: Sprejeti 30. člen pogoj nezdružljivosti črta kot predlog; dodal je le preštevilčenje točk in sklicev v tretjem in četrtem odstavku 29. člena, ne pa v 29.a in 29.c členu.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-PRIMERJAVA
+  - prebrano pri dz
+- `P-VLADA-44F` Kanonična trditev: Vlada je nasprotovala črtanju omejitve, da koncesionar izvaja koncesijski program le z zaposlenimi, in opozorila, da preštevilčenju točk 44.f člena ne sledijo druge določbe ZZDej, na primer 88. člen.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-VLADA
+  - prebrano pri dz
+- `P-44F-SPREJETO` Kanonična trditev: Sprejeti 32. člen omejitev črta in točke preštevilči kot predlog; 88. člena ZZDej sprejeto besedilo ne spreminja.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-PRIMERJAVA
+  - prebrano pri dz
+- `P-VLADA-53B` Kanonična trditev: Vlada je novi 53.b člen ZZDej ocenila kot skladen z delno odločbo U-I-79/25, a zahtevala ohranitev natančnejših pogojev za soglasje, nadzora in poročanja, celotne vsebine soglasja, dodatnih razlogov za preklic in ureditve dela v tujini.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-VLADA
+  - prebrano pri dz
+- `P-53B-SPREJETO` Kanonična trditev: Sprejeti 33. člen, ki nadomešča 53.b člen ZZDej, se od 31. člena predloga razlikuje le v redakciji: namesto naštevanja javnih zavodov uporablja okrajšavo »javni zavod«, ki jo že določa 3. člen ZZDej; zahtevanih varovalk ne dodaja.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-PRIMERJAVA
+  - prebrano pri dz
 - `P-VLADA-NAMENOMA` Kanonična trditev: Vlada je opozorila, da je dikcija »če povzročena škoda ni nastala namenoma« neustrezna, ker se namen lahko nanaša le na ravnanje povzročitelja, ne na škodo.
   - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
   - izkazuje: E-VLADA
@@ -385,6 +451,18 @@ Izjava v odgovoru, trditev, ki jo izraža, njena podlaga, pripadajoči dokazi z 
 | Kanonična trditev: Sprejeti 115.a člen ZPIZ-2 v devetem odstavku določa, da se čas zavarovanja med izplačilom 100 % pokojnine ne upošteva za ugodnejše vrednotenje pokojninske dobe po drugem in dvanajstem odstavku 37. člena ZPIZ-2 in po prehodnih določbah novel iz let 2019 in 2025; dvojni status je v sprejetem besedilu ostal. |  | `P-DVOJNI-SPREJETO` | PREDMET | E-SPREJETO (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE |  |
 | Kanonična trditev: Sprejeti 115.a člen ZPIZ-2 v devetem odstavku določa, da se čas zavarovanja med izplačilom 100 % pokojnine ne upošteva za ugodnejše vrednotenje pokojninske dobe po drugem in dvanajstem odstavku 37. člena ZPIZ-2 in po prehodnih določbah novel iz let 2019 in 2025; dvojni status je v sprejetem besedilu ostal. |  | `P-DVOJNI-SPREJETO` | PREDMET | E-AMANDMA-19 (PREDMET, OPAZOVANJE, izkazuje) |  |  |
 | Kanonična trditev: Obrazložitev amandmaja PS NSi, SLS, FOKUS k 19. členu deveti odstavek utemeljuje s tem, da se pokojninska doba po izpolnitvi pogojev ne vrednoti ugodneje, temveč po splošni odmeri; na mnenje Vlade se ne sklicuje. |  | `P-DVOJNI-AMANDMA-NAMEN` | PREDMET | E-AMANDMA-19 (PREDMET, OPAZOVANJE, izkazuje) |  |  |
+| Kanonična trditev: Vlada je opozorila, da predlog z dvigom prihodkovnih pragov za vstop in obstoj v sistemu normiranih odhodkov odpravlja elemente, ki zavezance z višjimi prihodki usmerjajo v osnovni sistem, in elemente proti zlorabi, ter prinaša neutemeljene davčne ugodnosti zavezancem z visokimi prihodki. |  | `P-VLADA-NORMIRANCI-PRAGOVI` | PREDMET | E-VLADA (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Sprejeti 2., 3. in 5. do 13. člen imajo enake prihodkovne prage in deleže normiranih odhodkov kot predlog; edina vsebinska sprememba je štirinajsti odstavek 48. člena ZDoh-2. |  | `P-NORMIRANCI-PRAGOVI-OSTALI` | PREDMET | E-PRIMERJAVA (PREDMET, OPAZOVANJE, izkazuje) |  |  |
+| Kanonična trditev: Vlada je ukinitvi prispevka za dolgotrajno oskrbo iz postranskega poklica in iz drugega pravnega razmerja nasprotovala zaradi neenake obravnave znotraj sistemov socialne varnosti in navedla oceno ZZZS, da bi to zmanjšalo prihodke blagajne za okoli 6,3 milijona evrov. |  | `P-VLADA-DOSK-POSTRANSKI` | PREDMET | E-VLADA (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Sprejeti 23. člen ukinitev prispevka iz postranskega poklica ohranja; amandma je dodal le besedi »za posamezen mesec«. |  | `P-DOSK-POSTRANSKI-OSTALO` | PREDMET | E-PRIMERJAVA (PREDMET, OPAZOVANJE, izkazuje) |  |  |
+| Kanonična trditev: Vlada je ocenila, da je ohranitev ureditve pogodbenega sodelovanja v 5. členu ZZDej s cenovnimi omejitvami in evidencami nujna, in na ZDIUPZ prenesla iste razloge. |  | `P-VLADA-ZZDEJ5` | PREDMET | E-VLADA (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Sprejeti 29. člen črta sedmi do enajsti odstavek 5. člena ZZDej, en odstavek več kot predlog, sprejeti 35. člen pa tretji do osmi odstavek 7. člena ZDIUPZ enako kot predlog. |  | `P-ZZDEJ5-SPREJETO` | PREDMET | E-PRIMERJAVA (PREDMET, OPAZOVANJE, izkazuje) |  |  |
+| Kanonična trditev: Vlada je nasprotovala črtanju pogoja nezdružljivosti za direktorja in strokovnega direktorja javnega zdravstvenega zavoda in opozorila, da črtanje ni upoštevano v desetem odstavku 29. člena, četrtem odstavku 29.a člena in drugem odstavku 29.c člena ZZDej. |  | `P-VLADA-ZZDEJ29` | PREDMET | E-VLADA (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Sprejeti 30. člen pogoj nezdružljivosti črta kot predlog; dodal je le preštevilčenje točk in sklicev v tretjem in četrtem odstavku 29. člena, ne pa v 29.a in 29.c členu. |  | `P-ZZDEJ29-SPREJETO` | PREDMET | E-PRIMERJAVA (PREDMET, OPAZOVANJE, izkazuje) |  |  |
+| Kanonična trditev: Vlada je nasprotovala črtanju omejitve, da koncesionar izvaja koncesijski program le z zaposlenimi, in opozorila, da preštevilčenju točk 44.f člena ne sledijo druge določbe ZZDej, na primer 88. člen. |  | `P-VLADA-44F` | PREDMET | E-VLADA (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Sprejeti 32. člen omejitev črta in točke preštevilči kot predlog; 88. člena ZZDej sprejeto besedilo ne spreminja. |  | `P-44F-SPREJETO` | PREDMET | E-PRIMERJAVA (PREDMET, OPAZOVANJE, izkazuje) |  |  |
+| Kanonična trditev: Vlada je novi 53.b člen ZZDej ocenila kot skladen z delno odločbo U-I-79/25, a zahtevala ohranitev natančnejših pogojev za soglasje, nadzora in poročanja, celotne vsebine soglasja, dodatnih razlogov za preklic in ureditve dela v tujini. |  | `P-VLADA-53B` | PREDMET | E-VLADA (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Sprejeti 33. člen, ki nadomešča 53.b člen ZZDej, se od 31. člena predloga razlikuje le v redakciji: namesto naštevanja javnih zavodov uporablja okrajšavo »javni zavod«, ki jo že določa 3. člen ZZDej; zahtevanih varovalk ne dodaja. |  | `P-53B-SPREJETO` | PREDMET | E-PRIMERJAVA (PREDMET, OPAZOVANJE, izkazuje) |  |  |
 | Kanonična trditev: Vlada je opozorila, da je dikcija »če povzročena škoda ni nastala namenoma« neustrezna, ker se namen lahko nanaša le na ravnanje povzročitelja, ne na škodo. |  | `P-VLADA-NAMENOMA` | PREDMET | E-VLADA (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJE PRIDOBI DOKAZE |  |
 | Kanonična trditev: Sprejeti 38. člen v prvem odstavku 87. člena ZZVZZ namen veže na ravnanje delodajalca, novi drugi odstavek pa se konča s stavkom »Če je povzročena škoda nastala namenoma, jo v celoti povrne delodajalec.« |  | `P-NAMENOMA-SPREJETO` | PREDMET | E-SPREJETO (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE |  |
 | Kanonična trditev: Vlada je znižanje stopnje dohodnine od najemnin na 15 % in 5-odstotno stopnjo za oddajo družinam z otrokom in mladim do 30. leta ocenila kot neprimerna, neučinkovita in ustavnopravno sporna. |  | `P-VLADA-NAJEM` | PREDMET | E-VLADA (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJE PRIDOBI DOKAZE |  |
@@ -432,4 +510,4 @@ P-145A-KMETJE-ODZIV: NEPODPRTO; podlaga SKLEPANJE: analitični sklep; premisam j
 
 Ustvarjeno iz zapisa poizvedbe z orodjem semantic-core. Če se ta stran in zapis razlikujeta, velja zapis; stran je treba znova ustvariti.
 
-Ustvarjeno iz modela `sha256:bcf4ba134761d01ebe94e19e2b090ac884ac50b60f6417e1fabd8dc3f29d30f6` z orodjem nepripeto drevo semantic-core.
+Ustvarjeno iz modela `sha256:b18fabb06419d0a67146235c6a2e143f592708426e5d7b2cc2e0d4912f189741` z orodjem nepripeto drevo semantic-core.
