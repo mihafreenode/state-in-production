@@ -87,7 +87,7 @@ jo za enkratno obdobje največ devetih mesecev lahko s sklepom uvede Vlada.
 
 ## Kaj se je spremenilo
 
-Vseh 37 parov, ki niso označeni `same`, je prebranih. Popis je v
+Vseh 37 parov, ki niso označeni `same`, je prebranih, 1. 12. 2026 pa še vseh deset parov `same` s podobnostjo pod 0,995. Popis je v
 [`ziurs-changes-in-procedure.csv`](ziurs-changes-in-procedure.csv): za vsak par vrsta
 spremembe, opis in ali je bil predlog preverjen ob sliki strani ali samo v prepoznanem
 besedilu.
@@ -95,7 +95,7 @@ besedilu.
 | vrsta | št. | pomen |
 | --- | --- | --- |
 | `substantive` | 19 | spremenjena je vsebina pravila: pogoj, obseg, rok, pristojnost ali upravičenci |
-| `technical` | 8 | isti poseg, natančneje zapisan, ali posledica druge spremembe |
+| `technical` | 11 | isti poseg, natančneje zapisan, ali posledica druge spremembe |
 | `none-apparent` | 10 | razlika je na ravni napak prepoznave ali razporeditve besedila |
 
 Popravek 30. 11. 2026: 23. člen je bil prej označen `none-apparent`. Med pisanjem popisa sprememb
@@ -105,6 +105,12 @@ pod pragom primerjalnega orodja; zdaj je `technical`. Enako je bil 29. člen ozn
 `none-apparent`, čeprav sprejeto besedilo v 5. členu ZZDej črta en odstavek več (sedmi do
 enajsti namesto osmi do enajsti; predlog str. 41, sprejeto besedilo str. 12, ob sliki); zdaj je
 `substantive`.
+
+Popravek 1. 12. 2026: orodje je tri pare z dejansko spremembo označilo kot `same`: 33. člen (53.b ZZDej;
+predlog str. 41, sprejeto besedilo str. 12, ob sliki: okrajšava »javni zavod« namesto naštevanja, ki ga
+že pokriva 3. člen ZZDej), 41. člen (besedni red) in 50. člen (»členi« → »člen«; predlog str. 47, ob
+sliki). Vsi trije so `technical`. Pri drugih parih `same` so razlike napake prepoznave (npr. »8.« namesto
+»6.« v 47. členu predloga, preverjeno ob sliki).
 
 Razvrstitev je *lasten analitični sklep* o razliki med besediloma. Ne pove, kakšen učinek
 ima sprememba v praksi.
