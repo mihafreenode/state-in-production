@@ -16,7 +16,8 @@ Vse trditve poizvedbe z dokaznim statusom in izvorom dokazov. Dokazni status se 
 | --- | --- | --- | --- | --- | --- |
 | `P-119A-SPREJETO` | PREDMET | Sprejeti 119.a člen ZDR-1 ohranja prenehanje pogodbe o zaposlitvi po samem zakonu, vezano na pogoje iz tretjega ali četrtega odstavka 27. člena ZPIZ-2; možnost nadaljevanja »za določen ali nedoločen čas« iz predloga je črtana. | IZKAZANO | PREDMET | PREDMET |
 | `P-145A-AMANDMA` | PREDMET | Amandma k 21. členu je za besedo »določi« dodal besedo »največ« in črtal besedilo »v Republiki Sloveniji, veljavne v tekočem davčnem letu, preračunane na mesec«; v obrazložitvi navaja, da zadošča dikcija »v višini 45 % minimalne plače«, in kot zgled navaja osnovo 666,85 eura. | IZKAZANO | PREDMET | PREDMET |
-| `P-145A-KMETJE-ODZIV` | PREDMET | Obrazložitev amandmaja k 21. členu z besedo »največ« odgovarja na težavo, na katero je opozorila Vlada (zvišanje prispevkov kmetom, zavarovanim za ožji obseg pravic), z enakimi sklici na 407. člen ZPIZ-2 in 7. člen prehodnih in končnih določb ZPIZ-2A, a z drugimi zneski in brez navedbe Vlade. | IZKAZANO | PREDMET | PREDMET |
+| `P-145A-AMANDMA-NAMEN` | PREDMET | Obrazložitev amandmaja k 21. členu navaja, da kmetje, zavarovani za ožji obseg pravic po 407. členu ZPIZ-2 in 7. členu prehodnih in končnih določb ZPIZ-2A, plačujejo prispevke od osnove 461,85 oziroma 883,54 eura, da bi se prvim z osnovo v višini 45 % minimalne plače (666,85 eura) prispevki zvišali, in da se zato določa le najvišja osnova, »da se tako prepreči morebitno poslabšanje položaja za tiste, ki imajo sicer nižjo osnovo«; Vlade ne navaja. | IZKAZANO | PREDMET | PREDMET |
+| `P-145A-KMETJE-ODZIV` | PREDMET | Amandma k 21. členu z besedo »največ« naslavlja isto težavo, na katero je opozorila Vlada: zvišanje prispevkov kmetom, zavarovanim za ožji obseg pravic. | NEPODPRTO | SKLEPANJE | nihče |
 | `P-145A-PREDLOG` | PREDMET | Predlog je v novem 145.a členu ZPIZ-2 določal zavarovalno osnovo »v višini 45 % minimalne letne plače v Republiki Sloveniji, veljavne v tekočem davčnem letu, preračunane na mesec«. | IZKAZANO | PREDMET | PREDMET |
 | `P-145A-RAZLIKA` | PREDMET | Obrazložitev amandmaja k 21. členu izhaja iz dikcije »v višini 45 % minimalne plače« in mesečne osnove, sprejeto besedilo pa se sklicuje na minimalno letno plačo in preračuna na mesec ne vsebuje več. | IZKAZANO | PREDMET | PREDMET |
 | `P-145A-SPREJETO` | PREDMET | Sprejeti 145.a člen ZPIZ-2 določa, da se zavarovalna osnova »določi največ v višini 45 % minimalne letne plače«. | IZKAZANO | PREDMET | PREDMET |
@@ -37,6 +38,7 @@ Vse trditve poizvedbe z dokaznim statusom in izvorom dokazov. Dokazni status se 
 | `P-VLADA-119A` | PREDMET | Vlada je ocenila, da bi prenehanje pogodbe o zaposlitvi po samem zakonu zaradi izpolnitve pogojev za starostno pokojnino nasprotovalo Konvenciji MOD št. 158, spremenjeni Evropski socialni listini in ZDR-1, in da je predlagano nadaljevanje delovnega razmerja za določen čas v neskladju s 54. in 55. členom ZDR-1. | IZKAZANO | PREDMET | PREDMET |
 | `P-VLADA-145A-KMETJE` | PREDMET | Vlada je opozorila, da bi se kmetom, ki so zavarovani za ožji obseg pravic (407. člen ZPIZ-2 in 7. člen prehodnih in končnih določb ZPIZ-2A), z osnovo v višini 45 % minimalne plače mesečni prispevki zvišali. | IZKAZANO | PREDMET | PREDMET |
 | `P-VLADA-145A-MESEC` | PREDMET | Vlada je zapisala, da je osnova, vezana na 45 % minimalne letne plače, veljavne v tekočem davčnem letu, preračunane na mesec, nejasna in neizvedljiva, ker se minimalna plača vedno določa za tekoči mesec in se za prispevke nikoli ne izračunava iz letnega zneska. | IZKAZANO | PREDMET | PREDMET |
+| `P-VLADA-145A-ZNESKI` | PREDMET | Vlada v mnenju navaja, da kmetje, zavarovani za ožji obseg pravic, plačujejo prispevke od osnove 398,15 oziroma 761,67 eura (prispevka 61,71 in 118,06 eura), ki se usklajuje s stopnjami rasti minimalne plače. | IZKAZANO | PREDMET | PREDMET |
 | `P-VLADA-53C` | PREDMET | Vlada je med varovalkami, ki jih opušča novi 53.c člen ZZDej, navedla, da je sklepanje podjemnih pogodb z lastnimi zaposlenimi manj regulirano. | IZKAZANO | PREDMET | PREDMET |
 | `P-VLADA-DOSK` | PREDMET | Vlada je ocenila, da predlog pri upokojencih spreminja le zavezanca za prispevek za dolgotrajno oskrbo, tako da bi ZPIZ za upokojenca plačeval dva prispevka, s čimer se breme prenaša na državni proračun. | IZKAZANO | PREDMET | PREDMET |
 | `P-VLADA-ENERGENTI` | PREDMET | Vlada je zapisala, da je ukrep znižanja DDV za energente smiselno uporabiti ciljno, začasno in pogojno, praviloma šele ob bistvenem in dolgoročnem poslabšanju razmer, in ukrepa v tistem trenutku ni podprla. | IZKAZANO | PREDMET | PREDMET |
@@ -71,6 +73,18 @@ Pojmi, na katere se nanašajo trditve:
 - Zakonodajno-pravna služba DZ (ZPS)
 - Podjemne pogodbe, novi 53.c člen ZZDej (ZZDej53c)
 - Regresni zahtevek ZZZS do delodajalca, 87. člen ZZVZZ (ZZVZZ87)
+
+Analitični sklep P-145A-KMETJE-ODZIV. Utemeljitev (zapisana, ne preverjena): Analitikova presoja: Vlada je opozorila, da bi osnova v višini 45 % minimalne plače kmetom z ožjim obsegom pravic zvišala prispevke; obrazložitev amandmaja isto težavo opiše in jo odpravi tako, da 45 % postane najvišja osnova (»največ«), kar je ohranil tudi sprejeti 145.a člen. Opis obeh kategorij kmetov je v obeh besedilih skoraj enak, zneski osnov pa so v obrazložitvi višji (461,85 in 883,54 proti 398,15 in 761,67 eura), kar ustreza usklajevanju osnov z rastjo minimalne plače, ki ga obe besedili opisujeta. Ali je obrazložitev povzeta po mnenju Vlade ali po skupnem viru (na primer podatkih ZPIZ), iz besedil ni mogoče ugotoviti; amandma Vlade ne navaja. Sklep ne trdi, da je bil amandma vložen zaradi mnenja Vlade, temveč le, da naslavlja isto težavo.
+
+Zapisane premise imajo dokazno podporo; sklepanje ni strojno preverjeno.
+
+Premisa P-VLADA-145A-KMETJE: Vlada je opozorila, da bi se kmetom, ki so zavarovani za ožji obseg pravic (407. člen ZPIZ-2 in 7. člen prehodnih in končnih določb ZPIZ-2A), z osnovo v višini 45 % minimalne plače mesečni prispevki zvišali.; IZKAZANO; dokazi predmeta obravnave
+
+Premisa P-VLADA-145A-ZNESKI: Vlada v mnenju navaja, da kmetje, zavarovani za ožji obseg pravic, plačujejo prispevke od osnove 398,15 oziroma 761,67 eura (prispevka 61,71 in 118,06 eura), ki se usklajuje s stopnjami rasti minimalne plače.; IZKAZANO; dokazi predmeta obravnave
+
+Premisa P-145A-AMANDMA-NAMEN: Obrazložitev amandmaja k 21. členu navaja, da kmetje, zavarovani za ožji obseg pravic po 407. členu ZPIZ-2 in 7. členu prehodnih in končnih določb ZPIZ-2A, plačujejo prispevke od osnove 461,85 oziroma 883,54 eura, da bi se prvim z osnovo v višini 45 % minimalne plače (666,85 eura) prispevki zvišali, in da se zato določa le najvišja osnova, »da se tako prepreči morebitno poslabšanje položaja za tiste, ki imajo sicer nižjo osnovo«; Vlade ne navaja.; IZKAZANO; dokazi predmeta obravnave
+
+Premisa P-145A-SPREJETO: Sprejeti 145.a člen ZPIZ-2 določa, da se zavarovalna osnova »določi največ v višini 45 % minimalne letne plače«.; IZKAZANO; dokazi predmeta obravnave
 
 ## Kaj ostaja negotovo
 
@@ -189,10 +203,24 @@ Odgovori ponovijo kanonične trditve, njihove izpeljane opredelitve pa so prikaz
   - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
   - izkazuje: E-AMANDMA-21, E-SPREJETO
   - prebrano pri dz
-- `P-145A-KMETJE-ODZIV` Kanonična trditev: Obrazložitev amandmaja k 21. členu z besedo »največ« odgovarja na težavo, na katero je opozorila Vlada (zvišanje prispevkov kmetom, zavarovanim za ožji obseg pravic), z enakimi sklici na 407. člen ZPIZ-2 in 7. člen prehodnih in končnih določb ZPIZ-2A, a z drugimi zneski in brez navedbe Vlade.
+- `P-145A-AMANDMA-NAMEN` Kanonična trditev: Obrazložitev amandmaja k 21. členu navaja, da kmetje, zavarovani za ožji obseg pravic po 407. členu ZPIZ-2 in 7. členu prehodnih in končnih določb ZPIZ-2A, plačujejo prispevke od osnove 461,85 oziroma 883,54 eura, da bi se prvim z osnovo v višini 45 % minimalne plače (666,85 eura) prispevki zvišali, in da se zato določa le najvišja osnova, »da se tako prepreči morebitno poslabšanje položaja za tiste, ki imajo sicer nižjo osnovo«; Vlade ne navaja.
   - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
-  - izkazuje: E-AMANDMA-21, E-VLADA
+  - izkazuje: E-AMANDMA-21
   - prebrano pri dz
+- `P-VLADA-145A-ZNESKI` Kanonična trditev: Vlada v mnenju navaja, da kmetje, zavarovani za ožji obseg pravic, plačujejo prispevke od osnove 398,15 oziroma 761,67 eura (prispevka 61,71 in 118,06 eura), ki se usklajuje s stopnjami rasti minimalne plače.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-VLADA
+  - prebrano pri dz
+- `P-145A-KMETJE-ODZIV` Kanonična trditev: Amandma k 21. členu z besedo »največ« naslavlja isto težavo, na katero je opozorila Vlada: zvišanje prispevkov kmetom, zavarovanim za ožji obseg pravic.
+  - Opredelitev: Analitični sklep iz zabeleženih premis; sklepanje ni strojno preverjeno.
+  - NEPODPRTO; podlaga SKLEPANJE: analitični sklep; premisam je mogoče slediti ločeno in ne prenašajo dokaznega statusa.
+  - brez dokazne povezave
+  - Analitični sklep P-145A-KMETJE-ODZIV. Utemeljitev (zapisana, ne preverjena): Analitikova presoja: Vlada je opozorila, da bi osnova v višini 45 % minimalne plače kmetom z ožjim obsegom pravic zvišala prispevke; obrazložitev amandmaja isto težavo opiše in jo odpravi tako, da 45 % postane najvišja osnova (»največ«), kar je ohranil tudi sprejeti 145.a člen. Opis obeh kategorij kmetov je v obeh besedilih skoraj enak, zneski osnov pa so v obrazložitvi višji (461,85 in 883,54 proti 398,15 in 761,67 eura), kar ustreza usklajevanju osnov z rastjo minimalne plače, ki ga obe besedili opisujeta. Ali je obrazložitev povzeta po mnenju Vlade ali po skupnem viru (na primer podatkih ZPIZ), iz besedil ni mogoče ugotoviti; amandma Vlade ne navaja. Sklep ne trdi, da je bil amandma vložen zaradi mnenja Vlade, temveč le, da naslavlja isto težavo.
+  - Zapisane premise imajo dokazno podporo; sklepanje ni strojno preverjeno.
+  - Premisa P-VLADA-145A-KMETJE: Vlada je opozorila, da bi se kmetom, ki so zavarovani za ožji obseg pravic (407. člen ZPIZ-2 in 7. člen prehodnih in končnih določb ZPIZ-2A), z osnovo v višini 45 % minimalne plače mesečni prispevki zvišali.; IZKAZANO; dokazi predmeta obravnave
+  - Premisa P-VLADA-145A-ZNESKI: Vlada v mnenju navaja, da kmetje, zavarovani za ožji obseg pravic, plačujejo prispevke od osnove 398,15 oziroma 761,67 eura (prispevka 61,71 in 118,06 eura), ki se usklajuje s stopnjami rasti minimalne plače.; IZKAZANO; dokazi predmeta obravnave
+  - Premisa P-145A-AMANDMA-NAMEN: Obrazložitev amandmaja k 21. členu navaja, da kmetje, zavarovani za ožji obseg pravic po 407. členu ZPIZ-2 in 7. členu prehodnih in končnih določb ZPIZ-2A, plačujejo prispevke od osnove 461,85 oziroma 883,54 eura, da bi se prvim z osnovo v višini 45 % minimalne plače (666,85 eura) prispevki zvišali, in da se zato določa le najvišja osnova, »da se tako prepreči morebitno poslabšanje položaja za tiste, ki imajo sicer nižjo osnovo«; Vlade ne navaja.; IZKAZANO; dokazi predmeta obravnave
+  - Premisa P-145A-SPREJETO: Sprejeti 145.a člen ZPIZ-2 določa, da se zavarovalna osnova »določi največ v višini 45 % minimalne letne plače«.; IZKAZANO; dokazi predmeta obravnave
 - `P-VLADA-U-I-43` Kanonična trditev: Vlada je opozorila, da predlagana določba o obveznem zavarovanju na podlagi samozaposlitve neprekinjeno za polni delovni čas pet mesecev ne dosega ustavnega standarda iz odločbe Ustavnega sodišča U-I-43/24-17.
   - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
   - izkazuje: E-VLADA
@@ -312,8 +340,9 @@ Izjava v odgovoru, trditev, ki jo izraža, njena podlaga, pripadajoči dokazi z 
 | Kanonična trditev: Sprejeti 145.a člen ZPIZ-2 določa, da se zavarovalna osnova »določi največ v višini 45 % minimalne letne plače«. |  | `P-145A-SPREJETO` | PREDMET | E-SPREJETO (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE |  |
 | Kanonična trditev: Obrazložitev amandmaja k 21. členu izhaja iz dikcije »v višini 45 % minimalne plače« in mesečne osnove, sprejeto besedilo pa se sklicuje na minimalno letno plačo in preračuna na mesec ne vsebuje več. |  | `P-145A-RAZLIKA` | PREDMET | E-AMANDMA-21 (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE |  |
 | Kanonična trditev: Obrazložitev amandmaja k 21. členu izhaja iz dikcije »v višini 45 % minimalne plače« in mesečne osnove, sprejeto besedilo pa se sklicuje na minimalno letno plačo in preračuna na mesec ne vsebuje več. |  | `P-145A-RAZLIKA` | PREDMET | E-SPREJETO (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE |  |
-| Kanonična trditev: Obrazložitev amandmaja k 21. členu z besedo »največ« odgovarja na težavo, na katero je opozorila Vlada (zvišanje prispevkov kmetom, zavarovanim za ožji obseg pravic), z enakimi sklici na 407. člen ZPIZ-2 in 7. člen prehodnih in končnih določb ZPIZ-2A, a z drugimi zneski in brez navedbe Vlade. |  | `P-145A-KMETJE-ODZIV` | PREDMET | E-VLADA (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJE PRIDOBI DOKAZE |  |
-| Kanonična trditev: Obrazložitev amandmaja k 21. členu z besedo »največ« odgovarja na težavo, na katero je opozorila Vlada (zvišanje prispevkov kmetom, zavarovanim za ožji obseg pravic), z enakimi sklici na 407. člen ZPIZ-2 in 7. člen prehodnih in končnih določb ZPIZ-2A, a z drugimi zneski in brez navedbe Vlade. |  | `P-145A-KMETJE-ODZIV` | PREDMET | E-AMANDMA-21 (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Obrazložitev amandmaja k 21. členu navaja, da kmetje, zavarovani za ožji obseg pravic po 407. členu ZPIZ-2 in 7. členu prehodnih in končnih določb ZPIZ-2A, plačujejo prispevke od osnove 461,85 oziroma 883,54 eura, da bi se prvim z osnovo v višini 45 % minimalne plače (666,85 eura) prispevki zvišali, in da se zato določa le najvišja osnova, »da se tako prepreči morebitno poslabšanje položaja za tiste, ki imajo sicer nižjo osnovo«; Vlade ne navaja. |  | `P-145A-AMANDMA-NAMEN` | PREDMET | E-AMANDMA-21 (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Vlada v mnenju navaja, da kmetje, zavarovani za ožji obseg pravic, plačujejo prispevke od osnove 398,15 oziroma 761,67 eura (prispevka 61,71 in 118,06 eura), ki se usklajuje s stopnjami rasti minimalne plače. |  | `P-VLADA-145A-ZNESKI` | PREDMET | E-VLADA (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Amandma k 21. členu z besedo »največ« naslavlja isto težavo, na katero je opozorila Vlada: zvišanje prispevkov kmetom, zavarovanim za ožji obseg pravic. | Analitični sklep iz zabeleženih premis; sklepanje ni strojno preverjeno. | `P-145A-KMETJE-ODZIV` | SKLEPANJE | brez dokazne povezave |  |  |
 | Kanonična trditev: Vlada je opozorila, da predlagana določba o obveznem zavarovanju na podlagi samozaposlitve neprekinjeno za polni delovni čas pet mesecev ne dosega ustavnega standarda iz odločbe Ustavnega sodišča U-I-43/24-17. |  | `P-VLADA-U-I-43` | PREDMET | E-VLADA (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJE PRIDOBI DOKAZE |  |
 | Kanonična trditev: Amandma k 2. členu je novemu 48. členu ZDoh-2 dodal štirinajsti odstavek, po katerem se pet mesecev zavarovanja šteje za izpolnjenih pri najmanj 41 % minimalnega letnega sklada ur, z obrazložitvijo, ki se sklicuje na mnenje ZPS in na odločbo U-I-43/24-17. |  | `P-NORMIRANCI-AMANDMA` | PREDMET | E-AMANDMAJI (PREDMET, OPAZOVANJE, izkazuje) |  |  |
 | Kanonična trditev: Vlada je ocenila, da bi prenehanje pogodbe o zaposlitvi po samem zakonu zaradi izpolnitve pogojev za starostno pokojnino nasprotovalo Konvenciji MOD št. 158, spremenjeni Evropski socialni listini in ZDR-1, in da je predlagano nadaljevanje delovnega razmerja za določen čas v neskladju s 54. in 55. členom ZDR-1. |  | `P-VLADA-119A` | PREDMET | E-VLADA (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJE PRIDOBI DOKAZE |  |
@@ -348,8 +377,31 @@ Izjava v odgovoru, trditev, ki jo izraža, njena podlaga, pripadajoči dokazi z 
 | Kanonična trditev: Navedba »321/26« v sprejetem 45. členu ustreza objavi uredbe; navedba »32/26« v mnenju Vlade kaže na drugo objavo. |  | `P-UREDBA-SKLIC` | PREDMET | E-SPREJETO (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE | Q-UREDBA |
 | Kanonična trditev: Navedba »321/26« v sprejetem 45. členu ustreza objavi uredbe; navedba »32/26« v mnenju Vlade kaže na drugo objavo. |  | `P-UREDBA-SKLIC` | PREDMET | E-VLADA (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJE PRIDOBI DOKAZE | Q-UREDBA |
 
+Analitični sklep P-145A-KMETJE-ODZIV. Utemeljitev (zapisana, ne preverjena): Analitikova presoja: Vlada je opozorila, da bi osnova v višini 45 % minimalne plače kmetom z ožjim obsegom pravic zvišala prispevke; obrazložitev amandmaja isto težavo opiše in jo odpravi tako, da 45 % postane najvišja osnova (»največ«), kar je ohranil tudi sprejeti 145.a člen. Opis obeh kategorij kmetov je v obeh besedilih skoraj enak, zneski osnov pa so v obrazložitvi višji (461,85 in 883,54 proti 398,15 in 761,67 eura), kar ustreza usklajevanju osnov z rastjo minimalne plače, ki ga obe besedili opisujeta. Ali je obrazložitev povzeta po mnenju Vlade ali po skupnem viru (na primer podatkih ZPIZ), iz besedil ni mogoče ugotoviti; amandma Vlade ne navaja. Sklep ne trdi, da je bil amandma vložen zaradi mnenja Vlade, temveč le, da naslavlja isto težavo.
+
+Zapisane premise imajo dokazno podporo; sklepanje ni strojno preverjeno.
+
+Premisa P-VLADA-145A-KMETJE: Vlada je opozorila, da bi se kmetom, ki so zavarovani za ožji obseg pravic (407. člen ZPIZ-2 in 7. člen prehodnih in končnih določb ZPIZ-2A), z osnovo v višini 45 % minimalne plače mesečni prispevki zvišali.; IZKAZANO; dokazi predmeta obravnave
+
+Premisa P-VLADA-145A-ZNESKI: Vlada v mnenju navaja, da kmetje, zavarovani za ožji obseg pravic, plačujejo prispevke od osnove 398,15 oziroma 761,67 eura (prispevka 61,71 in 118,06 eura), ki se usklajuje s stopnjami rasti minimalne plače.; IZKAZANO; dokazi predmeta obravnave
+
+Premisa P-145A-AMANDMA-NAMEN: Obrazložitev amandmaja k 21. členu navaja, da kmetje, zavarovani za ožji obseg pravic po 407. členu ZPIZ-2 in 7. členu prehodnih in končnih določb ZPIZ-2A, plačujejo prispevke od osnove 461,85 oziroma 883,54 eura, da bi se prvim z osnovo v višini 45 % minimalne plače (666,85 eura) prispevki zvišali, in da se zato določa le najvišja osnova, »da se tako prepreči morebitno poslabšanje položaja za tiste, ki imajo sicer nižjo osnovo«; Vlade ne navaja.; IZKAZANO; dokazi predmeta obravnave
+
+Premisa P-145A-SPREJETO: Sprejeti 145.a člen ZPIZ-2 določa, da se zavarovalna osnova »določi največ v višini 45 % minimalne letne plače«.; IZKAZANO; dokazi predmeta obravnave
+
+Premise analize niso neposredni dokazi za sklep.
+
+P-145A-KMETJE-ODZIV: NEPODPRTO; podlaga SKLEPANJE: analitični sklep; premisam je mogoče slediti ločeno in ne prenašajo dokaznega statusa.
+
+| oznaka | trditev | dokazni status | podlaga | dokazi | prek | za vprašanje |
+| --- | --- | --- | --- | --- | --- | --- |
+| P-VLADA-145A-KMETJE | Vlada je opozorila, da bi se kmetom, ki so zavarovani za ožji obseg pravic (407. člen ZPIZ-2 in 7. člen prehodnih in končnih določb ZPIZ-2A), z osnovo v višini 45 % minimalne plače mesečni prispevki zvišali. | IZKAZANO | PREDMET | E-VLADA (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJE PRIDOBI DOKAZE |  |
+| P-VLADA-145A-ZNESKI | Vlada v mnenju navaja, da kmetje, zavarovani za ožji obseg pravic, plačujejo prispevke od osnove 398,15 oziroma 761,67 eura (prispevka 61,71 in 118,06 eura), ki se usklajuje s stopnjami rasti minimalne plače. | IZKAZANO | PREDMET | E-VLADA (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJE PRIDOBI DOKAZE |  |
+| P-145A-AMANDMA-NAMEN | Obrazložitev amandmaja k 21. členu navaja, da kmetje, zavarovani za ožji obseg pravic po 407. členu ZPIZ-2 in 7. členu prehodnih in končnih določb ZPIZ-2A, plačujejo prispevke od osnove 461,85 oziroma 883,54 eura, da bi se prvim z osnovo v višini 45 % minimalne plače (666,85 eura) prispevki zvišali, in da se zato določa le najvišja osnova, »da se tako prepreči morebitno poslabšanje položaja za tiste, ki imajo sicer nižjo osnovo«; Vlade ne navaja. | IZKAZANO | PREDMET | E-AMANDMA-21 (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE |  |
+| P-145A-SPREJETO | Sprejeti 145.a člen ZPIZ-2 določa, da se zavarovalna osnova »določi največ v višini 45 % minimalne letne plače«. | IZKAZANO | PREDMET | E-SPREJETO (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE |  |
+
 ---
 
 Ustvarjeno iz zapisa poizvedbe z orodjem semantic-core. Če se ta stran in zapis razlikujeta, velja zapis; stran je treba znova ustvariti.
 
-Ustvarjeno iz modela `sha256:960a996e7bdf11b41c5582cbe4363754f72adc59f4b0409adc8b3fd130861789` z orodjem nepripeto drevo semantic-core.
+Ustvarjeno iz modela `sha256:ae951796f998d32d57708f25721cc84898b5badbb2b0aa06823f3985c2f7ff0a` z orodjem nepripeto drevo semantic-core.

@@ -74,8 +74,17 @@ sprememba nastala zaradi Vlade; obrazložitve se nanjo ne sklicujejo.
 - **Amandmaja k 21. členu** (str. 6, slika):
   - **Besedilo:** doda »največ« in črta »v Republiki Sloveniji, veljavne v tekočem davčnem
     letu, preračunane na mesec«.
-  - **Obrazložitev o kmetih:** isti argument kot Vlada, z enakimi sklici, a z drugimi
-    zneski (`P-145A-KMETJE-ODZIV`).
+  - **Obrazložitev o kmetih** (dejstvo iz vira, `P-145A-AMANDMA-NAMEN`): kmetje z ožjim obsegom
+    pravic plačujejo prispevke od 461,85 oziroma 883,54 eura; z osnovo 45 % minimalne plače (666,85
+    eura) bi se prvim prispevki zvišali, zato je 45 % le najvišja osnova, »da se tako prepreči
+    morebitno poslabšanje položaja za tiste, ki imajo sicer nižjo osnovo«. Vlade ne navaja. Vlada je
+    na str. 28 za isti kategoriji navedla 398,15 in 761,67 eura (`P-VLADA-145A-ZNESKI`); opis
+    kategorij je v obeh besedilih skoraj enak.
+  - **Naš sklep (analitični sklep, `P-145A-KMETJE-ODZIV`):** amandma z besedo »največ« naslavlja isto
+    težavo, na katero je opozorila Vlada. Ali je obrazložitev povzeta po mnenju Vlade ali po skupnem
+    viru, iz besedil ni mogoče ugotoviti. Popravek 1. 12. 2026: prej je bila to ena trditev z
+    dokazno podporo iz obeh dokumentov (»odgovarja na težavo«); dejstva so zdaj na dveh premisah,
+    sklep pa je zapisan kot analitikov sklep brez lastne dokazne podpore (pin 655e82e).
   - **Obrazložitev o črtanju:** besedilo se črta, »saj zadošča dikcija »v višini 45 %
     minimalne plače««. Kot zgled navaja osnovo 666,85 eura.
 - **Sprejeto besedilo** (str. 9, slika): »določi največ v višini 45 % minimalne letne

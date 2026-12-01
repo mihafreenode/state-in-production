@@ -122,7 +122,10 @@ They test the feature, not our conclusion.
 article text) are left as observations: identity of two texts is checked by a script. One
 interpretive proposition, `P-145A-KMETJE-ODZIV` in the government inquiry (the amendment
 »responds to« the Government's concern), has the same shape as `P-PRAG-SPREMENJEN` and should be
-reviewed the same way. Chained and mixed-scope analysis is not available (upstream Q62).
+reviewed the same way. Done later on 1 December 2026: its facts are now two premises (the amendment's
+stated purpose and amounts, the Government's amounts, both checked on page images), and the
+conclusion that the amendment addresses the same problem is an analyst conclusion; whether the
+explanation was copied from the opinion or from a common source is left open in the rationale. Chained and mixed-scope analysis is not available (upstream Q62).
 
 **Status, 30 November 2026.** Open; not sent upstream.
 
