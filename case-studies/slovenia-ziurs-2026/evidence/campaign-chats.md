@@ -94,6 +94,11 @@ Lastni sklepi na podlagi [`campaign-chats-claims.csv`](campaign-chats-claims.csv
   izračuna«): obe sta bili »podprto«. Po neodvisnem pregledu različice 3 (Codex N2) sta »deloma«: rezultat
   modela ni gotova napoved, odsotnost samofinanciranja v zajetih ocenah pa ne dokaže, da drugega izračuna
   ni ali da sistemov ni mogoče financirati. Enaka presoja kot pri drugih trditvah »denar se vrne«.
+- Neodvisni pregled različice 3 (Gemini P2-2, Codex N3): »samodejno prenehanje« (KS 90) iz »podprto« v
+  »deloma«, kot pri drugih organizatorjih (prejšnje iskanje po »avtomat« sopomenke ni zajelo); ugodnejše
+  vrednotenje dodatne dobe »3 % letno« za prejemnike 100 % pokojnine (SZS Alternativa) iz »deloma« v
+  »podprto«, ker ga določa že zajeti 37. člen ZPIZ-2 (1,5 % za šest mesecev). Opombe še šestih vrstic, ki
+  so navajale, da pravila ZPIZ-2 niso zajeta, so popravljene; presoje ostanejo.
 
 ## Slepi pregled vzorca (1. 12. 2026)
 
