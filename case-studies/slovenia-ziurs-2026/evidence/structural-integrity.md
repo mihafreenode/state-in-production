@@ -34,7 +34,9 @@ references above and three more:
 - in ZDOsk-1 56, ZIURS inserts a new fourth paragraph, but paragraph (10) still begins
   "notwithstanding the fourth paragraph", which then means the new one. Both texts are checked in the
   Official Gazette, so this is a confirmed defect;
-- the ZZDej penalty in 88(1), point 11, still cites point 10 of 44.f(1), which becomes point 9.
+- the ZZDej penalty in 88(1), point 11, still cites point 10 of 44.f(1), which becomes point 9. The
+  ZZDej-N text the National Assembly sent to the Official Gazette confirms both provisions, so this is a
+  confirmed defect; the Gazette page itself is still not seen.
 The meaning is clear from the purpose in each case; the legal effect is not ours to judge.
 
 Stanje: 1. 12. 2026.
@@ -250,13 +252,19 @@ odhodkov iz javnih sredstev in zasebne zdravstvene dejavnosti iz 10. točke prve
 tega zakona«; 10. točka je obveznost voditi ločene računovodske evidence (osnovno besedilo ZZDej-N v
 PISRS, `pisrs-zzdejn-osnovni-270002954`, in NPB 36). ZIURS 88. člena ne spreminja.
 
-- **Možna napaka.** Po preštevilčenju je obveznost ločenih evidenc 9. točka, sklic v kazenski določbi
+- **Potrjena napaka.** Po preštevilčenju je obveznost ločenih evidenc 9. točka, sklic v kazenski določbi
   pa kaže na 10., tj. dosedanjo 11. točko (notranji nadzor in sistem kakovosti). Gre za isti vzorec kot
   v 41. členu ZIURS in v 29.a in 29.c členu ZZDej, tokrat v kazenski določbi drugega zakona.
-- Uradna objava ZZDej-N (Uradni list RS, št. 32/25) ni preverjena: povezava PISRS na izdajo
+- Preverjeno ob besedilu ZZDej-N, ki ga je Državni zbor 1. 5. 2025 poslal Uradnemu listu
+  (`dz-1917ix-zzdejn-ul`, EPA 1917-IX). V 31. členu je 10. točka prvega odstavka 44.f člena »obveznost
+  koncesionarja, da vodi ločene računovodske evidence« (str. 27). V 42. členu se 11. točka prvega
+  odstavka 88. člena sklicuje na »10. točke prvega odstavka 44.f člena« (str. 42). Obe mesti sta
+  preverjeni ob slikah strani. Besedilo se ujema s PISRS.
+- Same objave v Uradnem listu RS, št. 32/25, nismo videli. Povezava PISRS na izdajo
   (`api/uradni-list/objava/u2025032.pdf`) je vrnila drugo publikacijo (Mednarodne pogodbe, št. 5/25),
-  zato ta zajem ni bil zapisan; stran uradni-list.si v tem omrežju ne prestane preverjanja certifikata
-  (ni obideno).
+  zato ta zajem ni bil zapisan. Stran uradni-list.si v tem omrežju ne prestane preverjanja certifikata
+  (ni obideno). Besedilo, poslano v objavo, je uradno besedilo Državnega zbora. Veljavno neuradno prečiščeno
+  besedilo (NPB 36) ima pri obeh točkah enako besedilo. Popravkov v Uradnem listu nismo iskali.
 
 ## Uporaben stranski podatek
 

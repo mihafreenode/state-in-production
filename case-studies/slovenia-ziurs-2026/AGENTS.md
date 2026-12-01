@@ -65,7 +65,7 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
 
 ## Status, 30 November 2026
 
-- 270 sources captured (127 at the first layer; 128 public): the complete National Assembly file (EPA 15-X), Official Gazette
+- 271 sources captured (127 at the first layer; 129 public): the complete National Assembly file (EPA 15-X), Official Gazette
   items (including the official consolidated ZPIZ-2 and ZPIZ-2O), the Constitutional Court decision, Fiscal Council analyses. `sources/README.md`
   lists what is still missing.
 - The adopted text is indexed article by article in `evidence/`. Its README lists five
@@ -153,8 +153,9 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
 - Done after the v3 response (1 December 2026): a systematic check of ZIURS's amending instructions
   and of references to what it deletes or renumbers (`tools/check-amending-instructions.mjs`, shared
   reader `../../tools/pisrs-structure.mjs`). It found three more reference defects: ZPIZ-2 202(8),
-  ZDOsk-1 56(10) and ZZDej 88(1) point 11. The Gazette check of ZZDej-N is open: PISRS served the wrong
-  issue, and uradni-list.si fails TLS here (not bypassed). ZUJF (2012) is recorded as the domestic
+  ZDOsk-1 56(10) and ZZDej 88(1) point 11. ZZDej 88(1) point 11 is confirmed against the ZZDej-N text the
+  National Assembly sent to the Gazette (`dz-1917ix-zzdejn-ul`, found through DZ open data PZ9.XML);
+  the Gazette page itself is not seen (PISRS served the wrong issue; uradni-list.si fails TLS here). ZUJF (2012) is recorded as the domestic
   precedent for 119.a (`evidence/zujf-precedent.md`): U-I-146/12, severance expressly provided then and
   not now. Q-132 and the transfer of U-I-146/12 to the private sector remain legal questions for
   experts. ZUPPJS17 (2016) added to the precedent. A fresh-context adversarial review of these additions

@@ -117,8 +117,8 @@ organ:
   - na črtani 39.a člen v 202. členu ZPIZ-2 (z majhnim praktičnim učinkom, ker isto omejitev prenese
     115.a člen);
   - na preštevilčeni četrti odstavek v 56. členu ZDOsk-1;
-  - mogoče na preštevilčeno točko 44.f člena v kazenski določbi 88. člena ZZDej (uradna objava ni
-    preverjena);
+  - na preštevilčeno točko 44.f člena v kazenski določbi 88. člena ZZDej (potrjeno ob besedilu, ki ga
+    je Državni zbor poslal Uradnemu listu);
 
   vse tri so v [`../evidence/structural-integrity.md`](../evidence/structural-integrity.md);
 - 32. člen ZDIUPZ, ki ga ZIURS črta, velja le do 31. 12. 2026, zato črtanje po referendumu nima

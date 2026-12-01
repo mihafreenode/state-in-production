@@ -175,7 +175,8 @@ reading), **C** reusable reasoning procedure, **D** human expert judgment.
   Of 23 references to deleted or renumbered units, 16 are in provisions ZIURS does not amend. They
   include all the ZZDej cases found by reading, and three that reading had missed: ZPIZ-2 202(8)
   (article 39.a), ZDOsk-1 56(10) (the fourth paragraph) and ZZDej 88(1), point 11 (point 10 of
-  44.f(1)). The first two were confirmed in the Official Gazette; the third rests on PISRS texts.
+  44.f(1)). The first two were confirmed in the Official Gazette; the third rests on PISRS texts and, since
+  1 December 2026, on the ZZDej-N text the National Assembly sent to the Gazette.
 - **Limits.** The consolidations are unofficial; a flag is a lead to check against the Gazette. PISRS
   sometimes splits a paragraph in two (ZDOsk-1 56(6)); numbered paragraphs are joined by their "(n)"
   markers, unnumbered ones cannot be. The instruction parser knows the phrasings ZIURS uses, not

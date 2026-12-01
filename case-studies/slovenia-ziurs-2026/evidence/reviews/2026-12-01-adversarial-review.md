@@ -37,5 +37,6 @@ reproduced its outputs byte for byte.
 - The three dissenting opinions to U-I-146/12 were not captured at the time of the review. They were
   captured and summarised later the same day (`zujf-precedent.md`).
 - The court's treatment of ILO C158 and the European Social Charter was checked later the same day (B7).
-- The official text of ZZDej-N (Gazette 32/2025) is still not checked. The 88 ZZDej item therefore stays
-  a possible defect.
+- The official text of ZZDej-N (Gazette 32/2025) was not checked at the time of the review. Later the same
+  day the text the National Assembly sent to the Gazette was captured (`dz-1917ix-zzdejn-ul`); it
+  confirms the 88 ZZDej item, which is now a confirmed defect.
