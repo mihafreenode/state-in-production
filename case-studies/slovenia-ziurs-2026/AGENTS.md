@@ -65,7 +65,7 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
 
 ## Status, 30 November 2026
 
-- 265 sources captured (127 at the first layer; 125 public): the complete National Assembly file (EPA 15-X), Official Gazette
+- 268 sources captured (127 at the first layer; 128 public): the complete National Assembly file (EPA 15-X), Official Gazette
   items (including the official consolidated ZPIZ-2 and ZPIZ-2O), the Constitutional Court decision, Fiscal Council analyses. `sources/README.md`
   lists what is still missing.
 - The adopted text is indexed article by article in `evidence/`. Its README lists five
@@ -161,7 +161,9 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   (`evidence/reviews/2026-12-01-adversarial-review.md`) corrected the 202 ZPIZ-2 item (115.a(3) carries
   the restriction), the origin of the 29.a/29.c defect (committee renumbering), and the account of
   U-I-146/12 (6:3 vote, two-month delay and special severance). Still open as before: 4za.si, three
-  dependency records, the referendum result; also the U-I-146/12 dissents, not captured.
+  dependency records, the referendum result. The three U-I-146/12 dissents were captured and summarised
+  later the same day; the decision does not assess ILO C158 or Article 24 of the revised Social Charter
+  separately (`evidence/zujf-precedent.md`).
 - semantic-core re-pinned to 655e82e (PR #3) on 1 December 2026. `P-PRAG-SPREMENJEN` in
   `model/participants-inquiry.json` is now an analyst conclusion (`analyses`, answer qualified
   `ANALYST_INFERENCE`), corrected to say the two thresholds govern different payments;

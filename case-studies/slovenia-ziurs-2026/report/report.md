@@ -172,6 +172,8 @@ nadaljevanju in skoraj enako določbo o podatkih ZPIZ. Za razliko od ZIURS je iz
 Ustavno sodišče v U-I-146/12 neskladja z Ustavo ni ugotovilo, razen za ženske s takrat drugačnimi
 pogoji (šest glasov proti trem, tri odklonilna ločena mnenja). Oprlo se je na cilje, vezane na starostno
 strukturo javnih uslužbencev, na nezmanjšano pokojnino ter na dvomesečni zamik in posebno odpravnino.
+Sodnice v manjšini so menile, da je bil resnični cilj proračunski, da so izjeme ukrep naredile nedosleden
+in (dve od treh) da bi bilo treba vprašati Sodišče EU.
 ZIURS pogodbo konča z dnem izpolnitve pogojev in odpravnine ne določa. Ali presoja velja za 119.a, ki
 zajema tudi zasebni sektor, je odprto
 ([`../evidence/zujf-precedent.md`](../evidence/zujf-precedent.md)). Vlada je mnenje dala kot vlada, ki je

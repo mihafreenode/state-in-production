@@ -27,6 +27,13 @@ Separately, it answered a complaint of unequal treatment by holding public emplo
 private-sector workers. ZIURS differs on the delay, the severance and the scope; its transitional article
 56 gives those already meeting the conditions a year.
 
+The three dissents (Jadek Pensa, Korpič-Horvat, Sovdat) held that the real aim was budgetary, which
+under the CJEU's Fuchs and Köhler judgment cannot by itself justify age discrimination; that the
+employer's discretion over exceptions made the measure inconsistent; and two of them that the Court
+should have asked the CJEU for a preliminary ruling. The petitioner also invoked ILO Convention 158 and
+Article 24 of the revised European Social Charter; the decision lists the Charter only among
+anti-discrimination instruments and assesses neither separately.
+
 The labour courts treated the ZUJF provisions as a new way for a contract to end by law, and the ZUJF
 severance as a special scheme, not as the general severance under other rules.
 
@@ -35,7 +42,8 @@ These are verified facts about earlier law and decisions. Whether the same reaso
 a contract ends under 119.a, are legal questions the research does not settle.
 
 Stanje: 1. 12. 2026. Viri: `ul-2012-40-zujf` (Uradni list RS, št. 40/2012; 188. in 246. člen
-preverjena ob slikah strani 4249 ter 4254–4255), `usrs-u-i-146-12-odlocba` (javni vir), sodbe iz
+preverjena ob slikah strani 4249 ter 4254–4255), `usrs-u-i-146-12-odlocba` in ločena mnenja
+`usrs-u-i-146-12-lm-jadek-pensa`, `usrs-u-i-146-12-lm-korpic-horvat`, `usrs-u-i-146-12-lm-sovdat` (javni viri), sodbe iz
 zbirke sodne prakse `sodnapraksa-vsrs-viii-ips-221-2015`, `sodnapraksa-vdss-pdp-741-2014` in
 `sodnapraksa-vsrs-viii-ips-65-2015` (zasebni korpus, razred 3; citirane po ECLI); ZUPPJS17:
 `ul-2016-88-zuppjs17` (9. člen, str. 13360, preverjen ob sliki strani) in `sodnapraksa-vdss-pdp-1049-2018`. Sled je izhajala iz
@@ -70,7 +78,7 @@ Izrek (str. 1): prvi odstavek 188. člena v zvezi z enajstim odstavkom 429. čle
 odstavek 188. člena in 246. člen ZUJF so v neskladju z Ustavo, kolikor se nanašajo na javne uslužbenke,
 ki še niso izpolnile enakih pogojev kot moški; v preostalem niso v neskladju z Ustavo (5. točka). Peto
 točko je sodišče sprejelo s šestimi glasovi proti trem; sodnice Jadek Pensa, Korpič-Horvat in Sovdat so
-dale odklonilno ločeno mnenje (str. 37). Ločenih mnenj raziskava ni zajela.
+dale odklonilno ločeno mnenje (str. 37). Mnenja so zajeta in povzeta spodaj.
 
 Iz obrazložitve (točke so točke obrazložitve, strani so strani PDF; 68. točka preverjena ob sliki strani):
 - **Cilji (51.–55. točka, str. 22–23).** Temeljni cilj je vzdržnost javnih financ; varčevanje samo po
@@ -89,8 +97,50 @@ Iz obrazložitve (točke so točke obrazložitve, strani so strani PDF; 68. toč
   slabše od zaposlenih v zasebnem sektorju, je sodišče odgovorilo, da položaja nista primerljiva, ker se
   pravice javnih uslužbencev financirajo iz javnih sredstev. To je odgovor na očitek neenake obravnave,
   ne razlog, zakaj je razlikovanje po starosti upravičeno.
-- Predlagatelj se je skliceval tudi na 4. člen Konvencije MOD št. 158 in 24. člen Evropske socialne
-  listine (str. 3). Ali in kje se je sodišče do tega opredelilo, nismo preverili.
+- **Konvencija MOD št. 158 in Evropska socialna listina.** Predlagatelj se je skliceval na 4. člen
+  Konvencije MOD št. 158 in 24. člen spremenjene Evropske socialne listine (MESL) (2. točka, str. 2–3).
+  Odločba Konvencije št. 158 drugje ne omenja. MESL navede le v 28. točki (str. 13), v naštevanju
+  mednarodnih instrumentov, ki prepovedujejo diskriminacijo, skupaj s Splošno deklaracijo, MPDPP, EKČP in
+  Konvencijo MOD št. 111. Presojo je opravila po prvem odstavku 14. člena Ustave in po Direktivi
+  2000/78/ES s sodno prakso SEU (29.–35. točka). Ločene presoje po teh dveh instrumentih odločba ne vsebuje.
+  Tudi ločena mnenja ju ne omenjajo. (Iskanje po izluščenem besedilu; mesti na str. 3 in 13 preverjeni ob
+  slikah strani.)
+
+## Odklonilna ločena mnenja k U-I-146/12
+
+Vse tri sodnice so glasovale proti 5. točki izreka (diskriminacija na podlagi starosti). Njihova mnenja
+so mnenja sodnic v manjšini, ne stališče sodišča; v registru so vrste »expert opinion«. Strani so strani PDF;
+navedena mesta so preverjena ob slikah strani.
+
+- **dr. Dunja Jadek Pensa** (`usrs-u-i-146-12-lm-jadek-pensa`, 11. 12. 2013).
+  - Večina ni uporabila testa, ki ga je za izjeme od prepovedi starostne diskriminacije razvilo SEU.
+    Izjema iz tretjega odstavka 188. člena, po kateri predstojnik oceni potrebo po nadaljevanju dela,
+    spodkoplje doslednost ukrepa za cilj starostne strukture (9. točka, str. 6).
+  - Za cilj preprečevanja sporov o sposobnosti je odpuščanje tistih, ki pogoje izpolnijo že pri 58
+    letih, očitno prekomerno. Predpostavka, da so starejši manj sposobni, je predsodek, povezan s
+    starostjo (9. točka, str. 6–7).
+  - Temeljni cilj je bil vzdržnost javnih financ, ki sam po sebi po sodbi Fuchs in Köhler ni legitimen
+    cilj. Sodišče bi moralo SEU postaviti vprašanje za predhodno odločanje po 267. členu PDEU (10. točka,
+    str. 7–8).
+- **dr. Etelka Korpič-Horvat** (`usrs-u-i-146-12-lm-korpic-horvat`, 13. 12. 2013).
+  - ZPIZ-2, sprejet pol leta pozneje, spodbuja daljše delo (20 % pokojnine ob nadaljevanju dela, delna
+    upokojitev). Zaposlitveni cilji ZUJF so s tem v protislovju, zato je bil edini resnični cilj
+    javnofinančni, ki poseg ne more upravičiti (5. točka, str. 2–3; 8. točka, str. 3–4).
+  - Delodajalec izbira brez meril, kar je arbitrarno (9. točka, str. 4). Prihranka zakonodajalec ni
+    izkazal s podatki ali oceno (10. točka, str. 4–5).
+  - Ukrep ni nujen, ker odpoved iz poslovnega razloga zaradi javnofinančnih razlogov že omogoča ZJU
+    (15. točka, str. 6–7).
+  - ZUJF ni določil prehodnega obdobja, zato je kršil tudi načelo zaupanja v pravo (20. točka, str. 8).
+- **dr. Jadranka Sovdat** (`usrs-u-i-146-12-lm-sovdat`, 10. 12. 2013).
+  - Proračunski razlogi ne postanejo legitimen cilj s tem, da se jim pridružijo drugi cilji. Večina bi
+    za tako razlago morala vprašati SEU (9.–11. točka, str. 4–6).
+  - Nujnost je izpodbil zakonodajalec sam, ker dogovor o nadaljevanju ni časovno omejen in lahko traja
+    leta (14. točka, str. 7).
+  - Ukrep se ne izvaja dosledno, odvisen je od diskrecije delodajalca in je začasen. Vladni podatki o
+    državni upravi kažejo, da se je število zaposlenih, starih 60 let in več, v prvi polovici 2013
+    povečalo, število mlajših od 30 let pa zmanjšalo (15. točka, str. 7–8).
+  - Do enakega sklepa bi prišla tudi po samem strogem testu sorazmernosti po Ustavi, brez prava EU
+    (17. točka, str. 8–9).
 
 ## Sodna praksa delovnih sodišč
 
@@ -126,6 +176,13 @@ Iz obrazložitve (točke so točke obrazložitve, strani so strani PDF; 68. toč
   zavarovanca »(moški in ženska)« enako (`pisrs-zpiz2-npb-400298307`, NPB 27). Razlog za delno neskladje
   v U-I-146/12 (različni pogoji po spolu) se pri 119.a zato ne ponovi. To je opažanje o besedilu, ne
   presoja ustavnosti.
+- Odklonilna ločena mnenja kažejo, kje je bila večina tanka. Sodnice so dvomile, da so bili dodatni
+  cilji resnični, in menile, da so izjeme po diskreciji delodajalca ukrep naredile nedosleden. Dve sta
+  menili, da bi bilo treba vprašati SEU. Pri 119.a se nekaj od tega spremeni. Prehodno obdobje je
+  določeno (56. člen ZIURS), kar odgovarja na očitek Korpič-Horvat iz 20. točke. Nadaljevanje je odvisno
+  od delodajalčevega obrazloženega nasprotovanja, ne od njegove izbire, komu bo pogodba prenehala.
+  Ali to zadošča za doslednost, ki jo zahteva SEU, je pravno vprašanje. Mnenja niso pravo; so opis
+  argumentov, ki bi jih morebitna presoja 119.a morala obravnavati.
 
 ## Odprto
 

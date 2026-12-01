@@ -23,7 +23,7 @@ Paths are relative to the case-study directory.
 | A4 | "Public and private sectors are not comparable" answered an equal-treatment complaint and does not justify age discrimination. The accepted aims were age structure and avoiding disputes about fitness to work, not cutting the wage bill. Page locators were wrong. | holds (pts 51–55, pp. 22–23; pts 82–86, pp. 31–32) | Corrected in `zujf-precedent.md` (abstract and register) and in the report. |
 | B5 | Calling the 202(8) defect "confirmed in official texts" rests on UPB18 and ZPIZ-2O; the amendments in between were seen only in the unofficial consolidation. | holds | The label now says exactly what was checked where. |
 | B6 | The comparison omits that 119.a ends the contract on the day, lets the worker propose continuation (with the employer's silence counting as consent), and has a one-year transitional period in article 56 ZIURS. | holds | Added to the conclusions in `zujf-precedent.md`. |
-| B7 | The Ombudsman also invoked ILO C158 and Article 24 of the European Social Charter (p. 3); whether the court ruled on them was not checked. | holds as a gap | Recorded in `zujf-precedent.md` as not checked. |
+| B7 | The Ombudsman also invoked ILO C158 and Article 24 of the European Social Charter (p. 3); whether the court ruled on them was not checked. | holds as a gap | Recorded in `zujf-precedent.md` as not checked; checked later the same day: the decision lists the revised Charter only among anti-discrimination instruments (pt 28, p. 13), does not mention C158 again, and assesses neither separately. |
 | B8 | The report's list presents the 88 ZZDej item as a defect; the register calls it a possible defect. | holds | The report list now marks it as possible and notes the small effect of the 202 item. |
 | C9–C12 | Gaps in the checker: whole replacements (53.b, 53.c), references to points of renumbered paragraphs, deleted indents, relative references. The reviewer searched each by hand and found no hidden defect. | accepted | Written into the script's header as limits. |
 
@@ -34,7 +34,8 @@ reproduced its outputs byte for byte.
 
 ## Not done
 
-- The three dissenting opinions to U-I-146/12 are not captured.
-- The court's treatment of ILO C158 and the European Social Charter was not checked.
+- The three dissenting opinions to U-I-146/12 were not captured at the time of the review. They were
+  captured and summarised later the same day (`zujf-precedent.md`).
+- The court's treatment of ILO C158 and the European Social Charter was checked later the same day (B7).
 - The official text of ZZDej-N (Gazette 32/2025) is still not checked. The 88 ZZDej item therefore stays
   a possible defect.
