@@ -155,7 +155,10 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   reader `../../tools/pisrs-structure.mjs`). It found three more reference defects: ZPIZ-2 202(8),
   ZDOsk-1 56(10) and ZZDej 88(1) point 11. ZZDej 88(1) point 11 is confirmed against the ZZDej-N text the
   National Assembly sent to the Gazette (`dz-1917ix-zzdejn-ul`, found through DZ open data PZ9.XML);
-  the Gazette page itself is not seen (PISRS served the wrong issue; uradni-list.si fails TLS here). ZUJF (2012) is recorded as the domestic
+  the Gazette page itself is not seen (PISRS served the wrong issue; uradni-list.si fails TLS here).
+  A further search for an estimate of article 31 on ZZZS spending (1 December 2026) found none. Next place
+  to look: the ZZZS financial plan for 2027 and its assembly materials, not yet adopted; press reports
+  (not captured) say the assembly will take it up after the referendum. ZUJF (2012) is recorded as the domestic
   precedent for 119.a (`evidence/zujf-precedent.md`): U-I-146/12, severance expressly provided then and
   not now. Q-132 and the transfer of U-I-146/12 to the private sector remain legal questions for
   experts. ZUPPJS17 (2016) added to the precedent. A fresh-context adversarial review of these additions
