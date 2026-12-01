@@ -7,16 +7,22 @@ the committee stage and the second and third readings were over. The committee m
 Government's opinion the same day. The committee limited speaking time and rejected a
 proposal for a public hearing.
 
-The National Council's commissions had planned a joint session at 13:00 that day with 30
-invited stakeholders. According to the workers' interest group, it was cancelled because
-of the committee session. The Council did not adopt a veto (14 for, 21 against).
+The National Council's commissions had convened a joint session at 13:00 that day (26 entries
+on the list of invitees, 32 organisations or persons). The Council's own documents confirm that
+it was cancelled on 5 May because of the committee session. That the Council could therefore not
+form an opinion is the workers' interest group's conclusion. The Council did not adopt a veto
+(14 for, 21 against).
 
 The Assembly declared a referendum inadmissible. The Constitutional Court annulled that
 decision on 24 July, and the referendum is on 6 December, 209 days after adoption. The
 proposers answered criticism of the short consultation by saying the unions had blocked
-discussion in the Economic and Social Council. That claim is not yet verified.
+discussion in the Economic and Social Council. A press agency (STA) report confirms there was no
+discussion of substance and that the unions did not accept the proposed form; it does not show that
+they alone prevented it (our conclusion). The Economic and Social Council's minutes were not found.
+The Government that gave its opinion was a caretaker government; from two documents we conclude it was
+the coalition of Svoboda, SD and Levica.
 
-Stanje: 30. 11. 2026. Datumi so v [`ziurs-timeline-events.csv`](ziurs-timeline-events.csv),
+Stanje: 1. 12. 2026. Datumi so v [`ziurs-timeline-events.csv`](ziurs-timeline-events.csv),
 vsak z virom in mestom v njem. Razmike izračuna [`tools/timeline.mjs`](../tools/timeline.mjs)
 v [`data/derived/ziurs-timeline.csv`](../data/derived/ziurs-timeline.csv). Datum iz odprtih
 podatkov DZ je datum dokumenta v izvozu. Pove dan, ne ure, razen pri glasovanjih.
@@ -205,8 +211,8 @@ Meje primerjave:
 - Po slabih petih urah razprave na seji odbora so PS Svoboda, SD in Levica Vesna napovedale
   obstrukcijo nadaljevanja obravnave (poročilo, str. 4, preverjeno ob sliki).
 - Vlado so na seji zastopali ministri, ki opravljajo tekoče posle (poročilo, str. 2). Mnenje Vlade,
-  ki je zakonu nasprotovala, je torej mnenje vlade v odhajanju. Katere stranke so jo sestavljale, iz
-  zajetih virov ni ugotovljeno. Koalicijsko pogodbo nove večine so 21. 5. 2026, deset dni po sprejetju
+  ki je zakonu nasprotovala, je torej mnenje vlade v odhajanju. Po lastnem sklepu iz dveh zajetih
+  dokumentov je bila to vlada koalicije Gibanja Svoboda, SD in Levice (spodaj). Koalicijsko pogodbo nove večine so 21. 5. 2026, deset dni po sprejetju
   ZIURS, sklenile SDS, NSi, SLS, FOKUS in Demokrati (`kp26-koalicijska-pogodba`). Nova vlada je
   14. 10. 2026 zakon podprla ([`government-objections.md`](government-objections.md)).
 - Predlagatelji so bili skupina poslancev, ne vlada. Ali in kako zanje veljajo standardi sodelovanja
