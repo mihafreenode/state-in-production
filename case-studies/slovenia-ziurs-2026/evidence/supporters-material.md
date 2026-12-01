@@ -112,5 +112,5 @@ Lastni sklepi na podlagi [`supporters-claims.csv`](supporters-claims.csv):
 
 ## Česa ne vemo
 
-- Kdo upravlja stran 4za.si, na katero kaže stran SDS (stran se ni naložila).
+- Kdo upravlja stran 4za.si, na katero kaže stran SDS (stran se ni naložila; tudi 1. 12. 2026 se ni odzvala).
 - Ali so se strani kampanje po zajemu spremenile; zajeti so bajti z dne 30. 11. 2026.

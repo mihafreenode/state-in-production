@@ -10,7 +10,7 @@ the method applied to the supporters ([`supporters-material.md`](supporters-mate
 - the SD rebuttal of ten coalition claims and its transparency notice;
 - CNVOS and Danes je nov dan.
 
-The claims were checked against the evidence register: 290 claim rows.
+The claims were checked against the evidence register: 291 claim rows.
 
 Descriptions of what the act does are mostly accurate, and most Fiscal Council citations are exact.
 Qualifications are lost mainly in the fiscal headline and on who gains:
@@ -43,9 +43,11 @@ pregledu, so naštete spodaj. Primerjava obeh strani: [`campaign-claims.md`](cam
 | `camp-sd-glasuj-proti`, `camp-sd-preglednost` | Socialni demokrati | – | odgovori na deset trditev koalicije; obvestilo o preglednosti |
 | `camp-cnvos-zacenja-se` | CNVOS | 10. 11. 2026 | pridružitev kampanji nevladnih organizacij |
 | `camp-djnd-zakaj-smo-proti` | Danes je nov dan | 16. 11. 2026 | razlogi proti »zakonu za bogate« |
+| `camp-levica-referendum-interventni-zakon` | Levica | 12. 5. 2026 | pridružitev zbiranju podpisov; na spletni strani Levice drugega gradiva o ZIURS ni (iskanje 1. 12. 2026) |
 
-Ni zajeto: kalkulator ZSSS in igra zakonzabogate.si (delujeta le v brskalniku), Pergam (potekel
-certifikat), KSJS, Levica in druge nevladne organizacije.
+Ni zajeto: kalkulator ZSSS in igra zakonzabogate.si (delujeta le v brskalniku), Pergam in KSJS
+(1. 12. 2026 se njuni strani prek varne povezave nista odzvali; pri Pergamu je bil prej potekel
+certifikat, povezave brez preverjanja certifikata nismo uporabili) in druge nevladne organizacije.
 
 ## Glavne teme nasprotnikov (povzetek)
 
