@@ -17,11 +17,14 @@ Vse trditve poizvedbe z dokaznim statusom in izvorom dokazov. Dokazni status se 
 | `P-108-CRTANO` | PREDMET | Predlog je v 119.a členu ZDR-1 določal, da delavcu ob prenehanju pogodbe pripada odpravnina po 108. členu ZDR-1; sprejeto besedilo odpravnine ne omenja nikjer. | IZKAZANO | PREDMET | PREDMET |
 | `P-132-VELJA` | PREDMET | Delavcu, ki mu pogodba o zaposlitvi preneha po samem zakonu po novem 119.a členu ZDR-1, pripada odpravnina po 132. členu ZDR-1. | NAVEDENO V VIRU | PREDMET | PREDMET |
 | `P-29-SEDMI` | PREDMET | Sprejeti 29. člen v 5. členu ZZDej črta sedmi do enajsti odstavek, 28. člen predloga pa je črtal osmi do enajsti; sedmi odstavek je dodal amandma PS NSi, SLS, FOKUS k 28. členu predloga, ki ga je odbor sprejel in ki se v obrazložitvi sklicuje na mnenje ZPS. | IZKAZANO | PREDMET | PREDMET |
-| `P-41-PRESTEVILCENJE` | PREDMET | Sklic »(37. člen)« v kazenski določbi je bil pravilen v predlogu in dopolnjenem predlogu in je postal napačen ob preštevilčenju pri pripravi sprejetega besedila. | IZKAZANO | PREDMET | PREDMET |
+| `P-41-DOPOLNJEN` | PREDMET | V dopolnjenem predlogu zakona je znižana stopnja DDV za energente v 37. členu, kazenska določba v 38. členu pa se sklicuje na »(37. člen)«; vstavljeni členi so oštevilčeni s črko (27.a, 29.a, 33.a in 43.a). | IZKAZANO | PREDMET | PREDMET |
+| `P-41-PREDLOG` | PREDMET | V predlogu zakona je znižana stopnja DDV za energente v 37. členu, kazenska določba v 38. členu pa se sklicuje na »(37. člen)«. | IZKAZANO | PREDMET | PREDMET |
+| `P-41-PRESTEVILCENJE` | PREDMET | Sklic »(37. člen)« v kazenski določbi je bil pravilen v predlogu in dopolnjenem predlogu in je postal napačen ob preštevilčenju pri pripravi sprejetega besedila. | NEPODPRTO | SKLEPANJE | nihče |
+| `P-41-SPREJETO` | PREDMET | V sprejetem besedilu je znižana stopnja DDV za energente v 40. členu, kazenska določba v 41. členu se še vedno sklicuje na »(37. člen)«, 37. člen pa spreminja 86. člen ZZVZZ; členi so oštevilčeni zaporedno od 1 do 63. | IZKAZANO | PREDMET | PREDMET |
 | `P-96-CRTANO` | PREDMET | Amandma PS NSi, SLS, FOKUS k 4. členu je to omejitev črtal z obrazložitvijo, da sledi opozorilu ZPS; v sprejetem besedilu je ni. | IZKAZANO | PREDMET | PREDMET |
 | `P-ENERGENTI-LAHKO` | PREDMET | Sprejeti 40. člen Vladi znižano stopnjo DDV za energente dovoljuje, ne nalaga: Vlada »lahko« s sklepom določi enkratno obdobje največ devetih mesecev. | IZKAZANO | PREDMET | PREDMET |
 | `P-ENERGENTI-RAZLOG` | PREDMET | Obrazložitev amandmaja PS NSi, SLS, FOKUS k 37. členu navaja, da bo datum začetka znižane stopnje DDV za energente namesto 1. 7. 2026 določila Vlada s sklepom, ker geopolitična, varnostna in energetska nestabilnost povzroča nepredvidljivost trga in cen energentov. | IZKAZANO | PREDMET | PREDMET |
-| `P-IZVOR-18` | PREDMET | Vseh 18 vsebinskih sprememb, ki jih je našla prva primerjava predloga in sprejetega besedila, je v besedilo prišlo z amandmaji: 16 z amandmaji PS NSi, SLS, FOKUS, ki jih je sprejel odbor, ena z amandmajem Odbora k 45. členu predloga in ena z uskladitvenim amandmajem k 51. členu predloga. | IZKAZANO | PREDMET | PREDMET |
+| `P-IZVOR-18` | PREDMET | Vseh 18 vsebinskih sprememb, ki jih je našla prva primerjava predloga in sprejetega besedila, je v besedilo prišlo z amandmaji: 16 z amandmaji PS NSi, SLS, FOKUS, ki jih je sprejel odbor, ena z amandmajem Odbora k 45. členu predloga in ena z uskladitvenim amandmajem k 51. členu predloga. | NEPODPRTO | SKLEPANJE | nihče |
 | `P-KAPICA-NESPREMENJENA` | PREDMET | 14. člen (novi 6.a člen ZPSV) je v sprejetem besedilu enak kot v predlogu; odbor amandmaja PS Svoboda, SD in Levica Vesna k 14. členu ni sprejel. | IZKAZANO | PREDMET | PREDMET |
 | `P-NI-GLASOVANO` | PREDMET | Redakcijske spremembe v 4., 17. in 26. členu ter preštevilčenje niso vsebovani v nobenem amandmaju, o katerem sta glasovala odbor ali DZ. | IZPELJANO | PREDMET | PREDMET |
 | `P-NSI-132-NAVEDBA` | PREDMET | Obrazložitev amandmaja PS NSi, SLS, FOKUS k 24. členu navaja, da delavcu tako kot v veljavni ureditvi ob upokojitvi pripada odpravnina v skladu s 132. členom ZDR-1 v višini dveh povprečnih mesečnih plač. | IZKAZANO | PREDMET | PREDMET |
@@ -64,6 +67,28 @@ Pojmi, na katere se nanašajo trditve:
 - Zakonodajno-pravna služba Državnega zbora (ZPS)
 - Črtanje odstavkov 5. člena ZZDej (sprejeti 29. člen) (ZZDej5)
 
+Analitični sklep P-IZVOR-18. Utemeljitev (zapisana, ne preverjena): Analitikova razvrstitev: prva primerjava predloga in sprejetega besedila po členih (tools/compare-bill.mjs, branje parov) je kot vsebinsko spremenjenih označila 18 členov predloga (evidence/ziurs-changes-in-procedure.csv); razvrstitev, kaj je vsebinska sprememba, je lastna presoja, ne dejstvo iz vira. Vsako od teh sprememb smo pripisali amandmaju, ki ga je sprejel odbor (P-ODBOR-SPREJEL: amandmaji PS NSi, SLS, FOKUS in amandma Odbora k 45. členu), ali uskladitvenemu amandmaju na seji DZ (P-SEJA-DZ). 17 sprememb je že v dopolnjenem predlogu, sprememba 55. člena je nastala med dopolnjenim predlogom in sprejetim besedilom (P-PO-GLASOVANJU). Predpostavka: druga pot v besedilo ni obstajala; poleg amandmajev se je besedilo po glasovanju spremenilo le redakcijsko (P-NI-GLASOVANO). Omejitev: pozneje je bila najdena še devetnajsta sprememba (29. člen), ki je prva primerjava ni označila; sklep velja za 18, ki jih navaja.
+
+Zapisane premise imajo dokazno podporo; sklepanje ni strojno preverjeno.
+
+Premisa P-ODBOR-SPREJEL: Odbor je 7. 5. 2026 sprejel amandmaje PS NSi, SLS, FOKUS k 1., 2., 4., 15., 19.–29., 31., 32., 34., 35., 37., 39., 42., 49., 52., 53., 54. in 59. členu ter za nove 27.a, 29.a, 33.a in 43.a člen, in amandma Odbora k 45. členu; nobenega amandmaja PS Svoboda, SD ali Levica Vesna ni sprejel.; IZKAZANO; dokazi predmeta obravnave
+
+Premisa P-SEJA-DZ: Na seji DZ 11. 5. 2026 je bil od amandmajev k dopolnjenemu predlogu sprejet le uskladitveni amandma k 51. in 59. členu (47 za, 35 proti); vsi drugi glasovani amandmaji so bili zavrnjeni, PS NSi, SLS, FOKUS pa je svoje amandmaje k 24., 35., 51. in 59. členu umaknila.; IZKAZANO; dokazi predmeta obravnave
+
+Premisa P-PO-GLASOVANJU: Sprejeto besedilo se od dopolnjenega predloga razlikuje v 55. in 63. členu, kar ustreza uskladitvenemu amandmaju, ter še v treh redakcijskih navodilih (4., 17. in 26. člen) in v oštevilčenju: člene 27.a, 29.a, 33.a in 43.a zamenja zaporedno oštevilčenje od 1 do 63.; IZKAZANO; dokazi predmeta obravnave
+
+Analitični sklep P-41-PRESTEVILCENJE. Utemeljitev (zapisana, ne preverjena): Analitikov sklep iz treh različic besedila: v predlogu in dopolnjenem predlogu sklic »(37. člen)« kaže na člen z znižano stopnjo DDV za energente; v sprejetem besedilu je ta člen 40., sklic pa je ostal »(37. člen)« in zdaj kaže na spremembo ZZVZZ. Ker se je v vmesnem času spremenilo le oštevilčenje (vstavljeni členi s črko so dobili zaporedne številke) in ker preštevilčenje ni bilo predmet nobenega amandmaja (P-NI-GLASOVANO), sklepamo, da je sklic postal napačen ob preštevilčenju pri pripravi sprejetega besedila. Dokumenta, ki bi preštevilčenje opisal, nismo našli (Q-REDAKCIJA); pravni učinek napačnega sklica je odprt (Q-41-UCINEK).
+
+Zapisane premise imajo dokazno podporo; sklepanje ni strojno preverjeno.
+
+Premisa P-41-PREDLOG: V predlogu zakona je znižana stopnja DDV za energente v 37. členu, kazenska določba v 38. členu pa se sklicuje na »(37. člen)«.; IZKAZANO; dokazi predmeta obravnave
+
+Premisa P-41-DOPOLNJEN: V dopolnjenem predlogu zakona je znižana stopnja DDV za energente v 37. členu, kazenska določba v 38. členu pa se sklicuje na »(37. člen)«; vstavljeni členi so oštevilčeni s črko (27.a, 29.a, 33.a in 43.a).; IZKAZANO; dokazi predmeta obravnave
+
+Premisa P-41-SPREJETO: V sprejetem besedilu je znižana stopnja DDV za energente v 40. členu, kazenska določba v 41. členu se še vedno sklicuje na »(37. člen)«, 37. člen pa spreminja 86. člen ZZVZZ; členi so oštevilčeni zaporedno od 1 do 63.; IZKAZANO; dokazi predmeta obravnave
+
+Premisa P-NI-GLASOVANO: Redakcijske spremembe v 4., 17. in 26. členu ter preštevilčenje niso vsebovani v nobenem amandmaju, o katerem sta glasovala odbor ali DZ.; IZPELJANO; dokazi predmeta obravnave
+
 ## Kaj ostaja negotovo
 
 - `Q-132` Ali delavcu, ki mu pogodba o zaposlitvi preneha po samem zakonu po novem 119.a členu ZDR-1, pripada odpravnina po 132. členu ZDR-1, ali je ta člen vezan na upokojitev, ki se ob takem prenehanju ne zgodi nujno?
@@ -85,7 +110,7 @@ Pojmi, na katere se nanašajo trditve:
 - `Q-41-UCINEK` Kakšen je pravni učinek kazenske določbe, katere sklic kaže na člen, ki ne ureja stopnje DDV, in ali bo sklic v objavljenem besedilu popravljen?
   - o: Kazen41, P-41-PRESTEVILCENJE
   - kdo ali kaj lahko razreši vprašanje: strokovnjak za prekrškovno pravo; objava zakona v Uradnem listu
-  - razkrito z: E-STRUKTURA
+  - razkrito z: E-41-SPREJETO
 - `Q-OCENA-AMANDMAJEV` Ali so amandmaji z največjimi vsebinskimi spremembami (115.a člen ZPIZ-2, 119.a člen ZDR-1, DDV za energente) imeli oceno finančnih ali drugih posledic, in ali sta jo Vlada ali ZPS pred glasovanjem presodili?
   - o: Amandma, P-IZVOR-18
   - kdo ali kaj lahko razreši vprašanje: celotne obrazložitve amandmajev; magnetogram seje odbora 7. 5. 2026
@@ -124,6 +149,12 @@ Nobena sistemska vloga ni pripisana: ZNANJE.
 
 Vloge: dz.
 
+- `E-41-DOPOLNJEN` OPAZOVANJE dz/Bill/dz-15x-e49ceb539fc7-1-str22 @ dz-15x-e49ceb539fc7-1 -- Dopolnjen predlog, str. 22–23, preverjeno ob sliki strani: 37. člen (znižana stopnja DDV za energente); 38. člen (kazenske določbe), sklic »(37. člen)«; naslovi vstavljenih členov 27.a, 29.a, 33.a in 43.a na str. 17, 18, 21 in 24.
+  - izvor: dz/Document/dz-15x-e49ceb539fc7-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:47.000Z
+- `E-41-PREDLOG` OPAZOVANJE dz/Bill/dz-15x-232cf9f433bc-1-str44 @ dz-15x-232cf9f433bc-1 -- Predlog, str. 44–45, preverjeno ob sliki strani: 37. člen (znižana stopnja DDV za energente); 38. člen (kazenske določbe), sklic »(37. člen)«.
+  - izvor: dz/Document/dz-15x-232cf9f433bc-1; način IZLUŠČENO; zajeto 2026-11-30T08:59:20.000Z
+- `E-41-SPREJETO` OPAZOVANJE dz/Act/dz-15x-2839512cd88e-1-str16 @ dz-15x-2839512cd88e-1 -- Sprejeto besedilo, str. 16, preverjeno ob sliki strani: 40. člen (znižana stopnja DDV za energente); 41. člen (kazenske določbe), prvi odstavek: »če DDV obračuna po nepravilni stopnji (37. člen)«; 37. člen spreminja 86. člen ZZVZZ (data/derived/ziurs-internal-references.csv).
+  - izvor: dz/Document/dz-15x-2839512cd88e-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:49.000Z
 - `E-GLASOVANJA` OPAZOVANJE dz/Votes/dz-opendata-pz-20261130 @ data/derived/dz-epa-0015-x-votes.csv -- Glasovanja 11. 5. 2026: 26 amandmajev zavrnjenih; uskladitveni amandma k 51. in 59. členu 47 za, 35 proti (19:00:19); zakon v celoti 47 za, 35 proti (19:29:56).
   - izvor: dz/Document/dz-opendata-pz-20261130; način IZLUŠČENO; zajeto 2026-11-30T08:58:58.000Z
 - `E-ISKANJE-ODPRAVNINA` ISKANJE dz/Search/adopted-text-odpravnina @ dz-15x-2839512cd88e-1 [pregledano: celotno besedilno plast sprejetega besedila (23 strani), po načinu BESEDILO] -- Besedilna plast sprejetega besedila, iskanje »odpravnin«: 0 zadetkov.
@@ -144,14 +175,12 @@ Vloge: dz.
   - izvor: dz/Document/dz-15x-232cf9f433bc-1; način IZLUŠČENO; zajeto 2026-11-30T08:59:20.000Z
 - `E-PREGLED` OPAZOVANJE dz/Overview/dz-15x-8537077bb6f4-2 @ dz-15x-8537077bb6f4-2 -- Pregled amandmajev, 7. 5. 2026, razčlenjen z tools/amendments-index.mjs: 80 datiranih vnosov, 53 z dne 6. 5., 27 z dne 7. 5. 2026.
   - izvor: dz/Document/dz-15x-8537077bb6f4-2; način IZLUŠČENO; zajeto 2026-11-30T08:59:53.000Z
-- `E-PRIMERJAVA` OPAZOVANJE dz/Comparison/bill-amended-adopted @ data/derived/ziurs-bill-vs-adopted.csv; data/derived/ziurs-amended-vs-adopted.csv; evidence/ziurs-changes-in-procedure.csv -- Primerjava predloga, dopolnjenega predloga in sprejetega besedila po členih (tools/compare-bill.mjs, branje parov). Razlike dopolnjen predlog → sprejeto: 55., 63. člen; redakcijska navodila v 4., 17., 26. členu, preverjena ob slikah str. 11, 13, 17 dopolnjenega predloga.
+- `E-PRIMERJAVA` OPAZOVANJE dz/Comparison/bill-amended-adopted @ data/derived/ziurs-bill-vs-adopted.csv; data/derived/ziurs-amended-vs-adopted.csv -- Primerjava predloga, dopolnjenega predloga in sprejetega besedila po členih (tools/compare-bill.mjs, branje parov). Razlike dopolnjen predlog → sprejeto: 55., 63. člen; redakcijska navodila v 4., 17., 26. členu, preverjena ob slikah str. 11, 13, 17 dopolnjenega predloga.
   - izvor: dz/Document/dz-15x-2839512cd88e-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:49.000Z
 - `E-SPREJETO` OPAZOVANJE dz/Act/dz-15x-2839512cd88e-1 @ dz-15x-2839512cd88e-1 -- 40. člen: »lahko Vlada Republike Slovenije ... s sklepom določi, da se za enkratno obdobje največ 9 mesecev«; 42. člen: ZGos-1 »se ne uporabljajo od uveljavitve tega zakona do 31. decembra 2026«; 41. člen: »(37. člen)«.
   - izvor: dz/Document/dz-15x-2839512cd88e-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:49.000Z
 - `E-SPREJETO-29` OPAZOVANJE dz/Act/dz-15x-2839512cd88e-1-p12 @ dz-15x-2839512cd88e-1 -- Sprejeto besedilo, str. 12, preverjeno ob sliki: 29. člen »V 5. členu se sedmi, osmi, deveti, deseti in enajsti odstavek črtajo.«
   - izvor: dz/Document/dz-15x-2839512cd88e-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:49.000Z
-- `E-STRUKTURA` OPAZOVANJE dz/Comparison/article-41-three-versions @ evidence/structural-integrity.md -- Predlog str. 44–45 in dopolnjen predlog str. 22–23 (oboje ob slikah strani): znižana stopnja v 37. členu, kazenska določba v 38. členu s sklicem »(37. člen)«; sprejeto: 40. in 41. člen, sklic »(37. člen)«.
-  - izvor: dz/Document/dz-15x-e49ceb539fc7-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:47.000Z
 - `E-UMIK` OPAZOVANJE dz/Withdrawal/dz-15x-87e0655a76da-1 @ dz-15x-87e0655a76da-1 -- »UMIK AMANDMAJEV k dopolnjenemu Predlogu zakona ... K 24. členu ... K 35. členu ... K 51. členu ... K 59. členu«, 11. 5. 2026.
   - izvor: dz/Document/dz-15x-87e0655a76da-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:39.000Z
 - `E-USKLADITVENI` OPAZOVANJE dz/Amendment/dz-15x-3dcd491e656b-1 @ dz-15x-3dcd491e656b-1 -- »K 51. členu ... se začneta uporabljati prvega dne naslednjega meseca po uveljavitvi tega zakona.« »K 59. členu: Drugi odstavek 59. člena se črta.«
@@ -168,9 +197,14 @@ Vloge: dz.
 Odgovori ponovijo kanonične trditve, njihove izpeljane opredelitve pa so prikazane ločeno. Preverjena sta sklic in besedilo, ne resničnost, pomensko sledenje ali veljavnost vzročne razlage.
 
 - `P-IZVOR-18` Kanonična trditev: Vseh 18 vsebinskih sprememb, ki jih je našla prva primerjava predloga in sprejetega besedila, je v besedilo prišlo z amandmaji: 16 z amandmaji PS NSi, SLS, FOKUS, ki jih je sprejel odbor, ena z amandmajem Odbora k 45. členu predloga in ena z uskladitvenim amandmajem k 51. členu predloga.
-  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
-  - izkazuje: E-POROCILO-ODLOCITVE, E-PRIMERJAVA, E-USKLADITVENI
-  - prebrano pri dz
+  - Opredelitev: Analitični sklep iz zabeleženih premis; sklepanje ni strojno preverjeno.
+  - NEPODPRTO; podlaga SKLEPANJE: analitični sklep; premisam je mogoče slediti ločeno in ne prenašajo dokaznega statusa.
+  - brez dokazne povezave
+  - Analitični sklep P-IZVOR-18. Utemeljitev (zapisana, ne preverjena): Analitikova razvrstitev: prva primerjava predloga in sprejetega besedila po členih (tools/compare-bill.mjs, branje parov) je kot vsebinsko spremenjenih označila 18 členov predloga (evidence/ziurs-changes-in-procedure.csv); razvrstitev, kaj je vsebinska sprememba, je lastna presoja, ne dejstvo iz vira. Vsako od teh sprememb smo pripisali amandmaju, ki ga je sprejel odbor (P-ODBOR-SPREJEL: amandmaji PS NSi, SLS, FOKUS in amandma Odbora k 45. členu), ali uskladitvenemu amandmaju na seji DZ (P-SEJA-DZ). 17 sprememb je že v dopolnjenem predlogu, sprememba 55. člena je nastala med dopolnjenim predlogom in sprejetim besedilom (P-PO-GLASOVANJU). Predpostavka: druga pot v besedilo ni obstajala; poleg amandmajev se je besedilo po glasovanju spremenilo le redakcijsko (P-NI-GLASOVANO). Omejitev: pozneje je bila najdena še devetnajsta sprememba (29. člen), ki je prva primerjava ni označila; sklep velja za 18, ki jih navaja.
+  - Zapisane premise imajo dokazno podporo; sklepanje ni strojno preverjeno.
+  - Premisa P-ODBOR-SPREJEL: Odbor je 7. 5. 2026 sprejel amandmaje PS NSi, SLS, FOKUS k 1., 2., 4., 15., 19.–29., 31., 32., 34., 35., 37., 39., 42., 49., 52., 53., 54. in 59. členu ter za nove 27.a, 29.a, 33.a in 43.a člen, in amandma Odbora k 45. členu; nobenega amandmaja PS Svoboda, SD ali Levica Vesna ni sprejel.; IZKAZANO; dokazi predmeta obravnave
+  - Premisa P-SEJA-DZ: Na seji DZ 11. 5. 2026 je bil od amandmajev k dopolnjenemu predlogu sprejet le uskladitveni amandma k 51. in 59. členu (47 za, 35 proti); vsi drugi glasovani amandmaji so bili zavrnjeni, PS NSi, SLS, FOKUS pa je svoje amandmaje k 24., 35., 51. in 59. členu umaknila.; IZKAZANO; dokazi predmeta obravnave
+  - Premisa P-PO-GLASOVANJU: Sprejeto besedilo se od dopolnjenega predloga razlikuje v 55. in 63. členu, kar ustreza uskladitvenemu amandmaju, ter še v treh redakcijskih navodilih (4., 17. in 26. člen) in v oštevilčenju: člene 27.a, 29.a, 33.a in 43.a zamenja zaporedno oštevilčenje od 1 do 63.; IZKAZANO; dokazi predmeta obravnave
 - `P-29-SEDMI` Kanonična trditev: Sprejeti 29. člen v 5. členu ZZDej črta sedmi do enajsti odstavek, 28. člen predloga pa je črtal osmi do enajsti; sedmi odstavek je dodal amandma PS NSi, SLS, FOKUS k 28. členu predloga, ki ga je odbor sprejel in ki se v obrazložitvi sklicuje na mnenje ZPS.
   - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
   - izkazuje: E-NSI-K28, E-POROCILO-ODLOCITVE, E-PREDLOG-28, E-SPREJETO-29
@@ -274,9 +308,15 @@ Odgovori ponovijo kanonične trditve, njihove izpeljane opredelitve pa so prikaz
   - pregledano: E-ISKANJE-REDAKCIJA
   - prebrano pri dz
 - `P-41-PRESTEVILCENJE` Kanonična trditev: Sklic »(37. člen)« v kazenski določbi je bil pravilen v predlogu in dopolnjenem predlogu in je postal napačen ob preštevilčenju pri pripravi sprejetega besedila.
-  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
-  - izkazuje: E-STRUKTURA
-  - prebrano pri dz
+  - Opredelitev: Analitični sklep iz zabeleženih premis; sklepanje ni strojno preverjeno.
+  - NEPODPRTO; podlaga SKLEPANJE: analitični sklep; premisam je mogoče slediti ločeno in ne prenašajo dokaznega statusa.
+  - brez dokazne povezave
+  - Analitični sklep P-41-PRESTEVILCENJE. Utemeljitev (zapisana, ne preverjena): Analitikov sklep iz treh različic besedila: v predlogu in dopolnjenem predlogu sklic »(37. člen)« kaže na člen z znižano stopnjo DDV za energente; v sprejetem besedilu je ta člen 40., sklic pa je ostal »(37. člen)« in zdaj kaže na spremembo ZZVZZ. Ker se je v vmesnem času spremenilo le oštevilčenje (vstavljeni členi s črko so dobili zaporedne številke) in ker preštevilčenje ni bilo predmet nobenega amandmaja (P-NI-GLASOVANO), sklepamo, da je sklic postal napačen ob preštevilčenju pri pripravi sprejetega besedila. Dokumenta, ki bi preštevilčenje opisal, nismo našli (Q-REDAKCIJA); pravni učinek napačnega sklica je odprt (Q-41-UCINEK).
+  - Zapisane premise imajo dokazno podporo; sklepanje ni strojno preverjeno.
+  - Premisa P-41-PREDLOG: V predlogu zakona je znižana stopnja DDV za energente v 37. členu, kazenska določba v 38. členu pa se sklicuje na »(37. člen)«.; IZKAZANO; dokazi predmeta obravnave
+  - Premisa P-41-DOPOLNJEN: V dopolnjenem predlogu zakona je znižana stopnja DDV za energente v 37. členu, kazenska določba v 38. členu pa se sklicuje na »(37. člen)«; vstavljeni členi so oštevilčeni s črko (27.a, 29.a, 33.a in 43.a).; IZKAZANO; dokazi predmeta obravnave
+  - Premisa P-41-SPREJETO: V sprejetem besedilu je znižana stopnja DDV za energente v 40. členu, kazenska določba v 41. členu se še vedno sklicuje na »(37. člen)«, 37. člen pa spreminja 86. člen ZZVZZ; členi so oštevilčeni zaporedno od 1 do 63.; IZKAZANO; dokazi predmeta obravnave
+  - Premisa P-NI-GLASOVANO: Redakcijske spremembe v 4., 17. in 26. členu ter preštevilčenje niso vsebovani v nobenem amandmaju, o katerem sta glasovala odbor ali DZ.; IZPELJANO; dokazi predmeta obravnave
 
 Ni ugotovljeno in je tako tudi navedeno:
 
@@ -293,9 +333,7 @@ Izjava v odgovoru, trditev, ki jo izraža, njena podlaga, pripadajoči dokazi z 
 
 | izjava | opredelitev | trditev | podlaga | dokazi | prek | za vprašanje |
 | --- | --- | --- | --- | --- | --- | --- |
-| Kanonična trditev: Vseh 18 vsebinskih sprememb, ki jih je našla prva primerjava predloga in sprejetega besedila, je v besedilo prišlo z amandmaji: 16 z amandmaji PS NSi, SLS, FOKUS, ki jih je sprejel odbor, ena z amandmajem Odbora k 45. členu predloga in ena z uskladitvenim amandmajem k 51. členu predloga. |  | `P-IZVOR-18` | PREDMET | E-POROCILO-ODLOCITVE (PREDMET, OPAZOVANJE, izkazuje) | V-IZVOR PRIDOBI DOKAZE |  |
-| Kanonična trditev: Vseh 18 vsebinskih sprememb, ki jih je našla prva primerjava predloga in sprejetega besedila, je v besedilo prišlo z amandmaji: 16 z amandmaji PS NSi, SLS, FOKUS, ki jih je sprejel odbor, ena z amandmajem Odbora k 45. členu predloga in ena z uskladitvenim amandmajem k 51. členu predloga. |  | `P-IZVOR-18` | PREDMET | E-PRIMERJAVA (PREDMET, OPAZOVANJE, izkazuje) | V-IZVOR PRIDOBI DOKAZE |  |
-| Kanonična trditev: Vseh 18 vsebinskih sprememb, ki jih je našla prva primerjava predloga in sprejetega besedila, je v besedilo prišlo z amandmaji: 16 z amandmaji PS NSi, SLS, FOKUS, ki jih je sprejel odbor, ena z amandmajem Odbora k 45. členu predloga in ena z uskladitvenim amandmajem k 51. členu predloga. |  | `P-IZVOR-18` | PREDMET | E-USKLADITVENI (PREDMET, OPAZOVANJE, izkazuje) |  |  |
+| Kanonična trditev: Vseh 18 vsebinskih sprememb, ki jih je našla prva primerjava predloga in sprejetega besedila, je v besedilo prišlo z amandmaji: 16 z amandmaji PS NSi, SLS, FOKUS, ki jih je sprejel odbor, ena z amandmajem Odbora k 45. členu predloga in ena z uskladitvenim amandmajem k 51. členu predloga. | Analitični sklep iz zabeleženih premis; sklepanje ni strojno preverjeno. | `P-IZVOR-18` | SKLEPANJE | brez dokazne povezave |  |  |
 | Kanonična trditev: Sprejeti 29. člen v 5. členu ZZDej črta sedmi do enajsti odstavek, 28. člen predloga pa je črtal osmi do enajsti; sedmi odstavek je dodal amandma PS NSi, SLS, FOKUS k 28. členu predloga, ki ga je odbor sprejel in ki se v obrazložitvi sklicuje na mnenje ZPS. |  | `P-29-SEDMI` | PREDMET | E-PREDLOG-28 (PREDMET, OPAZOVANJE, izkazuje) |  |  |
 | Kanonična trditev: Sprejeti 29. člen v 5. členu ZZDej črta sedmi do enajsti odstavek, 28. člen predloga pa je črtal osmi do enajsti; sedmi odstavek je dodal amandma PS NSi, SLS, FOKUS k 28. členu predloga, ki ga je odbor sprejel in ki se v obrazložitvi sklicuje na mnenje ZPS. |  | `P-29-SEDMI` | PREDMET | E-NSI-K28 (PREDMET, OPAZOVANJE, izkazuje) |  |  |
 | Kanonična trditev: Sprejeti 29. člen v 5. členu ZZDej črta sedmi do enajsti odstavek, 28. člen predloga pa je črtal osmi do enajsti; sedmi odstavek je dodal amandma PS NSi, SLS, FOKUS k 28. členu predloga, ki ga je odbor sprejel in ki se v obrazložitvi sklicuje na mnenje ZPS. |  | `P-29-SEDMI` | PREDMET | E-SPREJETO-29 (PREDMET, OPAZOVANJE, izkazuje) |  |  |
@@ -332,10 +370,55 @@ Izjava v odgovoru, trditev, ki jo izraža, njena podlaga, pripadajoči dokazi z 
 | Kanonična trditev: Sprejeto besedilo se od dopolnjenega predloga razlikuje v 55. in 63. členu, kar ustreza uskladitvenemu amandmaju, ter še v treh redakcijskih navodilih (4., 17. in 26. člen) in v oštevilčenju: člene 27.a, 29.a, 33.a in 43.a zamenja zaporedno oštevilčenje od 1 do 63. |  | `P-PO-GLASOVANJU` | PREDMET | E-PRIMERJAVA (PREDMET, OPAZOVANJE, izkazuje) | V-IZVOR PRIDOBI DOKAZE |  |
 | Kanonična trditev: Sprejeto besedilo se od dopolnjenega predloga razlikuje v 55. in 63. členu, kar ustreza uskladitvenemu amandmaju, ter še v treh redakcijskih navodilih (4., 17. in 26. člen) in v oštevilčenju: člene 27.a, 29.a, 33.a in 43.a zamenja zaporedno oštevilčenje od 1 do 63. |  | `P-PO-GLASOVANJU` | PREDMET | E-USKLADITVENI (PREDMET, OPAZOVANJE, izkazuje) |  |  |
 | Kanonična trditev: Redakcijske spremembe v 4., 17. in 26. členu ter preštevilčenje niso vsebovani v nobenem amandmaju, o katerem sta glasovala odbor ali DZ. | Izpeljano iz omejenega pregleda, ne neodvisno preverjeno. | `P-NI-GLASOVANO` | PREDMET | E-ISKANJE-REDAKCIJA (PREDMET, ISKANJE, pregledano) |  |  |
-| Kanonična trditev: Sklic »(37. člen)« v kazenski določbi je bil pravilen v predlogu in dopolnjenem predlogu in je postal napačen ob preštevilčenju pri pripravi sprejetega besedila. |  | `P-41-PRESTEVILCENJE` | PREDMET | E-STRUKTURA (PREDMET, OPAZOVANJE, izkazuje) |  |  |
+| Kanonična trditev: Sklic »(37. člen)« v kazenski določbi je bil pravilen v predlogu in dopolnjenem predlogu in je postal napačen ob preštevilčenju pri pripravi sprejetega besedila. | Analitični sklep iz zabeleženih premis; sklepanje ni strojno preverjeno. | `P-41-PRESTEVILCENJE` | SKLEPANJE | brez dokazne povezave |  |  |
+
+Analitični sklep P-IZVOR-18. Utemeljitev (zapisana, ne preverjena): Analitikova razvrstitev: prva primerjava predloga in sprejetega besedila po členih (tools/compare-bill.mjs, branje parov) je kot vsebinsko spremenjenih označila 18 členov predloga (evidence/ziurs-changes-in-procedure.csv); razvrstitev, kaj je vsebinska sprememba, je lastna presoja, ne dejstvo iz vira. Vsako od teh sprememb smo pripisali amandmaju, ki ga je sprejel odbor (P-ODBOR-SPREJEL: amandmaji PS NSi, SLS, FOKUS in amandma Odbora k 45. členu), ali uskladitvenemu amandmaju na seji DZ (P-SEJA-DZ). 17 sprememb je že v dopolnjenem predlogu, sprememba 55. člena je nastala med dopolnjenim predlogom in sprejetim besedilom (P-PO-GLASOVANJU). Predpostavka: druga pot v besedilo ni obstajala; poleg amandmajev se je besedilo po glasovanju spremenilo le redakcijsko (P-NI-GLASOVANO). Omejitev: pozneje je bila najdena še devetnajsta sprememba (29. člen), ki je prva primerjava ni označila; sklep velja za 18, ki jih navaja.
+
+Zapisane premise imajo dokazno podporo; sklepanje ni strojno preverjeno.
+
+Premisa P-ODBOR-SPREJEL: Odbor je 7. 5. 2026 sprejel amandmaje PS NSi, SLS, FOKUS k 1., 2., 4., 15., 19.–29., 31., 32., 34., 35., 37., 39., 42., 49., 52., 53., 54. in 59. členu ter za nove 27.a, 29.a, 33.a in 43.a člen, in amandma Odbora k 45. členu; nobenega amandmaja PS Svoboda, SD ali Levica Vesna ni sprejel.; IZKAZANO; dokazi predmeta obravnave
+
+Premisa P-SEJA-DZ: Na seji DZ 11. 5. 2026 je bil od amandmajev k dopolnjenemu predlogu sprejet le uskladitveni amandma k 51. in 59. členu (47 za, 35 proti); vsi drugi glasovani amandmaji so bili zavrnjeni, PS NSi, SLS, FOKUS pa je svoje amandmaje k 24., 35., 51. in 59. členu umaknila.; IZKAZANO; dokazi predmeta obravnave
+
+Premisa P-PO-GLASOVANJU: Sprejeto besedilo se od dopolnjenega predloga razlikuje v 55. in 63. členu, kar ustreza uskladitvenemu amandmaju, ter še v treh redakcijskih navodilih (4., 17. in 26. člen) in v oštevilčenju: člene 27.a, 29.a, 33.a in 43.a zamenja zaporedno oštevilčenje od 1 do 63.; IZKAZANO; dokazi predmeta obravnave
+
+Premise analize niso neposredni dokazi za sklep.
+
+P-IZVOR-18: NEPODPRTO; podlaga SKLEPANJE: analitični sklep; premisam je mogoče slediti ločeno in ne prenašajo dokaznega statusa.
+
+| oznaka | trditev | dokazni status | podlaga | dokazi | prek | za vprašanje |
+| --- | --- | --- | --- | --- | --- | --- |
+| P-ODBOR-SPREJEL | Odbor je 7. 5. 2026 sprejel amandmaje PS NSi, SLS, FOKUS k 1., 2., 4., 15., 19.–29., 31., 32., 34., 35., 37., 39., 42., 49., 52., 53., 54. in 59. členu ter za nove 27.a, 29.a, 33.a in 43.a člen, in amandma Odbora k 45. členu; nobenega amandmaja PS Svoboda, SD ali Levica Vesna ni sprejel. | IZKAZANO | PREDMET | E-POROCILO-ODLOCITVE (PREDMET, OPAZOVANJE, izkazuje) | V-IZVOR PRIDOBI DOKAZE |  |
+| P-SEJA-DZ | Na seji DZ 11. 5. 2026 je bil od amandmajev k dopolnjenemu predlogu sprejet le uskladitveni amandma k 51. in 59. členu (47 za, 35 proti); vsi drugi glasovani amandmaji so bili zavrnjeni, PS NSi, SLS, FOKUS pa je svoje amandmaje k 24., 35., 51. in 59. členu umaknila. | IZKAZANO | PREDMET | E-GLASOVANJA (PREDMET, OPAZOVANJE, izkazuje) |  |  |
+| P-SEJA-DZ | Na seji DZ 11. 5. 2026 je bil od amandmajev k dopolnjenemu predlogu sprejet le uskladitveni amandma k 51. in 59. členu (47 za, 35 proti); vsi drugi glasovani amandmaji so bili zavrnjeni, PS NSi, SLS, FOKUS pa je svoje amandmaje k 24., 35., 51. in 59. členu umaknila. | IZKAZANO | PREDMET | E-UMIK (PREDMET, OPAZOVANJE, izkazuje) |  |  |
+| P-PO-GLASOVANJU | Sprejeto besedilo se od dopolnjenega predloga razlikuje v 55. in 63. členu, kar ustreza uskladitvenemu amandmaju, ter še v treh redakcijskih navodilih (4., 17. in 26. člen) in v oštevilčenju: člene 27.a, 29.a, 33.a in 43.a zamenja zaporedno oštevilčenje od 1 do 63. | IZKAZANO | PREDMET | E-PRIMERJAVA (PREDMET, OPAZOVANJE, izkazuje) | V-IZVOR PRIDOBI DOKAZE |  |
+| P-PO-GLASOVANJU | Sprejeto besedilo se od dopolnjenega predloga razlikuje v 55. in 63. členu, kar ustreza uskladitvenemu amandmaju, ter še v treh redakcijskih navodilih (4., 17. in 26. člen) in v oštevilčenju: člene 27.a, 29.a, 33.a in 43.a zamenja zaporedno oštevilčenje od 1 do 63. | IZKAZANO | PREDMET | E-USKLADITVENI (PREDMET, OPAZOVANJE, izkazuje) |  |  |
+
+Analitični sklep P-41-PRESTEVILCENJE. Utemeljitev (zapisana, ne preverjena): Analitikov sklep iz treh različic besedila: v predlogu in dopolnjenem predlogu sklic »(37. člen)« kaže na člen z znižano stopnjo DDV za energente; v sprejetem besedilu je ta člen 40., sklic pa je ostal »(37. člen)« in zdaj kaže na spremembo ZZVZZ. Ker se je v vmesnem času spremenilo le oštevilčenje (vstavljeni členi s črko so dobili zaporedne številke) in ker preštevilčenje ni bilo predmet nobenega amandmaja (P-NI-GLASOVANO), sklepamo, da je sklic postal napačen ob preštevilčenju pri pripravi sprejetega besedila. Dokumenta, ki bi preštevilčenje opisal, nismo našli (Q-REDAKCIJA); pravni učinek napačnega sklica je odprt (Q-41-UCINEK).
+
+Zapisane premise imajo dokazno podporo; sklepanje ni strojno preverjeno.
+
+Premisa P-41-PREDLOG: V predlogu zakona je znižana stopnja DDV za energente v 37. členu, kazenska določba v 38. členu pa se sklicuje na »(37. člen)«.; IZKAZANO; dokazi predmeta obravnave
+
+Premisa P-41-DOPOLNJEN: V dopolnjenem predlogu zakona je znižana stopnja DDV za energente v 37. členu, kazenska določba v 38. členu pa se sklicuje na »(37. člen)«; vstavljeni členi so oštevilčeni s črko (27.a, 29.a, 33.a in 43.a).; IZKAZANO; dokazi predmeta obravnave
+
+Premisa P-41-SPREJETO: V sprejetem besedilu je znižana stopnja DDV za energente v 40. členu, kazenska določba v 41. členu se še vedno sklicuje na »(37. člen)«, 37. člen pa spreminja 86. člen ZZVZZ; členi so oštevilčeni zaporedno od 1 do 63.; IZKAZANO; dokazi predmeta obravnave
+
+Premisa P-NI-GLASOVANO: Redakcijske spremembe v 4., 17. in 26. členu ter preštevilčenje niso vsebovani v nobenem amandmaju, o katerem sta glasovala odbor ali DZ.; IZPELJANO; dokazi predmeta obravnave
+
+Premise analize niso neposredni dokazi za sklep.
+
+P-41-PRESTEVILCENJE: NEPODPRTO; podlaga SKLEPANJE: analitični sklep; premisam je mogoče slediti ločeno in ne prenašajo dokaznega statusa.
+
+| oznaka | trditev | dokazni status | podlaga | dokazi | prek | za vprašanje |
+| --- | --- | --- | --- | --- | --- | --- |
+| P-41-PREDLOG | V predlogu zakona je znižana stopnja DDV za energente v 37. členu, kazenska določba v 38. členu pa se sklicuje na »(37. člen)«. | IZKAZANO | PREDMET | E-41-PREDLOG (PREDMET, OPAZOVANJE, izkazuje) |  |  |
+| P-41-DOPOLNJEN | V dopolnjenem predlogu zakona je znižana stopnja DDV za energente v 37. členu, kazenska določba v 38. členu pa se sklicuje na »(37. člen)«; vstavljeni členi so oštevilčeni s črko (27.a, 29.a, 33.a in 43.a). | IZKAZANO | PREDMET | E-41-DOPOLNJEN (PREDMET, OPAZOVANJE, izkazuje) |  |  |
+| P-41-SPREJETO | V sprejetem besedilu je znižana stopnja DDV za energente v 40. členu, kazenska določba v 41. členu se še vedno sklicuje na »(37. člen)«, 37. člen pa spreminja 86. člen ZZVZZ; členi so oštevilčeni zaporedno od 1 do 63. | IZKAZANO | PREDMET | E-41-SPREJETO (PREDMET, OPAZOVANJE, izkazuje) |  |  |
+| P-NI-GLASOVANO | Redakcijske spremembe v 4., 17. in 26. členu ter preštevilčenje niso vsebovani v nobenem amandmaju, o katerem sta glasovala odbor ali DZ. | IZPELJANO | PREDMET | E-ISKANJE-REDAKCIJA (PREDMET, ISKANJE, pregledano) |  |  |
 
 ---
 
 Ustvarjeno iz zapisa poizvedbe z orodjem semantic-core. Če se ta stran in zapis razlikujeta, velja zapis; stran je treba znova ustvariti.
 
-Ustvarjeno iz modela `sha256:8b01167023f4b333229a76805b52161ce95dda21cc1e10f0b917922dbfb01f73` z orodjem nepripeto drevo semantic-core.
+Ustvarjeno iz modela `sha256:83c3890f035917b9ce25edd6198572db3636fdd0e7afe09c15b7c7cbe753fa64` z orodjem nepripeto drevo semantic-core.

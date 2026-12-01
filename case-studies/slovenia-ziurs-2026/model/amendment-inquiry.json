@@ -62,7 +62,10 @@
 
       { "id": "P-PO-GLASOVANJU", "kind": "STATEMENT", "statement": "Sprejeto besedilo se od dopolnjenega predloga razlikuje v 55. in 63. členu, kar ustreza uskladitvenemu amandmaju, ter še v treh redakcijskih navodilih (4., 17. in 26. člen) in v oštevilčenju: člene 27.a, 29.a, 33.a in 43.a zamenja zaporedno oštevilčenje od 1 do 63.", "about": ["DopolnjenPredlog", "SprejetoBesedilo", "PripravaBesedila"] },
       { "id": "P-NI-GLASOVANO", "kind": "STATEMENT", "statement": "Redakcijske spremembe v 4., 17. in 26. členu ter preštevilčenje niso vsebovani v nobenem amandmaju, o katerem sta glasovala odbor ali DZ.", "about": ["PripravaBesedila", "Amandma"] },
-      { "id": "P-41-PRESTEVILCENJE", "kind": "STATEMENT", "statement": "Sklic »(37. člen)« v kazenski določbi je bil pravilen v predlogu in dopolnjenem predlogu in je postal napačen ob preštevilčenju pri pripravi sprejetega besedila.", "about": ["Kazen41", "PripravaBesedila"] }
+      { "id": "P-41-PRESTEVILCENJE", "kind": "STATEMENT", "statement": "Sklic »(37. člen)« v kazenski določbi je bil pravilen v predlogu in dopolnjenem predlogu in je postal napačen ob preštevilčenju pri pripravi sprejetega besedila.", "about": ["Kazen41", "PripravaBesedila"] },
+      { "id": "P-41-PREDLOG", "kind": "STATEMENT", "statement": "V predlogu zakona je znižana stopnja DDV za energente v 37. členu, kazenska določba v 38. členu pa se sklicuje na »(37. člen)«.", "about": ["Kazen41", "Predlog"] },
+      { "id": "P-41-DOPOLNJEN", "kind": "STATEMENT", "statement": "V dopolnjenem predlogu zakona je znižana stopnja DDV za energente v 37. členu, kazenska določba v 38. členu pa se sklicuje na »(37. člen)«; vstavljeni členi so oštevilčeni s črko (27.a, 29.a, 33.a in 43.a).", "about": ["Kazen41", "Amandma"] },
+      { "id": "P-41-SPREJETO", "kind": "STATEMENT", "statement": "V sprejetem besedilu je znižana stopnja DDV za energente v 40. členu, kazenska določba v 41. členu se še vedno sklicuje na »(37. člen)«, 37. člen pa spreminja 86. člen ZZVZZ; členi so oštevilčeni zaporedno od 1 do 63.", "about": ["Kazen41", "SprejetoBesedilo"] }
     ],
     "evidence": [
       { "id": "E-PREDLOG-28", "kind": "OBSERVATION", "anchor": "dz/Bill/dz-15x-232cf9f433bc-1-p41", "revision": "dz-15x-232cf9f433bc-1", "provenance": { "source": "dz/Document/dz-15x-232cf9f433bc-1", "method": "EXTRACTED", "capturedAt": "2026-11-30T08:59:20Z" }, "excerpt": "Predlog, str. 41, preverjeno ob sliki: 28. člen »V 5. členu se črtajo osmi, deveti, deseti in enajsti odstavek.«" },
@@ -103,7 +106,7 @@
         "id": "E-PRIMERJAVA",
         "kind": "OBSERVATION",
         "anchor": "dz/Comparison/bill-amended-adopted",
-        "revision": "data/derived/ziurs-bill-vs-adopted.csv; data/derived/ziurs-amended-vs-adopted.csv; evidence/ziurs-changes-in-procedure.csv",
+        "revision": "data/derived/ziurs-bill-vs-adopted.csv; data/derived/ziurs-amended-vs-adopted.csv",
         "provenance": { "source": "dz/Document/dz-15x-2839512cd88e-1", "method": "EXTRACTED", "capturedAt": "2026-11-30T09:00:49Z" },
         "excerpt": "Primerjava predloga, dopolnjenega predloga in sprejetega besedila po členih (tools/compare-bill.mjs, branje parov). Razlike dopolnjen predlog → sprejeto: 55., 63. člen; redakcijska navodila v 4., 17., 26. členu, preverjena ob slikah str. 11, 13, 17 dopolnjenega predloga."
       },
@@ -181,14 +184,9 @@
         "excerpt": "Amandmaji, ki jih je sprejel odbor, so že vključeni v dopolnjen predlog, ki ima stara navodila in oštevilčenje s črkami; na seji DZ je bil sprejet le uskladitveni amandma, ki ureja samo 51. in 59. člen.",
         "enumeration": { "set": "amandmaji, sprejeti na seji odbora 7. 5. 2026 (poročilo, str. 5), in amandmaji, sprejeti na seji DZ 11. 5. 2026 (odprti podatki o glasovanjih)", "by": "TEXT" }
       },
-      {
-        "id": "E-STRUKTURA",
-        "kind": "OBSERVATION",
-        "anchor": "dz/Comparison/article-41-three-versions",
-        "revision": "evidence/structural-integrity.md",
-        "provenance": { "source": "dz/Document/dz-15x-e49ceb539fc7-1", "method": "EXTRACTED", "capturedAt": "2026-11-30T09:00:47Z" },
-        "excerpt": "Predlog str. 44–45 in dopolnjen predlog str. 22–23 (oboje ob slikah strani): znižana stopnja v 37. členu, kazenska določba v 38. členu s sklicem »(37. člen)«; sprejeto: 40. in 41. člen, sklic »(37. člen)«."
-      }
+      { "id": "E-41-PREDLOG", "kind": "OBSERVATION", "anchor": "dz/Bill/dz-15x-232cf9f433bc-1-str44", "revision": "dz-15x-232cf9f433bc-1", "provenance": { "source": "dz/Document/dz-15x-232cf9f433bc-1", "method": "EXTRACTED", "capturedAt": "2026-11-30T08:59:20Z" }, "excerpt": "Predlog, str. 44–45, preverjeno ob sliki strani: 37. člen (znižana stopnja DDV za energente); 38. člen (kazenske določbe), sklic »(37. člen)«." },
+      { "id": "E-41-DOPOLNJEN", "kind": "OBSERVATION", "anchor": "dz/Bill/dz-15x-e49ceb539fc7-1-str22", "revision": "dz-15x-e49ceb539fc7-1", "provenance": { "source": "dz/Document/dz-15x-e49ceb539fc7-1", "method": "EXTRACTED", "capturedAt": "2026-11-30T09:00:47Z" }, "excerpt": "Dopolnjen predlog, str. 22–23, preverjeno ob sliki strani: 37. člen (znižana stopnja DDV za energente); 38. člen (kazenske določbe), sklic »(37. člen)«; naslovi vstavljenih členov 27.a, 29.a, 33.a in 43.a na str. 17, 18, 21 in 24." },
+      { "id": "E-41-SPREJETO", "kind": "OBSERVATION", "anchor": "dz/Act/dz-15x-2839512cd88e-1-str16", "revision": "dz-15x-2839512cd88e-1", "provenance": { "source": "dz/Document/dz-15x-2839512cd88e-1", "method": "EXTRACTED", "capturedAt": "2026-11-30T09:00:49Z" }, "excerpt": "Sprejeto besedilo, str. 16, preverjeno ob sliki strani: 40. člen (znižana stopnja DDV za energente); 41. člen (kazenske določbe), prvi odstavek: »če DDV obračuna po nepravilni stopnji (37. člen)«; 37. člen spreminja 86. člen ZZVZZ (data/derived/ziurs-internal-references.csv)." }
     ],
     "bearings": [
       { "evidence": "E-PREDLOG-28", "proposition": "P-29-SEDMI", "stance": "SUPPORTS" },
@@ -198,9 +196,6 @@
       { "evidence": "E-POROCILO-ODLOCITVE", "proposition": "P-ODBOR-SPREJEL", "stance": "SUPPORTS", "note": "Poročilo je zapis odločitev odbora; seznam prepisan s strani 5, preverjene ob sliki." },
       { "evidence": "E-POROCILO-SEJA", "proposition": "P-ODBOR-GLASOVANJE", "stance": "SUPPORTS", "note": "Strani 4 in 6, prepoznano besedilo." },
       { "evidence": "E-POROCILO-SEJA", "proposition": "P-ZPS-NA-ODBORU", "stance": "SUPPORTS", "note": "Povzetek ZPS v poročilu odbora, ne besedilo ZPS same." },
-      { "evidence": "E-POROCILO-ODLOCITVE", "proposition": "P-IZVOR-18", "stance": "SUPPORTS", "note": "K členom predloga, ki so se vsebinsko spremenili, je odbor sprejel le amandmaje PS NSi, SLS, FOKUS in amandma Odbora k 45. členu." },
-      { "evidence": "E-PRIMERJAVA", "proposition": "P-IZVOR-18", "stance": "SUPPORTS", "note": "17 sprememb je že v dopolnjenem predlogu; sprememba 55. člena je nastala med dopolnjenim predlogom in sprejetim besedilom." },
-      { "evidence": "E-USKLADITVENI", "proposition": "P-IZVOR-18", "stance": "SUPPORTS", "note": "Uskladitveni amandma k 51. členu predloga, sprejeti 55. člen." },
       { "evidence": "E-PREGLED", "proposition": "P-ROKI", "stance": "SUPPORTS", "note": "Datumi vložitve; 12 vnosov brez prepoznanega datuma." },
       { "evidence": "E-POROCILO-SEJA", "proposition": "P-ROKI", "stance": "SUPPORTS", "note": "Začetek seje in čas elektronskega podpisa na strani 1, preverjeno ob sliki. Čas podpisa ni nujno čas, ko so poslanci prejeli poročilo." },
       { "evidence": "E-GLASOVANJA", "proposition": "P-ROKI", "stance": "SUPPORTS", "note": "Čas glasovanja o zakonu v celoti." },
@@ -230,7 +225,9 @@
       { "evidence": "E-PRIMERJAVA", "proposition": "P-PO-GLASOVANJU", "stance": "SUPPORTS", "note": "data/derived/ziurs-amended-vs-adopted.csv in slike strani 11, 13, 17." },
       { "evidence": "E-USKLADITVENI", "proposition": "P-PO-GLASOVANJU", "stance": "SUPPORTS", "note": "Razlika v 55. in 63. členu ustreza uskladitvenemu amandmaju." },
       { "evidence": "E-ISKANJE-REDAKCIJA", "proposition": "P-NI-GLASOVANO", "stance": "SUPPORTS", "note": "Iskanje po vseh sprejetih amandmajih obeh sej." },
-      { "evidence": "E-STRUKTURA", "proposition": "P-41-PRESTEVILCENJE", "stance": "SUPPORTS", "note": "evidence/structural-integrity.md." }
+      { "evidence": "E-41-PREDLOG", "proposition": "P-41-PREDLOG", "stance": "SUPPORTS" },
+      { "evidence": "E-41-DOPOLNJEN", "proposition": "P-41-DOPOLNJEN", "stance": "SUPPORTS" },
+      { "evidence": "E-41-SPREJETO", "proposition": "P-41-SPREJETO", "stance": "SUPPORTS" }
     ]
   },
   "scopes": {
@@ -260,14 +257,17 @@
     "P-ENERGENTI-LAHKO": "TARGET",
     "P-PO-GLASOVANJU": "TARGET",
     "P-NI-GLASOVANO": "TARGET",
-    "P-41-PRESTEVILCENJE": "TARGET"
+    "P-41-PRESTEVILCENJE": "TARGET",
+    "P-41-PREDLOG": "TARGET",
+    "P-41-DOPOLNJEN": "TARGET",
+    "P-41-SPREJETO": "TARGET"
   },
   "questions": [
     { "id": "Q-132", "text": "Ali delavcu, ki mu pogodba o zaposlitvi preneha po samem zakonu po novem 119.a členu ZDR-1, pripada odpravnina po 132. členu ZDR-1, ali je ta člen vezan na upokojitev, ki se ob takem prenehanju ne zgodi nujno?", "about": ["P-132-VELJA", "Odpravnina132", "ZDR119a"], "settledBy": "veljavno besedilo ZDR-1 in strokovnjak za delovno pravo; dokončno delovno sodišče", "exposedBy": ["E-ZPS", "E-NSI-132"] },
     { "id": "Q-ZGOS", "text": "Ali je začasna neuporaba že uporabljanega ZGos-1 z vrnitvijo k prejšnjemu zakonu skladna z načeloma pravne varnosti in zaupanja v pravo (2. člen Ustave)?", "about": ["ZGos1", "P-ZPS-ZGOS", "P-ZGOS-JEDRO"], "settledBy": "ustavnopravni strokovnjak; dokončno Ustavno sodišče", "exposedBy": ["E-ZPS"] },
     { "id": "Q-KAPICA", "text": "V katerih zakonih o socialnih zavarovanjih nastane neskladje med omejeno osnovo za prispevke in osnovo za odmero pravic, in kdo bo neskladje razreševal?", "about": ["Kapica", "P-ZPS-KAPICA"], "settledBy": "ZPIZ, ZZZS, Zavod za zaposlovanje, FURS in pristojna ministrstva; veljavna besedila prizadetih zakonov", "exposedBy": ["E-ZPS"] },
     { "id": "Q-REDAKCIJA", "text": "Kdo je pripravil redakcijske spremembe in preštevilčenje po zadnjem glasovanju, na kateri podlagi Poslovnika in ali jih je kdo pregledal pred pošiljanjem besedila Državnemu svetu?", "about": ["PripravaBesedila", "P-NI-GLASOVANO", "P-41-PRESTEVILCENJE"], "settledBy": "Poslovnik Državnega zbora; služba DZ, ki je pripravila besedilo (ZPS ali sektor za zakonodajo)", "exposedBy": ["E-PRIMERJAVA", "E-ISKANJE-REDAKCIJA"] },
-    { "id": "Q-41-UCINEK", "text": "Kakšen je pravni učinek kazenske določbe, katere sklic kaže na člen, ki ne ureja stopnje DDV, in ali bo sklic v objavljenem besedilu popravljen?", "about": ["Kazen41", "P-41-PRESTEVILCENJE"], "settledBy": "strokovnjak za prekrškovno pravo; objava zakona v Uradnem listu", "exposedBy": ["E-STRUKTURA"] },
+    { "id": "Q-41-UCINEK", "text": "Kakšen je pravni učinek kazenske določbe, katere sklic kaže na člen, ki ne ureja stopnje DDV, in ali bo sklic v objavljenem besedilu popravljen?", "about": ["Kazen41", "P-41-PRESTEVILCENJE"], "settledBy": "strokovnjak za prekrškovno pravo; objava zakona v Uradnem listu", "exposedBy": ["E-41-SPREJETO"] },
     { "id": "Q-OCENA-AMANDMAJEV", "text": "Ali so amandmaji z največjimi vsebinskimi spremembami (115.a člen ZPIZ-2, 119.a člen ZDR-1, DDV za energente) imeli oceno finančnih ali drugih posledic, in ali sta jo Vlada ali ZPS pred glasovanjem presodili?", "about": ["Amandma", "P-IZVOR-18"], "settledBy": "celotne obrazložitve amandmajev; magnetogram seje odbora 7. 5. 2026", "exposedBy": ["E-NSI-AMANDMAJI", "E-POROCILO-SEJA"] }
   ],
   "procedures": [
@@ -282,8 +282,12 @@
     { "procedure": "V-IZVOR", "evidence": "E-PRIMERJAVA" },
     { "procedure": "V-ZPS", "evidence": "E-ZPS" }
   ],
+  "analyses": [
+    { "proposition": "P-IZVOR-18", "premises": ["P-ODBOR-SPREJEL", "P-SEJA-DZ", "P-PO-GLASOVANJU"], "rationale": "Analitikova razvrstitev: prva primerjava predloga in sprejetega besedila po členih (tools/compare-bill.mjs, branje parov) je kot vsebinsko spremenjenih označila 18 členov predloga (evidence/ziurs-changes-in-procedure.csv); razvrstitev, kaj je vsebinska sprememba, je lastna presoja, ne dejstvo iz vira. Vsako od teh sprememb smo pripisali amandmaju, ki ga je sprejel odbor (P-ODBOR-SPREJEL: amandmaji PS NSi, SLS, FOKUS in amandma Odbora k 45. členu), ali uskladitvenemu amandmaju na seji DZ (P-SEJA-DZ). 17 sprememb je že v dopolnjenem predlogu, sprememba 55. člena je nastala med dopolnjenim predlogom in sprejetim besedilom (P-PO-GLASOVANJU). Predpostavka: druga pot v besedilo ni obstajala; poleg amandmajev se je besedilo po glasovanju spremenilo le redakcijsko (P-NI-GLASOVANO). Omejitev: pozneje je bila najdena še devetnajsta sprememba (29. člen), ki je prva primerjava ni označila; sklep velja za 18, ki jih navaja." },
+    { "proposition": "P-41-PRESTEVILCENJE", "premises": ["P-41-PREDLOG", "P-41-DOPOLNJEN", "P-41-SPREJETO", "P-NI-GLASOVANO"], "rationale": "Analitikov sklep iz treh različic besedila: v predlogu in dopolnjenem predlogu sklic »(37. člen)« kaže na člen z znižano stopnjo DDV za energente; v sprejetem besedilu je ta člen 40., sklic pa je ostal »(37. člen)« in zdaj kaže na spremembo ZZVZZ. Ker se je v vmesnem času spremenilo le oštevilčenje (vstavljeni členi s črko so dobili zaporedne številke) in ker preštevilčenje ni bilo predmet nobenega amandmaja (P-NI-GLASOVANO), sklepamo, da je sklic postal napačen ob preštevilčenju pri pripravi sprejetega besedila. Dokumenta, ki bi preštevilčenje opisal, nismo našli (Q-REDAKCIJA); pravni učinek napačnega sklica je odprt (Q-41-UCINEK)." }
+  ],
   "answer": [
-    { "proposition": "P-IZVOR-18" },
+    { "proposition": "P-IZVOR-18", "qualification": "ANALYST_INFERENCE" },
     { "proposition": "P-29-SEDMI" },
     { "proposition": "P-ODBOR-SPREJEL" },
     { "proposition": "P-ODBOR-GLASOVANJE" },
@@ -309,6 +313,6 @@
     { "proposition": "P-ENERGENTI-LAHKO" },
     { "proposition": "P-PO-GLASOVANJU" },
     { "proposition": "P-NI-GLASOVANO", "qualification": "INFERRED_FROM_SEARCH" },
-    { "proposition": "P-41-PRESTEVILCENJE" }
+    { "proposition": "P-41-PRESTEVILCENJE", "qualification": "ANALYST_INFERENCE" }
   ]
 }

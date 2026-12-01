@@ -27,7 +27,9 @@ Vsaka točka je trditev iz zapisa preiskave; v oklepaju je njena oznaka.
 je v besedilo prišlo z amandmaji: 16 z amandmaji PS NSi, SLS, FOKUS, ki jih je sprejel
 odbor, ena z amandmajem Odbora k 45. členu predloga (rok za priglasitev normiranih
 odhodkov, če zakon začne veljati po 15. juniju 2026) in ena z uskladitvenim amandmajem
-na seji DZ (začetek uporabe sprememb ZDOsk-1). (`P-IZVOR-18`)
+na seji DZ (začetek uporabe sprememb ZDOsk-1). To je naš sklep: kaj je vsebinska sprememba, je naša
+razvrstitev, pripis amandmajem pa sloni na odločitvah odbora in DZ (`P-IZVOR-18`, v preiskavi analitični
+sklep).
 
 **Odbor.** Odbor je 7. 5. 2026 sprejel vse amandmaje PS NSi, SLS, FOKUS in nobenega od
 amandmajev PS Svoboda, SD in Levica Vesna (`P-ODBOR-SPREJEL`). O členih je glasoval z 9
@@ -92,8 +94,9 @@ Sprejeto besedilo se od dopolnjenega predloga, kot ga je pripravil odbor, ne raz
 samo za uskladitveni amandma. Spremenjena so še redakcijska navodila v 4., 17. in
 26. členu (na primer »se črtajo vse ponovitve besedila« → »se črtata besedi«) in členi so
 preštevilčeni od 1 do 63 (`P-PO-GLASOVANJU`). Nobena od teh sprememb ni v amandmaju, o
-katerem sta glasovala odbor ali DZ (`P-NI-GLASOVANO`). V istem koraku je nastal napačen
-sklic v 41. členu ([strukturna celovitost](structural-integrity.md), `P-41-PRESTEVILCENJE`).
+katerem sta glasovala odbor ali DZ (`P-NI-GLASOVANO`). Sklepamo, da je v istem koraku nastal
+napačen sklic v 41. členu ([strukturna celovitost](structural-integrity.md), `P-41-PRESTEVILCENJE`,
+v preiskavi analitični sklep iz treh različic besedila).
 
 Redakcijski popravki po glasovanju so lahko običajna in dovoljena praksa. Po 141. členu PoDZ-1,
 tretji odstavek, »Na podlagi odločitev državnega zbora pripravi zakonodajno-pravna služba končno

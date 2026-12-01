@@ -127,6 +127,18 @@ stated purpose and amounts, the Government's amounts, both checked on page image
 conclusion that the amendment addresses the same problem is an analyst conclusion; whether the
 explanation was copied from the opinion or from a common source is left open in the rationale. Chained and mixed-scope analysis is not available (upstream Q62).
 
+**Missed at the re-pin, found by independent review v3 (Gemini P2-1).** The amendment inquiry held two
+more conclusions of ours shown as demonstrated by a source. `P-41-PRESTEVILCENJE` (the article 41
+reference became wrong when the adopted text was renumbered) rested on one record, `E-STRUKTURA`,
+whose revision was our own register file; the register itself calls it our inference from three texts.
+`P-IZVOR-18` (all 18 substantive changes came in by amendments) rested partly on `E-PRIMERJAVA`, whose
+revision included our own classification of the changes. Both are now analyses: the three versions of
+article 41 are separate premises with their own page-image records, the origin of the changes rests on
+the committee's and the Assembly's decisions, and the classification is named in the rationale as our
+judgement. The rule we had applied, that a comparison checked by a script is an observation, was right
+for identical or changed text, but not for what we concluded from it. All three inquiries now mark every
+conclusion of ours that we know of; validation still does not check that any of them follows.
+
 **Status, 30 November 2026.** Open; not sent upstream.
 
 **Problem.** `AGENTS.md` keeps verified facts and our own analytical conclusions apart.
