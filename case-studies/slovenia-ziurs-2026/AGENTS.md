@@ -175,7 +175,9 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   and given a fresh-context adversarial review (`evidence/reviews/2026-12-01-consolidation-review.md`;
   17 findings, all applied); no hypothesis verdict changed. Independent review of version 4 (candidate
   59ae89c) prepared in `docs/reviews/ziurs-research-v4/` (brief and identical prompt for Codex and Gemini;
-  each writes only to its own subfolder). Next: the referendum result (6 December). 4za.si became reachable later on 1 December 2026 and was
+  each writes only to its own subfolder). The owner chose one review: only Codex reviewed v4 (no P1, 8 new
+  findings, all held, N7 in part), corrected in commits 214d71c to bd6cbef with a response table in
+  `docs/reviews/ziurs-research-v4/response.md`. A fifth review is the owner's decision. Next: the referendum result (6 December). 4za.si became reachable later on 1 December 2026 and was
   captured (SDS named as sponsor; 12 claim rows from its section on the act, none contradicted; two rows
   from its consultative-referendum section were removed after review v4: `evidence/supporters-material.md`).
 - semantic-core re-pinned to 655e82e (PR #3) on 1 December 2026. `P-PRAG-SPREMENJEN` in
