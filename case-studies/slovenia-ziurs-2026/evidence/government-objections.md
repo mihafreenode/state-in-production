@@ -6,14 +6,17 @@ committee session. No amendment rationale names the Government's opinion, wherea
 cite the Legislative Service. Most of the Government's objections are not reflected in the
 adopted text: the rental-income rates, the contribution cap, the ex lege termination of
 employment at pension age, sugar on the reduced-VAT list, and the suspension of the
-hospitality act all remain. Four changes run in the direction of a specific Government
-objection without citing it:
+hospitality act all remain, and so does the full pension while working ("dual status"). Five
+changes run in the direction of a specific Government objection without citing it:
 - the energy VAT cut became a Government decision;
 - the new rule on service contracts now applies to a provider's own employees;
 - fixed-term continuation was removed from the termination rule;
 - the amendment to the minimum contribution base for the self-employed and farmers
   repeats the Government's argument about farmers insured for narrower rights, with the
-  same legal references.
+  same legal references;
+- the Government said full dual status would require the more favourable valuation of
+  service after 40 years to be regulated or abolished; an amendment added that service
+  during the 100 % payment does not count for it (traced on 1 December 2026).
 
 That last amendment also produced a potential defect. Its rationale assumes a base of 45 %
 of the *monthly* minimum wage and gives an example of EUR 666.85. The adopted text says "at
@@ -49,6 +52,7 @@ sprememb; napaka prepoznave bi lahko skrila kakšno omembo (`P-NI-SKLICA`).
 | prenehanje pogodbe po samem zakonu nasprotuje Konvenciji MOD št. 158 in MESL; nadaljevanje za določen čas nasprotuje ZDR-1 (31–33) | prenehanje po samem zakonu je ostalo; nadaljevanje »za določen ali nedoločen čas« je črtano | `P-VLADA-119A`, `P-119A-SPREJETO` |
 | osnova 45 % minimalne letne plače, preračunane na mesec, je nejasna in neizvedljiva; kmetom z ožjim obsegom pravic bi se prispevki zvišali (27–28) | dodana beseda »največ«, črtano »preračunane na mesec«; glej spodaj | `P-VLADA-145A-MESEC`, `P-VLADA-145A-KMETJE`, `P-145A-*` |
 | prispevek za dolgotrajno oskrbo: predlog le prenese plačilo na ZPIZ in breme na proračun (30) | od pokojnin se prispevek ne obračunava in ne plačuje, ZPIZ nima obveznosti | `P-VLADA-DOSK`, `P-DOSK-SPREJETO` |
+| dvojni status ni sistemsko celovit: ob polnem dvojnem statusu je treba urediti ali ukiniti ugodnejše vrednotenje dobe po 40 letih; Vlada predlogu nasprotuje (21–22) | dvojni status je ostal; nov deveti odstavek 115.a člena: čas zavarovanja med izplačilom 100 % pokojnine se ne upošteva za ugodnejše vrednotenje (str. 8); obrazložitev amandmaja (str. 5) Vlade ne navaja | `P-VLADA-DVOJNI`, `P-VLADA-DVOJNI-NASPROTUJE`, `P-DVOJNI-SPREJETO`, `P-DVOJNI-AMANDMA-NAMEN` |
 | sladkor ne sodi na seznam živil z nižjo stopnjo (37) | »beli sladkor« je ostal | `P-VLADA-SLADKOR`, `P-SLADKOR-OSTAL` |
 | DDV za energente le ciljno, začasno in pogojno (38–39) | uporaba je prepuščena sklepu Vlade, največ 9 mesecev; obrazložitev navaja nepredvidljivost trga | `P-VLADA-ENERGENTI`, `P-ENERGENTI-POOBLASTILO` |
 | podjemne pogodbe z lastnimi zaposlenimi so manj regulirane (43) | pogoji za podjemne pogodbe veljajo tudi za lastne zaposlene; obrazložitev: »ohranjajo varovalke« | `P-VLADA-53C`, `P-53C-LASTNI` |
@@ -56,7 +60,7 @@ sprememb; napaka prepoznave bi lahko skrila kakšno omembo (`P-NI-SKLICA`).
 | začasna neuporaba ZGos-1 povzroča negotovost in zamuja izvajanje uredbe EU (47–51) | neuporaba je ostala | `P-VLADA-ZGOS` |
 
 Tabela ni popolna. Ugovori o fiskalnih posledicah, o zavezah iz načrta za okrevanje in
-odpornost, o dvojnem statusu v ZPIZ-2 in o drugih členih ZZDej niso izsledeni posamično.
+odpornost in o drugih členih ZZDej niso izsledeni posamično (dvojni status je izsleden 1. 12. 2026).
 Za te člene popis sprememb ne kaže vsebinske razlike, ki bi jih lahko povezala z ugovorom.
 
 »Ostalo« pomeni, da se besedilo v tej točki ni spremenilo. »V smeri ugovora« pomeni le,
@@ -126,7 +130,7 @@ Stavek, ki ga je Vlada označila za jezikovno neustreznega, je v spremenjeni obl
 
 ## Česa še ni
 
-- **Neizsledeni ugovori Vlade:** posamično niso izsledeni ugovori o dvojnem statusu,
+- **Neizsledeni ugovori Vlade:** posamično niso izsledeni ugovori o
   normiranih odhodkih na splošno, prispevku za dolgotrajno oskrbo pri popoldanskem s.p. in
   drugih členih ZZDej in ZDIUPZ.
 - **Fiskalne ocene:** ocen Vlade nismo preverjali. Ocena izpada prihodkov je Vladina

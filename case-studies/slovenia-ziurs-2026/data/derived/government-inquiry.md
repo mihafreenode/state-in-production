@@ -23,6 +23,8 @@ Vse trditve poizvedbe z dokaznim statusom in izvorom dokazov. Dokazni status se 
 | `P-145A-SPREJETO` | PREDMET | Sprejeti 145.a člen ZPIZ-2 določa, da se zavarovalna osnova »določi največ v višini 45 % minimalne letne plače«. | IZKAZANO | PREDMET | PREDMET |
 | `P-53C-LASTNI` | PREDMET | Sprejeti 53.c člen ZZDej določa, da pogoji za podjemno pogodbo z drugim zdravstvenim delavcem oziroma sodelavcem veljajo tudi za lastne zaposlene; obrazložitev amandmaja to utemeljuje z ohranjanjem varovalk. | IZKAZANO | PREDMET | PREDMET |
 | `P-DOSK-SPREJETO` | PREDMET | Sprejeti 22. člen določa, da se od pokojnin prispevek za dolgotrajno oskrbo ne obračunava in ne plačuje ter da ZPIZ nima obveznosti obračunavanja, odtegovanja ali poročanja o tem prispevku; obrazložitev amandmaja navaja, da se prispevek ne plačuje iz sredstev ZPIZ. | IZKAZANO | PREDMET | PREDMET |
+| `P-DVOJNI-AMANDMA-NAMEN` | PREDMET | Obrazložitev amandmaja PS NSi, SLS, FOKUS k 19. členu deveti odstavek utemeljuje s tem, da se pokojninska doba po izpolnitvi pogojev ne vrednoti ugodneje, temveč po splošni odmeri; na mnenje Vlade se ne sklicuje. | IZKAZANO | PREDMET | PREDMET |
+| `P-DVOJNI-SPREJETO` | PREDMET | Sprejeti 115.a člen ZPIZ-2 v devetem odstavku določa, da se čas zavarovanja med izplačilom 100 % pokojnine ne upošteva za ugodnejše vrednotenje pokojninske dobe po drugem in dvanajstem odstavku 37. člena ZPIZ-2 in po prehodnih določbah novel iz let 2019 in 2025; dvojni status je v sprejetem besedilu ostal. | IZKAZANO | PREDMET | PREDMET |
 | `P-ENERGENTI-POOBLASTILO` | PREDMET | Sprejeti 40. člen uporabo znižane stopnje DDV za energente prepušča sklepu Vlade za enkratno obdobje največ 9 mesecev; obrazložitev amandmaja to utemeljuje z nepredvidljivostjo trga in cen energentov. | IZKAZANO | PREDMET | PREDMET |
 | `P-KAPICA-ENAKA` | PREDMET | Člen o kapici (novi 6.a člen ZPSV) je v sprejetem besedilu enak kot v predlogu. | IZKAZANO | PREDMET | PREDMET |
 | `P-NAJEM-OSTALO` | PREDMET | Sprejeti 4. člen ohranja stopnji 15 % in 5 % ter vezavo 5-odstotne stopnje na 114. člen ZDoh-2; v primerjavi s predlogom je spremenjen le pogoj glede stanovanjske hiše. | IZKAZANO | PREDMET | PREDMET |
@@ -41,6 +43,8 @@ Vse trditve poizvedbe z dokaznim statusom in izvorom dokazov. Dokazni status se 
 | `P-VLADA-145A-ZNESKI` | PREDMET | Vlada v mnenju navaja, da kmetje, zavarovani za ožji obseg pravic, plačujejo prispevke od osnove 398,15 oziroma 761,67 eura (prispevka 61,71 in 118,06 eura), ki se usklajuje s stopnjami rasti minimalne plače. | IZKAZANO | PREDMET | PREDMET |
 | `P-VLADA-53C` | PREDMET | Vlada je med varovalkami, ki jih opušča novi 53.c člen ZZDej, navedla, da je sklepanje podjemnih pogodb z lastnimi zaposlenimi manj regulirano. | IZKAZANO | PREDMET | PREDMET |
 | `P-VLADA-DOSK` | PREDMET | Vlada je ocenila, da predlog pri upokojencih spreminja le zavezanca za prispevek za dolgotrajno oskrbo, tako da bi ZPIZ za upokojenca plačeval dva prispevka, s čimer se breme prenaša na državni proračun. | IZKAZANO | PREDMET | PREDMET |
+| `P-VLADA-DVOJNI` | PREDMET | Vlada je opozorila, da ureditev dvojnega statusa v predlogu ni sistemsko celovita, ker ob uvedbi polnega dvojnega statusa ne uredi ali ne ukine ugodnejšega vrednotenja pokojninske dobe po dopolnitvi 40 let. | IZKAZANO | PREDMET | PREDMET |
+| `P-VLADA-DVOJNI-NASPROTUJE` | PREDMET | Vlada je predlogom, vezanim na polni dvojni status in prenehanje pogodbe o zaposlitvi po samem zakonu, nasprotovala in jih ocenila kot neprimerne za nadaljnjo obravnavo. | IZKAZANO | PREDMET | PREDMET |
 | `P-VLADA-ENERGENTI` | PREDMET | Vlada je zapisala, da je ukrep znižanja DDV za energente smiselno uporabiti ciljno, začasno in pogojno, praviloma šele ob bistvenem in dolgoročnem poslabšanju razmer, in ukrepa v tistem trenutku ni podprla. | IZKAZANO | PREDMET | PREDMET |
 | `P-VLADA-KAPICA` | PREDMET | Vlada je predlagani obliki razvojne kapice nasprotovala, med drugim zaradi podnormiranosti, težav z izvedljivostjo, vpliva na finančno vzdržnost socialnih zavarovanj in sistemsko neustrezne umestitve v ZPSV. | IZKAZANO | PREDMET | PREDMET |
 | `P-VLADA-NA-ODBORU` | PREDMET | Po poročilu odbora so pisno mnenje Vlade na seji odbora dodatno predstavili minister za finance, ministrica za kmetijstvo, gozdarstvo in prehrano ter državni sekretarji in državna sekretarka. | IZKAZANO | PREDMET | PREDMET |
@@ -69,6 +73,7 @@ Pojmi, na katere se nanašajo trditve:
 - Vlada Republike Slovenije, ki opravlja tekoče posle (Vlada)
 - Prenehanje pogodbe o zaposlitvi po novem 119.a členu ZDR-1 (ZDR119a)
 - Začasna neuporaba ZGos-1 (ZGos1)
+- Dvojni status in izplačilo 100 % pokojnine, novi 115.a člen ZPIZ-2 (ZPIZ115a)
 - Najnižja osnova za samozaposlene in kmete, novi 145.a člen ZPIZ-2 (ZPIZ145a)
 - Zakonodajno-pravna služba DZ (ZPS)
 - Podjemne pogodbe, novi 53.c člen ZZDej (ZZDej53c)
@@ -137,6 +142,8 @@ Nobena sistemska vloga ni pripisana: ZNANJE.
 
 Vloge: dz, ul.
 
+- `E-AMANDMA-19` OPAZOVANJE dz/Amendment/dz-15x-37343fba1187-1-k19 @ dz-15x-37343fba1187-1 -- Str. 5, preverjeno ob sliki strani: novi deveti odstavek 115.a člena; obrazložitev: »Poleg tega se ureja tudi vprašanje ugodnejšega vrednotenja pokojninske dobe v primeru nadaljevanja z delom po izpolnitvi pogojev za starostno pokojnino, in sicer se takšna pokojninska doba ne vrednoti ugodneje, temveč se upošteva splošna odmera.« Obrazložitev Vlade ne omenja.
+  - izvor: dz/Document/dz-15x-37343fba1187-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:08.000Z
 - `E-AMANDMA-21` OPAZOVANJE dz/Amendment/dz-15x-37343fba1187-1-k21 @ dz-15x-37343fba1187-1 -- Str. 6, preverjeno ob sliki strani: »V 21. členu se v novem 145.a členu v prvem odstavku za besedo »določi« doda beseda »največ«. Besedilo »v Republiki Sloveniji, veljavne v tekočem davčnem letu, preračunane na mesec« se črta.« Obrazložitev: kmetje po 407. členu ZPIZ-2 in 7. členu prehodnih in končnih določb ZPIZ-2A; »bi plačevali prispevke od osnove v višini 666,85 eurov«; »se črta, saj zadošča dikcija »v višini 45 % minimalne plače««.
   - izvor: dz/Document/dz-15x-37343fba1187-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:08.000Z
 - `E-AMANDMAJI` OPAZOVANJE dz/Amendment/dz-15x-37343fba1187-1 @ dz-15x-37343fba1187-1 -- Amandmaji PS NSi, SLS, FOKUS z obrazložitvami, prepoznano besedilo: k 2. členu nov štirinajsti odstavek, »sledi mnenju ZPS k 8. členu ter odločitvi Ustavnega sodišča RS, št. U-I-43/24-17«; k 22. členu »da se ta prispevek ne plačuje iz sredstev ZPIZ«; k 32. členu pogoji za lastne zaposlene, »S tem se ohranjajo varovalke«; k 37. členu pooblastilo Vladi zaradi nepredvidljivosti trga in cen energentov; k 42. členu »(Uradni list RS, št. 321/26)«.
@@ -261,6 +268,22 @@ Odgovori ponovijo kanonične trditve, njihove izpeljane opredelitve pa so prikaz
   - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
   - izkazuje: E-AMANDMAJI, E-SPREJETO
   - prebrano pri dz
+- `P-VLADA-DVOJNI` Kanonična trditev: Vlada je opozorila, da ureditev dvojnega statusa v predlogu ni sistemsko celovita, ker ob uvedbi polnega dvojnega statusa ne uredi ali ne ukine ugodnejšega vrednotenja pokojninske dobe po dopolnitvi 40 let.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-VLADA
+  - prebrano pri dz
+- `P-VLADA-DVOJNI-NASPROTUJE` Kanonična trditev: Vlada je predlogom, vezanim na polni dvojni status in prenehanje pogodbe o zaposlitvi po samem zakonu, nasprotovala in jih ocenila kot neprimerne za nadaljnjo obravnavo.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-VLADA
+  - prebrano pri dz
+- `P-DVOJNI-SPREJETO` Kanonična trditev: Sprejeti 115.a člen ZPIZ-2 v devetem odstavku določa, da se čas zavarovanja med izplačilom 100 % pokojnine ne upošteva za ugodnejše vrednotenje pokojninske dobe po drugem in dvanajstem odstavku 37. člena ZPIZ-2 in po prehodnih določbah novel iz let 2019 in 2025; dvojni status je v sprejetem besedilu ostal.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-AMANDMA-19, E-SPREJETO
+  - prebrano pri dz
+- `P-DVOJNI-AMANDMA-NAMEN` Kanonična trditev: Obrazložitev amandmaja PS NSi, SLS, FOKUS k 19. členu deveti odstavek utemeljuje s tem, da se pokojninska doba po izpolnitvi pogojev ne vrednoti ugodneje, temveč po splošni odmeri; na mnenje Vlade se ne sklicuje.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-AMANDMA-19
+  - prebrano pri dz
 - `P-VLADA-NAMENOMA` Kanonična trditev: Vlada je opozorila, da je dikcija »če povzročena škoda ni nastala namenoma« neustrezna, ker se namen lahko nanaša le na ravnanje povzročitelja, ne na škodo.
   - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
   - izkazuje: E-VLADA
@@ -357,6 +380,11 @@ Izjava v odgovoru, trditev, ki jo izraža, njena podlaga, pripadajoči dokazi z 
 | Kanonična trditev: Vlada je med varovalkami, ki jih opušča novi 53.c člen ZZDej, navedla, da je sklepanje podjemnih pogodb z lastnimi zaposlenimi manj regulirano. |  | `P-VLADA-53C` | PREDMET | E-VLADA (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJE PRIDOBI DOKAZE |  |
 | Kanonična trditev: Sprejeti 53.c člen ZZDej določa, da pogoji za podjemno pogodbo z drugim zdravstvenim delavcem oziroma sodelavcem veljajo tudi za lastne zaposlene; obrazložitev amandmaja to utemeljuje z ohranjanjem varovalk. |  | `P-53C-LASTNI` | PREDMET | E-SPREJETO (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE |  |
 | Kanonična trditev: Sprejeti 53.c člen ZZDej določa, da pogoji za podjemno pogodbo z drugim zdravstvenim delavcem oziroma sodelavcem veljajo tudi za lastne zaposlene; obrazložitev amandmaja to utemeljuje z ohranjanjem varovalk. |  | `P-53C-LASTNI` | PREDMET | E-AMANDMAJI (PREDMET, OPAZOVANJE, izkazuje) |  |  |
+| Kanonična trditev: Vlada je opozorila, da ureditev dvojnega statusa v predlogu ni sistemsko celovita, ker ob uvedbi polnega dvojnega statusa ne uredi ali ne ukine ugodnejšega vrednotenja pokojninske dobe po dopolnitvi 40 let. |  | `P-VLADA-DVOJNI` | PREDMET | E-VLADA (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Vlada je predlogom, vezanim na polni dvojni status in prenehanje pogodbe o zaposlitvi po samem zakonu, nasprotovala in jih ocenila kot neprimerne za nadaljnjo obravnavo. |  | `P-VLADA-DVOJNI-NASPROTUJE` | PREDMET | E-VLADA (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Sprejeti 115.a člen ZPIZ-2 v devetem odstavku določa, da se čas zavarovanja med izplačilom 100 % pokojnine ne upošteva za ugodnejše vrednotenje pokojninske dobe po drugem in dvanajstem odstavku 37. člena ZPIZ-2 in po prehodnih določbah novel iz let 2019 in 2025; dvojni status je v sprejetem besedilu ostal. |  | `P-DVOJNI-SPREJETO` | PREDMET | E-SPREJETO (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Sprejeti 115.a člen ZPIZ-2 v devetem odstavku določa, da se čas zavarovanja med izplačilom 100 % pokojnine ne upošteva za ugodnejše vrednotenje pokojninske dobe po drugem in dvanajstem odstavku 37. člena ZPIZ-2 in po prehodnih določbah novel iz let 2019 in 2025; dvojni status je v sprejetem besedilu ostal. |  | `P-DVOJNI-SPREJETO` | PREDMET | E-AMANDMA-19 (PREDMET, OPAZOVANJE, izkazuje) |  |  |
+| Kanonična trditev: Obrazložitev amandmaja PS NSi, SLS, FOKUS k 19. členu deveti odstavek utemeljuje s tem, da se pokojninska doba po izpolnitvi pogojev ne vrednoti ugodneje, temveč po splošni odmeri; na mnenje Vlade se ne sklicuje. |  | `P-DVOJNI-AMANDMA-NAMEN` | PREDMET | E-AMANDMA-19 (PREDMET, OPAZOVANJE, izkazuje) |  |  |
 | Kanonična trditev: Vlada je opozorila, da je dikcija »če povzročena škoda ni nastala namenoma« neustrezna, ker se namen lahko nanaša le na ravnanje povzročitelja, ne na škodo. |  | `P-VLADA-NAMENOMA` | PREDMET | E-VLADA (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJE PRIDOBI DOKAZE |  |
 | Kanonična trditev: Sprejeti 38. člen v prvem odstavku 87. člena ZZVZZ namen veže na ravnanje delodajalca, novi drugi odstavek pa se konča s stavkom »Če je povzročena škoda nastala namenoma, jo v celoti povrne delodajalec.« |  | `P-NAMENOMA-SPREJETO` | PREDMET | E-SPREJETO (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE |  |
 | Kanonična trditev: Vlada je znižanje stopnje dohodnine od najemnin na 15 % in 5-odstotno stopnjo za oddajo družinam z otrokom in mladim do 30. leta ocenila kot neprimerna, neučinkovita in ustavnopravno sporna. |  | `P-VLADA-NAJEM` | PREDMET | E-VLADA (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJE PRIDOBI DOKAZE |  |
@@ -404,4 +432,4 @@ P-145A-KMETJE-ODZIV: NEPODPRTO; podlaga SKLEPANJE: analitični sklep; premisam j
 
 Ustvarjeno iz zapisa poizvedbe z orodjem semantic-core. Če se ta stran in zapis razlikujeta, velja zapis; stran je treba znova ustvariti.
 
-Ustvarjeno iz modela `sha256:ae951796f998d32d57708f25721cc84898b5badbb2b0aa06823f3985c2f7ff0a` z orodjem nepripeto drevo semantic-core.
+Ustvarjeno iz modela `sha256:bcf4ba134761d01ebe94e19e2b090ac884ac50b60f6417e1fabd8dc3f29d30f6` z orodjem nepripeto drevo semantic-core.
