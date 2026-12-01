@@ -65,7 +65,7 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
 
 ## Status, 30 November 2026
 
-- 263 sources captured (127 at the first layer; 124 public): the complete National Assembly file (EPA 15-X), Official Gazette
+- 265 sources captured (127 at the first layer; 125 public): the complete National Assembly file (EPA 15-X), Official Gazette
   items (including the official consolidated ZPIZ-2 and ZPIZ-2O), the Constitutional Court decision, Fiscal Council analyses. `sources/README.md`
   lists what is still missing.
 - The adopted text is indexed article by article in `evidence/`. Its README lists five

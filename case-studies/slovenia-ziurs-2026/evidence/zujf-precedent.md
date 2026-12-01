@@ -13,7 +13,8 @@ It differed in two ways that matter here:
   continuation.
 
 ZIURS sets no severance. Its bill referred to severance under article 108 ZDR-1, and that reference was
-deleted.
+deleted. The 2017 public-sector pay act (ZUPPJS17, article 9) did the same again for those meeting the
+conditions in 2017, again with express severance, and applied the men's conditions to both sexes.
 
 In U-I-146/12 (14 November 2013) the Constitutional Court held the ZUJF scheme unconstitutional only
 for women who had not yet met the men's conditions, and otherwise consistent with the ban on age
@@ -33,7 +34,8 @@ a contract ends under 119.a, are legal questions the research does not settle.
 Stanje: 1. 12. 2026. Viri: `ul-2012-40-zujf` (Uradni list RS, št. 40/2012; 188. in 246. člen
 preverjena ob slikah strani 4249 ter 4254–4255), `usrs-u-i-146-12-odlocba` (javni vir), sodbe iz
 zbirke sodne prakse `sodnapraksa-vsrs-viii-ips-221-2015`, `sodnapraksa-vdss-pdp-741-2014` in
-`sodnapraksa-vsrs-viii-ips-65-2015` (zasebni korpus, razred 3; citirane po ECLI). Sled je izhajala iz
+`sodnapraksa-vsrs-viii-ips-65-2015` (zasebni korpus, razred 3; citirane po ECLI); ZUPPJS17:
+`ul-2016-88-zuppjs17` (9. člen, str. 13360, preverjen ob sliki strani) in `sodnapraksa-vdss-pdp-1049-2018`. Sled je izhajala iz
 kritičnega pregleda (`../report/critical-review.md`, »Domača primerljiva primera«), ki je zahteval,
 da se zakona in odločbe pred uporabo zajamejo.
 
@@ -47,6 +49,12 @@ da se zakona in odločbe pred uporabo zajamejo.
 | nadaljevanje | dogovor v dveh mesecih, s trajanjem | predlog delavca 90 dni prej; delodajalec sprejme, molči 30 dni ali obrazloženo nasprotuje |
 | podatki | »Delodajalec lahko z namenom ugotavljanja izpolnjevanja pogojev … pridobi podatke iz zbirk Zavoda za pokojninsko in invalidsko zavarovanje Slovenije« | »Delodajalec lahko z namenom ugotavljanja izpolnjevanja pogojev … pridobi podatke iz zbirk Zavoda za pokojninsko in invalidsko zavarovanje Slovenije« |
 | odpravnina | dve povprečni mesečni plači (ali dve zadnji plači, če je ugodneje); tri po dogovorjenem nadaljevanju | ni določena; predlog je napotil na 108. člen ZDR-1, sprejeto besedilo ne (`P-108-CRTANO`) |
+
+ZUPPJS17, 9. člen (`ul-2016-88-zuppjs17`, str. 13360), je enak vzorec ponovil za javne uslužbence, ki bi
+pogoje izpolnili v letu 2017: pogodba preneha najkasneje v enem letu po izpolnitvi pogojev; kdor se v tem
+letu upokoji, dobi odpravnino treh povprečnih plač, komur pogodba preneha s sklepom, dveh; delodajalec
+pridobi podatke iz zbirk ZPIZ. Za sprožilec je določil pogoje »za moške« za oba spola (»Javnemu uslužbencu
+(moški in ženska)«).
 
 ZUJF: `ul-2012-40-zujf`, str. 4249 (188. člen; 246. člen enako za tiste, ki so pogoje izpolnjevali ob
 uveljavitvi, str. 4254–4255). ZIURS: sprejeto besedilo, str. 10–11 (`dz-15x-2839512cd88e-1`, preverjeno
@@ -79,11 +87,14 @@ Iz obrazložitve (točke so točke obrazložitve, strani so strani PDF; 68. toč
   mogoče enačiti z odpravninami po drugih predpisih, »gre za posebno ureditev«.
 - VSRS VIII Ips 65/2015: sodišča so se pri presoji oprla na odločbo Ustavnega sodišča in na Direktivo
   2000/78/ES.
+- VDSS Pdp 1049/2018 (ECLI:SI:VDSS:2019:PDP.1049.2018): 9. člen ZUPPJS17 je »nov način prenehanja
+  zaposlitve javnega uslužbenca v smislu določbe 7. alineje 77. člena« ZDR-1; sodišče se je sklicevalo
+  na U-I-146/12 kot presojo »v bistvenem podobne določbe«.
 
 ## Kaj iz tega sledi (lasten sklep, ne ugotovitev organa)
 
-- Ko je zakonodajalec leta 2012 uvedel prenehanje pogodbe ob izpolnitvi pogojev za pokojnino, je
-  odpravnino določil izrecno. ZIURS je ne določa. Predlog je napotil na 108. člen ZDR-1, a je bil ta del
+- Ko je zakonodajalec leta 2012 in znova leta 2016 uvedel prenehanje pogodbe ob izpolnitvi pogojev za
+  pokojnino, je odpravnino obakrat določil izrecno. ZIURS je ne določa. Predlog je napotil na 108. člen ZDR-1, a je bil ta del
   črtan. Zato je vprašanje, ali velja splošna odpravnina ob upokojitvi po 132. členu ZDR-1 (`Q-132`),
   pomembnejše, kot bi bilo z izrecno določbo. Precedens ga ne reši. Pogoj po 132. členu je, da se
   delavec »upokoji, ob prenehanju pogodbe o zaposlitvi« (`pisrs-zdr1-npb-347057165`). Ali je izpolnjen,
@@ -104,4 +115,3 @@ Iz obrazložitve (točke so točke obrazložitve, strani so strani PDF; 68. toč
 | --- | --- |
 | Ali delavcu ob prenehanju po 119.a pripada odpravnina po 132. členu ZDR-1? | strokovnjak za delovno pravo; dokončno delovno sodišče |
 | Ali presoja iz U-I-146/12 velja za ureditev, ki zajema tudi zasebni sektor? | ustavnopravni strokovnjak; dokončno Ustavno sodišče |
-| Kako so bila prenehanja po 9. členu ZUPPJS17 (2017) urejena glede odpravnine? | zajem ZUPPJS17 in sodne prakse (VDSS Pdp 1049/2018) |
