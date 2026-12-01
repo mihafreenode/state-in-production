@@ -202,7 +202,9 @@ ukrepov na prihodkovni strani njegovih ukrepov ni (Tabela 2, tiskana str. 13, st
 ob sliki strani). Dokument pove, da pričakuje, da bodo vsi ukrepi in zakonodajni predlogi, ki vplivajo
 na projekcije za 2027, ostali v veljavi ali bodo sprejeti v začetku leta 2027 (str. 13). Lasten sklep:
 projekcije nove vlade, ki je ZIURS podprla, njegovih učinkov ne vsebujejo. Pojasnila, zakaj, v dokumentu
-ni. Verjetna razlaga je, da zakon do referenduma ni uveljavljen; to ni preverjeno.
+ni. Verjetna razlaga je, da zakon do referenduma ni uveljavljen: po ZRLI se zakon pred koncem
+referendumskega postopka ne pošlje v razglasitev (9. in 24.a člen, `pisrs-zrli-npb-53134528`;
+[`constitutional-court.md`](constitutional-court.md)). Da je to razlog, dokument ne pove.
 
 **Ministrstvo za finance, november 2026.** Nova vlada je 2. 11. 2026 objavila oceno javnofinančnih
 učinkov sprejetega besedila (`mf-2026-11-ocena-ucinkov-ziurs`, zasebni korpus, str. 1, preverjeno ob

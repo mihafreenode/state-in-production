@@ -85,6 +85,15 @@ delodajalcev je zakon podprla (`ds-2026-25izr-porocilo-komisije`,
 
 Spor o dopustnosti je trajal od sklepa (27. 5.) do odločbe (24. 7.), 58 dni.
 
+Kaj sledi glasovanju (ZRLI, neuradno prečiščeno besedilo `pisrs-zrli-npb-53134528`, zasebni korpus):
+- zakon je zavrnjen, če proti glasuje večina veljavnih glasov in najmanj petina vseh volivcev (23. člen);
+- Državna volilna komisija ugotovi in objavi izid; volivci lahko v desetih dneh vložijo ugovor, nato je
+  mogoča tožba na Vrhovno sodišče (51. in 52. člen);
+- predsednik DZ razglasi odločitev po preteku dvajsetih dni od objave izida, ob tožbi pozneje (53.č člen);
+- zakon, ki ni zavrnjen, DZ pošlje v razglasitev takoj po objavi razglasitve odločitve (24.a člen);
+- če je zavrnjen, DZ eno leto ne sme sprejeti vsebinsko nasprotnega zakona (25. člen;
+  [`constitutional-court.md`](constitutional-court.md), obseg te omejitve).
+
 ## Dve strani istega dejstva
 
 - **Nasprotniki** (Interesna skupina delojemalcev): obravnava je bila po trajanju primerljiva

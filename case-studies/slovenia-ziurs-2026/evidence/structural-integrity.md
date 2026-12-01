@@ -132,7 +132,8 @@ dokumenta, ki bi preštevilčenje opisal, nismo našli.
 - **Pravni učinek.** Ali se kazenska določba lahko uporabi, kadar njen sklic kaže na
   napačen člen, je vprašanje razlage prekrškovnega prava. Nanj ne odgovarjamo; odgovoriti
   bi moral pravnik.
-- **Objava.** Zakon še ni bil objavljen v Uradnem listu, kolikor je ugotovljeno. Ali bo
+- **Objava.** Zakon še ni bil objavljen v Uradnem listu: po ZRLI se pred koncem referendumskega postopka
+  ne pošlje v razglasitev (9. in 24.a člen, `pisrs-zrli-npb-53134528`). Ali bo
   objavljeno besedilo sklic ohranilo ali popravilo, ni znano.
 - **Je kdo napako opazil?** V mnenju Zakonodajno-pravne službe in mnenju Vlade izraza
   »nepravilni stopnji« ni; obe mnenji sta nastali pred preštevilčenjem.

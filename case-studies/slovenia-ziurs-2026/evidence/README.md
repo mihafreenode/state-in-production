@@ -42,7 +42,8 @@ datum dokumenta 12. 5. 2026, številka 002-01/26-6/, EPA 15-X. Mesto v viru je �
 za vsak člen je v [`data/derived/ziurs-adopted-article-pages.csv`](../data/derived/ziurs-adopted-article-pages.csv).
 
 To je besedilo, kot ga je sprejel DZ in poslal Državnemu svetu. Ali je bilo enako besedilo
-objavljeno v Uradnem listu, še ni ugotovljeno.
+objavljeno v Uradnem listu, še ni mogoče ugotoviti: pred koncem referendumskega postopka se zakon ne
+pošlje v razglasitev (ZRLI, 9. in 24.a člen; [`constitutional-court.md`](constitutional-court.md)).
 
 ### Stolpci
 
