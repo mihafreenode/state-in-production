@@ -128,4 +128,6 @@ neodvisnem pregledu (Gemini, P3-3).
   [svojem](participants-objections.md).
 - Od 18 vsebinskih sprememb jih je pet povezanih s konkretno pripombo ZPS; za ostale je
   znan le izvor (amandma in predlagatelj), ne pa, ali odgovarjajo na kakšno pripombo.
-- Magnetogrami sej niso zajeti.
+- Sejni zapis seje odbora ni zajet. Zapis 6. izredne seje DZ (11. 5. 2026, glasovanje) je zajet
+  1. 12. 2026 (`dz-sz-2026-05-11-is6`); uporabljen je pri dolgotrajni oskrbi
+  ([`participants-objections.md`](participants-objections.md)).

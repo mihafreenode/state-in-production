@@ -45,8 +45,18 @@ Vsak citat je preverjen ob sliki strani. Zneski so ocene ZZZS, ne naše ugotovit
    in 50 milijoni evrov v letu 2027 (`P-ZZZS-DOSK-IZPAD`).
 4. **11. 5. 2026.** Sprejeto besedilo ohranja ureditev iz amandmaja (`P-DOSK-SPREJETO`).
 
-Ali je bilo opozorilo pred glasovanjem obravnavano in kako je izpad pokrit, ni ugotovljeno
-(`Q-DOSK-KRITJE`). Odgovor sta magnetogram seje DZ ter proračun in finančni načrt OZDO.
+Ali je bilo opozorilo pred glasovanjem obravnavano, pove sejni zapis 6. izredne seje DZ z dne
+11. 5. 2026 (`dz-sz-2026-05-11-is6`, zajet 1. 12. 2026):
+- Poslanci opozicije so pred glasovanjem večkrat vprašali, kdo bo pokril izpad v blagajni za dolgotrajno
+  oskrbo. Poslanec PS Svoboda je navedel izračun ZZZS o 136.964.962 evrih pričakovanega minusa (PDF
+  str. 29, tiskana str. 19, preverjeno ob sliki; ta izračun ZZZS v registru ni zajet)
+  (`P-DOSK-SEJA-OPOZORILA`).
+- Amandma Levice Vesne in Svobode k 22. členu ni bil sprejet, 29 za in 47 proti (PDF str. 70, ob
+  sliki). Poslanka PS Svoboda ga je podprla, ker naj prispevek plačujejo vsi (`P-DOSK-SEJA-AMANDMA`).
+- Predlagatelji so ukinitev zagovarjali kot odpravo nepravičnega bremena. Izjave, kako bo izpad pokrit,
+  iskanje po zapisu ne najde (`P-DOSK-SEJA-BREZ-KRITJA`).
+
+Kako je izpad pokrit, ostaja odprto (`Q-DOSK-KRITJE`). Odgovor sta proračun in finančni načrt OZDO.
 
 Zakonska podlaga za kritje obstaja: po prvem odstavku 58. člena ZDOsk-1 Republika Slovenija iz
 državnega proračuna zagotavlja ZZZS likvidna sredstva za tekoče financiranje pravic iz zavarovanja za
@@ -139,7 +149,7 @@ iskanja po naslovih in avtorjih, zato analiza lahko obstaja zunaj spisa (`Q-ANAL
 | | vprašanje | kdo lahko odgovori |
 | --- | --- | --- |
 | `Q-ANALIZA-ZPIZ` | Ali sta analiza ZPIZ in izračun IER nastala in kdaj? | ZPIZ, ministrstvo za delo, IER |
-| `Q-DOSK-KRITJE` | Je bil izpad pri dolgotrajni oskrbi obravnavan pred glasovanjem in kako je pokrit? | magnetogram seje DZ; ministrstvo za finance, ZZZS |
+| `Q-DOSK-KRITJE` | Kako je pokrit izpad pri dolgotrajni oskrbi? (Da je bil pred glasovanjem obravnavan, kaže sejni zapis.) | ministrstvo za finance, ZZZS |
 | `Q-PRAG-PRIMERJAVA` | Je prag po 115.a krajši od praga po 40.a in sta ureditvi za to primerjavo primerljivi, ker urejata različni izplačili? | ZPIZ ali ministrstvo za delo (pravna presoja) |
 
 ## Česa še ni
