@@ -30,8 +30,8 @@ What the research finds:
   estimates differ in method and year.
 - **The cap.** It sits between the 90th and 99th percentile of pay for typical engineers and
   developers, and below the median for chief executives.
-- **Pace of procedure.** The procedure took about as long as urgent-procedure bills. File metadata show
-  the Government's opinion was sent at most about an hour before the committee session, and a National Council
+- **Pace of procedure.** The procedure took about as long as urgent-procedure bills. The Government's opinion
+  reached the committee on the day of its session (the hour is not known), and a National Council
   hearing set for the same day was cancelled because of that session.
 - **Objections.** Most of the Government's objections were not followed; five changes moved in their
   direction without citing them. Of the interest groups' specific requests, only the doctors' reached
@@ -151,9 +151,9 @@ V 10. mandatu je bil po rednem postopku sprejet še en zakon, ki je potreboval 1
 po nujnem postopku so potrebovali mediano 28 dni. Po hitrosti je bil ZIURS bližje nujnim postopkom;
 vzorec je majhen.
 
-Mnenje ZPS je bilo ob seji odbora staro dan. Vlada je mnenje sprejela na dopisni seji 7. 5.; po
-metapodatkih datoteke je bil spremni dopis ustvarjen ob 8.03, zato ni mogel biti poslan prej kot
-približno uro pred sejo. To je opažanje iz metapodatkov; točna ura prejema ni znana. Odbor je zavrnil predlog za javno
+Mnenje ZPS je bilo ob seji odbora staro dan. Vlada je mnenje sprejela na dopisni seji 7. 5., na dan seje. Po
+metapodatkih je bil spremni dopis ustvarjen 7. 5. ob 8.03, priloga z mnenjem 6. 5. ob 22:37; to sta časa
+nastanka datotek, ne prejema. Ura prejema ni znana. Odbor je zavrnil predlog za javno
 predstavitev mnenj in omejil razpravo. Po dobesednem zapisu seje je predsednik omejitev predlagal, potem
 ko je minister za finance po njegovih besedah mnenje Vlade bral več kot uro; govorci so dobili po pet
 minut. Komisiji Državnega sveta sta imeli za isti dan ob 13. uri sklicano skupno sejo o ZIURS (26 vnosov
@@ -482,7 +482,7 @@ paket. Ta raziskava jih uporablja za način sprejemanja, ne za vsebino ukrepov.
 - po navedbi sindikatov in Interesne skupine delojemalcev socialni dialog ni bil omogočen;
   predlagatelji navajajo, da so ga sindikati zavrnili (oboje navedbe; poročilo STA potrjuje le, da
   razprave na ESS ni bilo in da sindikati niso pristali na predlagano obliko);
-- mnenje Vlade je bilo po metapodatkih poslano največ približno uro pred sejo odbora, seja komisij Državnega sveta je bila
+- mnenje Vlade je prišlo na dan seje odbora (ura ni znana), seja komisij Državnega sveta je bila
   zaradi seje odbora odpovedana;
 - postopek je bil po trajanju bližje nujnim kot rednim (majhen vzorec);
 - Ustavno sodišče je ugotovilo, da je sklep Državnega zbora o nedopustnosti referenduma ogrozil

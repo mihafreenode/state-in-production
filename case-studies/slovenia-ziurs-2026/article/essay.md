@@ -66,8 +66,8 @@ ponovno temeljito pregledamo. Ni nujno, če bi jo radi uvedli ta teden namesto n
 ZIURS se imenuje interventni zakon. Večina njegovih ukrepov pa je trajnih. Zakonodajno-pravna služba je
 opozorila, da po vsebini ni interventni. Šel je po rednem postopku, a je trajal približno toliko kot redki
 zakoni, sprejeti po nujnem postopku v tem mandatu. Mnenje Vlade je prišlo na dan seje odbora. Vlada ga
-je sprejela na dopisni seji isti dan. Po podatkih v datoteki je bil spremni dopis izdelan ob 8.03,
-torej največ približno uro pred začetkom seje ob 9. uri; točne ure prejema ne poznamo. Na seji je
+je sprejela na dopisni seji isti dan. Kdaj točno je prišlo v DZ, ne
+poznamo. Na seji je
 minister za finance mnenje po besedah predsednika odbora bral več kot uro. Nato je odbor govorcem
 omejil čas na pet minut. Komisiji Državnega sveta sta imeli za isti dan sklicano skupno sejo o zakonu
 z 32 vabljenimi organizacijami in osebami. Odpovedali sta jo dva dni prej zaradi sklica seje odbora. Interventni

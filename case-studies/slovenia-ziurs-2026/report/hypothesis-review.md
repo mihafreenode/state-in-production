@@ -191,7 +191,7 @@ v 41. členu in napaka v 29.a in 29.c členu ZZDej. Na 88. člen ZZDej je Vlada 
 str. 41); sprejeti člen je enak predlogu. Pri 29.a in 29.c sta ZPS in Vlada opozorili na neusklajenost s črtano točko; odbor je nato dodal
 preštevilčenje, s katerim so sklici začeli kazati na druge točke
 ([`government-objections.md`](../evidence/government-objections.md)). Mnenje Vlade je odbor dobil
-največ približno uro pred sejo (opažanje iz metapodatkov), zadnje spremembe amandmajev nekaj ur pred
+na dan seje (ura ni znana), zadnje spremembe amandmajev nekaj ur pred
 glasovanjem odbora ([`timeline.md`](../evidence/timeline.md)). Pravni učinek napak ni naš.
 
 Ustavno sodišče je ugotovilo, da je sklep o nedopustnosti referenduma ogrozil pravico do
@@ -226,7 +226,7 @@ jasnim pripisovanjem učinkov. Nujne spremembe naj bodo majhne in naknadno pregl
 - združitev je zmanjšala granularnost končne odločitve, tako v DZ kot na referendumu;
 - zakon nima določbe o vrednotenju učinkov (lastno opažanje, treba preveriti);
 - pregled je napako našel, odziva nanj ni bilo: Vlada je opozorila na neusklajen 88. člen ZZDej, napaka je ostala;
-  mnenje Vlade je po metapodatkih datoteke prišlo največ približno uro pred sejo odbora, zadnji amandmaji nekaj ur pred
+  mnenje Vlade je prišlo na dan seje odbora (ura ni znana), zadnji amandmaji nekaj ur pred
   glasovanjem ([`structural-integrity.md`](../evidence/structural-integrity.md),
   [`timeline.md`](../evidence/timeline.md)). Lastni sklep: to ustreza inženirskemu tveganju spremembe,
   ki gre v uporabo z nerešenimi ugotovitvami pregleda.

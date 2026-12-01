@@ -51,7 +51,7 @@ drugih in uvaja tri začasne ukrepe. Najpomembnejše spremembe:
 Od vložitve do sprejetja je minilo 31 dni, od prve razprave v Državnem zboru 12. Zakon je šel po
 rednem postopku. Edini drug zakon, sprejet po rednem postopku v tem mandatu, je potreboval 149 dni,
 zakoni po nujnem postopku pa okoli 28. Mnenje Zakonodajno-pravne službe je prišlo dan pred
-sejo odbora, mnenje Vlade na dan seje; po metapodatkih datoteke največ približno uro pred začetkom.
+sejo odbora, mnenje Vlade na dan seje; ob kateri uri, ni znano.
 Na seji je odbor časovno omejil razprave, govorci so imeli po pet minut. Komisiji Državnega sveta sta
 imeli isti dan sklicano skupno sejo z vabljenimi deležniki in sta jo zaradi seje odbora odpovedali
 ([časovnica](../evidence/timeline.md)).
