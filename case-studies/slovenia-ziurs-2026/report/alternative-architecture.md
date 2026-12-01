@@ -38,8 +38,10 @@ vsebine) in [`../evidence/fiscal-estimates.md`](../evidence/fiscal-estimates.md)
 4. **Začasno ločeno od trajnega.** Interventni zakon zajema le ukrepe z rokom in izhodom.
 5. **Zunanje odvisnosti v istem zakonu.** Kjer ukrep zahteva usklajene spremembe zakonov, ki jih
    ZIURS ni spremenil, gredo te spremembe v isti zakon. Kadar načelo 2 to prepreči, ker bi izvzeto
-   vsebino združilo z neizvzeto, gredo v ločen zakon, ki mora veljati pred izvzetim ali hkrati z njim
-   (primer: kapica in osnove za pravice, zakona 2a in 2b).
+   vsebino združilo z neizvzeto, gredo v ločen zakon, ki se sprejme prej in mora biti uveljavljen
+   najpozneje takrat, ko začne veljati izvzeti; izvzeti zakon se sprejme šele, ko je znan izid
+   referendumskega postopka o prvem (primer: kapica in osnove za pravice, zakona 2a in 2b, razdelek
+   »Usklajena delitev«).
 
 ## Predlagani zakoni
 
@@ -47,7 +49,7 @@ vsebine) in [`../evidence/fiscal-estimates.md`](../evidence/fiscal-estimates.md)
 | --- | --- | --- | --- | --- | --- |
 | 1 | novela ZDoh-2 in ZPZR: normiranci, najem | sklop 1 (2–13, 48–51) | izvzet (davki) | – | proračun |
 | 2a | novela ZPSV: najvišja osnova za prispevke | sklop 2 (14, 52) | izvzet (prispevki) | – | pokojninska in zdravstvena blagajna |
-| 2b | usklajene spremembe osnov za pravice (ZPIZ-2, ZZVZZ, ZSDP-1, ZUTD), isti dan kot 2a | ni v ZIURS; zunanje odvisnosti kapice (ZPS, Vlada) | dopusten | sam je ta odvisnost | iste blagajne |
+| 2b | usklajene spremembe osnov za pravice (ZPIZ-2, ZZVZZ, ZSDP-1, ZUTD), sprejet pred 2a (zaporedje, razdelek »Usklajena delitev«) | ni v ZIURS; zunanje odvisnosti kapice (ZPS, Vlada) | dopusten | sam je ta odvisnost | iste blagajne |
 | 3 | novela ZPIZ-2 in ZDR-1: delo po izpolnitvi pogojev za pokojnino | sklop 3 (15–20, 24, 53, 56) | dopusten | – | pokojninska blagajna |
 | 4 | novela ZPIZ-2 in ZDOsk-1: samozaposleni in dolgotrajna oskrba | sklop 4 (21–23, 54, 55) | dopusten (po presoji US) | – | pokojninska blagajna, blagajna DO |
 | 5 | novela ZDDV-1: DDV na osnovna živila | sklop 5 (25, 26, 57–59) | izvzet | – | proračun (DDV) |
@@ -67,7 +69,7 @@ sta začasna. Ostali so trajni in sistemski.
 Dva para zakonov delita, kar je v ZIURS pravno povezano. Lastna analitična presoja:
 
 - **2a in 2b (kapica in osnove za pravice).** Kapica brez usklajenih osnov za pravice je po ZPS in Vladi
-  neizvedljiva. Zakon 2b mora zato veljati pred 2a ali hkrati z njim. Če bi zakon 2a začel veljati brez
+  neizvedljiva. Zakon 2b mora zato začeti veljati najpozneje hkrati z 2a. Če bi zakon 2a začel veljati brez
   2b, ker bi bil 2b na referendumu zadržan ali zavrnjen, bi nastalo prav neusklajeno stanje, ki ga
   delitev hoče preprečiti. Zato zaporedje: najprej 2b, nato 2a. Pogojevanje začetka uporabe 2a z
   izidom referenduma o 2b bi referendumu dalo učinek na izvzeto vsebino; to je napetost, ki jo opisuje
