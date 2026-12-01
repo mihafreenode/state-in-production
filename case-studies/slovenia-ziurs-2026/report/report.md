@@ -156,8 +156,8 @@ metapodatkih je bil spremni dopis ustvarjen 7. 5. ob 8.03, priloga z mnenjem 6. 
 nastanka datotek, ne prejema. Ura prejema ni znana. Odbor je zavrnil predlog za javno
 predstavitev mnenj in omejil razpravo. Po dobesednem zapisu seje je predsednik omejitev predlagal, potem
 ko je minister za finance po njegovih besedah mnenje Vlade bral več kot uro; govorci so dobili po pet
-minut. Komisiji Državnega sveta sta imeli za isti dan ob 13. uri sklicano skupno sejo o ZIURS (26 vnosov
-na seznamu vabljenih, 32 organizacij ali oseb). Odpovedali sta jo 5. 5., ker je bila za 7. 5. sklicana
+minut. Komisiji Državnega sveta sta imeli za isti dan ob 13. uri sklicano skupno sejo o ZIURS (25 alinej
+na seznamu vabljenih, 31 organizacij ali oseb). Odpovedali sta jo 5. 5., ker je bila za 7. 5. sklicana
 seja odbora DZ. Da Državni svet zato mnenja ni mogel oblikovati, je sklep Interesne skupine delojemalcev.
 
 Predlagatelji navajajo, da so sindikati obravnavo zavrnili v Ekonomsko-socialnem svetu. Poročilo STA s

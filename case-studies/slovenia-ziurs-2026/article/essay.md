@@ -70,7 +70,7 @@ je sprejela na dopisni seji isti dan. Kdaj točno je prišlo v DZ, ne
 poznamo. Na seji je
 minister za finance mnenje po besedah predsednika odbora bral več kot uro. Nato je odbor govorcem
 omejil čas na pet minut. Komisiji Državnega sveta sta imeli za isti dan sklicano skupno sejo o zakonu
-z 32 vabljenimi organizacijami in osebami. Odpovedali sta jo dva dni prej zaradi sklica seje odbora. Interventni
+z 31 vabljenimi organizacijami in osebami. Odpovedali sta jo dva dni prej zaradi sklica seje odbora. Interventni
 so le nekateri ukrepi, na primer začasno znižanje DDV na energente. Zanje bi bil hiter postopek razumljiv.
 
 Hitrost sama po sebi ni napaka. Večina v Državnem zboru ima pravico hitro uresničiti svoj program. Vprašanje je, ali je hitrost potrebna za vse, kar je v zakonu, ali le za del.

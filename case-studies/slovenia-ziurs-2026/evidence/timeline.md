@@ -7,8 +7,8 @@ the committee stage and the second and third readings were over. The committee m
 Government's opinion the same day. The committee limited speaking time and rejected a
 proposal for a public hearing.
 
-The National Council's commissions had convened a joint session at 13:00 that day (26 entries
-on the list of invitees, 32 organisations or persons). The Council's own documents confirm that
+The National Council's commissions had convened a joint session at 13:00 that day (25 entries
+on the list of invitees, 31 organisations or persons). The Council's own documents confirm that
 it was cancelled on 5 May because of the committee session. That the Council could therefore not
 form an opinion is the workers' interest group's conclusion. The Council did not adopt a veto
 (14 for, 21 against).
@@ -88,8 +88,10 @@ str. 1–2) dvoje:
 
 Potrjeno 1. 12. 2026 iz dokumentov Državnega sveta (zasebni korpus):
 - Sklic z dne 30. 4. 2026 sklicuje skupno sejo komisij za 7. 5. ob 13. uri z edino točko ZIURS
-  (`ds-2026-05-07-komisiji-sklic`). Seznam vabljenih ima 26 vnosov; eden zajema sedem sindikalnih
-  central, skupaj torej 32 organizacij ali oseb. Navedba »30 vabljenih« je približno pravilna.
+  (`ds-2026-05-07-komisiji-sklic`). Seznam »Vabljeni« (str. 3, preverjeno na sliki
+  strani) ima 25 alinej; ena zajema sedem sindikalnih central, skupaj torej 31 organizacij ali oseb.
+  Skupni odbor DZ je posebej pod »V vednost« in ni štet (popravljeno po pregledu v4, Codex N5; prej 26
+  in 32). Navedba »30 vabljenih« je približno pravilna.
 - Odpoved z dne 5. 5. 2026 kot razlog navaja sklic 3. nujne seje Skupnega odbora DZ za 7. 5. ob 9. uri in
   »nezmožnost zagotovitve ustreznega nadomestnega termina« (`ds-2026-05-07-komisiji-odpoved`).
 - Stran dogodka sejo vodi kot »ODPOVEDANA« (`ds-2026-05-07-komisiji-odpovedana`).

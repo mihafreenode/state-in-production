@@ -9,7 +9,7 @@ predlog-javne-predstavitve,2026-05-05,,25,5,"Predlog PS Svoboda, SD, Levica in V
 mnenje-zps,2026-05-06,,26,1,Mnenje Zakonodajno-pravne službe,,dz-opendata-pz-20261130,data/derived/dz-epa-0015-x-documents.csv,verified fact
 mnenje-vlade,2026-05-07,,27,1,Mnenje Vlade,,dz-opendata-pz-20261130,data/derived/dz-epa-0015-x-documents.csv,verified fact
 seja-odbora,2026-05-07,09:00,27,0,"Skupni odbor, 3. nujna seja: druga obravnava, amandmaji; razprave časovno omejene (8 ZA, 2 PROTI)",,dz-15x-e49ceb539fc7-1,"str. 1–2, preverjeno ob sliki",verified fact
-seja-komisij-ds,2026-05-07,13:00,27,0,Sklicana skupna seja komisij Državnega sveta o ZIURS (26 vnosov vabljenih); odpovedana 5. 5. zaradi sklica seje odbora DZ ob 9. uri,,ds-2026-05-07-komisiji-odpoved,"str. 1 (odpoved); sklic ds-2026-05-07-komisiji-sklic, str. 1–3",verified fact
+seja-komisij-ds,2026-05-07,13:00,27,0,Sklicana skupna seja komisij Državnega sveta o ZIURS (25 vnosov vabljenih); odpovedana 5. 5. zaradi sklica seje odbora DZ ob 9. uri,,ds-2026-05-07-komisiji-odpoved,"str. 1 (odpoved); sklic ds-2026-05-07-komisiji-sklic, str. 1–3",verified fact
 dodatno-mnenje-zzzs,2026-05-08,,28,1,Dodatno mnenje ZZZS (izpad prispevkov za dolgotrajno oskrbo),,dz-opendata-pz-20261130,data/derived/dz-epa-0015-x-documents.csv,verified fact
 porocilo-odbora,2026-05-11,08:41,31,3,Poročilo odbora z dopolnjenim predlogom (podpisano ob 8.41),,dz-15x-e49ceb539fc7-1,"str. 1, preverjeno ob sliki",verified fact
 sprejetje,2026-05-11,19:29,31,0,6. izredna seja DZ: druga in tretja obravnava; zakon sprejet,"47 ZA, 35 PROTI, kvorum 83",dz-opendata-pz-20261130,data/derived/dz-epa-0015-x-votes.csv,verified fact
