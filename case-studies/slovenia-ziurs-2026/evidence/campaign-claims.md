@@ -64,3 +64,11 @@ Fiskalnem svetu; vsaka opomba navaja rast na skoraj 22 tisoč v letu 2027.
 | v nasprotju z registrom (iz `campaign-claims-summary.csv`) | 0 | 3 |
 
 Število trditev v nasprotju je za presojo strani premajhno; pomembnejše je, kje se pridržki izgubijo.
+
+## Referendumski klepeti RTV (dopolnitev 1. 12. 2026)
+
+Primerljivejše gradivo so odgovori 33 organizatorjev na ista vprašanja bralcev, ki jih je 25. 11. 2026
+objavila MMC RTV SLO ([`campaign-chats.md`](campaign-chats.md)). Presojeni so po istih pravilih; štetje je v
+vrsticah `klepeti` izpeljane tabele. Vzorec je enak kot na straneh kampanje: obe strani mehaniko ukrepov
+opišeta večinoma pravilno in izgubita pridržke tam, kjer prepričujeta. V nasprotju z registrom so ena
+trditev zagovornikov in tri trditve nasprotnikov; tudi tu je število za presojo strani premajhno.

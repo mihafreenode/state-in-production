@@ -126,7 +126,8 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   (`capture-source.mjs --from-file`). The opponents' claims are checked the same way
   (`evidence/opponents-material.md`, `evidence/campaign-claims.md`). Done on 1 December 2026: ZDDV-1, ZZDej and ZDOsk-1 consolidations captured (5 % food rate verified, no
   new rate; 28-47 legal link, 11 clusters, 3 open records; 58 ZDOsk-1 budget backstop up to EUR 190
-  million); the Commission's opinion on the 2027 draft budgetary plan captured (ZIURS about 1.2 % of
+  million); the RTV referendum chats (33 organisers, same questions, 881 claim rows checked by the
+  campaign rules: `evidence/campaign-chats.md`); the Commission's opinion on the 2027 draft budgetary plan captured (ZIURS about 1.2 % of
   GDP, deficit 4.5 % in 2027, risk of material non-compliance); Levica's page captured. Still open: the
   ZSSS calculator and zakonzabogate.si (browser only), Pergam, KSJS and 4za.si (no verified connection),
   the three open dependency records (effect of art. 31 on ZZZS spending), the ZZVZZ consolidation

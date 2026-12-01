@@ -31,7 +31,7 @@ of each claim. The table below lists them.
 | [`development-baseline.md`](development-baseline.md) | diagnoza UMAR ob ukrepih ZIURS | strokovna ocena UMAR; primerjava je lasten sklep |
 | [`distribution.md`](distribution.md) | porazdelitev: scenarij za DDV na hrano, upravičenci drugih ukrepov | scenarij ob predpostavkah |
 | [`coalition-agreement.md`](coalition-agreement.md) | ZIURS in koalicijska pogodba 2026–2030 | iskanje po ključnih besedah |
-| [`supporters-material.md`](supporters-material.md), [`opponents-material.md`](opponents-material.md) (+ `*-claims.csv`), [`campaign-claims.md`](campaign-claims.md) | gradivo obeh strani v kampanji, preverjanje trditev ob registru po istih pravilih, primerjava | navedbe strani; presoje so lastne |
+| [`supporters-material.md`](supporters-material.md), [`opponents-material.md`](opponents-material.md) (+ `*-claims.csv`), [`campaign-claims.md`](campaign-claims.md), [`campaign-chats.md`](campaign-chats.md) (+ `campaign-chats-claims.csv`) | gradivo obeh strani v kampanji in odgovori organizatorjev v klepetih RTV, preverjanje trditev ob registru po istih pravilih, primerjava | navedbe strani; presoje so lastne |
 | [`international-assessments.md`](international-assessments.md) | ocene in priporočila OECD, Komisije in Sveta EU, IMF, Banke Slovenije in Ministrstva za finance | strokovne ocene in rezultati modelov; primerjava z ZIURS je lasten sklep |
 | [`engineering-principles.md`](engineering-principles.md) | načela upravljanja sprememb iz programskega inženirstva in njihove meje | viri literature; prenos je lasten sklep |
 | [`reviews/`](reviews/) | agentni adversarialni pregled dokazov z odzivom | pregled, ne vir |

@@ -1,0 +1,93 @@
+# Odgovori organizatorjev kampanje v referendumskih klepetih RTV
+
+**English abstract.** Before the 6 December 2026 referendum, MMC RTV SLO collected readers' questions,
+chose a set of broad ones and sent the same questions to every registered campaign organiser. It
+published the answers of 33 organisers on 25 November 2026. Because every organiser answered the same
+questions, this is the most comparable material the research has from the two sides. All 33 pages are
+captured, and every factual claim was checked against the evidence register by the rules used for the
+campaign pages ([`campaign-claims.md`](campaign-claims.md)): 881 claim rows.
+
+By their own answers, 17 organisers support the act and 16 oppose it. The pattern is the one seen on the
+campaign pages:
+- both sides describe the act mostly correctly;
+- qualifications are lost where an answer persuades;
+- many claims rest on figures or effects the register cannot settle.
+
+Four claims are contradicted by the register:
+- one supporter says a lease of at least three years lowers the rental tax; the act sets no such
+  condition;
+- three opponents: the full pension while working is said to be only for employees, a minimum-wage
+  worker is said to gain the care contribution, and the cap is said to help only a handful of doctors.
+
+The counts do not measure honesty, for the reasons given in `campaign-claims.md`.
+
+Stanje: 1. 12. 2026. Zapisi: [`campaign-chats-claims.csv`](campaign-chats-claims.csv) (stran, vir,
+mesto, povzetek trditve, navedek do 15 besed, presoja, sklic na register, opomba); štetje:
+[`../analysis/campaign-claims-summary.mjs`](../analysis/campaign-claims-summary.mjs) →
+[`../data/derived/campaign-claims-summary.csv`](../data/derived/campaign-claims-summary.csv) (vrstice
+`camp-rtv-klepet-*` in `klepeti`). Viri so v zasebnem korpusu (`camp-rtv-klepeti-kazalo` in
+`camp-rtv-klepet-*`, razred 3). Vir je predlagal lastnik raziskave.
+
+## Kako je preverjeno
+
+- Zajeto je kazalo in vseh 33 strani z odgovori, kolikor jih je bilo 1. 12. 2026 povezanih s kazala.
+  Kazalo našteje več organizatorjev, kot jih je odgovorilo; tisti, ki niso odgovorili, niso zajeti.
+- Trditve so izluščili in ob registru presodili trije agenti po istem navodilu, vsak za 11
+  organizatorjev, s petimi pravili in tremi razjasnitvami iz `campaign-claims.md` ter s 442 že presojenimi
+  vrsticami kot vzorcem.
+- Vsak navedek je strojno preverjen kot dobeseden ob zajetih bajtih strani in ni daljši od 15 besed.
+- Stran organizatorja je razbrana iz njegovih odgovorov (npr. »glasujte ZA«, »smo odločno PROTI«). Pri
+  dveh združenjih (lastniki nepremičnin, sobodajalci) je opora šibka: podpirata posamezen ukrep, ne
+  izrecno zakona; uvrščena sta med zagovornike.
+- Pri pregledu so popravljene štiri presoje (spodaj). Vseh 881 vrstic ni ročno pregledanih; pregledane so
+  vse vrstice »v nasprotju« in vrstice s ponavljajočimi se trditvami (milijarda, število upravičencev kapice,
+  prenehanje pogodbe, pripisi ZPIZ in Fiskalnemu svetu).
+
+## Organizatorji
+
+| stran | organizatorji |
+| --- | --- |
+| za zakon (17) | Ambrož Demšar; Društvo Hervardi; Društvo Nova smer; Društvo ONO; Društvo Usidrani; Družinska pobuda; GZS; Nova socialdemokracija; OZS; SLS; TZS; Zbor za republiko; ZDOPS; ZDS; Združenje lastnikov nepremičnin v Sloveniji; Združenje sobodajalcev Slovenije; Zedinjena Slovenija |
+| proti zakonu (16) | Danes je nov dan; Amnesty International Slovenije; Center za družbeno raziskovanje; KNSS - Neodvisnost; KS 90; KSJS; KSS Pergam; Levica; Mi, socialisti!; PIC; Slovenska filantropija; SZS Alternativa; Socialni demokrati; Stranka Nič od tega; Visokošolski sindikat Slovenije; ZSSS |
+
+Število vrstic po organizatorju in presoji je v izpeljani tabeli. Nova socialdemokracija je poslala le
+izjavo brez odgovorov na posamezna vprašanja; združenji lastnikov nepremičnin in sobodajalcev sta
+odgovorili na eno ali dve vprašanji.
+
+## Kaj pokaže primerjava z registrom
+
+Lastni sklepi na podlagi [`campaign-chats-claims.csv`](campaign-chats-claims.csv):
+- **Mehanika ukrepov je na obeh straneh večinoma pravilno opisana**: seznam živil s 5 % DDV, kapica,
+  pogoji za polno pokojnino ob delu, postopek po 119.a ZDR-1, regresni zahtevki ZZZS.
+- **Zagovorniki izgubijo pridržke** pri dohodnini od najema (vežejo jo na dolgoročni najem, zakon pa le
+  na najemnika), pri trditvi, da zakon nikomur ne vzame pravic (delna pokojnina 40 % oziroma 20 % je
+  črtana), pri delu prispevkov, ki naj bi se vrnil prek dohodnine, in pri trditvi, da delavci pri
+  poškodbah ostanejo nespremenjeno varovani.
+- **Nasprotniki izgubijo pridržke** pri »1,2 milijarde na leto« (ocena Fiskalnega sveta velja za 2027 in
+  vključuje začasne ukrepe), pri samodejnem prenehanju pogodbe brez postopka za nadaljevanje in pri
+  neoznačenih številkah enega ocenjevalca.
+- **Obe strani navajata številke, ki jih register ne more potrditi**: »po oceni ZPIZ«, »Fiskalni svet
+  približno 900 milijonov« (trije zagovorniki za 2027, SZS Alternativa kot dinamično oceno), povprečno
+  pokojnino, učinke na čakalne vrste in najemnine.
+
+## Trditve v nasprotju z registrom
+
+| organizator (stran) | trditev | zakaj |
+| --- | --- | --- |
+| Družinska pobuda (za) | najemna pogodba vsaj za 3 leta davek zniža še bolj | novi 135.č člen ZDoh-2 trajanja najema ne pogojuje; stopnja 5 % je odvisna le od najemnika |
+| Socialni demokrati (proti) | ukrep je za zaposlene, ne za kmete, obrtnike in samostojne poklice | novi 115.a člen ZPIZ-2 zajame tudi tiste, ki opravljajo dejavnost; le prenehanje pogodbe po 119.a velja samo za zaposlene |
+| Stranka Nič od tega (proti) | delavcu z minimalno plačo zakon prinese le prispevek za dolgotrajno oskrbo | prispevek za DO se ukine le od pokojnin, postranskega poklica in pri že plačanih 2 %; zaposlenemu ostane |
+| Visokošolski sindikat (proti) | kapica koristi le peščici zdravnikov | prag leži med mediano in zgornjim kvartilom plač zdravnikov ([`cap-study.md`](cap-study.md)); enako kot pri CNVOS |
+
+## Popravljene presoje
+
+- »Po nujnem postopku« (ZSSS, SZS Alternativa): agenta sta označila »v nasprotju«. Popravljeno v »deloma«:
+  zakon je bil vložen in sprejet po rednem postopku, a je po trajanju bližje nujnim zakonom
+  ([`timeline.md`](timeline.md)), zato drži jedro trditve o hitrosti. Enako za oba organizatorja.
+- »Pogodba avtomatično preneha« brez pridržka (Slovenska filantropija, SZS Alternativa): agent je označil
+  »podprto«. Popravljeno v »deloma«, enako kot pri drugih organizatorjih in na straneh kampanje (pravilo 5).
+
+## Česa ne vemo
+
+- Kako je RTV izbrala vprašanja in ali je kazalo po zajemu dopolnila.
+- Ali so odgovori organizatorjev, ki niso odgovorili v klepetu, drugje.

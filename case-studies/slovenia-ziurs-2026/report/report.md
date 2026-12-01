@@ -281,7 +281,8 @@ EUR, ustreza le oceni predlagateljev. Gradivo nasprotnikov ([`../evidence/oppone
 je preverjeno po istem postopku: opisi ukrepov so večinoma pravilni, pridržki se izgubijo pri »1,2
 milijarde vsako leto« (ocena Fiskalnega sveta velja za 2027 in vključuje začasne ukrepe) in pri tem,
 kdo pridobi. Obe strani se oprata na oceno, ki jima ustreza; primerjava je v
-[`../evidence/campaign-claims.md`](../evidence/campaign-claims.md).
+[`../evidence/campaign-claims.md`](../evidence/campaign-claims.md). Enak vzorec kažejo odgovori 33 organizatorjev obeh strani na ista
+vprašanja v referendumskih klepetih RTV ([`../evidence/campaign-chats.md`](../evidence/campaign-chats.md)).
 
 ZZZS je po amandmaju o dolgotrajni oskrbi opozoril na izpad, ki ga ocenjuje na 74 mio EUR letno.
 
