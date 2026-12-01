@@ -172,7 +172,7 @@ reading), **C** reusable reasoning procedure, **D** human expert judgment.
   `ziurs-affected-references.csv`.
 - **Real example.** 185 checks on ZIURS: the ZPZR paragraph comes out as the only missing unit; every
   other named article, paragraph, point and indent exists, and every wording to be replaced occurs.
-  Of 23 references to deleted or renumbered units, 16 are in provisions ZIURS does not amend. They
+  Of 24 references to deleted or renumbered units (23 before review v4, Codex N1, taught it to read article lists), 16 are in provisions ZIURS does not amend. They
   include all the ZZDej cases found by reading, and three that reading had missed: ZPIZ-2 202(8)
   (article 39.a), ZDOsk-1 56(10) (the fourth paragraph) and ZZDej 88(1), point 11 (point 10 of
   44.f(1)). The first two were confirmed in the Official Gazette; the third rests on PISRS texts and, since

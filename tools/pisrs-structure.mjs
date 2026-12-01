@@ -80,3 +80,21 @@ const LETTER = "A-Za-zčšžČŠŽ"; //  does not work next to č, š, ž, so l
 export const ORDINAL_WORD = `(?<![${LETTER}])(?:${STEMS.map(([, s]) => s).join("|")})${ENDINGS}(?![${LETTER}])`;
 export const ORDINAL = new RegExp(ORDINAL_WORD, "g");
 export const ordinalValue = (word) => { const w = word.toLowerCase(); for (const [i, s] of STEMS) if (new RegExp(`^${s}${ENDINGS}$`).test(w)) return i + 1; return null; };
+
+// Article references may name a list or a range: "4., 5., 6. in 7. člena", "5. do 13. člena".
+// ARTICLE_LIST is a capturing pattern for such a list; articleList expands it to article labels
+// ("6", "29.a"). A range is expanded only between plain numbers.
+export const ARTICLE_LIST = String.raw`((?:\d+\.[a-zčšž]?,? (?:in |do |ali )?)*\d+\.[a-zčšž]?)`;
+export const articleList = (list) => {
+  const parts = list.match(/\d+\.[a-zčšž]?|\bdo\b/g) ?? [];
+  const out = [];
+  for (let i = 0; i < parts.length; i++) {
+    if (parts[i] === "do") {
+      const from = out.at(-1), to = parts[i + 1];
+      if (from && /^\d+$/.test(from) && to && /^\d+\.$/.test(to)) for (let n = Number(from) + 1; n < parseInt(to); n++) out.push(String(n));
+      continue;
+    }
+    out.push(parts[i].replace(/\.$/, ""));
+  }
+  return out;
+};

@@ -88,10 +88,15 @@ in [`../data/derived/ziurs-affected-references.csv`](../data/derived/ziurs-affec
   ne vsebuje (prilogi sta preverjeni ob slikah, `change-manifest.csv`). Vsa druga imenovana mesta
   obstajajo, vsako besedilo, ki naj se zamenja, se v njih pojavi, in vsako preštevilčenje seže do
   zadnje enote.
-- **Sklici na črtano ali preštevilčeno (23).** Sedem jih je v določbah, ki jih ZIURS sam spremeni
+- **Sklici na črtano ali preštevilčeno (24).** Osem jih je v določbah, ki jih ZIURS sam spremeni
   (8. člen ZPZR, sedmi odstavek 116. člena ZPIZ-2 in četrti odstavek 29. člena ZZDej). Šestnajst jih je v določbah, ki jih ne
   spremeni: v 29.a, 29.c, 51.a, 53.e, 83.a in 88. členu ZZDej (spodaj), v 202. členu ZPIZ-2 in v 56.
   členu ZDOsk-1 (oba spodaj).
+
+Pregled v4 (Codex N1) je pokazal, da orodje ni bralo seznamov členov: v prvem odstavku 8. člena ZPZR
+(»4., 5., 6. in 7. člena«) je zaznalo le 7. člen. Orodje zdaj bere sezname in razpone; dodani sklic
+na 6. člen je v določbi, ki jo ZIURS sam spremeni (10. člen), zato nove napake ni. Izpis so prepoznani
+sklici, ne dokaz, da drugih ni.
 
 Označeno mesto je sled, ne ugotovitev: besedila so neuradna, prepoznava je mehanska. Vsako mesto spodaj
 je prebrano in, kjer je bilo mogoče, preverjeno ob uradni objavi. Meje orodja (odnosni sklici, sklici

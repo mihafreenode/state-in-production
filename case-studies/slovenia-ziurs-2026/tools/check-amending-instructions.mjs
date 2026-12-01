@@ -41,12 +41,16 @@
  * hand, and none hides a defect in ZIURS): references to paragraphs of an article ZIURS replaces
  * whole (ZZDej 83.a, 89 and 91.a cite 53.c, whose new text still has those paragraphs); a reference
  * that names points of a renumbered paragraph; and references to a deleted indent.
+ * Lists and ranges of articles ("4., 5., 6. in 7. člena", "5. do 13. člena") are read since review
+ * v4 (Codex N1), which found the list in 8(1) ZPZR missed; a paragraph or point qualifier is read
+ * only when a single article is named. The output is the references recognised, not a proof that
+ * no other reference exists.
  */
 
 import { execFileSync } from "node:child_process";
 import { readFileSync, writeFileSync } from "node:fs";
 import { parseCsv, requirePoppler } from "../../../tools/lib-env.mjs";
-import { lawStructure, ORDINAL_WORD, ordinalValue } from "../../../tools/pisrs-structure.mjs";
+import { lawStructure, ORDINAL_WORD, ordinalValue, ARTICLE_LIST, articleList } from "../../../tools/pisrs-structure.mjs";
 
 const LAWS = {
   "ZDoh-2": "pisrs-zdoh2-npb-282819572", ZPZR: "pisrs-zpzr-npb-486187352", ZPSV: "pisrs-zpsv-npb-10621331",
@@ -184,7 +188,10 @@ for (const c of checks) { const m = c.target.match(/^(\S+?)\.? člen, (\d+)\. od
 // Articles ZIURS replaces whole ("se spremeni tako, da se glasi") count as amended in every paragraph.
 for (const r of table) if (r.operation === "replace" && law[r.target_act]) amendedParas.add(`${r.target_act}|${label(r.target_provision.replace(/ člen$/, ""))}|*`);
 const affected = [];
-const INREF = new RegExp(`(?:((?:\\d+\\.,? (?:in |do )?)+)točk\\w* )?(?:(${ORDLIST}) alinej\\w* )?(?:(${ORDLIST}) odstav\\w* )?(?:(\\d+\\.[a-zčšž]?) ?člen\\w*|(tega člena))(?! (?:zakona|${ABBR.toLowerCase()}|ustave|uredbe|pravilnika|direktive)(?![a-zčšž]))`, "g");
+// An article reference may be a list or a range ("4., 5., 6. in 7. člena"); see pisrs-structure.mjs.
+const ARTLIST = ARTICLE_LIST;
+const articlesIn = articleList;
+const INREF = new RegExp(`(?:((?:\\d+\\.,? (?:in |do )?)+)točk\\w* )?(?:(${ORDLIST}) alinej\\w* )?(?:(${ORDLIST}) odstav\\w* )?(?:${ARTLIST} ?člen\\w*|(tega člena))(?! (?:zakona|${ABBR.toLowerCase()}|ustave|uredbe|pravilnika|direktive)(?![a-zčšž]))`, "g");
 // How another act names an amended one: abbreviation, title, or "zakon, ki ureja ..." (lower case).
 const NAMES = {
   "ZDoh-2": ["zakona o dohodnini", "zakona, ki ureja dohodnino"], ZPZR: ["zakona o pravici do zimskega regresa"],
@@ -201,10 +208,12 @@ for (const act of new Set(deleted.map((d) => d.act))) {
       if (units.some((d) => d.article === number && d.paragraph === pi + 1 && d.point === undefined && d.indent === undefined && d.effect === "deleted")) return;
       for (const m of P.text.toLowerCase().matchAll(INREF)) {
         const [quote, pts, , paras, art, self] = m;
-        const to = self ? number : art ? label(art) : null; if (!to) continue;
-        const pl = paras ? ords(paras) : [];
-        const pp = pts ? nums(pts) : [];
-        for (const d of units.filter((u) => u.article === to)) {
+        const targets = self ? [number] : art ? articlesIn(art) : []; if (!targets.length) continue;
+        // Paragraph and point qualifiers are read only when a single article is named.
+        const single = targets.length === 1;
+        const pl = paras && single ? ords(paras) : [];
+        const pp = pts && single ? nums(pts) : [];
+        for (const to of targets) for (const d of units.filter((u) => u.article === to)) {
           const hit = d.paragraph === undefined ? true
             : d.point !== undefined ? pl.includes(d.paragraph) && pp.includes(d.point)
             : d.indent !== undefined ? false
@@ -221,15 +230,16 @@ for (const act of new Set(deleted.map((d) => d.act))) {
 for (const act of new Set(deleted.map((d) => d.act))) {
   const units = deleted.filter((d) => d.act === act);
   const names = [act.toLowerCase().replace("-", "\\-"), ...(NAMES[act] ?? [])].join("|");
-  const XREF = new RegExp(`(?:((?:\\d+\\.,? (?:in |do )?)+)točk\\w* )?(?:(${ORDLIST}) odstav\\w* )?(\\d+\\.[a-zčšž]?) ?člen\\w* (?:${names})(?![a-zčšž-])`, "g");
+  const XREF = new RegExp(`(?:((?:\\d+\\.,? (?:in |do )?)+)točk\\w* )?(?:(${ORDLIST}) odstav\\w* )?${ARTLIST} ?člen\\w* (?:${names})(?![a-zčšž-])`, "g");
   for (const [other, B] of Object.entries(law)) {
     if (other === act) continue;
     for (const [number, A] of B) A.paragraphs.forEach((P, pi) => {
       // A paragraph that ZIURS itself deletes in the other act does not count.
       if (deleted.some((d) => d.act === other && d.article === number && d.effect === "deleted" && (d.paragraph === undefined || (d.paragraph === pi + 1 && d.point === undefined && d.indent === undefined)))) return;
       for (const m of P.text.toLowerCase().matchAll(XREF)) {
-        const [quote, pts, paras, art] = m; const to = label(art); const pl = paras ? ords(paras) : []; const pp = pts ? nums(pts) : [];
-        for (const d of units.filter((u) => u.article === to)) {
+        const [quote, pts, paras, art] = m; const targets = articlesIn(art); const single = targets.length === 1;
+        const pl = paras && single ? ords(paras) : []; const pp = pts && single ? nums(pts) : [];
+        for (const to of targets) for (const d of units.filter((u) => u.article === to)) {
           const hit = d.paragraph === undefined ? true : d.point !== undefined ? pl.includes(d.paragraph) && pp.includes(d.point) : d.indent !== undefined ? false : pl.includes(d.paragraph);
           if (hit) affected.push({ act, from: `${other} ${cl(number)}, ${pi + 1}. odstavek`, to: `${cl(to)}${d.paragraph ? `, ${d.paragraph}. odstavek` : ""}${d.point ? `, ${d.point}. točka` : ""}`, effect: d.effect, amended: "no", quote: quote.trim() });
         }

@@ -1,7 +1,7 @@
 // node --test "tools/*.test.mjs"   (from the repository root)
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { lawStructure, ORDINAL, ordinalValue } from "./pisrs-structure.mjs";
+import { lawStructure, ORDINAL, ordinalValue, ARTICLE_LIST, articleList } from "./pisrs-structure.mjs";
 
 const capture = (...items) => ({ data: { besedilo: items.map(([struktura, vsebina]) => ({ struktura, vsebina: `<p>${vsebina}</p>` })) } });
 
@@ -43,4 +43,13 @@ test("ordinal words, including those starting with č and š, are recognised", (
 
 test("not a PISRS capture is refused", () => {
   assert.throws(() => lawStructure({ data: {} }), /not a PISRS consolidated text/);
+});
+
+test("article lists and ranges are expanded (ZPZR, 8. člen: »4., 5., 6. in 7. člena«)", () => {
+  assert.deepEqual(articleList("4., 5., 6. in 7."), ["4", "5", "6", "7"]);
+  assert.deepEqual(articleList("5. do 8."), ["5", "6", "7", "8"]);
+  assert.deepEqual(articleList("29.a"), ["29.a"]);
+  assert.deepEqual(articleList("27.a do 29."), ["27.a", "29"]); // no range from a lettered article
+  const m = "nadzor nad izvajanjem 4., 5., 6. in 7. člena tega zakona".match(new RegExp(`${ARTICLE_LIST} ?člen`));
+  assert.deepEqual(articleList(m[1]), ["4", "5", "6", "7"]);
 });
