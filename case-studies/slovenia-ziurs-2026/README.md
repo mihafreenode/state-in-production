@@ -9,7 +9,8 @@
 > odvisnosti, javnofinančne ocene, študijo kapice, pregled hipotez, poročilo, povzetek in esej. Niso
 > pravno mnenje. Pravnik ali ekonomist jih ni pregledal. Poročilo, povzetek, pregled hipotez, alternativna
 > arhitektura in esej so 1. 12. 2026 usklajeni z dokazi tistega dne, s kritičnim pregledom
-> ([odziv](evidence/reviews/2026-12-01-consolidation-review.md)); ocene hipotez se niso spremenile. Referendum bo 6. 12. 2026; njegov izid še ni
+> ([odziv](evidence/reviews/2026-12-01-consolidation-review.md)); ocene hipotez se niso spremenile. Četrti
+> neodvisni pregled je pripravljen: [`docs/reviews/ziurs-research-v4/`](../../docs/reviews/ziurs-research-v4/README.md). Referendum bo 6. 12. 2026; njegov izid še ni
 > vključen.
 
 ## Za kaj gre
