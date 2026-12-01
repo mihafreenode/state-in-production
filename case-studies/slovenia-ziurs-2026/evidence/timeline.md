@@ -40,8 +40,13 @@ predlagateljev (zahtevi 24. 4. in 30. 4.).
 
 Ugotovljeno iz spisa:
 - **Mnenje Zakonodajno-pravne službe** z dne 6. 5. Odbor ga je imel dan prej.
-- **Mnenje Vlade** z dne 7. 5., na dan seje. Poročilo ga našteva med gradivom (str. 1). Ura
-  prejema iz odprtih podatkov ni razvidna.
+- **Mnenje Vlade** z dne 7. 5., na dan seje. Poročilo ga našteva med gradivom (str. 1). Vlada ga je
+  sprejela na 448. dopisni seji 7. 5. 2026 (spremni dopis, `dz-15x-59cf07104085-1`, str. 1, ob sliki).
+  Žig DZ »PREJETO« nosi le datum 7. 05. 2026.
+  - **Opažanje iz metapodatkov.** Spremni dopis je bil kot PDF ustvarjen v Wordu 7. 5. 2026 ob 08:03
+    (CreateDate v datoteki, `pdfinfo`). Priloga z mnenjem je bila ustvarjena 6. 5. 2026 ob 22:37. Dopis
+    torej ni mogel biti poslan pred 8.03, kar je največ približno uro pred začetkom seje odbora ob 9. uri.
+  - Metapodatki niso uradni čas prejema. Točno uro bi povedal vpis v evidenco DZ ali Vlada.
 - **Amandmaji**, vloženi 6. in 7. 5. Šest amandmajev PS NSi, SLS, FOKUS je bilo
   spremenjenih 7. 5. (poročilo, str. 2). Glej [`amendment-provenance.md`](amendment-provenance.md).
 - **Mnenja deležnikov** (ZZZS, sindikalne centrale, zdravniške organizacije, občine,
@@ -212,6 +217,6 @@ Meje primerjave:
 | vprašanje | kdo ali kaj odgovori |
 | --- | --- |
 | Je ESS obravnavo onemogočil, kot pravijo predlagatelji? | zapisniki in sporočila ESS, april–maj 2026 |
-| Ob kateri uri je odbor prejel mnenje Vlade? (Dobesedni zapis seje odbora tega ne pove.) | spis DZ (žig prejema), Vlada |
+| Ob kateri uri je odbor prejel mnenje Vlade? (Žig nosi le datum; metapodatki kažejo najzgodneje 8.03.) | evidenca prejema DZ, Vlada |
 | Katere stranke so sestavljale vlado, ki je opravljala tekoče posle? | sklepi DZ o izvolitvi vlade, Uradni list |
 | Ali so bili pri tretji obravnavi na isti seji izpolnjeni pogoji 138. člena PoDZ-1, in ali veljajo standardi ReNDej za predloge poslancev? (Roki Poslovnika so povzeti zgoraj.) | glasovanja in amandmaji v spisu DZ; ReNDej (`ul-2009-95-rendej`) |
