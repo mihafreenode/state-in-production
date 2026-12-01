@@ -143,4 +143,9 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   are in (16 of 21 version-1 corrections hold, 5 partly; 13 new findings, no P1). All were corrected in
   commits e2cbfbe to 637e929, with a response table in `docs/reviews/ziurs-research-v2/response.md`
   (including what was not done). A third review is the owner's decision.
+- semantic-core re-pinned to 655e82e (PR #3) on 1 December 2026. `P-PRAG-SPREMENJEN` in
+  `model/participants-inquiry.json` is now an analyst conclusion (`analyses`, answer qualified
+  `ANALYST_INFERENCE`), corrected to say the two thresholds govern different payments;
+  `Q-PRAG-PRIMERJAVA` is open because an analyst conclusion cannot close a question. Candidate for
+  the same treatment: `P-145A-KMETJE-ODZIV` (government inquiry). See `../../docs/semantic-core-findings.md`.
 - The referendum on the act is called for 6 December 2026.
