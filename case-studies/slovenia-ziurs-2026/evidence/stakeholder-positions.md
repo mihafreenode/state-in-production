@@ -86,8 +86,7 @@ povzema z lastnimi besedami in kratkimi navedki.
   in [`opponents-material.md`](opponents-material.md); drugi javni odzivi in mediji niso zajeti.
 - Prilogi k pozivu sobodajalcev na strani Državnega sveta sta zajeti 1. 12. 2026 (zasebni korpus).
 - Tri vrstice (Slovenski razvojni svet, dokumenta, ki ZIURS ne omenjata) niso preverjene ob sliki;
-  ostale so bile preverjene 1. 12. 2026. Nimajo številk ali so iz besedilne plasti; to je
-  označeno v CSV.
+  ostale so bile preverjene 1. 12. 2026. Te tri nimajo številk; stanje je označeno v CSV.
 
 ## Gospodarske organizacije (dopolnitev 30. 11. 2026)
 
