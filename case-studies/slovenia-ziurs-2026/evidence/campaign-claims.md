@@ -35,6 +35,21 @@ Pravili 1 in 2 sta nastali pri pregledu trditev zagovornikov, pravilo 3 pri preg
 nasprotnikov. Ker je pravilo 3 ob doslednem branju spremenilo eno presojo pri zagovornikih (50 do 60
 mio EUR za kapico, iz »v nasprotju« v »deloma«), je ta popravljena.
 
+Neodvisni pregled različice 2 (Codex N1 in N2, Gemini P2-1) je pokazal, da pravila niso bila
+uporabljena enako v vseh vrsticah. Pri ponovnem branju veljajo še tri razjasnitve pravila 1 in 3:
+- trditev o tem, kdo plača in kdo je upravičen, se presoja ločeno od vprašanja, kako je izpad
+  pokrit; odprto financiranje ne naredi pravilne trditve o plačnikih »delne«;
+- trditev, da ocena obstaja, se presoja ločeno od trditve, da je ocena popolna;
+- znesek, ki se ujema z oceno drugega ocenjevalca, ne potrdi pripisa: navedba »po oceni ZPIZ« brez
+  zajete ocene ZPIZ je »ni obravnavano«, kot pri ZPIZ-ovih 570 mio EUR in izračunu TZS.
+
+Popravljenih je 13 vrstic: pri zagovornikih pet (iz »deloma« v »podprto«), pri nasprotnikih osem
+(trije pripisi ZPIZ v »ni obravnavano«; dve neoznačeni številki 240 mio EUR, »avtomatično
+prekinjeno«, »samo plače 13.000« in trditev, da s kapico nihče ne bi plačeval več, kot se odrazi v
+pravicah, v »deloma«). Vsaka vrstica ima opombo z razlogom. Trditve o številu okoli 13.000 ali
+15.000 upravičencev brez omejitve »manj kot« ostanejo »podprto«, ker ustrezajo sedanjemu številu po
+Fiskalnem svetu; vsaka opomba navaja rast na skoraj 22 tisoč v letu 2027.
+
 ## Primerjava
 
 | | zagovorniki | nasprotniki |

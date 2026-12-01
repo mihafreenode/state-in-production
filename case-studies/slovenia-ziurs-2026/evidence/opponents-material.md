@@ -28,8 +28,8 @@ zagovornikih); štetje obeh strani: [`../analysis/campaign-claims-summary.mjs`](
 → [`../data/derived/campaign-claims-summary.csv`](../data/derived/campaign-claims-summary.csv). Viri so v
 zasebnem korpusu (`camp-*`). Trditve je izluščil in presodil agent po istem navodilu kot pri zagovornikih,
 z dvema praviloma, sprejetima pri pregledu zagovornikov (uokvirjenje ni dejstvena trditev; trditev, ki se
-opira na nezajet zakon, ni ovržena). Vsak navedek je strojno preverjen kot dobeseden. Pri pregledu so
-popravljene tri presoje (spodaj). Primerjava obeh strani: [`campaign-claims.md`](campaign-claims.md).
+opira na nezajet zakon, ni ovržena). Vsak navedek je strojno preverjen kot dobeseden. Presoje, popravljene pri
+pregledu, so naštete spodaj. Primerjava obeh strani: [`campaign-claims.md`](campaign-claims.md).
 
 ## Kaj je zajeto
 
@@ -71,17 +71,22 @@ Lastni sklepi na podlagi [`opponents-claims.csv`](opponents-claims.csv):
   ([`fiscal-estimates.md`](fiscal-estimates.md)).
 - **Upokojevanje.** »Prisilno upokojevanje« in »odpust brez navedbe razloga« izpustita, da lahko delavec
   predlaga nadaljevanje, da molk delodajalca pomeni nadaljevanje in da mora biti zavrnitev utemeljena.
-  Enako kot pri zagovornikih je trditev »delni«, ker je mehanizem prenehanja po samem zakonu resničen.
+  Enako kot pri zagovornikih je trditev »deloma«, ker je mehanizem prenehanja po samem zakonu resničen.
 - **Kdo pridobi.** Trditev, da bodo plače zdravnikov ostale enake, nasprotuje študiji kapice: prag leži
   med mediano in zgornjim kvartilom plač zdravnikov ([`cap-study.md`](cap-study.md)). Trditvi, da
   normiranci do 80.000 EUR ne pridobijo ničesar in da je bil izstopni prag za popoldanske normirance
   12.500 EUR, nasprotuje popis sprememb (2. in 3. člen).
 - **Dolgotrajna oskrba.** »Okoli 100 mio EUR« izpada je več kot katerakoli ocena v registru (65 do 81 mio
-  EUR, ZZZS 74 mio EUR); presoja je »delno«.
+  EUR, ZZZS 74 mio EUR); presoja je »deloma«.
 - **Različne številke med nasprotniki samimi.** Izpad ZZZS je naveden kot 113, 137 ali 207 mio EUR,
   povprečna korist kapice kot 10.000 ali 20.000 EUR letno. Vsaka navedba je zapisana posebej.
 - **Ne preverjeno.** Trditve o lastni odškodnini poškodovanih delavcev se opirajo na pravo, ki ni zajeto;
-  register pokaže le, da ZIURS spreminja regresne zahtevke ZZZS.
+  register pokaže le, da ZIURS spreminja regresne zahtevke ZZZS. Enako ni preverjen pripis 70 mio EUR
+  za dolgotrajno oskrbo ZPIZ-u: znesek se ujema z oceno odhajajoče vlade, ocena ZPIZ pa ni zajeta.
+- **Pokojninske pravice ob kapici.** Trditev, da s kapico nihče ne bi plačeval več, kot se mu odrazi v
+  odmerjenih pravicah, je »deloma«: mesečna primerjava drži, za posameznika pa je odvisno od
+  večletne osnove in prehodnih pravil, prenos kapice v odmero pa je po ZPS odprt
+  ([`cap-study.md`](cap-study.md)).
 
 ## Popravljene presoje
 
@@ -93,3 +98,8 @@ Lastni sklepi na podlagi [`opponents-claims.csv`](opponents-claims.csv):
 - Pri zagovornikih je ob tem pregledu trditev o 50 do 60 mio EUR za kapico popravljena iz »v
   nasprotju« v »deloma«, da obe strani presojamo po istem pravilu
   ([`campaign-claims.md`](campaign-claims.md)).
+- Po neodvisnem pregledu različice 2 (Codex N1 in N2, Gemini P2-1) je popravljenih osem vrstic:
+  trije pripisi ocene 70 mio EUR ZPIZ-u iz »podprto« v »ni obravnavano«; dve neoznačeni številki
+  240 mio EUR za polno pokojnino ob delu, »delovno razmerje bo avtomatično prekinjeno«, »samo plače
+  13.000 najbogatejših« in »nikogar, ki bi plačeval več, kot se mu odraža v pravicah« iz »podprto« v
+  »deloma«. Razlogi so v opombah vrstic in v [`campaign-claims.md`](campaign-claims.md).

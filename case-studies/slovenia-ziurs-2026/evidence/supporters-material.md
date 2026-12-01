@@ -29,8 +29,8 @@ navedek do 15 besed, presoja, sklic na register, opomba); štetje:
 [`../analysis/campaign-claims-summary.mjs`](../analysis/campaign-claims-summary.mjs) →
 [`../data/derived/campaign-claims-summary.csv`](../data/derived/campaign-claims-summary.csv). Viri so v
 zasebnem korpusu (`camp-*`, `mf-*`), ker pogoji ponovne uporabe niso pregledani. Trditve je izluščil in ob
-registru presodil agent; vsak navedek je strojno preverjen kot dobeseden, dve presoji sta pri pregledu
-popravljeni (spodaj). Presoje so lastne analitične presoje, ne ugotovitve sodišča ali ustanove.
+registru presodil agent; vsak navedek je strojno preverjen kot dobeseden, presoje, popravljene pri pregledu, so
+naštete spodaj. Presoje so lastne analitične presoje, ne ugotovitve sodišča ali ustanove.
 
 ## Kaj je zajeto
 
@@ -99,6 +99,10 @@ Lastni sklepi na podlagi [`supporters-claims.csv`](supporters-claims.csv):
   registrom. Popravljeno v »deloma«. Gre za uokvirjenje, ne za trditev, da prihodek ne bo izgubljen: isti
   odgovor predlaga kritje z zmernejšo rastjo porabe in ga ocenjuje na okoli 100 mio EUR. Izpad prihodkov
   je po vseh ocenah realen in zakon ne določa kritja.
+- Po neodvisnem pregledu različice 2 (Codex N1, Gemini P2-1) sta iz »deloma« v »podprto« popravljena
+  odgovor o dolgotrajni oskrbi (trikrat: upokojenci in osebe z dodatno dejavnostjo so razbremenjeni,
+  pravice ostanejo; kritje izpada je ločeno vprašanje) in odgovor, da je bila ocena finančnih učinkov
+  predstavljena v predlogu (dvakrat: ocena v predlogu je; njena nepopolnost je ločena trditev).
 - Pri DDV na hrano in semena je agent zapisal, da stopnja 5 % ni v sprejetem besedilu. Natančneje:
   sprejeto besedilo blago uvrsti v Prilogo IV ZDDV-1 (posebna nižja stopnja); odstotka ne navaja, ker ga
   določa ZDDV-1, ki ni zajet. Stopnja 5 % torej tu ni preverjena, ni pa ovržena.
