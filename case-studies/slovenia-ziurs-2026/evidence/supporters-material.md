@@ -105,7 +105,10 @@ Lastni sklepi na podlagi [`supporters-claims.csv`](supporters-claims.csv):
   predstavljena v predlogu (dvakrat: ocena v predlogu je; njena nepopolnost je ločena trditev).
 - Pri DDV na hrano in semena je agent zapisal, da stopnja 5 % ni v sprejetem besedilu. Natančneje:
   sprejeto besedilo blago uvrsti v Prilogo IV ZDDV-1 (posebna nižja stopnja); odstotka ne navaja, ker ga
-  določa ZDDV-1, ki ni zajet. Stopnja 5 % torej tu ni preverjena, ni pa ovržena.
+  določa ZDDV-1. Ko ZDDV-1 še ni bil zajet, so bile te trditve »deloma«. Zajeto prečiščeno besedilo
+  (`pisrs-zddv1-npb-184270641`, 41. člen, drugi odstavek) določa 9,5 % za Prilogo I in 5 % za Prilogo IV,
+  zato so 1. 12. 2026 popravljene v »podprto« (trikrat; enako zrcalna trditev nasprotnikov o 15
+  skupinah živil).
 
 ## Česa ne vemo
 

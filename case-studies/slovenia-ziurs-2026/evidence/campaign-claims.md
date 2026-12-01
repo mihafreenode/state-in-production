@@ -23,7 +23,8 @@ Stanje: 30. 11. 2026. Presoje so lastne analitične presoje raziskave, ne ugotov
 ## Pravila, ki veljajo za obe strani
 
 1. Presoja se, kar stavek trdi kot dejstvo, ne njegova retorika (uokvirjenje ni zanikanje).
-2. Trditev, ki se opira na besedilo nezajetega zakona (ZDDV-1, prečiščeni ZZDej, ZDOsk-1), ni ovržena:
+2. Trditev, ki se opira na besedilo nezajetega zakona, ni ovržena (ob pregledu so bili nezajeti ZDDV-1,
+   prečiščeni ZZDej in ZDOsk-1; zajeti so 1. 12. 2026 in presoje, ki so se nanje opirale, popravljene):
    je »ni obravnavano« ali »deloma« z opombo.
 3. Številka enega ocenjevalca, predstavljena kot strošek brez navedbe, da drugi ocenjujejo drugače, je
    »deloma«. Pravilno navedena številka z imenovanim virom je podprta kot navedek.

@@ -21,7 +21,8 @@ labour and finance it from other sources. The details differ by body:
   reduced VAT rates.
 
 ZIURS follows the first part only for the top of the pay scale (the cap). It replaces the lost
-revenue with nothing, and it adds a reduced VAT rate, against the OECD's and the IMF's VAT advice. The OECD also finds regulatory impact
+revenue with nothing, and it moves basic foods from the 9.5 % rate to the existing 5 % special rate,
+against the OECD's and the IMF's VAT advice. The OECD also finds regulatory impact
 assessment weak in Slovenia. Its indicator covers only laws initiated by the executive, which are 83 %
 of primary laws, so members' bills such as ZIURS fall outside it. That matches what the Rules of
 Procedure show.
@@ -58,7 +59,7 @@ Ali gre za napako v poročilu ali za drugačno branje, iz vira ni razvidno.
 | --- | --- | --- | --- | --- |
 | znižati obremenitev dela | da: nadalje znižati socialne prispevke (str. 13 tiskana, 15 PDF) | obremenitev dela je visoka in je strukturno tveganje (uvodna izjava 19, str. 11) | da: prostor za znižanje davčnega klina na delo (odst. 16, str. 13 tiskana, 18 PDF) | delno: kapica zniža prispevke le nad 7.500 EUR; znižana osnova za samozaposlene z nizkimi prihodki |
 | financirati to z drugimi davki | da: višji davki na potrošnjo in na nepremičnine | preusmeritev k virom, ki bolj spodbujajo rast; davek na nepremičnine (uvodna izjava 19; priporočilo 1, str. 22) | da: širše osnove DDV in dohodnine, davek na nepremičnine | ne: ZIURS izpada ne nadomesti |
-| znižane stopnje DDV | poenostaviti stopnje DDV | – | zožiti 22 dobrin in storitev z znižano stopnjo (priloga V, str. 50 tiskana, 55 PDF) | nasprotno: nova znižana stopnja 5 % za osnovna živila |
+| znižane stopnje DDV | poenostaviti stopnje DDV | – | zožiti 22 dobrin in storitev z znižano stopnjo (priloga V, str. 50 tiskana, 55 PDF) | nasprotno: osnovna živila preidejo z nižje stopnje 9,5 % na obstoječo posebno nižjo stopnjo 5 % (41. člen ZDDV-1) |
 | ukrepi zaradi cen energije | – | začasni in usmerjeni (priporočilo 1, str. 22) | – | začasni, ne usmerjeni |
 | obdavčitev normirancev | – | – | nadzor normirancev po tveganju (odst. 16) | višji pragi za vstop v normirano obdavčitev |
 | presoja posledic predpisov | šibka v praksi; kazalnik zajema le zakone, ki jih predlaga izvršilna oblast (83 % zakonov); en organ za nadzor kakovosti z možnostjo zavrnitve (str. 104–106 tiskana, 106–108 PDF) | poenostaviti predpise, izboljšati regulativna orodja (priporočilo 3) | – | predlog poslancev brez presoje posledic, kar Poslovnik dopušča ([`timeline.md`](timeline.md)) |

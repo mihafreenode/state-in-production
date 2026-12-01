@@ -219,8 +219,8 @@ Proti njim pa gre:
 Podobno sliko dajo OECD, Komisija s Svetom in IMF ([`../evidence/international-assessments.md`](../evidence/international-assessments.md)): vsi priporočajo nižjo obremenitev dela,
 financirano iz drugih virov. Podrobnosti so različne: davek na nepremičnine omenjajo vsi trije, širše
 osnove DDV in dohodnine ter manj znižanih stopenj DDV IMF (januar 2026, pred zakonom), poenostavitev
-stopenj DDV OECD. ZIURS sledi prvemu delu le za ozko skupino, izpada ne nadomesti in uvede novo
-znižano stopnjo DDV (lastni sklep).
+stopenj DDV OECD. ZIURS sledi prvemu delu le za ozko skupino, izpada ne nadomesti in osnovna
+živila prestavi z nižje stopnje DDV 9,5 % na posebno nižjo stopnjo 5 % (lastni sklep).
 
 Lastni sklep: največji ukrepi ZIURS so prerazporeditev in povečanje razpoložljivega dohodka. Le deloma
 naslavljajo vzroke nizke produktivnosti; nekateri bi lahko spodbudili ponudbo dela starejših in
