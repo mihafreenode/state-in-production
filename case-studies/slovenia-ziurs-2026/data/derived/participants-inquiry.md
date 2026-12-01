@@ -40,6 +40,7 @@ Vse trditve poizvedbe z dokaznim statusom in izvorom dokazov. Dokazni status se 
 | `P-ZZZS-DOSK-NEVTRALNO` | PREDMET | ZZZS je v mnenju z dne 6. 5. 2026 predlog glede prispevka upokojencev za dolgotrajno oskrbo ocenil kot finančno nevtralen za blagajno, ker se spremeni le zavezanec za plačilo, ne obseg prispevkov. | IZKAZANO | PREDMET | PREDMET |
 | `P-ZZZS-KAPICA` | PREDMET | ZZZS je predlagal črtanje kapice, podrejeno pa, da se najvišja osnova ne določi nominalno, temveč veže na letni parameter. | IZKAZANO | PREDMET | PREDMET |
 | `P-ZZZS-NASPROTUJE` | PREDMET | ZZZS je v mnenju z dne 6. 5. 2026 nasprotoval predlaganim ukrepom, ki posegajo v načelo solidarnosti v obveznih socialnih zavarovanjih, in predlagal amandmaje. | IZKAZANO | PREDMET | PREDMET |
+| `P-ZZZS-OCENA-PREDLOG` | PREDMET | ZZZS je v mnenju z dne 6. 5. 2026 ocenil, da bi 14., 21., 22. in 23. člen predloga zmanjšali prispevke za 113 milijonov evrov v OZZ in 24 milijonov evrov v OZDO; priložena preglednica navaja skupaj 136.946.962 evrov. | IZKAZANO | PREDMET | PREDMET |
 | `P-ZZZS-PRIPOMOCKI` | PREDMET | ZZZS je predlagal, da se medicinski pripomočki in oprema iz 4. točke Priloge I ZDDV-1 prenesejo v Prilogo IV s stopnjo 5 %, kar bi odhodke ZZZS za pripomočke na naročilnico znižalo za približno 5 milijonov evrov letno. | IZKAZANO | PREDMET | PREDMET |
 | `P-ZZZS-ZZVZZ` | PREDMET | ZZZS je predlagal črtanje sprememb 86. in 87. člena ZZVZZ in opozoril, da se 86. člen sploh ne nanaša na škodo, ki jo povzroči delodajalec. | IZKAZANO | PREDMET | PREDMET |
 
@@ -148,6 +149,8 @@ Vloge: dz, ul, pisrs.
   - izvor: dz/Document/dz-15x-81b0572696ad-1; način IZLUŠČENO; zajeto 2026-11-30T08:59:49.000Z
 - `E-ZZZS-DODATNO` OPAZOVANJE dz/Opinion/dz-15x-802f77f64daa-1 @ dz-15x-802f77f64daa-1 -- Dodatno mnenje ZZZS, 8. 5. 2026, preverjeno ob sliki strani (žig DZ »PREJETO 8. 05. 2026«): »glede na sprejet amandma k 22. členu predloga zakona«; »Znesek izpada plačanih prispevkov upokojencev ocenjujemo na 74 milijonov evrov letno«; primanjkljaj »med 40 in 50 milijoni evrov« v letu 2027; dodatna sredstva proračuna po 58. členu ZDOsk-1.
   - izvor: dz/Document/dz-15x-802f77f64daa-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:22.000Z
+- `E-ZZZS-PREGLEDNICA` OPAZOVANJE dz/Opinion/dz-15x-81b0572696ad-2 @ dz-15x-81b0572696ad-2 -- Preglednica ZZZS, priloga k mnenju z dne 6. 5. 2026, 1 stran, preverjena ob sliki: 14. člen 82.604.740 € OZZ in 13.213.847 € DO; 21. člen 30.351.315 € in 4.513.206,72 €; 22. in 23. člen 3.176.210 € DO; 23. člen 3.087.641,82 € DO; SKUPAJ 112.956.056 € OZZ, 23.990.906 € DO, 136.946.962 €.
+  - izvor: dz/Document/dz-15x-81b0572696ad-2; način IZLUŠČENO; zajeto 2026-11-30T08:59:51.000Z
 
 ## Kje si dokazi nasprotujejo
 
@@ -176,6 +179,10 @@ Odgovori ponovijo kanonične trditve, njihove izpeljane opredelitve pa so prikaz
 - `P-ZZZS-DOSK-IZPAD` Kanonična trditev: ZZZS je v dodatnem mnenju z dne 8. 5. 2026, glede na sprejet amandma k 22. členu, opozoril, da ureditev pomeni izpad prispevkov upokojencev, ki ga ocenjuje na 74 milijonov evrov letno, in primanjkljaj med 40 in 50 milijoni evrov že v letu 2027.
   - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
   - izkazuje: E-ZZZS-DODATNO
+  - prebrano pri dz
+- `P-ZZZS-OCENA-PREDLOG` Kanonična trditev: ZZZS je v mnenju z dne 6. 5. 2026 ocenil, da bi 14., 21., 22. in 23. člen predloga zmanjšali prispevke za 113 milijonov evrov v OZZ in 24 milijonov evrov v OZDO; priložena preglednica navaja skupaj 136.946.962 evrov.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-ZZZS, E-ZZZS-PREGLEDNICA
   - prebrano pri dz
 - `P-DOSK-SPREJETO` Kanonična trditev: Sprejeti 22. člen ohranja ureditev iz amandmaja: od pokojnin se prispevek za dolgotrajno oskrbo ne obračunava in ne plačuje.
   - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
@@ -295,6 +302,8 @@ Izjava v odgovoru, trditev, ki jo izraža, njena podlaga, pripadajoči dokazi z 
 | Kanonična trditev: Vsi trije posegi, ki jim je Svet ZPIZ nasprotoval, so v sprejetem besedilu: kapica, prenehanje pogodbe po samem zakonu z izplačilom 100 % pokojnine ob nadaljevanju dela in znižana najnižja osnova. |  | `P-ZPIZ-OSTALO` | PREDMET | E-PRIMERJAVA (PREDMET, OPAZOVANJE, izkazuje) |  |  |
 | Kanonična trditev: ZZZS je v mnenju z dne 6. 5. 2026 predlog glede prispevka upokojencev za dolgotrajno oskrbo ocenil kot finančno nevtralen za blagajno, ker se spremeni le zavezanec za plačilo, ne obseg prispevkov. |  | `P-ZZZS-DOSK-NEVTRALNO` | PREDMET | E-ZZZS (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJA PRIDOBI DOKAZE |  |
 | Kanonična trditev: ZZZS je v dodatnem mnenju z dne 8. 5. 2026, glede na sprejet amandma k 22. členu, opozoril, da ureditev pomeni izpad prispevkov upokojencev, ki ga ocenjuje na 74 milijonov evrov letno, in primanjkljaj med 40 in 50 milijoni evrov že v letu 2027. |  | `P-ZZZS-DOSK-IZPAD` | PREDMET | E-ZZZS-DODATNO (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJA PRIDOBI DOKAZE |  |
+| Kanonična trditev: ZZZS je v mnenju z dne 6. 5. 2026 ocenil, da bi 14., 21., 22. in 23. člen predloga zmanjšali prispevke za 113 milijonov evrov v OZZ in 24 milijonov evrov v OZDO; priložena preglednica navaja skupaj 136.946.962 evrov. |  | `P-ZZZS-OCENA-PREDLOG` | PREDMET | E-ZZZS (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJA PRIDOBI DOKAZE |  |
+| Kanonična trditev: ZZZS je v mnenju z dne 6. 5. 2026 ocenil, da bi 14., 21., 22. in 23. člen predloga zmanjšali prispevke za 113 milijonov evrov v OZZ in 24 milijonov evrov v OZDO; priložena preglednica navaja skupaj 136.946.962 evrov. |  | `P-ZZZS-OCENA-PREDLOG` | PREDMET | E-ZZZS-PREGLEDNICA (PREDMET, OPAZOVANJE, izkazuje) |  |  |
 | Kanonična trditev: Sprejeti 22. člen ohranja ureditev iz amandmaja: od pokojnin se prispevek za dolgotrajno oskrbo ne obračunava in ne plačuje. |  | `P-DOSK-SPREJETO` | PREDMET | E-SPREJETO (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE |  |
 | Kanonična trditev: Na seji DZ 11. 5. 2026 so poslanci opozicije pred glasovanjem večkrat opozorili na izpad v blagajni za dolgotrajno oskrbo in vprašali, kdo ga bo pokril; poslanec PS Svoboda je navedel izračun ZZZS o 136.964.962 evrih pričakovanega minusa. |  | `P-DOSK-SEJA-OPOZORILA` | PREDMET | E-SEJA-DZ (PREDMET, OPAZOVANJE, izkazuje) | V-SEJA PRIDOBI DOKAZE |  |
 | Kanonična trditev: Amandma poslanskih skupin Levica Vesna in Svoboda k 22. členu, ki ga je poslanka PS Svoboda pred glasovanjem podprla z utemeljitvijo, naj prispevek za dolgotrajno oskrbo plačujejo vsi, ni bil sprejet: 29 glasov za, 47 proti. |  | `P-DOSK-SEJA-AMANDMA` | PREDMET | E-SEJA-DZ (PREDMET, OPAZOVANJE, izkazuje) | V-SEJA PRIDOBI DOKAZE |  |
@@ -354,4 +363,4 @@ P-PRAG-SPREMENJEN: NEPODPRTO; podlaga SKLEPANJE: analitični sklep; premisam je 
 
 Ustvarjeno iz zapisa poizvedbe z orodjem semantic-core. Če se ta stran in zapis razlikujeta, velja zapis; stran je treba znova ustvariti.
 
-Ustvarjeno iz modela `sha256:eb7d599da37a2622baaf4ba2ecb00dce54aaba21702928623dd14b0489a3927f` z orodjem nepripeto drevo semantic-core.
+Ustvarjeno iz modela `sha256:ac33872562898ee8667ca845fce9a00e6fb02d1c688126c94ed7fc2b979cc70a` z orodjem nepripeto drevo semantic-core.

@@ -272,7 +272,7 @@ Pri ZIURS:
   ukrepi, ki lahko posežejo v javne storitve ([`fiscal-estimates.md`](../evidence/fiscal-estimates.md)).
 - Ukinitev prispevka za dolgotrajno oskrbo od pokojnin je neposredna korist upokojencev, ki odpre izpad
   v blagajni za dolgotrajno oskrbo (povezava s H9 je lastni sklep). Poslanci opozicije so na izpad opozorili pred glasovanjem (eden je
-  navedel izračun ZZZS o 136.964.962 EUR pričakovanega minusa, ki v registru ni zajet), amandma Levice
+  navedel izračun ZZZS o 136.964.962 EUR pričakovanega minusa; preglednica, ki jo je ZZZS priložil mnenju z dne 6. 5. 2026, navaja 136.946.962 EUR izpada prispevkov zaradi štirih ukrepov predloga (kapica, mikro s.p., postranski poklic, dvojni prispevek za DO), za zdravstveno blagajno in dolgotrajno oskrbo skupaj; ni ocena izpada prispevka upokojencev, ki ga je ZZZS ocenil 8. 5. na 74 milijonov; razlika 18.000 EUR do navedbe poslanca ni pojasnjena), amandma Levice
   Vesne in Svobode k 22. členu je bil zavrnjen s 29 glasovi proti 47, izjave predlagateljev o kritju
   iskanje po zapisu seje ne najde. Po prvem odstavku 58. člena ZDOsk-1 državni proračun krije
   primanjkljaj tega zavarovanja do 190 mio EUR letno; koliko tega okvira je že porabljenega, je odprto.

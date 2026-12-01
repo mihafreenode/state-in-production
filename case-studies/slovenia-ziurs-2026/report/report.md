@@ -371,7 +371,7 @@ vprašanja v referendumskih klepetih RTV (880 vrstic trditev; [`../evidence/camp
 
 ZZZS je po amandmaju o dolgotrajni oskrbi opozoril na izpad, ki ga ocenjuje na 74 mio EUR letno. Po
 sejnem zapisu z dne 11. 5. 2026 so poslanci opozicije na izpad opozorili pred glasovanjem; eden je
-navedel izračun ZZZS o 136.964.962 EUR pričakovanega minusa (ta izračun v registru ni zajet). Amandma
+navedel izračun ZZZS o 136.964.962 EUR pričakovanega minusa (preglednica, ki jo je ZZZS priložil mnenju z dne 6. 5. 2026, navaja 136.946.962 EUR izpada prispevkov zaradi štirih ukrepov predloga (kapica, mikro s.p., postranski poklic, dvojni prispevek za DO), za zdravstveno blagajno in dolgotrajno oskrbo skupaj; ni ocena izpada prispevka upokojencev, ki ga je ZZZS ocenil 8. 5. na 74 milijonov; razlika 18.000 EUR do navedbe poslanca ni pojasnjena). Amandma
 Levice Vesne in Svobode k 22. členu je bil zavrnjen s 29 glasovi za in 47 proti. Izjave predlagateljev,
 kako bo izpad pokrit, iskanje po zapisu ne najde. Zakonska podlaga za kritje obstaja: po prvem odstavku
 58. člena ZDOsk-1 državni proračun krije primanjkljaj tega zavarovanja do 190 mio EUR letno; koliko tega

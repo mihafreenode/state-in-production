@@ -49,8 +49,13 @@ Ali je bilo opozorilo pred glasovanjem obravnavano, pove sejni zapis 6. izredne 
 11. 5. 2026 (`dz-sz-2026-05-11-is6`, zajet 1. 12. 2026):
 - Poslanci opozicije so pred glasovanjem večkrat vprašali, kdo bo pokril izpad v blagajni za dolgotrajno
   oskrbo. Poslanec PS Svoboda je navedel izračun ZZZS o 136.964.962 evrih pričakovanega minusa (PDF
-  str. 29, tiskana str. 19, preverjeno ob sliki; ta izračun ZZZS v registru ni zajet)
-  (`P-DOSK-SEJA-OPOZORILA`).
+  str. 29, tiskana str. 19, preverjeno ob sliki) (`P-DOSK-SEJA-OPOZORILA`). Preglednica, ki jo je ZZZS
+  priložil mnenju z dne 6. 5. 2026, navaja 136.946.962 EUR: 112.956.056 EUR za OZZ in 23.990.906 EUR za
+  DO zaradi štirih ukrepov predloga (kapica, mikro s.p., postranski poklic, dvojni prispevek za DO;
+  `dz-15x-81b0572696ad-2`, str. 1, ob sliki; v mnenju »113 milijonov evrov za OZZ in 24 milijonov evrov
+  za OZDO«, `dz-15x-81b0572696ad-1`, str. 3, ob sliki) (`P-ZZZS-OCENA-PREDLOG`). Ali je poslanec navedel
+  isto preglednico, razlika 18.000 EUR ni pojasnjena. Preglednica ni ocena izpada prispevka upokojencev
+  (74 milijonov, 8. 5.), ki ga je prinesel poznejši amandma (pregled v4, Codex N3).
 - Amandma Levice Vesne in Svobode k 22. členu ni bil sprejet, 29 za in 47 proti (PDF str. 70, ob
   sliki). Poslanka PS Svoboda ga je podprla, ker naj prispevek plačujejo vsi (`P-DOSK-SEJA-AMANDMA`).
 - Predlagatelji so ukinitev zagovarjali kot odpravo nepravičnega bremena. Izjave, kako bo izpad pokrit,

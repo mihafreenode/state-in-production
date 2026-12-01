@@ -13,12 +13,13 @@ campaign pages:
 - qualifications are lost where an answer persuades;
 - many claims rest on figures or effects the register cannot settle.
 
-Six claims are contradicted by the register:
+Seven claims are contradicted by the register:
 - one supporter says a lease of at least three years lowers the rental tax; the act sets no such
   condition;
-- five opponents: the full pension while working is said to be only for employees, a minimum-wage
-  worker is said to gain the care contribution, the cap is said to help only a handful of doctors, and
-  two organisers say the act was passed by the urgent procedure (it was the regular one).
+- six opponents: the full pension while working is said to be only for employees, a minimum-wage
+  worker is said to gain the care contribution, the cap is said to help only a handful of doctors, two
+  organisers say the act was passed by the urgent procedure (it was the regular one), and one puts
+  ZZZS's 137 million on the cap alone and the health fund alone (review v4, Codex N3).
 
 The counts do not measure honesty, for the reasons given in `campaign-claims.md`.
 
@@ -79,9 +80,15 @@ Lastni sklepi na podlagi [`campaign-chats-claims.csv`](campaign-chats-claims.csv
 | Socialni demokrati (proti) | ukrep je za zaposlene, ne za kmete, obrtnike in samostojne poklice | novi 115.a člen ZPIZ-2 zajame tudi tiste, ki opravljajo dejavnost; le prenehanje pogodbe po 119.a velja samo za zaposlene |
 | Stranka Nič od tega (proti) | delavcu z minimalno plačo zakon prinese le prispevek za dolgotrajno oskrbo | prispevek za DO se ukine le od pokojnin, postranskega poklica in pri že plačanih 2 %; zaposlenemu ostane |
 | Visokošolski sindikat (proti) | kapica koristi le peščici zdravnikov | prag leži med mediano in zgornjim kvartilom plač zdravnikov ([`cap-study.md`](cap-study.md)); enako kot pri CNVOS |
+| KSJS (proti) | zaradi kapice bo »samo zdravstvena blagajna po ocenah ZZZS letno izgubila 137 milijonov evrov« | po oceni ZZZS je to skupni izpad štirih ukrepov v obeh blagajnah; za kapico ZZZS navaja 82,6 milijona za OZZ in 95,8 milijona za obe blagajni ([`participants-objections.md`](participants-objections.md)) |
 | SZS Alternativa, ZSSS (proti) | zakon je bil sprejet po nujnem postopku | vložen in sprejet je bil po rednem postopku ([`timeline.md`](timeline.md)); da je omnibus, drži |
 
 ## Popravljene presoje
+
+- Trditve o oceni ZZZS (137 milijonov; KSJS, Pravni center): prej »ni obravnavano«, ker je register napačno
+  navajal, da skupna ocena ZZZS ni zajeta. Zajeta je bila v mnenju ZZZS in preglednici (pregled v4, Codex
+  N3). Pravni center: »podprto«; KSJS, ki znesek pripiše le kapici: »v nasprotju«. Enako na straneh
+  nasprotnikov (protirazkroju.si »podprto«, ZSSS 207 milijonov »deloma«).
 
 - »Po nujnem postopku« (ZSSS, SZS Alternativa): agenta sta označila »v nasprotju«. Pri pregledu je bilo to
   spremenjeno v »deloma«, ker je zakon po trajanju bližje nujnim zakonom ([`timeline.md`](timeline.md)).
