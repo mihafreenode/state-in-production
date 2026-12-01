@@ -144,8 +144,11 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   commits e2cbfbe to 637e929, with a response table in `docs/reviews/ziurs-research-v2/response.md`
   (including what was not done). A third review is the owner's decision.
 - Independent review of version 3 (candidate 873cc7f) prepared in `docs/reviews/ziurs-research-v3/`
-  (brief and identical prompt for Codex and Gemini; each writes only to its own subfolder). Respond to
-  each finding in separate commits, as for versions 1 and 2.
+  (brief and identical prompt for Codex and Gemini; each writes only to its own subfolder). Both reviews
+  are in (no P1; Codex 4 and Gemini 4 new findings). All held, one only in part, and were corrected in
+  commits 22591ec to a683ede, with a response table in `docs/reviews/ziurs-research-v3/response.md`
+  (including what was not done). Found along the way: ZZDej references to deleted or renumbered
+  provisions (`evidence/structural-integrity.md`). A fourth review is the owner's decision.
 - semantic-core re-pinned to 655e82e (PR #3) on 1 December 2026. `P-PRAG-SPREMENJEN` in
   `model/participants-inquiry.json` is now an analyst conclusion (`analyses`, answer qualified
   `ANALYST_INFERENCE`), corrected to say the two thresholds govern different payments;
