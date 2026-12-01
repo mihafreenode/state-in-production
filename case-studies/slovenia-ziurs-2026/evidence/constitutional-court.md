@@ -95,8 +95,10 @@ Prva različica primerjave arhitektur je obseg prikazala kot razrešen; popravlj
 
 To so strokovna mnenja, ne odločitev organa; da obstaja razprava v Društvu za ustavno pravo, je navedba v
 intervjuju, njeni zapisi niso zajeti. Mnenje, da je 25. člen ZRLI neustaven, ni presoja Ustavnega sodišča.
-Ali je bila vezanost iz ustave leta 2013 črtana, iz zajetega neuradnega prečiščenega besedila Ustave
-(`pisrs-urs-npb-408999900`) ni preverjeno, ker to ne vsebuje prejšnjega besedila 90. člena. Lastni sklep:
+Dejstvo, na katero se opira, je preverjeno: prvi odstavek 90. člena Ustave je do leta 2013 določal »Državni
+zbor je vezan na izid referenduma« (`pisrs-urs-npb7-9085553`, neuradno prečiščeno besedilo do Uradnega
+lista RS, št. 68/06); ustavni zakon UZ90,97,99 je ta odstavek nadomestil z besedilom brez te določbe in
+ZRLI naložil uskladitev v enem letu (`ul-2013-47-uz90-97-99`, str. 5326, preverjeno ob sliki strani). Lastni sklep:
 mnenje podpira ugotovitev, da je obseg vezanosti odprt, in kaže, da ga stroka ne šteje za razrešenega v
 nobeno smer.
 
@@ -161,5 +163,5 @@ pomeni za vprašanja naloge:
 | Kaj pravijo pritrdilna ločena mnenja? | `usrs-u-i-106-26-pritrdilno-*`; branje |
 | Ali sme zakonodajalec začetek uporabe referendumsko izvzetega zakona pogojiti z uveljavitvijo zakona, o katerem je referendum dopusten? | ustavnopravna stroka; Ustavno sodišče, če bi tak zakon presojalo |
 | V kolikšnem obsegu bi zavrnitev ZIURS na referendumu vezala DZ po 25. členu ZRLI? | sodišče tega ni presojalo (64. točka); stroka je razdeljena, večinsko meni, da vezanost velja (Kaučič, 1. 12. 2026); odgovor bi dala šele poznejša presoja zakona, sprejetega po zavrnitvi |
-| Ali je 25. člen ZRLI skladen z ustavo po spremembi 90. člena leta 2013? | Kaučič meni, da ni; Ustavno sodišče tega ni presojalo; prejšnje besedilo 90. člena ni zajeto |
+| Ali je 25. člen ZRLI skladen z ustavo po spremembi 90. člena leta 2013? | Kaučič meni, da ni; da je ustava leta 2013 vezanost črtala, je preverjeno; Ustavno sodišče skladnosti 25. člena ZRLI ni presojalo |
 | Kako je US obravnavalo združevanje vsebin v prejšnjih zadevah (U-I-371/22, U-I-109/24, U-I-106/25)? | odločbe, ki jih navaja ta odločba; zajem |
