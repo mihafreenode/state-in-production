@@ -212,11 +212,24 @@ Meje primerjave:
 - Predlagatelji so bili skupina poslancev, ne vlada. Ali in kako zanje veljajo standardi sodelovanja
   javnosti (ReNDej, poslovnik Vlade), je odprto.
 
+## Vlada, ki je opravljala tekoče posle
+
+Lasten sklep iz dveh zajetih dokumentov (zasebni korpus, naslovnici preverjeni ob sliki):
+- Program za delo koalicije 2022–2026 ima na naslovnici »15. Vlada Republike Slovenije« in znake strank
+  Svoboda, SD in Levica (`party-levica-2022-program-koalicije`, kopija na strani Levice). Program z enakim
+  naslovom objavlja tudi gov.si.
+- Vlada je 16. 2. 2026 objavila »Rezultati dela vlade 2022–2026: izpolnitev koalicijske pogodbe«
+  (`gov-2026-02-16-rezultati-dela-vlade-2022-2026`). Ta vlada je bila torej februarja 2026 še na položaju.
+
+Vlada, ki je maja 2026 opravljala tekoče posle in dala mnenje k ZIURS, je bila torej vlada koalicije
+Gibanja Svoboda, SD in Levice. Neposrednega uradnega akta, ki bi to povezal, nismo zajeli; sklep sloni na
+zaporedju dokumentov. Ministri, ki so jo zastopali v DZ, so našteti v spremnem dopisu k mnenju
+(`dz-15x-59cf07104085-1`).
+
 ## Odprto
 
 | vprašanje | kdo ali kaj odgovori |
 | --- | --- |
 | Je ESS obravnavo onemogočil, kot pravijo predlagatelji? | zapisniki in sporočila ESS, april–maj 2026 |
 | Ob kateri uri je odbor prejel mnenje Vlade? (Žig nosi le datum; metapodatki kažejo najzgodneje 8.03.) | evidenca prejema DZ, Vlada |
-| Katere stranke so sestavljale vlado, ki je opravljala tekoče posle? | sklepi DZ o izvolitvi vlade, Uradni list |
 | Ali so bili pri tretji obravnavi na isti seji izpolnjeni pogoji 138. člena PoDZ-1, in ali veljajo standardi ReNDej za predloge poslancev? (Roki Poslovnika so povzeti zgoraj.) | glasovanja in amandmaji v spisu DZ; ReNDej (`ul-2009-95-rendej`) |
