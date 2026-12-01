@@ -37,6 +37,10 @@
  * Not recognised: relative references ("prejšnjega odstavka"), references by description
  * ("zakon, ki ureja ..."), references in other acts than the one amended, and instructions
  * phrased differently from those in ZIURS. Nothing here judges what a reference means.
+ * Also not covered (found by the adversarial review of 1 December 2026; each was then searched by
+ * hand, and none hides a defect in ZIURS): references to paragraphs of an article ZIURS replaces
+ * whole (ZZDej 83.a, 89 and 91.a cite 53.c, whose new text still has those paragraphs); a reference
+ * that names points of a renumbered paragraph; and references to a deleted indent.
  */
 
 import { execFileSync } from "node:child_process";

@@ -18,11 +18,14 @@ conditions in 2017, again with express severance, and applied the men's conditio
 
 In U-I-146/12 (14 November 2013) the Constitutional Court held the ZUJF scheme unconstitutional only
 for women who had not yet met the men's conditions, and otherwise consistent with the ban on age
-discrimination. It relied on four things:
-- public employees are not comparable with private-sector workers;
-- employment-policy aims are legitimate, and budget savings alone are not;
-- those affected receive an unreduced pension;
-- they may go on working elsewhere.
+discrimination; that last point passed six votes to three, with three dissenting opinions. It relied on:
+- two aims it accepted, a balanced age structure of public employees and avoiding disputes about fitness
+  to work at a given age (budget savings alone are not a legitimate aim);
+- the unreduced pension, and the freedom to work elsewhere;
+- on legitimate expectations, a two-month delay before the effect and a special severance payment.
+Separately, it answered a complaint of unequal treatment by holding public employees not comparable with
+private-sector workers. ZIURS differs on the delay, the severance and the scope; its transitional article
+56 gives those already meeting the conditions a year.
 
 The labour courts treated the ZUJF provisions as a new way for a contract to end by law, and the ZUJF
 severance as a special scheme, not as the general severance under other rules.
@@ -45,7 +48,7 @@ da se zakona in odločbe pred uporabo zajamejo.
 | --- | --- | --- |
 | komu | javnim uslužbencem | vsem delavcem |
 | sprožilec | izpolnitev pogojev za starostno pokojnino (ZPIZ-1) | izpolnitev pogojev iz tretjega ali četrtega odstavka 27. člena ZPIZ-2 |
-| kako preneha | na podlagi dokončnega sklepa predstojnika po dveh mesecih | po samem zakonu z dnem izpolnitve pogojev |
+| kako preneha | po zakonu (VSRS VIII Ips 221/2015); učinek nastopi z dokončnim sklepom predstojnika prvi delovni dan po dveh mesecih | po samem zakonu z dnem izpolnitve pogojev, brez sklepa |
 | nadaljevanje | dogovor v dveh mesecih, s trajanjem | predlog delavca 90 dni prej; delodajalec sprejme, molči 30 dni ali obrazloženo nasprotuje |
 | podatki | »Delodajalec lahko z namenom ugotavljanja izpolnjevanja pogojev … pridobi podatke iz zbirk Zavoda za pokojninsko in invalidsko zavarovanje Slovenije« | »Delodajalec lahko z namenom ugotavljanja izpolnjevanja pogojev … pridobi podatke iz zbirk Zavoda za pokojninsko in invalidsko zavarovanje Slovenije« |
 | odpravnina | dve povprečni mesečni plači (ali dve zadnji plači, če je ugodneje); tri po dogovorjenem nadaljevanju | ni določena; predlog je napotil na 108. člen ZDR-1, sprejeto besedilo ne (`P-108-CRTANO`) |
@@ -65,18 +68,29 @@ ugotovitev o tem, kdo je besedilo pripravil.
 
 Izrek (str. 1): prvi odstavek 188. člena v zvezi z enajstim odstavkom 429. člena ZPIZ-2, drugi do četrti
 odstavek 188. člena in 246. člen ZUJF so v neskladju z Ustavo, kolikor se nanašajo na javne uslužbenke,
-ki še niso izpolnile enakih pogojev kot moški; v preostalem niso v neskladju z Ustavo.
+ki še niso izpolnile enakih pogojev kot moški; v preostalem niso v neskladju z Ustavo (5. točka). Peto
+točko je sodišče sprejelo s šestimi glasovi proti trem; sodnice Jadek Pensa, Korpič-Horvat in Sovdat so
+dale odklonilno ločeno mnenje (str. 37). Ločenih mnenj raziskava ni zajela.
 
 Iz obrazložitve (točke so točke obrazložitve, strani so strani PDF; 68. točka preverjena ob sliki strani):
-- Cilj zaposlovalne politike, trajno zmanjšati sredstva za plače in vzpostaviti ustrezno starostno
-  strukturo, je legitimen; proračunski oziri sami po sebi niso legitimen cilj v smislu prvega odstavka
-  6. člena Direktive 2000/78/ES (str. 21–22).
-- Ukrep je nujen, ker individualno odpuščanje cilja ne bi doseglo trajno in sistemsko (str. 28).
-- Ni nesorazmeren, ker so prizadeti upravičeni do starostne pokojnine brez zmanjšanja, ker ne gre za
-  obvezno upokojevanje (lahko se zaposlijo drugje) in ker zakon o trgu dela omogoča začasno ali
-  občasno delo upokojencev (68. točka, str. 28).
-- Položaja zaposlenih v javnem in zasebnem sektorju nista primerljiva, ker se pravice javnih
-  uslužbencev financirajo iz javnih sredstev (str. 32).
+- **Cilji (51.–55. točka, str. 22–23).** Temeljni cilj je vzdržnost javnih financ; varčevanje samo po
+  sebi ni legitimen cilj v smislu prvega odstavka 6. člena Direktive 2000/78/ES. Sodišče je zato
+  presojalo dodatna cilja, vzpostavitev uravnotežene starostne strukture javnih uslužbencev in
+  preprečitev sporov o tem, ali je javni uslužbenec po določeni starosti sposoben opravljati delo, ter
+  ju sprejelo kot ustavno dopustna. Prvi se opira na podatke o javnem sektorju, drugi ni vezan nanj.
+- **Nujnost (str. 28).** Individualno odpuščanje ciljev ne bi doseglo trajno in sistemsko.
+- **Sorazmernost (68. točka, str. 28).** Prizadeti so upravičeni do starostne pokojnine brez
+  zmanjšanja. Ne gre za obvezno upokojevanje, saj se lahko zaposlijo drugje. Zakon o urejanju trga dela
+  omogoča začasno ali občasno delo upokojencev.
+- **Zaupanje v pravo (87.–95. točka, str. 33–34).** Zakon ni določil prehodnega obdobja, a učinki nastopijo
+  najprej dva meseca po izpolnitvi pogojev (93. točka). Prilagoditev olajšata nezmanjšana pokojnina in
+  »posebna vrsta odpravnine« (94. točka).
+- **Javni in zasebni sektor (82.–86. točka, str. 31–32).** Na očitek, da so javni uslužbenci obravnavani
+  slabše od zaposlenih v zasebnem sektorju, je sodišče odgovorilo, da položaja nista primerljiva, ker se
+  pravice javnih uslužbencev financirajo iz javnih sredstev. To je odgovor na očitek neenake obravnave,
+  ne razlog, zakaj je razlikovanje po starosti upravičeno.
+- Predlagatelj se je skliceval tudi na 4. člen Konvencije MOD št. 158 in 24. člen Evropske socialne
+  listine (str. 3). Ali in kje se je sodišče do tega opredelilo, nismo preverili.
 
 ## Sodna praksa delovnih sodišč
 
@@ -99,9 +113,13 @@ Iz obrazložitve (točke so točke obrazložitve, strani so strani PDF; 68. toč
   pomembnejše, kot bi bilo z izrecno določbo. Precedens ga ne reši. Pogoj po 132. členu je, da se
   delavec »upokoji, ob prenehanju pogodbe o zaposlitvi« (`pisrs-zdr1-npb-347057165`). Ali je izpolnjen,
   kadar pogodba preneha po 119.a, delavec pa se ne upokoji, ostaja odprto.
-- Ustavno sodišče je ZUJF presojalo za javne uslužbence. Pri tem se je oprlo na posebnosti javnega
-  sektorja, na legitimne cilje zaposlovalne politike in na nezmanjšano pokojnino. 119.a velja tudi za
-  zasebne delodajalce. Cilji, ki jih navaja predlagatelj, so v popisu sprememb (`change-manifest.csv`,
+- Ustavno sodišče je ZUJF presojalo za javne uslužbence, z večino šest proti tri. Pri tem se je oprlo
+  na cilja starostne strukture javnih uslužbencev in preprečevanja sporov o sposobnosti za delo, na
+  nezmanjšano pokojnino ter pri zaupanju v pravo na dvomesečni zamik in posebno odpravnino. 119.a velja
+  tudi za zasebne delodajalce. Pogodba preneha z dnem izpolnitve pogojev, brez sklepa in brez odpravnine.
+  Za tiste, ki pogoje že izpolnjujejo, prehodni 56. člen ZIURS določa enoletni rok, kar je v prid 119.a.
+  Delavec lahko sam predlaga nadaljevanje, molk delodajalca pa šteje kot soglasje, kar je drugače kot
+  pri ZUJF. Cilji, ki jih navaja predlagatelj, so v popisu sprememb (`change-manifest.csv`,
   vrstica za 24. člen). Ali presoja iz U-I-146/12 zanj drži, je ustavnopravno vprašanje. Raziskava ga
   ne rešuje in ga ne predstavlja kot rešenega.
 - Pogoja iz tretjega in četrtega odstavka 27. člena ZPIZ-2, na katera se sklicuje 119.a, veljata za

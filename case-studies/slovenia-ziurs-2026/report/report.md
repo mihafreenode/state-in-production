@@ -113,9 +113,14 @@ organ:
   [`../evidence/structural-integrity.md`](../evidence/structural-integrity.md));
 - sklici v štirih členih ZZDej (51.a, 53.e, 83.a, 88) na odstavke 5. člena, ki jih 29. člen črta, in
   sklici v 29.a in 29.c členu ZZDej, ki jih 30. člen ob preštevilčenju ne uskladi (prav tam);
-- po strojnem pregledu vseh navodil še trije neusklajeni sklici: na črtani 39.a člen v 202. členu
-  ZPIZ-2, na preštevilčeni četrti odstavek v 56. členu ZDOsk-1 in na preštevilčeno točko 44.f člena v
-  kazenski določbi 88. člena ZZDej (prav tam);
+- po strojnem pregledu vseh navodil še trije neusklajeni sklici:
+  - na črtani 39.a člen v 202. členu ZPIZ-2 (z majhnim praktičnim učinkom, ker isto omejitev prenese
+    115.a člen);
+  - na preštevilčeni četrti odstavek v 56. členu ZDOsk-1;
+  - mogoče na preštevilčeno točko 44.f člena v kazenski določbi 88. člena ZZDej (uradna objava ni
+    preverjena);
+
+  vse tri so v [`../evidence/structural-integrity.md`](../evidence/structural-integrity.md);
 - 32. člen ZDIUPZ, ki ga ZIURS črta, velja le do 31. 12. 2026, zato črtanje po referendumu nima
   dolgega učinka.
 
@@ -164,9 +169,11 @@ zaposlitvi po samem zakonu ([`../evidence/government-objections.md`](../evidence
 Ta vprašanja ostajajo odprta, dokončno o njih odloči sodišče. Domači precedens je ZUJF (2012), ki je
 javnim uslužbencem ob izpolnitvi pogojev za pokojnino pogodbo prav tako končal po zakonu, z dogovorom o
 nadaljevanju in skoraj enako določbo o podatkih ZPIZ. Za razliko od ZIURS je izrecno določil odpravnino.
-Ustavno sodišče ga je v U-I-146/12 za javne uslužbence presodilo kot skladnega z Ustavo, razen za ženske
-s takrat drugačnimi pogoji. Pri tem se je oprlo na posebnosti javnega sektorja in na nezmanjšano
-pokojnino. Ali to velja za 119.a, ki zajema tudi zasebni sektor, je odprto
+Ustavno sodišče v U-I-146/12 neskladja z Ustavo ni ugotovilo, razen za ženske s takrat drugačnimi
+pogoji (šest glasov proti trem, tri odklonilna ločena mnenja). Oprlo se je na cilje, vezane na starostno
+strukturo javnih uslužbencev, na nezmanjšano pokojnino ter na dvomesečni zamik in posebno odpravnino.
+ZIURS pogodbo konča z dnem izpolnitve pogojev in odpravnine ne določa. Ali presoja velja za 119.a, ki
+zajema tudi zasebni sektor, je odprto
 ([`../evidence/zujf-precedent.md`](../evidence/zujf-precedent.md)). Vlada je mnenje dala kot vlada, ki je
 opravljala tekoče posle. Nova vlada koalicije SDS, NSi, SLS, FOKUS in Demokrati je 14. 10. 2026 zakon
 podprla (mnenje k odloku o referendumu). Mnenje ne vsebuje številčne javnofinančne ocene; kapico opiše kot

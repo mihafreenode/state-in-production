@@ -20,14 +20,17 @@ to 11 of article 5 of ZZDej, but four ZZDej articles that the act leaves unchang
 24-hour continuous care. Whether the remaining duty works without the deleted contract basis is a legal
 question, left open.
 Article 30 renumbers the points of article 29(2) ZZDej but leaves the references to them in 29.a and
-29.c unchanged, as the Legislative Service and the Government had warned; the captured ZZDej confirms
-that they now point to other points or to one that no longer exists.
+29.c unchanged. The Legislative Service and the Government had warned that both articles still required
+the condition in point 7, which the bill deleted. The committee then added the renumbering, which turned
+those references into references to other points. In 29.a the list now covers the intended points except
+for a reference to a point that no longer exists. In 29.c it changes which conditions apply.
 
 A systematic check, also on 1 December 2026, compared every amending instruction with the captured
 texts and listed every provision that cites what ZIURS deletes or renumbers. Apart from the ZPZR
 paragraph, every unit the instructions name exists and every wording to be replaced occurs. It found the
 references above and three more:
-- ZPIZ-2 202(8), on occupational insurance, still refers to article 39.a, which ZIURS deletes;
+- ZPIZ-2 202(8), on occupational insurance, still refers to article 39.a, which ZIURS deletes; the new
+  115.a(3) carries the same restriction forward, so the defect has little practical effect;
 - in ZDOsk-1 56, ZIURS inserts a new fourth paragraph, but paragraph (10) still begins
   "notwithstanding the fourth paragraph", which then means the new one. Both texts are checked in the
   Official Gazette, so this is a confirmed defect;
@@ -191,9 +194,21 @@ besedilu (`pisrs-zzdej-npb-427581289`, NPB 36) glasita:
 | 29.a (sanacijska uprava) | »2., 3., 5., 6., 7., 8., 9., 10. in 11. točke« | 7. točka zdaj pomeni prejšnjo 8., 11. točke ni |
 | 29.c (vodje organizacijskih enot) | »6., 7., 8. in 11. točke« in »9. točke« | 7., 8. in 9. pomenijo prejšnjo 8., 9. in 10., 11. točke ni |
 
-- **Potrjena napaka.** Sklica nista usklajena s preštevilčenjem. Na to sta opozorili ZPS in Vlada
-  (`dz-15x-20aa4c2676bd-1`, str. 20; `dz-15x-59cf07104085-2`, str. 40). O pravnem učinku to ne pove ničesar; pomen bi lahko razjasnila
-  razlaga po namenu.
+- **Izvor.** ZPS in Vlada sta opozorili, da 29.a in 29.c člen (Vlada tudi deseti odstavek 29. člena) še
+  zahtevata pogoj iz 7. točke, ki jo predlog črta (`dz-15x-20aa4c2676bd-1`, str. 20;
+  `dz-15x-59cf07104085-2`, str. 40). Predlog točk ni preštevilčil, črtal je le številko »7.,« v tretjem in
+  četrtem odstavku (`dz-15x-232cf9f433bc-1`, str. 41, preverjeno ob sliki strani). Preštevilčenje
+  »Dosedanje 8. do 11. točka postanejo 7. do 10. točka« je dodal odbor (dopolnjeni predlog,
+  `dz-15x-e49ceb539fc7-1`, str. 18, krepko, preverjeno ob sliki strani). Šele s tem so sklici v 29.a in
+  29.c začeli kazati na druge točke.
+- **Potrjena napaka** (v sprejetem in neuradnem prečiščenem besedilu). Učinek je v členih različen:
+  - 29.a: nespremenjeni seznam »2., 3., 5., 6., 7., 8., 9., 10. in 11.« po novem pomeni nove 7. do 10.,
+    tj. dosedanje 8. do 11., kar je prav nameravani obseg brez črtane 7. točke; ostane le sklic na 11.
+    točko, ki je ni;
+  - 29.c: seznam »6., 7., 8. in 11.« po novem zajame dosedanjo 9. točko (članstvo v organih drugih
+    zavodov in družb), ne pa dosedanje 11. (osebna integriteta); »9. točka« pomeni dosedanjo 10.
+    (politične funkcije) namesto 9. Tu se spremeni, kateri pogoji veljajo.
+  O pravnem učinku to ne pove ničesar; pomen bi lahko razjasnila razlaga po namenu.
 
 ## Sklic na črtani člen: 202. člen ZPIZ-2 (16. člen ZIURS)
 
@@ -203,10 +218,14 @@ dodano dobo, »ni upravičen do pravic iz 39.a člena tega zakona«, dokler pogo
 (`ul-2022-48-zpiz2-upb18`, str. 2828, preverjeno ob sliki strani). ZPIZ-2O (`ul-2025-90-zpiz2o`) 202.
 člena ne spreminja, ZIURS tudi ne.
 
-- **Potrjena napaka** (v uradnih besedilih). Po ZIURS se sklic nanaša na člen, ki ga ni.
-- **Odprto vprašanje.** Novi 115.a člen (izplačilo 100 % pokojnine) podobne omejitve za dodano dobo
-  nima; pogoj je 40 let pokojninske dobe brez dokupa. Ali se dodana doba poklicnega zavarovanja za ta
-  pogoj šteje, in ali je bil namen omejitev prenesti, je pravno vprašanje (ZPIZ, ministrstvo za delo).
+- **Napaka.** Po ZIURS se sklic nanaša na člen, ki ga ni. V Uradnem listu sta preverjena UPB18 in ZPIZ-2O;
+  vmesne novele (40/23 do 109/24) so pregledane le prek neuradnega prečiščenega besedila (NPB 27).
+- **Majhen praktični učinek.** Novi 115.a člen v tretjem odstavku isto omejitev prenese na izplačilo
+  100 % pokojnine: »Oseba, ki skupaj z dodano dobo izpolnjuje pogoj dopolnjene pokojninske dobe … ni
+  upravičena do 100 % izplačila pokojnine po tem členu, dokler ne izpolni zahtevanega pogoja pokojninske
+  dobe brez dodane dobe« (sprejeto besedilo, str. 8). Ostane le sklic na črtani člen.
+- **Popravek po adversarialnem pregledu 1. 12. 2026.** Prejšnje besedilo je trdilo, da 115.a take omejitve
+  nima, in to postavljalo kot odprto vprašanje; to ni držalo.
 
 ## Sklic na preštevilčeni odstavek: 56. člen ZDOsk-1 (23. člen ZIURS)
 
