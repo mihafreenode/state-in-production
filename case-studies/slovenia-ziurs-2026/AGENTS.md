@@ -65,7 +65,7 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
 
 ## Status, 30 November 2026
 
-- 256 sources captured (127 at the first layer; 121 public): the complete National Assembly file (EPA 15-X), Official Gazette
+- 263 sources captured (127 at the first layer; 124 public): the complete National Assembly file (EPA 15-X), Official Gazette
   items (including the official consolidated ZPIZ-2 and ZPIZ-2O), the Constitutional Court decision, Fiscal Council analyses. `sources/README.md`
   lists what is still missing.
 - The adopted text is indexed article by article in `evidence/`. Its README lists five
@@ -150,6 +150,14 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   commits 22591ec to a683ede, with a response table in `docs/reviews/ziurs-research-v3/response.md`
   (including what was not done). Found along the way: ZZDej references to deleted or renumbered
   provisions (`evidence/structural-integrity.md`). A fourth review is the owner's decision.
+- Done after the v3 response (1 December 2026): a systematic check of ZIURS's amending instructions
+  and of references to what it deletes or renumbers (`tools/check-amending-instructions.mjs`, shared
+  reader `../../tools/pisrs-structure.mjs`). It found three more reference defects: ZPIZ-2 202(8),
+  ZDOsk-1 56(10) and ZZDej 88(1) point 11. The Gazette check of ZZDej-N is open: PISRS served the wrong
+  issue, and uradni-list.si fails TLS here (not bypassed). ZUJF (2012) is recorded as the domestic
+  precedent for 119.a (`evidence/zujf-precedent.md`): U-I-146/12, severance expressly provided then and
+  not now. Q-132 and the transfer of U-I-146/12 to the private sector remain legal questions for
+  experts. Still open as before: 4za.si, three dependency records, the referendum result.
 - semantic-core re-pinned to 655e82e (PR #3) on 1 December 2026. `P-PRAG-SPREMENJEN` in
   `model/participants-inquiry.json` is now an analyst conclusion (`analyses`, answer qualified
   `ANALYST_INFERENCE`), corrected to say the two thresholds govern different payments;
