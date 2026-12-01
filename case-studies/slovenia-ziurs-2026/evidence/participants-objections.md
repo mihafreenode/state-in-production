@@ -140,6 +140,7 @@ iskanja po naslovih in avtorjih, zato analiza lahko obstaja zunaj spisa (`Q-ANAL
 | --- | --- | --- |
 | `Q-ANALIZA-ZPIZ` | Ali sta analiza ZPIZ in izračun IER nastala in kdaj? | ZPIZ, ministrstvo za delo, IER |
 | `Q-DOSK-KRITJE` | Je bil izpad pri dolgotrajni oskrbi obravnavan pred glasovanjem in kako je pokrit? | magnetogram seje DZ; ministrstvo za finance, ZZZS |
+| `Q-PRAG-PRIMERJAVA` | Je prag po 115.a krajši od praga po 40.a in sta ureditvi za to primerjavo primerljivi, ker urejata različni izplačili? | ZPIZ ali ministrstvo za delo (pravna presoja) |
 
 ## Česa še ni
 

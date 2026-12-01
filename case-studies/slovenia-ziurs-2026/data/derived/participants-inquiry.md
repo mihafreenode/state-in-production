@@ -330,4 +330,4 @@ P-PRAG-SPREMENJEN: NEPODPRTO; podlaga SKLEPANJE: analitični sklep; premisam je 
 
 Ustvarjeno iz zapisa poizvedbe z orodjem semantic-core. Če se ta stran in zapis razlikujeta, velja zapis; stran je treba znova ustvariti.
 
-Ustvarjeno iz modela `sha256:5b7c14bed1e08a9a6d9d87998df5266b9e60d85b1be13209d540e8210b824963` z orodjem nepripeto drevo semantic-core.
+Ustvarjeno iz modela `sha256:e290ebef2fb83182cb743e387760cb2c8815694bdd84624037a7ab52a2e3bfce` z orodjem nepripeto drevo semantic-core.
