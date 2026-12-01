@@ -96,8 +96,8 @@ Agent, ki presoj ni videl, je ob registru znova presodil naključni vzorec 60 vr
   poskrbela za podzakonske akte ZGos-1, je »deloma«, ker register navaja uredbo in nove pravilnike. Trditev
   o davkih, ki »favorizirajo bogate«, je vrednostna sodba in je odstranjena.
 - **Razrešena z novim virom (1).** »Doslej je bila to odločitev delavca«: po zajetem ZDR-1 je »deloma«. Z
-  istim virom je popravljenih še pet vrstic o prejšnji ureditvi, tudi zrcalna trditev zagovornikov na
-  straneh kampanje (»delodajalec ni imel nobene besede«).
+  istim virom je popravljenih še šest vrstic o prejšnji ureditvi: štiri v klepetih in dve zrcalni trditvi
+  zagovornikov na straneh kampanje (»delodajalec ni imel nobene besede«).
 - **Ohranjene (4).** Navedbe tujih zgornjih mej prispevkov register hrani le kot navedbo predlagateljev
   (»ni obravnavano«). Pri 7-odstotni olajšavi za tuje strokovnjake je v registru le obstoj ukrepov. »Samo
   najbolj premožnim« ostane »podprto« kot druge enake trditve (pravilo 5). Za priznanje, da omejitev
