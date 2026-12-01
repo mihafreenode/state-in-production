@@ -9,9 +9,11 @@
  * pension base. So the capped contribution base, converted the same way, is compared with the
  * maximum pension base.
  *
- * Simplifications, stated in the output: one month, not the average of the best 40 years; the 2025
+ * Simplifications, stated in the output: one month, not the multi-year average of art. 30 ZPIZ-2
+ * (the best consecutive 24 years in 2026 and 2027, rising to 40, with excluded years); the 2025
  * average rate with the maximum base valid from March 2026; no valorisation. It answers whether the
- * cap binds below the point where rights stop growing, not by how much a given pension falls.
+ * cap binds below the point where rights stop growing in a single month, not whether or by how much
+ * a given person's pension base falls.
  */
 
 import { readFileSync, writeFileSync } from "node:fs";
@@ -31,4 +33,6 @@ const rows = [
 ];
 writeFileSync("data/derived/cap-pension-base.csv", rows.map((r) => r.join(",")).join("\n") + "\n");
 console.log(rows.map((r) => r.join(": ")).join("\n"));
-console.log(capNet < max ? "The cap binds below the maximum pension base: capped contributors would have a lower pension base than without the cap." : "The cap binds at or above the maximum pension base.");
+console.log(capNet < max
+  ? "In a single month the converted cap lies below the maximum pension base. Whether a capped contributor's pension base is lower depends on the multi-year average, transitional rules and excluded years, which this comparison does not model."
+  : "In a single month the converted cap lies at or above the maximum pension base.");
