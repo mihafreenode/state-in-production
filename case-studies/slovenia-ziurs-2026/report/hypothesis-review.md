@@ -3,7 +3,11 @@
 **English abstract.** The assignment set ten hypotheses to be tested, including against evidence
 that could refute them. This review states for each what the evidence collected so far supports,
 what contradicts it, and what remains uncertain. It distinguishes empirical findings, model results,
-legal findings and our own analytical judgments.
+legal findings and our own analytical judgments. On 1 December 2026 it was updated with the confirmed
+reference defects (one warned about by the Government and left uncorrected, and one created when the
+committee responded to a warning by renumbering), the ZUJF precedent, the dispute over
+the Economic and Social Council, the open question of how the long-term care shortfall is covered and the
+Constitutional Court's separate opinions on the post-referendum bar; no verdict changed.
 
 | | verdict |
 | --- | --- |
@@ -27,7 +31,9 @@ Several findings favour the proposers:
 - the Constitutional Court accepts that the choice of legislative technique is within the
   legislature's discretion.
 
-Stanje: 30. 11. 2026. Ta pregled je sinteza. Vsaka trditev se sklicuje na dokument v `evidence/`, kjer
+Stanje: 30. 11. 2026, dopolnjeno 1. 12. 2026 z ugotovitvami registra z istega dne (napake v sklicih,
+precedens ZUJF, ESS, izpad pri dolgotrajni oskrbi, ločena mnenja U-I-106/26); ocene hipotez se zaradi
+njih niso spremenile. Ta pregled je sinteza. Vsaka trditev se sklicuje na dokument v `evidence/`, kjer
 so viri in strani. Kjer pišemo »lastni sklep«, gre za presojo raziskave, ne za ugotovitev vira.
 Pregled je narejen po adversarialnem pregledu ugotovitev
 ([`../evidence/reviews/2026-11-30-adversarial-review.md`](../evidence/reviews/2026-11-30-adversarial-review.md)).
@@ -140,7 +146,8 @@ porazdelitve; o tem cilju brez števil upravičencev ni mogoče odločiti.
 
 **Za.**
 - Zakon spreminja deset zakonov s področij brez pravnih vezi med sklopi.
-- Vložila ga je skupina poslancev, ko je vlada opravljala tekoče posle ([`timeline.md`](../evidence/timeline.md)).
+- Vložila ga je skupina poslancev, ko je vlada opravljala tekoče posle (po lastnem sklepu iz dveh
+  dokumentov vlada koalicije Gibanja Svoboda, SD in Levice; [`timeline.md`](../evidence/timeline.md)).
 - Fiskalni svet navaja, da koalicijska pogodba (KP26) izrecno napoveduje socialno kapico pri
   2,5-kratniku povprečne plače. KP26 torej predvideva podoben ukrep z drugačnim parametrom
   (2,5-kratnik povprečne plače namesto nominalnega zneska) ([`fiscal-estimates.md`](../evidence/fiscal-estimates.md)).
@@ -165,23 +172,51 @@ pregled Gemini, P1-1).
 **Za.** Popis sprememb je našel ([`change-manifest.md`](../evidence/change-manifest.md)):
 - fiksne datume, ki jih je prehitel referendum, npr. kapico od 1. 7. 2026;
 - vrzeli pri uživalcih pokojnine, ki delajo, in pri vdovski pokojnini;
-- morebitno neskladje v ZDOsk-1 in mogočo napako v 145.a členu ZPIZ-2;
-- zastarel sklic v 41. členu in redakcijske spremembe po glasovanju.
+- morebitno neskladje v ZDOsk-1 (deseti odstavek 56. člena proti spremenjenemu 55. členu) in mogočo napako v 145.a členu ZPIZ-2;
+- redakcijske spremembe po glasovanju.
+
+Sistematično preverjanje navodil in sklicev (1. 12. 2026) je našlo več potrjenih napak
+([`structural-integrity.md`](../evidence/structural-integrity.md)):
+- zastarel sklic v kazenski določbi 41. člena;
+- 6. člen spreminja četrti odstavek 4. člena ZPZR, ki ga ni (napaka je bila že v predlogu);
+- deseti odstavek 56. člena ZDOsk-1 po vstavitvi novega četrtega odstavka kaže nanj;
+- 11. točka prvega odstavka 88. člena ZZDej kaže na preštevilčeno točko 44.f člena;
+- 29.a in 29.c člen ZZDej nista usklajena s preštevilčenjem; v 29.c se spremeni, kateri pogoji veljajo.
+
+Mogoča napaka so štirje sklici ZZDej na črtane odstavke 5. člena. Sklic v 202. členu ZPIZ-2 na črtani
+39.a člen je napaka, ni pa potrjena v enakem pomenu: vmesne novele so preverjene le v neuradnem
+prečiščenem besedilu; praktični učinek je majhen. Večina potrjenih napak je posledica preštevilčenja.
+Tri (6. člen, 56. člen ZDOsk-1, 88. člen ZZDej) so bile že v predlogu; med postopkom sta nastali napaka
+v 41. členu in napaka v 29.a in 29.c členu ZZDej. Na 88. člen ZZDej je Vlada opozorila (mnenje,
+str. 41); sprejeti člen je enak predlogu. Pri 29.a in 29.c sta ZPS in Vlada opozorili na neusklajenost s črtano točko; odbor je nato dodal
+preštevilčenje, s katerim so sklici začeli kazati na druge točke
+([`government-objections.md`](../evidence/government-objections.md)). Mnenje Vlade je odbor dobil
+največ približno uro pred sejo (opažanje iz metapodatkov), zadnje spremembe amandmajev nekaj ur pred
+glasovanjem odbora ([`timeline.md`](../evidence/timeline.md)). Pravni učinek napak ni naš.
 
 Ustavno sodišče je ugotovilo, da je sklep o nedopustnosti referenduma ogrozil pravico do
 referenduma; dilemo je pripisalo združitvi izvzetih in neizvzetih vsebin
-([`constitutional-court.md`](../evidence/constitutional-court.md)). Sedem členov ima visoko
-zahtevnost izvedbe.
+([`constitutional-court.md`](../evidence/constitutional-court.md)). Obseg enoletne prepovedi po morebitni
+zavrnitvi sodišče ni presojalo: po pritrdilnem mnenju Svetliča ne zajema davčnih vsebin, po mnenju
+Šugman Stubbs jih (po njenem pristopu) zajema, Gorkič vprašanje pušča odprto. Lastni sklep: tudi ta
+negotovost izhaja iz združitve davčnih in drugih vsebin v en zakon. Sedem členov ima visoko zahtevnost
+izvedbe.
 
 **Proti.**
 - Več teh napak bi se lahko zgodilo tudi v ločenih zakonih: datumi bi bili prehiteni tudi pri
   ločenem zakonu, ki bi bil predmet referenduma.
-- Primerjave z ločenimi zakoni ni.
+- Napake v sklicih po preštevilčenju se lahko zgodijo pri vsaki noveli, ki vstavlja ali črta
+  določbe. Tri potrjene napake (6. člen, 56. člen ZDOsk-1, 88. člen ZZDej) so bile že v predlogu. ZPS je
+  pripomnila k sosednjim členom ZPZR, napake v 6. členu pa ne omenja; na 88. člen ZZDej je opozorila
+  Vlada. Lastni sklep: s hitrostjo postopka po vložitvi te tri napake niso povezane.
+- Primerjave z ločenimi zakoni ni; drugih zakonov nismo enako natančno pregledali.
 - Ustavno sodišče je potrdilo, da je izbira tehnike noveliranja načeloma v polju presoje
-  zakonodajalca.
+  zakonodajalca. Svetlič meni, da je kritika omnibus tehnike v odločbi odveč.
 
-**Negotovost.** Lastni sklep: tveganja so dokazana. Da jih povzroča prav združitev, ni dokazano,
-razen pri referendumu, kjer je vzročna zveza pravna.
+**Negotovost.** Lastni sklep: tveganja so dokazana, potrjene napake v sklicih jih dodatno
+podpirajo. Da jih povzroča prav združitev, ni dokazano, razen pri referendumu, kjer je vzročna zveza
+pravna. Da opozorila Vlade k 88. členu ni upošteval in da je odziv na opozorilo k 29. členu ustvaril
+novo napako, kaže na pomanjkljiv pregled, ne pa na vzrok v združitvi; ocena H6 ostaja nespremenjena.
 
 ## H7: načela majhnih, neodvisno preverljivih sprememb so vsaj deloma prenosljiva
 
@@ -189,7 +224,12 @@ razen pri referendumu, kjer je vzročna zveza pravna.
 jasnim pripisovanjem učinkov. Nujne spremembe naj bodo majhne in naknadno pregledane
 ([`engineering-principles.md`](../evidence/engineering-principles.md)). Pri ZIURS:
 - združitev je zmanjšala granularnost končne odločitve, tako v DZ kot na referendumu;
-- zakon nima določbe o vrednotenju učinkov (lastno opažanje, treba preveriti).
+- zakon nima določbe o vrednotenju učinkov (lastno opažanje, treba preveriti);
+- pregled je napako našel, odziva nanj ni bilo: Vlada je opozorila na neusklajen 88. člen ZZDej, napaka je ostala;
+  mnenje Vlade je po metapodatkih datoteke prišlo največ približno uro pred sejo odbora, zadnji amandmaji nekaj ur pred
+  glasovanjem ([`structural-integrity.md`](../evidence/structural-integrity.md),
+  [`timeline.md`](../evidence/timeline.md)). Lastni sklep: to ustreza inženirskemu tveganju spremembe,
+  ki gre v uporabo z nerešenimi ugotovitvami pregleda.
 
 **Proti in meje.**
 - Dokazi v inženirstvu so večinoma praktične smernice in korelacijske raziskave, ne merjenja na
@@ -205,6 +245,16 @@ spremljanje. Analogija s testiranjem in umikom ima omejeno veljavo.
 **Za.** UMAR ugotavlja, da se minimalni standardi sodelovanja javnosti pogosto ne spoštujejo
 (str. 191, 205; [`development-baseline.md`](../evidence/development-baseline.md)). ZIURS je bil po
 rednem postopku sprejet v času, primerljivem z nujnimi postopki ([`timeline.md`](../evidence/timeline.md)).
+Pri ZIURS:
+- odbor je razprave časovno omejil, govorci so imeli po pet minut;
+- komisiji Državnega sveta sta skupno sejo z vabljenimi deležniki odpovedali zaradi seje odbora;
+- na ESS 17. 4. 2026 vsebinske razprave ni bilo. Po poročilu STA sindikati niso pristali na predlagano
+  obliko. V prid predlagateljem: večino časa je ESS porabil za potrjevanje dnevnega reda, njihov
+  predstavnik ni prišel do besede, predsednik ZSSS je menil, da bi predlog ob volji predlagateljev lahko
+  obravnavali, predlagatelj Janez Cigler Kralj pa je na odboru 7. 5. dejal, da sindikati 2 uri in
+  20 minut niso dovolili sprejeti dnevnega reda (njegova navedba). Da so obravnavo onemogočili sami, kot
+  pravijo predlagatelji, ni pokazano, ker obe strani navajata tudi pravila ESS in položaj vlade (lastni
+  sklep; zapisnika ESS nismo našli).
 
 **Proti.**
 - Ustavno sodišče je referendum dopustilo in postavilo merilo, da mora biti omnibus utemeljena
@@ -220,6 +270,14 @@ rednem postopku sprejet v času, primerljivem z nujnimi postopki ([`timeline.md`
 - Vlada ocenjuje razbremenitev potrošnika pri nižjem DDV na hrano na okoli 3 EUR na mesec.
 - Fiskalni svet opozarja, da bi bilo treba poslabšanje javnih financ nasloviti s kompenzacijskimi
   ukrepi, ki lahko posežejo v javne storitve ([`fiscal-estimates.md`](../evidence/fiscal-estimates.md)).
+- Ukinitev prispevka za dolgotrajno oskrbo od pokojnin je neposredna korist upokojencev, ki odpre izpad
+  v blagajni za dolgotrajno oskrbo (povezava s H9 je lastni sklep). Poslanci opozicije so na izpad opozorili pred glasovanjem (eden je
+  navedel izračun ZZZS o 136.964.962 EUR pričakovanega minusa, ki v registru ni zajet), amandma Levice
+  Vesne in Svobode k 22. členu je bil zavrnjen s 29 glasovi proti 47, izjave predlagateljev o kritju
+  iskanje po zapisu seje ne najde. Po prvem odstavku 58. člena ZDOsk-1 državni proračun krije
+  primanjkljaj tega zavarovanja do 190 mio EUR letno; koliko tega okvira je že porabljenega, je odprto.
+  Kako je izpad pokrit, ostaja odprto (`Q-DOSK-KRITJE`;
+  [`participants-objections.md`](../evidence/participants-objections.md)).
 
 **Proti.** Večja gospodarska dinamika lahko dolgoročno izboljša javne storitve. Modeli Fiskalnega
 sveta kažejo pozitiven, a majhen učinek na BDP.
@@ -251,3 +309,5 @@ ki jih predlaga izvršilna oblast ([`international-assessments.md`](../evidence/
 - Morebitne poznejše objave IMF (H3); viri OECD, Komisije (tudi jesensko mnenje 2026), IMF in Banke Slovenije so zajeti.
 - Celovita analiza porazdelitve učinkov po gospodinjstvih; narejen je le scenarij za DDV na hrano (H9).
 - Primerjava z drugimi omnibus zakoni (H6, H8).
+- Pravna presoja učinka napak v sklicih (H6) in prenosljivosti odločbe U-I-146/12 na 119.a ZDR-1.
+- Zapisnik ESS z 17. 4. 2026 (H8) in podatek, kako je pokrit izpad pri dolgotrajni oskrbi (H9).
