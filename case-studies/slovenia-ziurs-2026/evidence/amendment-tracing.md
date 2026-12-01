@@ -89,7 +89,9 @@ da »ni povsem jasno«, ali delavec dobi odpravnino po 132. členu (str. 31).
   je zajeto (`pisrs-zdr1-npb-347057165`): prvi odstavek 132. člena daje odpravnino delavcu, ki je bil
   pri delodajalcu zaposlen najmanj pet let »in se upokoji, ob prenehanju pogodbe o zaposlitvi«.
   Ali je pogoj izpolnjen, kadar pogodba preneha po 119.a členu, delavec pa se ne upokoji, besedilo ne
-  pove; odgovor zahteva presojo strokovnjaka za delovno pravo ali sodno prakso.
+  pove; odgovor zahteva presojo strokovnjaka za delovno pravo ali sodno prakso. Sodne prakse o 119.a
+  še ni. ZUJF (2012) je ob podobnem prenehanju odpravnino določil izrecno, sodišča pa so jo štela za
+  posebno ureditev ([`zujf-precedent.md`](zujf-precedent.md)).
 
 ## Kar se je zgodilo po zadnjem glasovanju
 

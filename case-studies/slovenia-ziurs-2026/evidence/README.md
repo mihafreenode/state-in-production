@@ -26,6 +26,7 @@ of each claim. The table below lists them.
 | [`timeline.md`](timeline.md) | potek postopka od vložitve do referenduma, Poslovnik DZ | dejstva iz spisa; trajanje izračunano |
 | [`fiscal-estimates.md`](fiscal-estimates.md) | ocene predlagateljev, odhajajoče vlade, Fiskalnega sveta, Ministrstva za finance nove vlade in Komisije | navedbe virov in rezultati modelov |
 | [`constitutional-court.md`](constitutional-court.md) | odločba U-I-106/26 in odklonilno mnenje | dejstva o odločbi; pravne interpretacije označene |
+| [`zujf-precedent.md`](zujf-precedent.md) | ZUJF (2012) kot domači precedens za 119.a ZDR-1: besedili, U-I-146/12, sodna praksa o odpravnini | dejstva o besedilih in odločbah; lastni sklepi in odprta pravna vprašanja označeni |
 | [`cap-study.md`](cap-study.md) | kapica v porazdelitvi plač po poklicih, pokojninska osnova, literatura | empirične ugotovitve, rezultati raziskav, lastni sklepi |
 | [`stakeholder-positions.md`](stakeholder-positions.md) | stališča deležnikov | navedbe deležnikov, ne ugotovitve |
 | [`development-baseline.md`](development-baseline.md) | diagnoza UMAR ob ukrepih ZIURS | strokovna ocena UMAR; primerjava je lasten sklep |

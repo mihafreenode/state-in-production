@@ -161,7 +161,13 @@ Zakonodajno-pravna služba je opozorila:
 
 Vlada je zakonu nasprotovala, tudi z ustavnimi in mednarodnimi ugovori zoper prenehanje pogodbe o
 zaposlitvi po samem zakonu ([`../evidence/government-objections.md`](../evidence/government-objections.md)).
-Ta vprašanja ostajajo odprta, dokončno o njih odloči sodišče. Vlada je mnenje dala kot vlada, ki je
+Ta vprašanja ostajajo odprta, dokončno o njih odloči sodišče. Domači precedens je ZUJF (2012), ki je
+javnim uslužbencem ob izpolnitvi pogojev za pokojnino pogodbo prav tako končal po zakonu, z dogovorom o
+nadaljevanju in skoraj enako določbo o podatkih ZPIZ. Za razliko od ZIURS je izrecno določil odpravnino.
+Ustavno sodišče ga je v U-I-146/12 za javne uslužbence presodilo kot skladnega z Ustavo, razen za ženske
+s takrat drugačnimi pogoji. Pri tem se je oprlo na posebnosti javnega sektorja in na nezmanjšano
+pokojnino. Ali to velja za 119.a, ki zajema tudi zasebni sektor, je odprto
+([`../evidence/zujf-precedent.md`](../evidence/zujf-precedent.md)). Vlada je mnenje dala kot vlada, ki je
 opravljala tekoče posle. Nova vlada koalicije SDS, NSi, SLS, FOKUS in Demokrati je 14. 10. 2026 zakon
 podprla (mnenje k odloku o referendumu). Mnenje ne vsebuje številčne javnofinančne ocene; kapico opiše kot
 nekaj manj kot trikratnik povprečne plače. Napove, da bo preverila roke, ki so morda potekli. Njene trditve
