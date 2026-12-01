@@ -12,6 +12,10 @@ run validation. The pin remains at the baseline recorded in `semantic-core.pin.m
 
 ## 1. Hedge words are English only
 
+**Status, 1 December 2026.** Still fixed under the pin at `655e82e` (PR #3): all three ZIURS
+inquiries declare `sl/sl`, validate, and render byte for byte as under `7b8b3fe` until migrated;
+the new analytical qualification has Slovenian wording.
+
 **Status, 30 November 2026.** Corrected upstream in `7b8b3fe` (PR #1 and #2): an inquiry
 may declare `language`, and hedges become controlled qualifications. Adopted: the pin is at
 `7b8b3fe`, and the ZIURS inquiry uses the explicit Slovenian policy
@@ -46,6 +50,15 @@ the document is a reviewer's artefact, and the case study writes its own Sloveni
 
 ## 2. A parliamentary record establishes a decision by conferred standing
 
+**Status, 1 December 2026.** Still unresolved at `655e82e`. PR #3 adds guidance on keeping a
+record's content, the assertions in it and the institutional act apart
+(`.agents/skills/inquiry/method.md`, "Institutional records") and states in
+`docs/inquiry/conferred-standing.md` that no new evidence kind, conferral engine or authority
+check is implemented: an unsupported decision stays qualified after an acceptance, but a false
+bearing that has already made an institutional claim DEMONSTRATED is not detected, and an
+affirmer's credentials are not validated. Our practice (the record as OBSERVATION of what it says)
+is unchanged.
+
 **Status, 30 November 2026.** Still open. Upstream recorded a neutral witness for it
 (`docs/inquiry/conferred-standing.md` at `7b8b3fe`) and left the question open.
 
@@ -67,6 +80,49 @@ model. ZIURS is a witness for the open question the method already holds; it doe
 justify a change.
 
 ## 3. A comparison drawn from target records cannot be marked as our conclusion
+
+**Status, 1 December 2026.** Addressed by the pin at `655e82e` (PR #3, `analyses`) and adopted for
+`P-PRAG-SPREMENJEN` in commit f655a4b. The diagnosis below was wrong in one respect, corrected here.
+
+**Correction of the diagnosis.** The text below says the proposition had standing ASSERTED. It
+had DEMONSTRATED: its three bearings were OBSERVATION, which demonstrates, and the rendered
+inquiry showed `IZKAZANO`. The validator demanded REPORTED not because of the standing but because
+`requiredQualification` in `src/inquiry/inquiry.ts` (at `7b8b3fe`) returns REPORTED as its fallback
+for any standing without a specific rule; the bare answer needed no qualification at all. So the
+defect was worse than stated: our comparison was shown as demonstrated by the sources. Upstream's
+own analysis (`docs/inquiry/analytical-conclusions.md`, "Baseline diagnosis") reaches the same
+reading.
+
+**Measured before and after** (same inquiry file; validation run on scratch copies):
+
+| check | pin `7b8b3fe` | pin `655e82e` |
+| --- | --- | --- |
+| unchanged inquiries validate and render | yes | yes, byte for byte |
+| `P-PRAG-SPREMENJEN` standing | DEMONSTRATED (three direct observation bearings) | UNSUPPORTED, grounding INFERENCE; premises DEMONSTRATED and traced separately |
+| answer qualification `INFERRED_FROM_EVIDENCE` | refused: »must be REPORTED« | refused: »must be ANALYST_INFERENCE« |
+| answer qualification `REPORTED` | accepted (misattributes our comparison to a source) | refused |
+| answer without qualification | accepted | refused |
+| analyst attribution in the answer | not available | »Analitični sklep iz zabeleženih premis; sklepanje ni strojno preverjeno.« |
+| direct SUPPORTS bearing on the conclusion | accepted | refused: bear the evidence on the premises |
+| the conclusion as a question's `answeredBy` | accepted (`Q-BOLNISKA-PRAG`) | refused |
+| an irrelevant but evidenced extra premise | – | accepted |
+| a one-word rationale (»Ker.«) | – | accepted |
+
+The last two rows are the limits upstream states: the structure is checked, not entailment,
+relevance or authority. Validation therefore does not show that the comparison follows; we
+checked it against the Gazette text and the adopted text ourselves, and corrected it (the two
+thresholds govern different payments; see `case-studies/slovenia-ziurs-2026/evidence/participants-objections.md`).
+
+**Upstream checks, run in a disposable copy of `655e82e` (never in the pin).** `npm ci` and
+`npm run check` (typecheck; 63 test files, 886 tests; corpus, catalog, reconnaissance, scenario and
+inquiry witnesses) pass; `npm run mutate:inquiry` reports 47 mutations, 0 survived (Node 24.19.0).
+They test the feature, not our conclusion.
+
+**Other candidates, not migrated.** Propositions resting on `E-PRIMERJAVA` (equal or changed
+article text) are left as observations: identity of two texts is checked by a script. One
+interpretive proposition, `P-145A-KMETJE-ODZIV` in the government inquiry (the amendment
+»responds to« the Government's concern), has the same shape as `P-PRAG-SPREMENJEN` and should be
+reviewed the same way. Chained and mixed-scope analysis is not available (upstream Q62).
 
 **Status, 30 November 2026.** Open; not sent upstream.
 
@@ -90,3 +146,21 @@ said in `evidence/participants-objections.md` which part is our comparison.
 **Why it matters.** Every later finding that compares two legal texts (the change manifest,
 transitional gaps, contradictions) has this shape. If it recurs, it is a witness for a
 qualification that marks an analyst's comparison of target records.
+
+## 4. The pin fingerprint depends on line endings in the working tree
+
+**Status, 1 December 2026.** Recorded; not sent upstream.
+
+**Problem.** `tools/check-pin.mjs` hashes the files as they are on disk. A clone on Windows with
+`core.autocrlf=true` converts text files to CRLF, and its hash differs from the commit's bytes.
+For `655e82e` the instruction gave `sha256:e398ccba…`, which is the hash of such a checkout;
+`git archive` without conversion gives `sha256:809d8b7f…`. For `7b8b3fe` the recorded `573f2524…`
+is the LF hash, and a CRLF checkout gives `a06592e1…`.
+
+**What we did.** Pinned the exact bytes (`git archive` with `core.autocrlf=false`), as the previous
+records did, and stated the discrepancy in `semantic-core.pin.md`. This repository's
+`.gitattributes` keeps `semantic-core/**` unconverted, so the pin hash holds on every clone.
+
+**Smallest useful improvement.** State in `docs/adoption.md` which bytes the fingerprint covers,
+or have `check-pin --print` warn when it sees CRLF in a tree whose commit stores LF.
+
