@@ -56,6 +56,17 @@ Preverjeno v poročilu ob sliki strani (`dz-15x-e49ceb539fc7-1`):
 - Na seji so sodelovali predstavniki štirih sindikalnih konfederacij in Skupnosti socialnih
   zavodov (str. 2). Vlado so zastopali ministri, ki opravljajo tekoče posle (str. 2).
 
+Iz dobesednega zapisa seje (`dz-mag-2026-05-07-skupni-odbor-3`, spletni zapis DZ, zajet 1. 12. 2026;
+nelektoriran zapis brez slik strani):
+- Predsednik odbora Zvonko Černač je časovno omejitev predlagal po tem, ko je minister za finance mnenje
+  Vlade po njegovih besedah »bral več kot uro«. Ministrica za kmetijstvo je nadaljevala enako. Predstavnike
+  Vlade je pozval, naj se omejijo »na 5 minut«.
+- Žan Mahnič (PS SDS) je podprl, da govorci dobijo po pet minut. Opozicijska poslanka je ugovarjala, da
+  v petih minutah ni mogoče obdelati zakona in mnenj. To ustreza navedbi Interesne skupine delojemalcev,
+  da so sindikati imeli pet minut.
+- Ura prejema mnenja Vlade iz zapisa ni razvidna. Predsednik je dejal, da so ga imeli »na klopi« in bi ga
+  »v teh treh urah« lahko prebrali; to vprašanja ne reši.
+
 ## Državni svet
 
 Interesna skupina delojemalcev navaja (predlog veta, `ds-2026-25izr-predlog-veta-isdelojemalcev`,
@@ -114,6 +125,10 @@ Kaj sledi glasovanju (ZRLI, neuradno prečiščeno besedilo `pisrs-zrli-npb-5313
   - Predstavnik predlagateljev ni prišel do besede. Po Zorkovih besedah je dejal, da ima mandat le za
     predstavitev in poslušanje.
   - ESS je sklenil preučiti svoja pravila.
+
+  Predlagatelj Janez Cigler Kralj je na seji odbora 7. 5. dejal, da sindikati na ESS dve uri in dvajset
+  minut niso dovolili sprejeti dnevnega reda in so mu preprečili predstavitev
+  (`dz-mag-2026-05-07-skupni-odbor-3`). To je njegova navedba.
 
   Lasten sklep: poročilo potrjuje, da do razprave ni prišlo in da sindikati niso pristali na obliko, ki jo
   je predlagal dnevni red. Ne potrjuje pa, da so obravnavo »onemogočili« sami; obe strani navajata tudi
@@ -190,6 +205,6 @@ Meje primerjave:
 | --- | --- |
 | Je ESS obravnavo onemogočil, kot pravijo predlagatelji? | zapisniki in sporočila ESS, april–maj 2026 |
 | Ali je bila seja komisij DS sklicana in odpovedana, kot navaja Interesna skupina delojemalcev? | vabilo in obvestilo o odpovedi (DS) |
-| Ob kateri uri je odbor prejel mnenje Vlade? | spis DZ (žig prejema), Vlada |
+| Ob kateri uri je odbor prejel mnenje Vlade? (Dobesedni zapis seje odbora tega ne pove.) | spis DZ (žig prejema), Vlada |
 | Katere stranke so sestavljale vlado, ki je opravljala tekoče posle? | sklepi DZ o izvolitvi vlade, Uradni list |
 | Ali so bili pri tretji obravnavi na isti seji izpolnjeni pogoji 138. člena PoDZ-1, in ali veljajo standardi ReNDej za predloge poslancev? (Roki Poslovnika so povzeti zgoraj.) | glasovanja in amandmaji v spisu DZ; ReNDej (`ul-2009-95-rendej`) |
