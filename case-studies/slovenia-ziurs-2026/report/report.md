@@ -219,10 +219,11 @@ Sodnice v manjšini so menile, da je bil resnični cilj proračunski, da so izje
 in (dve od treh) da bi bilo treba vprašati Sodišče EU. Konvencije MOD št. 158 in 24. člena
 spremenjene Evropske socialne listine sodišče ni presojalo posebej. ZUPPJS17 (2016) je vzorec ponovil
 za javne uslužbence, prav tako z izrecno odpravnino.
-ZIURS pogodbo konča z dnem izpolnitve pogojev in odpravnine ne določa; predlog je napotil na
+ZIURS pogodbo konča z dnem izpolnitve pogojev in izrecne določbe o odpravnini nima; predlog je napotil na
 odpravnino po 108. členu ZDR-1, sprejeto besedilo ne. Ali ob prenehanju po 119.a pripada splošna
-odpravnina ob upokojitvi po 132. členu ZDR-1, je odprto pravno vprašanje (`Q-132`). Dvomesečnega zamika nima; tistim, ki pogoje že
-izpolnjujejo, prehodni 56. člen daje leto dni. Ali presoja velja za 119.a, ki
+odpravnina ob upokojitvi po 132. členu ZDR-1, je odprto pravno vprašanje (`Q-132`). Dvomesečnega zamika nima; prehodni 56. člen daje
+leto dni tistim, ki pogoje iz četrtega odstavka 27. člena ZPIZ-2 izpolnjujejo ali jih bodo izpolnili do
+31. 12. 2026; kdor izpolni le pogoje iz tretjega odstavka, v prehodu ni izrecno zajet. Ali presoja velja za 119.a, ki
 zajema tudi zasebni sektor, je pravno vprašanje, ki ga raziskava ne razreši
 ([`../evidence/zujf-precedent.md`](../evidence/zujf-precedent.md)). Vlada je mnenje dala kot vlada, ki je
 opravljala tekoče posle; po lastnem sklepu iz dveh dokumentov je bila to vlada koalicije Gibanja

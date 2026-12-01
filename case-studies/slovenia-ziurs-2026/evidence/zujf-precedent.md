@@ -12,7 +12,8 @@ It differed in two ways that matter here:
 - it expressly granted severance pay of two average monthly salaries, or three after an agreed
   continuation.
 
-ZIURS sets no severance. Its bill referred to severance under article 108 ZDR-1, and that reference was
+ZIURS has no express severance provision; whether general severance under article 132 ZDR-1 is due is
+open. Its bill referred to severance under article 108 ZDR-1, and that reference was
 deleted. The 2017 public-sector pay act (ZUPPJS17, article 9) did the same again for those meeting the
 conditions in 2017, again with express severance, and applied the men's conditions to both sexes.
 
@@ -24,8 +25,9 @@ discrimination; that last point passed six votes to three, with three dissenting
 - the unreduced pension, and the freedom to work elsewhere;
 - on legitimate expectations, a two-month delay before the effect and a special severance payment.
 Separately, it answered a complaint of unequal treatment by holding public employees not comparable with
-private-sector workers. ZIURS differs on the delay, the severance and the scope; its transitional article
-56 gives those already meeting the conditions a year.
+private-sector workers. ZIURS differs on the delay, the severance and the scope. Its transitional article
+56 gives a year to those who meet the conditions of article 27(4) ZPIZ-2 by the end of 2026; those who
+meet only 27(3) are not expressly covered, although 119.a applies to them.
 
 The three dissents (Jadek Pensa, Korpič-Horvat, Sovdat) held that the real aim was budgetary, which
 under the CJEU's Fuchs and Köhler judgment cannot by itself justify age discrimination; that the
@@ -166,8 +168,12 @@ navedena mesta so preverjena ob slikah strani.
 - Ustavno sodišče je ZUJF presojalo za javne uslužbence, z večino šest proti tri. Pri tem se je oprlo
   na cilja starostne strukture javnih uslužbencev in preprečevanja sporov o sposobnosti za delo, na
   nezmanjšano pokojnino ter pri zaupanju v pravo na dvomesečni zamik in posebno odpravnino. 119.a velja
-  tudi za zasebne delodajalce. Pogodba preneha z dnem izpolnitve pogojev, brez sklepa in brez odpravnine.
-  Za tiste, ki pogoje že izpolnjujejo, prehodni 56. člen ZIURS določa enoletni rok, kar je v prid 119.a.
+  tudi za zasebne delodajalce. Pogodba preneha z dnem izpolnitve pogojev, brez sklepa in brez izrecne
+  določbe o odpravnini (ali pripada splošna po 132. členu ZDR-1, je odprto, `Q-132`). Prehodni 56. člen
+  ZIURS določa, da tistim, ki pogoje iz četrtega odstavka 27. člena ZPIZ-2 izpolnjujejo ali jih bodo
+  izpolnili do 31. 12. 2026, pogodba preneha v enem letu od uveljavitve zakona; to je v prid 119.a. Kdor
+  do tedaj izpolni le pogoje iz tretjega odstavka, v prehodu ni izrecno zajet, 119.a pa velja tudi zanj
+  (sprejeto besedilo, str. 21; `change-manifest.csv`, 56. člen; pregled v4, Codex N2).
   Delavec lahko sam predlaga nadaljevanje, molk delodajalca pa šteje kot soglasje, kar je drugače kot
   pri ZUJF. Cilji, ki jih navaja predlagatelj, so v popisu sprememb (`change-manifest.csv`,
   vrstica za 24. člen). Ali presoja iz U-I-146/12 zanj drži, je ustavnopravno vprašanje. Raziskava ga
@@ -179,7 +185,7 @@ navedena mesta so preverjena ob slikah strani.
 - Odklonilna ločena mnenja kažejo, kje je bila večina tanka. Sodnice so dvomile, da so bili dodatni
   cilji resnični, in menile, da so izjeme po diskreciji delodajalca ukrep naredile nedosleden. Dve sta
   menili, da bi bilo treba vprašati SEU. Pri 119.a se nekaj od tega spremeni. Prehodno obdobje je
-  določeno (56. člen ZIURS), kar odgovarja na očitek Korpič-Horvat iz 20. točke. Nadaljevanje je odvisno
+  določeno za delavce, ki izpolnijo pogoje iz četrtega odstavka 27. člena ZPIZ-2 (56. člen ZIURS), kar delno odgovarja na očitek Korpič-Horvat iz 20. točke. Nadaljevanje je odvisno
   od delodajalčevega obrazloženega nasprotovanja, ne od njegove izbire, komu bo pogodba prenehala.
   Ali to zadošča za doslednost, ki jo zahteva SEU, je pravno vprašanje. Mnenja niso pravo; so opis
   argumentov, ki bi jih morebitna presoja 119.a morala obravnavati.

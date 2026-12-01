@@ -28,10 +28,11 @@ drugih in uvaja tri začasne ukrepe. Najpomembnejše spremembe:
 - **Polna pokojnina ob delu.** Kdor izpolni pogoje za starostno pokojnino in dela naprej, lahko
   dobi celo pokojnino. Hkrati mu pogodba o zaposlitvi takrat preneha po samem zakonu, razen če se z
   delodajalcem dogovorita za nadaljevanje. Podobno je za javne uslužbence že določil ZUJF leta 2012,
-  a z izrecno odpravnino; ZIURS odpravnine ne določa. Ali delavcu ob takem prenehanju pripada splošna
+  a z izrecno odpravnino; ZIURS izrecne določbe o odpravnini nima. Ali delavcu ob takem prenehanju pripada splošna
   odpravnina ob upokojitvi po zakonu o delovnih razmerjih, je odprto pravno vprašanje. Ustavno sodišče
-  je ureditev iz ZUJF, razen za ženske, štelo za skladno z ustavo. V prid ZIURS je, da tistim, ki pogoje
-  že izpolnjujejo, daje leto dni prehodnega obdobja, da lahko delavec sam predlaga nadaljevanje in molk
+  pri ureditvi iz ZUJF, razen za ženske, neskladja z ustavo ni ugotovilo. V prid ZIURS je, da delavcem,
+  ki pogoje iz četrtega odstavka 27. člena ZPIZ-2 izpolnijo do konca leta 2026, daje leto dni prehodnega
+  obdobja (za tiste, ki izpolnijo le pogoje iz tretjega odstavka, prehod ni izrecno določen), da lahko delavec sam predlaga nadaljevanje in molk
   delodajalca šteje kot soglasje, ter da so pogoji za oba spola enaki. Ali presoja iz ZUJF velja tudi za
   ZIURS, ki zajema tudi zasebne delodajalce, je pravno vprašanje
   ([precedens](../evidence/zujf-precedent.md)).
