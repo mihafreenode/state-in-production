@@ -19,7 +19,8 @@ Verify with `node semantic-core/tools/check-pin.mjs`.
 a working checkout of 655e82e made with `core.autocrlf=true`, which converts text files to CRLF.
 The commit's own bytes, from `git archive` without conversion, hash to `809d8b7f…`. This project
 pins exact bytes: the previous record's `573f2524…` is the hash of 7b8b3fe's LF bytes, and a CRLF
-checkout of 7b8b3fe hashes to `a06592e1…` instead. So the record states `809d8b7f…`.
+checkout of 7b8b3fe hashes to `a06592e1…` instead. So the record states `809d8b7f…`. The owner confirmed
+the exact-bytes fingerprint on 1 December 2026.
 
 **Read-only guard.** `docs/adoption.md` asks for a filesystem guard beside the hash check. On
 this checkout none was in place before this update: none of the 638 files was read-only. After
