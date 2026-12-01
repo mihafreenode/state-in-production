@@ -111,6 +111,8 @@ organ:
 - zastarel sklic v 41. členu;
 - sklic 6. člena na četrti odstavek 4. člena ZPZR, ki ga ni (nomotehnična napaka, prevzeta iz predloga;
   [`../evidence/structural-integrity.md`](../evidence/structural-integrity.md));
+- sklici v štirih členih ZZDej (51.a, 53.e, 83.a, 88) na odstavke 5. člena, ki jih 29. člen črta, in
+  sklici v 29.a in 29.c členu ZZDej, ki jih 30. člen ob preštevilčenju ne uskladi (prav tam);
 - 32. člen ZDIUPZ, ki ga ZIURS črta, velja le do 31. 12. 2026, zato črtanje po referendumu nima
   dolgega učinka.
 
