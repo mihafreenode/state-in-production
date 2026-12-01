@@ -126,8 +126,11 @@ neodvisnem pregledu (Gemini, P3-3).
 - Pripombe interesnih združenj so izsledene v [`stakeholder-positions.md`](stakeholder-positions.md) (1. 12. 2026). Pripombe Vlade so v
   [ločenem povzetku](government-objections.md), pripombe ZZZS in Sveta ZPIZ v
   [svojem](participants-objections.md).
-- Od 18 vsebinskih sprememb jih je pet povezanih s konkretno pripombo ZPS; za ostale je
-  znan le izvor (amandma in predlagatelj), ne pa, ali odgovarjajo na kakšno pripombo.
+- Od 18 vsebinskih sprememb jih je pet povezanih s konkretno pripombo ZPS. Pozneje (1. 12. 2026) je
+  ugotovljeno, da pet sprememb gre v smeri ugovora Vlade brez sklica nanj
+  ([`government-objections.md`](government-objections.md)). Dva dodana člena (28. in 47.) ustrezata
+  zahtevi zdravniških organizacij ([`stakeholder-positions.md`](stakeholder-positions.md)). Ali je
+  kakšen amandma nastal na pobudo, ki je ne navaja, iz besedil ni mogoče ugotoviti.
 - Dobesedni zapis seje odbora (7. 5. 2026) je zajet 1. 12. 2026 (`dz-mag-2026-05-07-skupni-odbor-3`);
   uporabljen je v [`timeline.md`](timeline.md). Zapis 6. izredne seje DZ (11. 5. 2026, glasovanje) je zajet
   1. 12. 2026 (`dz-sz-2026-05-11-is6`); uporabljen je pri dolgotrajni oskrbi
