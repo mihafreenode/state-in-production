@@ -157,7 +157,11 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   issue, and uradni-list.si fails TLS here (not bypassed). ZUJF (2012) is recorded as the domestic
   precedent for 119.a (`evidence/zujf-precedent.md`): U-I-146/12, severance expressly provided then and
   not now. Q-132 and the transfer of U-I-146/12 to the private sector remain legal questions for
-  experts. Still open as before: 4za.si, three dependency records, the referendum result.
+  experts. ZUPPJS17 (2016) added to the precedent. A fresh-context adversarial review of these additions
+  (`evidence/reviews/2026-12-01-adversarial-review.md`) corrected the 202 ZPIZ-2 item (115.a(3) carries
+  the restriction), the origin of the 29.a/29.c defect (committee renumbering), and the account of
+  U-I-146/12 (6:3 vote, two-month delay and special severance). Still open as before: 4za.si, three
+  dependency records, the referendum result; also the U-I-146/12 dissents, not captured.
 - semantic-core re-pinned to 655e82e (PR #3) on 1 December 2026. `P-PRAG-SPREMENJEN` in
   `model/participants-inquiry.json` is now an analyst conclusion (`analyses`, answer qualified
   `ANALYST_INFERENCE`), corrected to say the two thresholds govern different payments;
