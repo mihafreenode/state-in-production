@@ -361,7 +361,9 @@ Podrobno v [`../evidence/engineering-principles.md`](../evidence/engineering-pri
   omejitev: zakonodajalec eno leto ne sme sprejeti zakona, ki bi bil vsebinsko v nasprotju z odločitvijo
   volivcev (25. člen ZRLI). V kolikšnem obsegu bi ga ob zavrnitvi ZIURS vezala, sodišče ni presojalo
   (US 64. točka); po Igorju Kaučiču je stroka razdeljena, večinsko meni, da vezanost velja, sam pa 25. člen
-  ZRLI šteje za neustaven ([`../evidence/constitutional-court.md`](../evidence/constitutional-court.md)).
+  ZRLI šteje za neustaven. Pritrdilni mnenji sodnikov sta si nasprotni. Po Svetliču prepoved ne zajema
+  davčnih vsebin in vsebin, ki odpravljajo protiustavnost. Po Šugman Stubbs bi referendum potegnil za
+  seboj vse posledice ([`../evidence/constitutional-court.md`](../evidence/constitutional-court.md)).
 - **Vzročnost.** Hkratna uveljavitev več ukrepov oteži pripisovanje učinkov ne glede na to, ali so v
   enem zakonu ali v več.
 - **Preveč inkrementalnosti.** Lahko vodi v reformno paralizo, ohranjanje neučinkovitih ureditev,

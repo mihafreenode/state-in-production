@@ -79,7 +79,7 @@ delodajalcev je zakon podprla (`ds-2026-25izr-porocilo-komisije`,
 3. KSJS in Branimir Štrukelj sta 12. 6. vložila zahtevo za oceno sklepa. Ustavno sodišče ga
    je odpravilo 24. 7. (U-I-106/26). Odločba in štiri ločena mnenja so zajeti; odločba
    in odklonilno mnenje sta povzeta v [`constitutional-court.md`](constitutional-court.md), pritrdilna
-   mnenja še niso prebrana.
+   mnenja tudi.
 4. Podpisi so bili potrjeni 7. 10., zahteva za razpis vložena 9. 10. Odlok je objavljen
    v Uradnem listu RS, št. 1692/2026, z dne 16. 10. Glasovanje bo 6. 12. 2026.
 

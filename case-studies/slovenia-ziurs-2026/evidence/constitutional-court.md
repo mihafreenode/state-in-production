@@ -67,14 +67,43 @@ ne razreši: ne pojasni, kako je treba ustavno prepoved varovati, kadar referend
 celoto. Sodišče bi moralo jasno določiti obseg ustavne prepovedi in pravne posledice za referendum o
 zakonu kot celoti.
 
-Pritrdilna mnenja še niso prebrana.
+Pritrdilna mnenja treh sodnikov so prebrana 1. 12. 2026. Vsi trije so podprli izrek, ne pa vseh razlogov.
+To so mnenja posameznih sodnikov, ne stališče sodišča. Navedena mesta so preverjena ob slikah strani.
+
+- **dr. Primož Gorkič** (`usrs-u-i-106-26-pritrdilno-gorki`).
+  - Sklep, da nedavčne določbe niso »minimalen« del zakona, po njegovem preveč skrči domet drugega
+    odstavka 90. člena Ustave (4. točka, str. 2).
+  - Pri tako raznolikem zakonu se na ta odstavek kot merilo dopustnosti ni mogoče opreti. Presoditi bi
+    bilo treba, ali bi zavrnitev zakona povzročila protiustavne posledice.
+  - Predlagatelj je prepričal, da jih ne bi: rok za odpravo neskladja iz U-I-79/25 še ni potekel, in
+    neskladje 53.b člena ZZDej ne seže v ustavne temelje (12. točka, str. 5–6).
+  - Meje drugega odstavka 90. člena se ne bi smele razbliniti, če bi se pozneje zaostril spor o
+    vezanosti na izid referenduma (13. točka, str. 6).
+- **dr. Rok Svetlič** (`usrs-u-i-106-26-pritrdilno-svetli`).
+  - Ni se strinjal s tem, da ZPIZ-2 in ZDOsk-1 nista zakona o obveznih dajatvah (7. točka, str. 2).
+  - Razmerje med deli zakona je treba v dvomu presojati v prid referendumu, ker sklep o nedopustnosti
+    izda DZ o lastnem zakonu (10. in 11. točka, str. 3).
+  - Graja, da se sodišče ni opredelilo do razlage 25. člena ZRLI. Po njegovem enoletna prepoved velja
+    le za del ZIURS zunaj druge in četrte alineje drugega odstavka 90. člena. Davčne vsebine in vsebine,
+    ki odpravljajo protiustavnost, sme DZ urediti takoj (16. točka, str. 4).
+  - Kritika omnibus tehnike in očitek slabovernosti DZ sta po njegovem odveč (14. in 15. točka, str. 4).
+- **dr. Katja Šugman Stubbs** (`usrs-u-i-106-26-pritrdilno-stubbs`).
+  - Ustava pred referendumom ne ščiti davčnih vsebin zakonov, ampak zakone o davkih, ki davke urejajo
+    celovito (str. 1–2). Zakona ne bi delila po členih. ZIURS kot celota nima normativne identitete
+    zakona o davkih.
+  - Z izbiro omnibus tehnike je zakonodajalec prevzel tudi ustavnopravne posledice.
+  - Ali sme DZ po padcu ZIURS v enem letu sprejeti zakon s samo davčno vsebino, je zaradi sodiščevega
+    pristopa po členih manj jasno. Po njenem pristopu bi referendum potegnil za seboj vse posledice,
+    tudi prepoved iz 25. člena ZRLI (str. 3).
 
 ## Obseg enoletne prepovedi (64. točka)
 
 Po 25. členu ZRLI DZ eno leto po razglasitvi odločitve na referendumu ne sme sprejeti zakona, ki bi bil
 vsebinsko v nasprotju z odločitvijo volivcev. Sodišče v 64. točki (str. 23, preverjeno ob sliki strani)
 izrecno pove, da vprašanja, v kolikšnem obsegu bi bil DZ ob zavrnitvi ZIURS vezan na to omejitev, ne
-presoja. Obseg je torej odprto pravno vprašanje; nanj meri tudi drugi razlog odklonilnega mnenja.
+presoja. Obseg je torej odprto pravno vprašanje; nanj meri tudi drugi razlog odklonilnega mnenja. Pritrdilni
+mnenji Svetliča in Šugman Stubbs nanj odgovarjata nasprotno: po prvem prepoved ne zajema davčnih
+vsebin, po drugi jih (po njenem pristopu) zajema. Gorkič vprašanje pušča odprto.
 Prva različica primerjave arhitektur je obseg prikazala kot razrešen; popravljeno po neodvisnih pregledih
 (Codex R9, Gemini P2-1).
 
