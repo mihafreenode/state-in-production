@@ -56,7 +56,9 @@ povzema z lastnimi besedami in kratkimi navedki.
   (`ds-2026-25izr-stalisce-isdelodajalcev`).
 - **Zdravniške organizacije** podpirajo odpravo delov ZZDej-N in daljša prehodna obdobja.
 - **Kmetijsko gozdarska zbornica** podpira ukrepe za kmete.
-- **Združenje sobodajalcev** si moratorij ZGos-1 pripisuje kot lastno pobudo.
+- **Združenje sobodajalcev** si moratorij ZGos-1 pripisuje kot lastno pobudo. V gradivu za izredno sejo
+  Državnega sveta (18. 5. 2026) podpira tudi odpravo 60-dnevne omejitve, ureditev normirancev in
+  odpravo podvojenega prispevka za dolgotrajno oskrbo; navaja »uradne izračune« izpada za Piran brez vira.
 
 **Pogojno ali delno.**
 - **Sindikat obrti in podjetništva** ocenjuje namen razbremenitve dela pozitivno, a kapici
@@ -82,8 +84,8 @@ povzema z lastnimi besedami in kratkimi navedki.
 - Register zajema samo dokumente v spisu DZ in na straneh Državnega sveta ter spodnja stališča
   gospodarskih organizacij. Gradiva referendumske kampanje so v [`supporters-material.md`](supporters-material.md)
   in [`opponents-material.md`](opponents-material.md); drugi javni odzivi in mediji niso zajeti.
-- Prilog k pozivu sobodajalcev na strani Državnega sveta ni zajetih.
-- Šestnajst vrstic ni preverjenih ob sliki. Nimajo številk ali so iz besedilne plasti; to je
+- Prilogi k pozivu sobodajalcev na strani Državnega sveta sta zajeti 1. 12. 2026 (zasebni korpus).
+- Petnajst vrstic ni preverjenih ob sliki. Nimajo številk ali so iz besedilne plasti; to je
   označeno v CSV.
 
 ## Gospodarske organizacije (dopolnitev 30. 11. 2026)
