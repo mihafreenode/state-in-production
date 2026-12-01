@@ -53,6 +53,7 @@ node ../../tools/ocr.mjs --scans                      # recognise scanned source
 node tools/compare-bill.mjs                           # bill against adopted text, per article
 node tools/check-references.mjs                       # the act's references to its own articles
 node tools/amendments-index.mjs                       # committee amendments; proposed wording in the adopted text
+node tools/check-amending-instructions.mjs            # instructions and references into other acts against the captured texts
 node ../../tools/inquiry-provenance.mjs model/*-inquiry.json   # evidence capture times against the manifest
 
 # from semantic-core/ (the pin resolves paths from its own root): check and render the inquiry

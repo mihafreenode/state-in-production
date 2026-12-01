@@ -1,0 +1,186 @@
+ziurs_article,act,target,check,result,detail
+2,ZDoh-2,48. člen,article exists,ok,
+3,ZDoh-2,59. člen,article exists,ok,
+4,ZDoh-2,135.č člen,article exists,ok,
+4,ZDoh-2,"135.č člen, 1. odstavek",wording to change occurs,ok,»25 %«
+4,ZDoh-2,"135.č člen, 1. odstavek",paragraph exists,ok,the article has 1 paragraphs
+5,ZPZR,1. člen,article exists,ok,
+5,ZPZR,"1. člen, 1. odstavek",paragraph exists,ok,the article has 3 paragraphs
+5,ZPZR,"1. člen, 1. odstavek",wording to change occurs,ok,»S tem zakonom se ureja tudi prenova ugotavljanja davčne osnove z upoštevanjem no«
+6,ZPZR,4. člen,article exists,ok,
+6,ZPZR,"4. člen, 4. odstavek",paragraph exists,missing,the article has 3 paragraphs
+6,ZPZR,"4. člen, 4. odstavek",wording to change occurs,wording-not-found,»ZDoh-2«
+7,ZPZR,naslov III. poglavja,chapter heading,not-checked,chapter headings are not in the structure
+8,ZPZR,6. člen,article exists,ok,
+9,ZPZR,7. člen,article exists,ok,
+10,ZPZR,8. člen,article exists,ok,
+10,ZPZR,"8. člen, 1. odstavek",wording to change occurs,ok,"»4., 5., 6. in 7. člena«"
+11,ZPZR,19. člen,article exists,ok,
+12,ZPZR,20. člen,article exists,ok,
+13,ZPZR,21. člen,article exists,ok,
+13,ZPZR,"21. člen, 2. odstavek",paragraph exists,ok,the article has 2 paragraphs
+14,ZPSV,6.a člen,inserted article is new,ok,
+14,ZPSV,6. člen,article exists,ok,
+15,ZPIZ-2,39. člen,article exists,ok,
+15,ZPIZ-2,"39. člen, 11. odstavek",paragraph exists,ok,the article has 11 paragraphs
+15,ZPIZ-2,"39. člen, 11. odstavek",wording to change occurs,ok,"»pravico do delne pokojnine, zavarovancu, ki uveljavlja izplačilo dela pokojnine «"
+16,ZPIZ-2,39.a člen,article exists,ok,
+17,ZPIZ-2,40. člen,article exists,ok,
+17,ZPIZ-2,"40. člen, 1. odstavek",paragraph exists,ok,the article has 7 paragraphs
+17,ZPIZ-2,"40. člen, 1. odstavek",wording to change occurs,ok,»ali starostne«
+17,ZPIZ-2,"40. člen, 2. odstavek",paragraph exists,ok,the article has 7 paragraphs
+17,ZPIZ-2,"40. člen, 2. odstavek",wording to change occurs,ok,»ali starostne«
+17,ZPIZ-2,"40. člen, 3. odstavek",paragraph exists,ok,the article has 7 paragraphs
+17,ZPIZ-2,"40. člen, 4. odstavek",paragraph exists,ok,the article has 7 paragraphs
+17,ZPIZ-2,"40. člen, 5. odstavek",paragraph exists,ok,the article has 7 paragraphs
+17,ZPIZ-2,"40. člen, 6. odstavek",paragraph exists,ok,the article has 7 paragraphs
+17,ZPIZ-2,"40. člen, 7. odstavek",paragraph exists,ok,the article has 7 paragraphs
+17,ZPIZ-2,"40. člen, 7. odstavek",wording to change occurs,ok,»ali starostne«
+17,ZPIZ-2,40. člen,renumbering reaches the last paragraph,ok,renumbered up to 7; the article has 7
+18,ZPIZ-2,40.a člen,article exists,ok,
+19,ZPIZ-2,115.a člen,inserted article is new,ok,
+19,ZPIZ-2,115. člen,article exists,ok,
+20,ZPIZ-2,116. člen,article exists,ok,
+20,ZPIZ-2,"116. člen, 1. odstavek",paragraph exists,ok,the article has 13 paragraphs
+20,ZPIZ-2,"116. člen, 2. odstavek",paragraph exists,ok,the article has 13 paragraphs
+20,ZPIZ-2,"116. člen, 2. odstavek",wording to change occurs,ok,"»starostne,«"
+20,ZPIZ-2,"116. člen, 3. odstavek",paragraph exists,ok,the article has 13 paragraphs
+20,ZPIZ-2,"116. člen, 3. odstavek",wording to change occurs,ok,"»starostne,«"
+20,ZPIZ-2,"116. člen, 4. odstavek",paragraph exists,ok,the article has 13 paragraphs
+20,ZPIZ-2,"116. člen, 5. odstavek",paragraph exists,ok,the article has 13 paragraphs
+20,ZPIZ-2,"116. člen, 6. odstavek",paragraph exists,ok,the article has 13 paragraphs
+20,ZPIZ-2,"116. člen, 7. odstavek",paragraph exists,ok,the article has 13 paragraphs
+20,ZPIZ-2,"116. člen, 7. odstavek",wording to change occurs,ok,»in četrtega«
+20,ZPIZ-2,"116. člen, 8. odstavek",paragraph exists,ok,the article has 13 paragraphs
+20,ZPIZ-2,"116. člen, 9. odstavek",paragraph exists,ok,the article has 13 paragraphs
+20,ZPIZ-2,"116. člen, 10. odstavek",paragraph exists,ok,the article has 13 paragraphs
+20,ZPIZ-2,"116. člen, 11. odstavek",paragraph exists,ok,the article has 13 paragraphs
+20,ZPIZ-2,"116. člen, 12. odstavek",paragraph exists,ok,the article has 13 paragraphs
+20,ZPIZ-2,"116. člen, 12. odstavek",wording to change occurs,ok,"»starostne,«"
+20,ZPIZ-2,"116. člen, 13. odstavek",paragraph exists,ok,the article has 13 paragraphs
+20,ZPIZ-2,116. člen,renumbering reaches the last paragraph,ok,renumbered up to 13; the article has 13
+21,ZPIZ-2,145.a člen,inserted article is new,ok,
+21,ZPIZ-2,145. člen,article exists,ok,
+22,ZDOsk-1,55. člen,article exists,ok,
+22,ZDOsk-1,"55. člen, 1. odstavek",paragraph exists,ok,the article has 3 paragraphs
+22,ZDOsk-1,"55. člen, 1. odstavek",wording to change occurs,ok,"»ter iz naslova dejavnosti, ki se opravlja kot postranski poklic«"
+22,ZDOsk-1,"55. člen, 3. odstavek",paragraph exists,ok,the article has 3 paragraphs
+23,ZDOsk-1,56. člen,article exists,ok,
+23,ZDOsk-1,"56. člen, 4. odstavek",paragraph exists,ok,the article has 12 paragraphs
+23,ZDOsk-1,"56. člen, 4. odstavek",wording to change occurs,ok,"»ter iz naslova dejavnosti, ki se opravlja kot postranski poklic«"
+23,ZDOsk-1,"56. člen, 3. odstavek",paragraph exists,ok,the article has 12 paragraphs
+23,ZDOsk-1,"56. člen, 5. odstavek",paragraph exists,ok,the article has 12 paragraphs
+23,ZDOsk-1,"56. člen, 6. odstavek",paragraph exists,ok,the article has 12 paragraphs
+23,ZDOsk-1,"56. člen, 7. odstavek",paragraph exists,ok,the article has 12 paragraphs
+23,ZDOsk-1,"56. člen, 8. odstavek",paragraph exists,ok,the article has 12 paragraphs
+23,ZDOsk-1,"56. člen, 9. odstavek",paragraph exists,ok,the article has 12 paragraphs
+23,ZDOsk-1,"56. člen, 10. odstavek",paragraph exists,ok,the article has 12 paragraphs
+23,ZDOsk-1,"56. člen, 11. odstavek",paragraph exists,ok,the article has 12 paragraphs
+23,ZDOsk-1,"56. člen, 12. odstavek",paragraph exists,ok,the article has 12 paragraphs
+23,ZDOsk-1,56. člen,renumbering reaches the last paragraph,ok,renumbered up to 12; the article has 12
+24,ZDR-1,119.a člen,inserted article is new,ok,
+24,ZDR-1,119. člen,article exists,ok,
+25,ZDDV-1,"Priloga I, točki (1) in (12)",annex,not-checked,annexes are separate documents
+26,ZDDV-1,"Priloga IV, novi točki (3) in (4)",annex,not-checked,annexes are separate documents
+27,ZZDej,3. člen,article exists,ok,
+27,ZZDej,"3. člen, 2. odstavek",paragraph exists,ok,the article has 4 paragraphs
+27,ZZDej,"3. člen, 2. odstavek",wording to change occurs,ok,"»in koncesionarji v okviru koncesijske dejavnosti,«"
+27,ZZDej,"3. člen, 2. odstavek",wording to change occurs,ok,»oziroma koncesionar«
+28,ZZDej,3.a člen,article exists,ok,
+28,ZZDej,"3.a člen, 5. odstavek",paragraph exists,ok,the article has 12 paragraphs
+28,ZZDej,"3.a člen, 5. odstavek, 3. alineja",indent exists,ok,the paragraph has 3 indents
+29,ZZDej,5. člen,article exists,ok,
+29,ZZDej,"5. člen, 7. odstavek",paragraph exists,ok,the article has 11 paragraphs
+29,ZZDej,"5. člen, 8. odstavek",paragraph exists,ok,the article has 11 paragraphs
+29,ZZDej,"5. člen, 9. odstavek",paragraph exists,ok,the article has 11 paragraphs
+29,ZZDej,"5. člen, 10. odstavek",paragraph exists,ok,the article has 11 paragraphs
+29,ZZDej,"5. člen, 11. odstavek",paragraph exists,ok,the article has 11 paragraphs
+30,ZZDej,29. člen,article exists,ok,
+30,ZZDej,"29. člen, 2. odstavek",paragraph exists,ok,the article has 11 paragraphs
+30,ZZDej,"29. člen, 2. odstavek, 7. točka",point exists,ok,the paragraph has 11 points
+30,ZZDej,"29. člen, 2. odstavek, 8. točka",point exists,ok,the paragraph has 11 points
+30,ZZDej,"29. člen, 2. odstavek, 9. točka",point exists,ok,the paragraph has 11 points
+30,ZZDej,"29. člen, 2. odstavek, 10. točka",point exists,ok,the paragraph has 11 points
+30,ZZDej,"29. člen, 2. odstavek, 11. točka",point exists,ok,the paragraph has 11 points
+30,ZZDej,"29. člen, 3. odstavek",paragraph exists,ok,the article has 11 paragraphs
+30,ZZDej,"29. člen, 3. odstavek",wording to change occurs,ok,"»1., 2., 4., 6., 7., 8., 9., 10. in 11.«"
+30,ZZDej,"29. člen, 4. odstavek",paragraph exists,ok,the article has 11 paragraphs
+30,ZZDej,"29. člen, 4. odstavek",wording to change occurs,ok,"»6., 7., 8., 9. in 10.«"
+30,ZZDej,"29. člen, 4. odstavek",wording to change occurs,ok,»11.«
+30,ZZDej,"29. člen, 2. odstavek",renumbering reaches the last point,ok,renumbered up to 11; the paragraph has 11
+31,ZZDej,42. člen,article exists,ok,
+31,ZZDej,"42. člen, 4. odstavek",paragraph exists,ok,the article has 6 paragraphs
+31,ZZDej,"42. člen, 5. odstavek",paragraph exists,ok,the article has 6 paragraphs
+31,ZZDej,"42. člen, 6. odstavek",paragraph exists,ok,the article has 6 paragraphs
+31,ZZDej,42. člen,renumbering reaches the last paragraph,ok,renumbered up to 6; the article has 6
+32,ZZDej,44.f člen,article exists,ok,
+32,ZZDej,"44.f člen, 1. odstavek",paragraph exists,ok,the article has 7 paragraphs
+32,ZZDej,"44.f člen, 1. odstavek, 7. točka",point exists,ok,the paragraph has 20 points
+32,ZZDej,"44.f člen, 1. odstavek, 8. točka",point exists,ok,the paragraph has 20 points
+32,ZZDej,"44.f člen, 1. odstavek, 9. točka",point exists,ok,the paragraph has 20 points
+32,ZZDej,"44.f člen, 1. odstavek, 10. točka",point exists,ok,the paragraph has 20 points
+32,ZZDej,"44.f člen, 1. odstavek, 11. točka",point exists,ok,the paragraph has 20 points
+32,ZZDej,"44.f člen, 1. odstavek, 12. točka",point exists,ok,the paragraph has 20 points
+32,ZZDej,"44.f člen, 1. odstavek, 13. točka",point exists,ok,the paragraph has 20 points
+32,ZZDej,"44.f člen, 1. odstavek, 14. točka",point exists,ok,the paragraph has 20 points
+32,ZZDej,"44.f člen, 1. odstavek, 15. točka",point exists,ok,the paragraph has 20 points
+32,ZZDej,"44.f člen, 1. odstavek, 16. točka",point exists,ok,the paragraph has 20 points
+32,ZZDej,"44.f člen, 1. odstavek, 17. točka",point exists,ok,the paragraph has 20 points
+32,ZZDej,"44.f člen, 1. odstavek, 18. točka",point exists,ok,the paragraph has 20 points
+32,ZZDej,"44.f člen, 1. odstavek, 19. točka",point exists,ok,the paragraph has 20 points
+32,ZZDej,"44.f člen, 1. odstavek, 20. točka",point exists,ok,the paragraph has 20 points
+32,ZZDej,"44.f člen, 1. odstavek",renumbering reaches the last point,ok,renumbered up to 20; the paragraph has 20
+33,ZZDej,53.b člen,article exists,ok,
+34,ZZDej,53.c člen,article exists,ok,
+35,ZDIUPZ,7. člen,article exists,ok,
+35,ZDIUPZ,7. člen,wording to change occurs,ok,»in pogodbeno sodelovanje«
+35,ZDIUPZ,"7. člen, 3. odstavek",paragraph exists,ok,the article has 8 paragraphs
+35,ZDIUPZ,"7. člen, 4. odstavek",paragraph exists,ok,the article has 8 paragraphs
+35,ZDIUPZ,"7. člen, 5. odstavek",paragraph exists,ok,the article has 8 paragraphs
+35,ZDIUPZ,"7. člen, 6. odstavek",paragraph exists,ok,the article has 8 paragraphs
+35,ZDIUPZ,"7. člen, 7. odstavek",paragraph exists,ok,the article has 8 paragraphs
+35,ZDIUPZ,"7. člen, 8. odstavek",paragraph exists,ok,the article has 8 paragraphs
+36,ZDIUPZ,32. člen,article exists,ok,
+37,ZZVZZ,86. člen,article exists,ok,
+37,ZZVZZ,"86. člen, 1. odstavek",paragraph exists,ok,the article has 3 paragraphs
+37,ZZVZZ,"86. člen, 1. odstavek",wording to change occurs,ok,malomarnosti
+38,ZZVZZ,87. člen,article exists,ok,
+38,ZZVZZ,"87. člen, 1. odstavek",paragraph exists,ok,the article has 2 paragraphs
+38,ZZVZZ,"87. člen, 2. odstavek",paragraph exists,ok,the article has 2 paragraphs
+38,ZZVZZ,87. člen,renumbering reaches the last paragraph,ok,renumbered up to 2; the article has 2
+40,ZDDV-1,41. člen,referenced unit exists,ok,41. člen ZDDV-1
+43,ZGos-1,"40. člen, 2. odstavek",referenced unit exists,ok,drugi odstavek 40. člena ZGos-1
+43,ZGos-1,"40. člen, 1. odstavek",referenced unit exists,ok,prvega odstavka 40. člena ZGos-1
+43,ZGos-1,"40. člen, 5. odstavek",referenced unit exists,ok,peti odstavek 40. člena ZGos-1
+43,ZGos-1,"40. člen, 2. odstavek",referenced unit exists,ok,drugega odstavka 40. člena ZGos-1
+43,ZGos-1,"40. člen, 3. odstavek",referenced unit exists,ok,tretjega odstavka 40. člena ZGos-1
+44,ZGos-1,44. člen,referenced unit exists,ok,44. člen ZGos-1
+45,ZGos-1,22. člen,referenced unit exists,ok,22. člen ZGos-1
+46,ZGos-1,47. člen,referenced unit exists,ok,47. člen ZGos-1
+47,ZZDej,"3.a člen, 4. odstavek",referenced unit exists,ok,"1., 4., 5. in 7. točke četrtega odstavka 3.a člena ZZDej"
+47,ZZDej,"3.a člen, 4. odstavek, 1. točka",referenced unit exists,ok,"1., 4., 5. in 7. točke četrtega odstavka 3.a člena ZZDej"
+47,ZZDej,"3.a člen, 4. odstavek, 4. točka",referenced unit exists,ok,"1., 4., 5. in 7. točke četrtega odstavka 3.a člena ZZDej"
+47,ZZDej,"3.a člen, 4. odstavek, 5. točka",referenced unit exists,ok,"1., 4., 5. in 7. točke četrtega odstavka 3.a člena ZZDej"
+47,ZZDej,"3.a člen, 4. odstavek, 7. točka",referenced unit exists,ok,"1., 4., 5. in 7. točke četrtega odstavka 3.a člena ZZDej"
+47,ZZDej-N,"46. člen, 2. odstavek",referenced unit exists,ok,drugi odstavek 46. člena ZZDej-N
+47,ZZDej,"3.a člen, 9. odstavek",referenced unit exists,ok,devetim odstavkom 3.a člena ZZDej
+47,ZZDej,"3.a člen, 12. odstavek",referenced unit exists,ok,dvanajstega odstavka 3.a člena ZZDej
+47,ZZDej-N,"46. člen, 16. odstavek",referenced unit exists,ok,šestnajsti odstavek 46. člena ZZDej-N
+47,ZZDej,44.e člen,referenced unit exists,ok,44.e člena ZZDej
+47,ZZDej,3.a člen,referenced unit exists,ok,3.a člena ZZDej
+47,ZZDej,44.č člen,referenced unit exists,ok,44.č člena ZZDej
+49,ZDoh-2,48. člen,referenced unit exists,ok,48. člena ZDoh-2
+49,ZDavP-2,53. člen,referenced unit exists,ok,53. členu ZDavP-2
+50,ZDoh-2,135.č člen,referenced unit exists,ok,135.č člen ZDoh-2
+52,ZPSV,6.a člen,referenced unit exists,inserted,6.a člena ZPSV (inserted by ZIURS)
+52,ZPSV,6.a člen,referenced unit exists,inserted,6.a člen ZPSV (inserted by ZIURS)
+53,ZPIZ-2,116. člen,referenced unit exists,ok,116. členu ZPIZ-2
+53,ZPIZ-2,40. člen,referenced unit exists,ok,40. členu ZPIZ-2
+54,ZPIZ-2,145.a člen,referenced unit exists,inserted,145.a člena ZPIZ-2 (inserted by ZIURS)
+54,ZPIZ-2,145.a člen,referenced unit exists,inserted,145.a člen ZPIZ-2 (inserted by ZIURS)
+55,ZDOsk-1,56. člen,referenced unit exists,ok,56. člena ZDOsk-1
+55,ZDOsk-1,56. člen,referenced unit exists,ok,56. člen ZDOsk-1
+56,ZDR-1,119.a člen,referenced unit exists,inserted,119.a členom ZDR-1 (inserted by ZIURS)
+58,ZDDV-1,"146. člen, 2. odstavek",referenced unit exists,ok,drugega odstavka 146. člena ZDDV-1
+61,ZDIUPZ,7. člen,referenced unit exists,ok,7. člena ZDIUPZ
+62,ZZVZZ,87. člen,referenced unit exists,ok,87. členom ZZVZZ

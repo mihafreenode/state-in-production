@@ -154,6 +154,39 @@ reading), **C** reusable reasoning procedure, **D** human expert judgment.
 - **Limits.** The manifest's `path` and `in_git` keep what was true at capture, so for a moved
   source they name the other directory; `lib-env.mjs` `locate()` looks in both.
 
+## 11. Amending instructions and references into other acts — built, shared reader, case-specific checker
+
+- **Problem that revealed it.** Entry 1 does not reach references into other acts. Three defects of
+  that kind were found by reading in ZIURS: article 6 amends a fourth paragraph of article 4 ZPZR that
+  does not exist, and ZZDej articles 51.a, 53.e, 83.a, 88, 29.a and 29.c still point to paragraphs and
+  points ZIURS deletes or renumbers
+  ([evidence](../case-studies/slovenia-ziurs-2026/evidence/structural-integrity.md)). Reading finds
+  them one at a time and cannot say what it missed.
+- **Kind.** B. Whether a named unit exists, whether a renumbering reaches the last unit, whether the
+  wording to be replaced occurs, and which provisions cite a deleted or renumbered unit are mechanical.
+  Whether a reference that now points elsewhere changes the law is not.
+- **Tools.** [`tools/pisrs-structure.mjs`](../tools/pisrs-structure.mjs) (shared, tests in
+  `tools/pisrs-structure.test.mjs`) reads a PISRS consolidation into articles, paragraphs, points and
+  indents. [`check-amending-instructions.mjs`](../case-studies/slovenia-ziurs-2026/tools/check-amending-instructions.mjs)
+  in the ZIURS case study parses ZIURS's instructions and writes `ziurs-amending-checks.csv` and
+  `ziurs-affected-references.csv`.
+- **Real example.** 185 checks on ZIURS: the ZPZR paragraph comes out as the only missing unit; every
+  other named article, paragraph, point and indent exists, and every wording to be replaced occurs.
+  Of 23 references to deleted or renumbered units, 16 are in provisions ZIURS does not amend. They
+  include all the ZZDej cases found by reading, and three that reading had missed: ZPIZ-2 202(8)
+  (article 39.a), ZDOsk-1 56(10) (the fourth paragraph) and ZZDej 88(1), point 11 (point 10 of
+  44.f(1)).
+- **Limits.** The consolidations are unofficial; a flag is a lead to check against the Gazette. PISRS
+  sometimes splits a paragraph in two (ZDOsk-1 56(6)); numbered paragraphs are joined by their "(n)"
+  markers, unnumbered ones cannot be. The instruction parser knows the phrasings ZIURS uses, not
+  every Slovenian amending formula; annexes and chapter headings are not checked; relative references
+  ("prejšnjega odstavka"), references by description ("zakon, ki ureja ...") without a title, and acts
+  not captured are not scanned. Four fixes were needed before the first real run: `` does not bound
+  words beginning with č or š, a capitalised ordinal was missed, "v drugem odstavku se črtata besedi"
+  was read as deleting the paragraph, and a quotation's position was taken after it instead of before.
+- **Beyond ZIURS.** The reader is shared; the checker would need its instruction patterns widened for
+  another amending act.
+
 ## What is not here
 
 Regression scenarios and fiscal consistency checks have not come up in the research yet.
