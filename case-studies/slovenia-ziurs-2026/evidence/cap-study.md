@@ -44,7 +44,10 @@ sklepi; slednji so označeni.
 Novi 6.a člen ZPSV (14. člen ZIURS) določa najvišjo mesečno osnovo za prispevke za socialno varnost
 »za vse zavezance in za vse prispevke po tem zakonu«, 7.500 EUR (sprejeto besedilo, str. 7). Zajeti so
 torej prispevki po ZPSV; prispevek za dolgotrajno oskrbo ureja ZDOsk-1, ki ga po ZPS kapica ne zajame. Ali
-ga doseže posredno prek osnov po ZZVZZ, je odprto pravno vprašanje (`dependency-review.csv`, par 14–23).
+ga doseže posredno prek osnov po ZZVZZ, je odprto pravno vprašanje (`dependency-review.csv`, par 14–23):
+četrti odstavek 56. člena ZDOsk-1 določa, da se prispevek za DO plačuje od osnove, od katere se plačuje
+zdravstveni prispevek (`pisrs-zdosk1-npb-296817353`, preverjeno 1. 12. 2026). Ali je to osnova pred
+kapico ali po njej, besedilo ne pove; ZPS meni, da kapica prispevka za DO ne zajame.
 Zavezanci niso le zaposleni; podatki SURS spodaj pa zajemajo le plače zaposlenih. Znesek je nominalen. Fiskalni svet ocenjuje, da je ob
 napovedani povprečni plači za leto 2027 prag približno 2,6-kratnik povprečne plače in da bo
 upravičencev skoraj 22 tisoč ([`fiscal-estimates.md`](fiscal-estimates.md)). Z rastjo plač se

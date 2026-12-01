@@ -48,6 +48,14 @@ Vsak citat je preverjen ob sliki strani. Zneski so ocene ZZZS, ne naše ugotovit
 Ali je bilo opozorilo pred glasovanjem obravnavano in kako je izpad pokrit, ni ugotovljeno
 (`Q-DOSK-KRITJE`). Odgovor sta magnetogram seje DZ ter proračun in finančni načrt OZDO.
 
+Zakonska podlaga za kritje obstaja: po prvem odstavku 58. člena ZDOsk-1 Republika Slovenija iz
+državnega proračuna zagotavlja ZZZS likvidna sredstva za tekoče financiranje pravic iz zavarovanja za
+DO in za kritje primanjkljaja tega zavarovanja, do 190 milijonov evrov na letni ravni
+(`pisrs-zdosk1-npb-296817353`, NPB 2, zasebni korpus; preverjeno 1. 12. 2026). Lastni sklep: izpad, ki ga
+navaja ZZZS, bi po veljavnem zakonu lahko kril proračun v tem okviru. Koliko okvira že porabijo
+drugi nameni in ali je bil izpad pred glasovanjem obravnavan, ostaja odprto. To podpira opozorilo
+odhajajoče vlade, da gre breme prek ZPIZ na proračun ([`fiscal-estimates.md`](fiscal-estimates.md), Statični učinek).
+
 ## Predlogi ZZZS in sprejeto besedilo
 
 | predlog ZZZS (stran) | sprejeto besedilo | oznake |
