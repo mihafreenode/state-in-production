@@ -18,7 +18,7 @@ called that a technically simple task. The dissent argued that a contribution ob
 the same constitutional nature whatever act contains it. What the court held is a verified
 fact; how it bears on omnibus legislation generally is legal interpretation.
 
-Stanje: 30. 11. 2026. Vir je odločba `usrs-u-i-106-26-odlocba` s štirimi ločenimi mnenji
+Stanje: 1. 12. 2026. Vir je odločba `usrs-u-i-106-26-odlocba` s štirimi ločenimi mnenji
 (`usrs-u-i-106-26-*`). Navedbe so preverjene ob slikah strani; točke so točke obrazložitve.
 
 ## Kaj je sodišče odločilo
@@ -77,6 +77,28 @@ izrecno pove, da vprašanja, v kolikšnem obsegu bi bil DZ ob zavrnitvi ZIURS ve
 presoja. Obseg je torej odprto pravno vprašanje; nanj meri tudi drugi razlog odklonilnega mnenja.
 Prva različica primerjave arhitektur je obseg prikazala kot razrešen; popravljeno po neodvisnih pregledih
 (Codex R9, Gemini P2-1).
+
+**Mnenje stroke (1. 12. 2026).** Zaslužni profesor Igor Kaučič je v oddaji Ob osmih Radia Slovenija
+(`news-rtv-801821-kaucic`, zasebni korpus; prepis na MMC RTV SLO) povedal:
+- pravni strokovnjaki so o tem razpravljali v Društvu za ustavno pravo; mnenja so »še vedno nekoliko
+  deljena«, večinsko pa se nagibajo k temu, da vezanost po 25. členu ZRLI velja tudi v tem primeru, »seveda
+  z nekaterimi posebnostmi«;
+- nekateri menijo, da prepoved za davčne zakone ne velja, ker o njih referendum ni dovoljen; sam opozarja,
+  da zakon velja kot celota in da ni jasno, kdo bi v DZ ločil določbe, ki jih je v letu dni dopustno
+  spreminjati, od drugih;
+- dopušča, da bi DZ katerega od desetih zakonov spremenil prej kot v enem letu; nasprotniki bi tak zakon
+  verjetno izpodbijali pred Ustavnim sodiščem, kar odpira procesna vprašanja;
+- 25. člen ZRLI je po njegovi sodbi v nasprotju z ustavo, ker je bila ob spremembi ustave leta 2013
+  določba o vezanosti DZ na izid referenduma iz nje načrtno črtana;
+- omnibus zakon z vsebinsko povezanimi vprašanji je lahko dobrodošel; težave nastanejo, ko se pomešajo
+  davčne, finančne in druge vsebine.
+
+To so strokovna mnenja, ne odločitev organa; da obstaja razprava v Društvu za ustavno pravo, je navedba v
+intervjuju, njeni zapisi niso zajeti. Mnenje, da je 25. člen ZRLI neustaven, ni presoja Ustavnega sodišča.
+Ali je bila vezanost iz ustave leta 2013 črtana, iz zajetega neuradnega prečiščenega besedila Ustave
+(`pisrs-urs-npb-408999900`) ni preverjeno, ker to ne vsebuje prejšnjega besedila 90. člena. Lastni sklep:
+mnenje podpira ugotovitev, da je obseg vezanosti odprt, in kaže, da ga stroka ne šteje za razrešenega v
+nobeno smer.
 
 ## Ali sme izvzeti zakon čakati na neizvzetega (zakona 2a in 2b)
 
@@ -138,5 +160,6 @@ pomeni za vprašanja naloge:
 | --- | --- |
 | Kaj pravijo pritrdilna ločena mnenja? | `usrs-u-i-106-26-pritrdilno-*`; branje |
 | Ali sme zakonodajalec začetek uporabe referendumsko izvzetega zakona pogojiti z uveljavitvijo zakona, o katerem je referendum dopusten? | ustavnopravna stroka; Ustavno sodišče, če bi tak zakon presojalo |
-| V kolikšnem obsegu bi zavrnitev ZIURS na referendumu vezala DZ po 25. členu ZRLI? | sodišče tega ni presojalo (64. točka); odgovor bi dala šele poznejša presoja zakona, sprejetega po zavrnitvi, ali pravna stroka |
+| V kolikšnem obsegu bi zavrnitev ZIURS na referendumu vezala DZ po 25. členu ZRLI? | sodišče tega ni presojalo (64. točka); stroka je razdeljena, večinsko meni, da vezanost velja (Kaučič, 1. 12. 2026); odgovor bi dala šele poznejša presoja zakona, sprejetega po zavrnitvi |
+| Ali je 25. člen ZRLI skladen z ustavo po spremembi 90. člena leta 2013? | Kaučič meni, da ni; Ustavno sodišče tega ni presojalo; prejšnje besedilo 90. člena ni zajeto |
 | Kako je US obravnavalo združevanje vsebin v prejšnjih zadevah (U-I-371/22, U-I-109/24, U-I-106/25)? | odločbe, ki jih navaja ta odločba; zajem |

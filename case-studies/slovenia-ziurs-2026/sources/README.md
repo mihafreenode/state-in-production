@@ -7,7 +7,7 @@ natančno to, kar je vrnil strežnik, in se ne urejajo.
 Captured primary sources. Each has a row in `manifest.csv`. Files under `files/` are the
 bytes the server returned and are never edited.
 
-**Stanje 1. 12. 2026.** 253 virov. Ta stran jih razvršča po tem, kako jih imenuje izdajatelj, in ne
+**Stanje 1. 12. 2026.** 254 virov. Ta stran jih razvršča po tem, kako jih imenuje izdajatelj, in ne
 povzema, kaj pravijo; to je v registru dokazov ([`../evidence/`](../evidence/)). (Prva različica te
 strani je opisovala stanje ob prvem zajemu, ko vsebina še ni bila prebrana; posodobljeno po neodvisnem
 pregledu Gemini, P2-6.)
@@ -15,7 +15,7 @@ pregledu Gemini, P2-6.)
 ## Javni in zasebni korpus
 
 V repozitoriju (`files/`) so samo viri, za katere je pravica do nadaljnje objave
-ugotovljena z razumno gotovostjo: 120 od 253. Preostalih 133 (med njimi stališča tretjih oseb v
+ugotovljena z razumno gotovostjo: 120 od 254. Preostalih 134 (med njimi stališča tretjih oseb v
 spisu DZ, gradiva in strani Državnega sveta, druge spletne strani, neuradna prečiščena besedila iz PISRS,
 Nomotehnične smernice, koalicijska pogodba, novinarsko poročilo, gradiva Ministrstva za finance in Banke
 Slovenije, poročilo IMF in gradiva referendumske kampanje) je v zasebni lokalni mapi `local/`,
@@ -47,7 +47,7 @@ pogodba, novinarsko poročilo in Poslovnik DZ (skupaj 157); nato dokumenti evrop
 IMF in Banke Slovenije, osnutek proračunskega načrta za 2027 in pogoji uporabe (skupaj 169); nato ZRLI in
 Ustava iz PISRS, ocena in novice Ministrstva za finance ter gradiva obeh strani referendumske kampanje
 (skupaj 199); nato neuradna prečiščena besedila ZDDV-1, ZZDej in ZDOsk-1 iz PISRS (skupaj 202); nato mnenje Komisije o osnutku proračunskega načrta 2027 (skupaj 203); nato stran Levice o referendumu (skupaj 204); nato neuradno prečiščeno besedilo ZDoh-2 (skupaj 205); nato kazalo in 33 odgovorov organizatorjev kampanje v referendumskih klepetih MMC RTV SLO z dne 25. 11. 2026 (`camp-rtv-klepet*`, skupaj 239); nato besedila ZZVZZ, ZDavP-2, ZGos-1, ZDIUPZ, ZZDej-N in ZPZR iz PISRS
-(skupaj 245); nato Uradni list RS, št. 91/2025 z ZPZR (skupaj 246); nato neuradno prečiščeno besedilo ZDR-1 (skupaj 247); nato prilogi I in IV k ZDDV-1, NPB 20 (skupaj 249); nato kalkulator ZSSS in tri strani zakonzabogate.si (skupaj 253).
+(skupaj 245); nato Uradni list RS, št. 91/2025 z ZPZR (skupaj 246); nato neuradno prečiščeno besedilo ZDR-1 (skupaj 247); nato prilogi I in IV k ZDDV-1, NPB 20 (skupaj 249); nato kalkulator ZSSS in tri strani zakonzabogate.si (skupaj 253); nato intervju z Igorjem Kaučičem (Ob osmih, 1. 12. 2026; skupaj 254).
 Štirje viri
 razreda 1 ali 2 (dokumenti Komisije in Sveta 2026, poročilo OECD) so bili zajeti kot zasebni; po
 neodvisnem pregledu različice 2 (Gemini P2-3) so z nespremenjenimi bajti premaknjeni v `files/`.

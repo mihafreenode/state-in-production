@@ -340,7 +340,8 @@ Podrobno v [`../evidence/engineering-principles.md`](../evidence/engineering-pri
   pričakovanj in odločitev. Popis ocenjuje 8 členov kot težko povratne. Po referendumu velja še pravna
   omejitev: zakonodajalec eno leto ne sme sprejeti zakona, ki bi bil vsebinsko v nasprotju z odločitvijo
   volivcev (25. člen ZRLI). V kolikšnem obsegu bi ga ob zavrnitvi ZIURS vezala, sodišče ni presojalo
-  (US 64. točka).
+  (US 64. točka); po Igorju Kaučiču je stroka razdeljena, večinsko meni, da vezanost velja, sam pa 25. člen
+  ZRLI šteje za neustaven ([`../evidence/constitutional-court.md`](../evidence/constitutional-court.md)).
 - **Vzročnost.** Hkratna uveljavitev več ukrepov oteži pripisovanje učinkov ne glede na to, ali so v
   enem zakonu ali v več.
 - **Preveč inkrementalnosti.** Lahko vodi v reformno paralizo, ohranjanje neučinkovitih ureditev,
