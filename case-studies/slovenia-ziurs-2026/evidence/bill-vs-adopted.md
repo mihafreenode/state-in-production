@@ -6,11 +6,13 @@ adopted text 63. Four articles were added during the procedure; the other 59 kee
 order. A word-level similarity score per article pair shows where the texts differ and is
 used only to decide what to read next. One difference is established here: a penalty
 provision still cites "article 37" although the provision it refers to became article 40.
-What changed inside each article, which amendment changed it and why are not yet
-established.
+What changed inside each article was established afterwards in `ziurs-changes-in-procedure.csv`,
+and which amendment changed it and why in `amendment-tracing.md`; the four added articles are traced
+below (1 December 2026).
 
 Stanje: 30. 11. 2026. Primerjava pove, **kje** se besedili razlikujeta in **kaj** se je
-spremenilo. **Kdo** je spremembo predlagal in **zakaj**, še ni izsledeno.
+spremenilo. **Kdo** je spremembo predlagal in **zakaj**, je izsledeno pozneje v
+[`amendment-tracing.md`](amendment-tracing.md).
 
 ## Vira
 
@@ -29,8 +31,18 @@ izvirnem skenu.
    1 do 59 so v prepoznanem besedilu predloga najdeni po vrsti; skript se ustavi, če
    kateri manjka. Za sprejeto besedilo isto preveri `check-articles.mjs`.
 
-2. **Med postopkom so bili dodani štirje členi.** *Preverjeno dejstvo o besedilih; kdo in
-   zakaj jih je dodal, še ni ugotovljeno.*
+2. **Med postopkom so bili dodani štirje členi.** *Preverjeno dejstvo o besedilih.* Dodali so jih
+   amandmaji PS NSi, SLS, FOKUS za nove 27.a, 29.a, 33.a in 43.a člen, ki jih je odbor sprejel 7. 5.
+   2026 (`P-ODBOR-SPREJEL` v [`../model/amendment-inquiry.json`](../model/amendment-inquiry.json)).
+   Obrazložitve (`dz-15x-37343fba1187-1`, preverjeno ob slikah strani; povzetek, ne navedek):
+   - 27.a → 28. člen: zahteva po dveh letih izkušenj odgovornega nosilca preprečuje zaposlovanje mladih
+     specialistov, zlasti v manjših krajih (str. 9–10);
+   - 29.a → 31. člen: koncesionarji naj dobijo plačilo tudi za storitve nad obsegom koncesije, kot ga
+     uredba o programih že spodbuja pri preseganju do 20 %, da se skrajšajo čakalne dobe (str. 10);
+   - 33.a → 36. člen: 32. člen ZDIUPZ se sklicuje na napačen odstavek ZZDej in ni več potreben, ker
+     29.a odpravi omejitev plačila preseganja (str. 12);
+   - 43.a → 47. člen: roki iz 46. člena ZZDej-N se podaljšajo za 12 mesecev, da ne bi prenehale
+     ambulante (str. 16).
 
    | sprejeti člen | vsebina | v predlogu |
    | --- | --- | --- |
@@ -141,7 +153,8 @@ lahko spregledana; odkrije jo šele branje ob slikah strani.
 ## Česa ta korak ne pove
 
 - **Drobne spremembe** (ena beseda, ena številka), glej omejitev zgoraj.
-- **Kateri amandma** je spremembo vnesel in **kakšna je bila njegova obrazložitev**.
+- **Kateri amandma** je spremembo vnesel in **kakšna je bila njegova obrazložitev** (odgovorjeno
+  pozneje v [`amendment-tracing.md`](amendment-tracing.md)).
   Viri so v spisu: pregledi amandmajev, poročilo Skupnega odbora z dopolnjenim predlogom,
   uskladitveni amandma, zapisi glasovanj.
 - **Katere pripombe** Zakonodajno-pravne službe, Vlade in drugih so bile upoštevane.

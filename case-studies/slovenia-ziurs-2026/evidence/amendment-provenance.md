@@ -8,7 +8,8 @@ adopted text; none of the wording quoted in opposition amendments is. The overvi
 neither which amendments were adopted nor why they were filed, so this shows where
 identical wording was proposed, not a decision trail and not a rationale.
 
-Stanje: 30. 11. 2026. To je strojni prvi korak. Obrazložitve amandmajev še niso prebrane.
+Stanje: 30. 11. 2026. To je strojni prvi korak. Obrazložitve amandmajev so prebrane pozneje v
+[`amendment-tracing.md`](amendment-tracing.md).
 
 ## Vir in postopek
 
