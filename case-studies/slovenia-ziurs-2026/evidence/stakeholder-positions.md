@@ -85,7 +85,8 @@ povzema z lastnimi besedami in kratkimi navedki.
   gospodarskih organizacij. Gradiva referendumske kampanje so v [`supporters-material.md`](supporters-material.md)
   in [`opponents-material.md`](opponents-material.md); drugi javni odzivi in mediji niso zajeti.
 - Prilogi k pozivu sobodajalcev na strani Državnega sveta sta zajeti 1. 12. 2026 (zasebni korpus).
-- Petnajst vrstic ni preverjenih ob sliki. Nimajo številk ali so iz besedilne plasti; to je
+- Tri vrstice (Slovenski razvojni svet, dokumenta, ki ZIURS ne omenjata) niso preverjene ob sliki;
+  ostale so bile preverjene 1. 12. 2026. Nimajo številk ali so iz besedilne plasti; to je
   označeno v CSV.
 
 ## Gospodarske organizacije (dopolnitev 30. 11. 2026)
