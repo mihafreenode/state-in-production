@@ -68,8 +68,12 @@ državnega proračuna zagotavlja ZZZS likvidna sredstva za tekoče financiranje 
 DO in za kritje primanjkljaja tega zavarovanja, do 190 milijonov evrov na letni ravni
 (`pisrs-zdosk1-npb-296817353`, NPB 2, zasebni korpus; preverjeno 1. 12. 2026). Lastni sklep: izpad, ki ga
 navaja ZZZS, bi po veljavnem zakonu lahko kril proračun v tem okviru. Koliko okvira že porabijo
-drugi nameni in ali je bil izpad pred glasovanjem obravnavan, ostaja odprto. To podpira opozorilo
-odhajajoče vlade, da gre breme prek ZPIZ na proračun ([`fiscal-estimates.md`](fiscal-estimates.md), Statični učinek).
+drugi nameni, ostaja odprto. Da je bil izpad pred glasovanjem omenjen, kaže sejni zapis zgoraj; kako bo
+pokrit, na seji ni bilo pojasnjeno. Opozorilo odhajajoče vlade, da gre breme prek ZPIZ na proračun
+([`fiscal-estimates.md`](fiscal-estimates.md), Statični učinek), se nanaša na predlog, po katerem naj bi
+prispevek namesto upokojencev plačal ZPIZ. Sprejeti 22. člen prispevka od pokojnin ne obračunava, zato
+ZPIZ ni plačnik; obstoj splošne proračunske podlage v 58. členu ZDOsk-1 te poti prek ZPIZ ne dokazuje
+(pregled v4, Codex N8).
 
 ## Predlogi ZZZS in sprejeto besedilo
 

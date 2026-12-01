@@ -189,7 +189,7 @@ pomeni za vprašanja naloge:
 
 | vprašanje | kdo ali kaj odgovori |
 | --- | --- |
-| Kaj pravijo pritrdilna ločena mnenja? | `usrs-u-i-106-26-pritrdilno-*`; branje |
+| Kakšen pravni doseg imajo pritrdilna ločena mnenja (vsebina je povzeta zgoraj)? Stališča posameznih sodnikov o vezanosti DZ večinske odločbe ne zavezujejo. | ustavnopravna stroka; poznejša presoja Ustavnega sodišča |
 | Ali sme zakonodajalec začetek uporabe referendumsko izvzetega zakona pogojiti z uveljavitvijo zakona, o katerem je referendum dopusten? | ustavnopravna stroka; Ustavno sodišče, če bi tak zakon presojalo |
 | V kolikšnem obsegu bi zavrnitev ZIURS na referendumu vezala DZ po 25. členu ZRLI? | sodišče tega ni presojalo (64. točka); stroka je razdeljena, večinsko meni, da vezanost velja (Kaučič, 1. 12. 2026); odgovor bi dala šele poznejša presoja zakona, sprejetega po zavrnitvi |
 | Ali je 25. člen ZRLI skladen z ustavo po spremembi 90. člena leta 2013? | Kaučič meni, da ni; da je ustava leta 2013 vezanost črtala, je preverjeno; Ustavno sodišče skladnosti 25. člena ZRLI ni presojalo |

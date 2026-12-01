@@ -158,8 +158,10 @@ lahko spregledana; odkrije jo šele branje ob slikah strani.
   Viri so v spisu: pregledi amandmajev, poročilo Skupnega odbora z dopolnjenim predlogom,
   uskladitveni amandma, zapisi glasovanj.
 - **Katere pripombe** Zakonodajno-pravne službe, Vlade in drugih so bile upoštevane.
-- **Vmesno stanje**: dopolnjen predlog zakona kot besedilo med predlogom in sprejetim
-  zakonom še ni vključen v primerjavo.
+- **Vmesno stanje**: dopolnjen predlog zakona iz poročila Skupnega odbora je bil sprva izpuščen; zdaj ga
+  `tools/compare-bill.mjs` v drugem koraku primerja s sprejetim besedilom (izhod v
+  [`ziurs-changes-in-procedure.csv`](ziurs-changes-in-procedure.csv); uporablja ga tudi sled 41. člena).
+  Popravljeno po pregledu v4, Codex N8.
 
 ## Metodološka opomba
 
