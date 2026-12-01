@@ -99,6 +99,13 @@ Lastni sklepi na podlagi [`supporters-claims.csv`](supporters-claims.csv):
   sta vrstici izločeni in sklep umaknjen (pregled v4, Codex N6). Ali je seznam prepisan iz predloga ZIURS
   ali je predmet posvetovalnega vprašanja, iz strani ni razvidno. V razdelku o zakonu stran ne pove, da je
   DDV na energente le začasna možnost vlade.
+- **4za.si o delu zdravstvenih delavcev pri zasebnikih.** Stavek »Zdravstveni delavci iz javne mreže ne smejo
+  delati pri zasebnikih« je bil označen kot podprt. Po pregledu v4 (Codex N7) je »deloma«: prejšnji 53.b
+  člen ZZDej je zaposlenim v javnih zavodih s soglasjem dovoljeval delo pri izvajalcih v mreži javne
+  zdravstvene službe, med katerimi so tudi zasebni koncesionarji (`dz-1917ix-zzdejn-ul`, str. 34). Za
+  zasebnike zunaj mreže stavek drži, za koncesionarje ne. Zaposlenih pri koncesionarjih, ki so tudi del javne
+  mreže, 53.b ni urejal; dobesedno branje bi po pravilu 4 dalo »v nasprotju«, vendar stavek opisuje ureditev,
+  ki je veljala le za zaposlene v javnih zavodih.
 - **Socialni dialog.** Trditev, da so sindikati onemogočili obravnavo na ESS, je »deloma«. Poročilo STA
   s seje 17. 4. 2026 kaže, da sindikati niso pristali na obliko obravnave iz dnevnega reda. Predsedujoči
   in predsednik ZSSS pa navajata tudi pravila ESS in položaj vlade ([`timeline.md`](timeline.md)).
