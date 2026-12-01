@@ -23,7 +23,7 @@ Vse trditve poizvedbe z dokaznim statusom in izvorom dokazov. Dokazni status se 
 | `P-DOSK-SPREJETO` | PREDMET | Sprejeti 22. člen ohranja ureditev iz amandmaja: od pokojnin se prispevek za dolgotrajno oskrbo ne obračunava in ne plačuje. | IZKAZANO | PREDMET | PREDMET |
 | `P-KAPICA-ENAKA` | PREDMET | Člen o kapici (novi 6.a člen ZPSV) je v sprejetem besedilu enak kot v predlogu; najvišja osnova ostaja določena nominalno. | IZKAZANO | PREDMET | PREDMET |
 | `P-NI-ANALIZE-V-SPISU` | PREDMET | Zakonodajni spis EPA 15-X ne vsebuje analize ZPIZ ali izračuna Inštituta za ekonomska raziskovanja, ki ju je zahteval Svet ZPIZ. | IZPELJANO | PREDMET | PREDMET |
-| `P-PRAG-SPREMENJEN` | PREDMET | Veljavni ZPIZ-2 prag za izplačilo dela pokojnine določa v 30 delovnih dneh, kot navaja ZZZS; sprejeto besedilo to ureditev odpravi in za izplačilo 100 % pokojnine določi prag 30 koledarskih dni, ki je krajši. | IZKAZANO | PREDMET | PREDMET |
+| `P-PRAG-SPREMENJEN` | PREDMET | Prag 30 koledarskih dni, ki ga za izplačilo 100 % pokojnine določa sprejeti 115.a člen ZPIZ-2, je krajši od praga 30 delovnih dni, ki ga je za izplačilo dela pokojnine in sorazmernih zneskov določal veljavni tretji odstavek 40.a člena ZPIZ-2; določbi urejata različni izplačili. | NEPODPRTO | SKLEPANJE | nihče |
 | `P-PRIPOMOCKI-NI` | PREDMET | Sprejeta 25. in 26. člen spreminjata v Prilogah I in IV ZDDV-1 le seznam živil ter semena, sadike in gnojila; 4. točke Priloge I ne spreminjata. | IZKAZANO | PREDMET | PREDMET |
 | `P-ZIURS-CRTA-40A` | PREDMET | Sprejeto besedilo s 16. členom črta 39.a člen ZPIZ-2, z 18. členom črta 40.a člen ZPIZ-2, z 19. členom pa doda novi 115.a člen, ki prag začasne zadržanosti z dela za izplačilo 100 % pokojnine določa v koledarskih dneh. | IZKAZANO | PREDMET | PREDMET |
 | `P-ZPIZ-ANALIZA` | PREDMET | Svet ZPIZ je vodstvu zavoda naložil analizo predlaganih ukrepov s scenariji in pozval ministrstvo za delo, da Inštitut za ekonomska raziskovanja na podlagi 12.a člena ZPIZ-2 pripravi izračun dolgoročnih učinkov. | IZKAZANO | PREDMET | PREDMET |
@@ -57,8 +57,22 @@ Pojmi, na katere se nanašajo trditve:
 - Regresni zahtevek ZZZS, 86. in 87. člen ZZVZZ (ZZVZZ87)
 - Zavod za zdravstveno zavarovanje Slovenije (ZZZS)
 
+Analitični sklep P-PRAG-SPREMENJEN. Utemeljitev (zapisana, ne preverjena): Analitikova primerjava dolžin: tretji odstavek 40.a člena šteje 30 delovnih dni ob petdnevnem delovnem tednu od ponedeljka do petka, kar je najmanj šest koledarskih tednov (42 koledarskih dni); sprejeti 115.a člen šteje 30 koledarskih dni. Predpostavka: obe določbi štejeta odsotnost enako, saj se besedilo razlikuje le v enoti (»daljše od 30 … dni« oziroma ob vložitvi zahteve »več kot 30 … dni«). Ali se prazniki med tednom štejejo za delovne dni, besedilo ne pove; na sklep ne vpliva, ker bi štetje praznikov kot nedelovnih dni obdobje le podaljšalo. Omejitev: določbi urejata različni izplačili (del pokojnine in sorazmerna zneska po 40. in 116. členu proti izplačilu 100 % pokojnine po 115.a) in različne skupine upravičencev, zato primerjava ne pove, da se je skrajšal prag za isto izplačilo; zaradi 18. člena ZIURS, ki 40.a člen črta, pa veljata zaporedoma, ne hkrati.
+
+Zapisane premise imajo dokazno podporo; sklepanje ni strojno preverjeno.
+
+Premisa P-40A-DELOVNI: Veljavni tretji odstavek 40.a člena ZPIZ-2 določa, da se izplačilo dela pokojnine, sorazmerni del zneska po tretjem odstavku 40. člena in sorazmerni del zneska po četrtem odstavku 116. člena ne izplačujejo, če zavarovanec ne dela zaradi začasne zadržanosti z dela, »daljše od 30 delovnih dni«, pri čemer se kot tedenska delovna obveznost šteje pet delovnih dni v tednu, od ponedeljka do petka.; IZKAZANO; dokazi predmeta obravnave
+
+Premisa P-115A-BOLNISKA: Sprejeti 115.a člen ZPIZ-2 določa, da se izplačilo 100 % pokojnine ne izplačuje pri začasni zadržanosti z dela, »daljše od 30 koledarskih dni«; obrazložitev amandmaja k 19. členu prag utemeljuje s prehodom pristojnosti na imenovanega zdravnika po ZZVZZ in ZZZS ne navaja.; IZKAZANO; dokazi predmeta obravnave
+
+Premisa P-ZIURS-CRTA-40A: Sprejeto besedilo s 16. členom črta 39.a člen ZPIZ-2, z 18. členom črta 40.a člen ZPIZ-2, z 19. členom pa doda novi 115.a člen, ki prag začasne zadržanosti z dela za izplačilo 100 % pokojnine določa v koledarskih dneh.; IZKAZANO; dokazi predmeta obravnave
+
 ## Kaj ostaja negotovo
 
+- `Q-PRAG-PRIMERJAVA` Ali je prag po sprejetem 115.a členu krajši od praga po veljavnem 40.a členu ZPIZ-2, in ali sta ureditvi za to primerjavo primerljivi, glede na to, da urejata različni izplačili?
+  - o: ZPIZ115a, ZPIZ40a, P-PRAG-SPREMENJEN
+  - kdo ali kaj lahko razreši vprašanje: pravna presoja ZPIZ ali ministrstva za delo; analitikova primerjava v odgovoru vprašanja ne zapre
+  - razkrito z: E-UL-UPB18, E-SPREJETO
 - `Q-ANALIZA-ZPIZ` Ali sta analiza ZPIZ s scenariji in izračun Inštituta za ekonomska raziskovanja nastala, in ali sta bila na voljo pred glasovanjem 11. 5. 2026?
   - o: AnalizaZPIZ, P-ZPIZ-ANALIZA, P-NI-ANALIZE-V-SPISU
   - kdo ali kaj lahko razreši vprašanje: ZPIZ, ministrstvo za delo, Inštitut za ekonomska raziskovanja (zahteva za informacije javnega značaja)
@@ -70,7 +84,7 @@ Pojmi, na katere se nanašajo trditve:
 
 Odgovorjena vprašanja s trditvijo, katere dokazi dajejo odgovor:
 
-- `Q-BOLNISKA-PRAG` Ali veljavni ZPIZ-2 pri izplačilu dela pokojnine prag začasne zadržanosti od dela določa v delovnih dneh, kot navaja ZZZS, ali v koledarskih, kot ga za 100 % izplačilo določa sprejeti 115.a člen, in ali sta ureditvi zato različni? `P-PRAG-SPREMENJEN`
+- `Q-BOLNISKA-PRAG` Ali veljavni ZPIZ-2 pri izplačilu dela pokojnine prag začasne zadržanosti od dela določa v delovnih dneh, kot navaja ZZZS, ali v koledarskih? `P-40A-DELOVNI`
 
 ## Kako smo iskali odgovore
 
@@ -81,7 +95,7 @@ Vsak postopek (iskanje ali preverjanje) ima namen in navedbo, čemu služi. Post
 | `V-MNENJA` | PRIDOBI DOKAZE | trditev P-ZZZS-NASPROTUJE | Preberi celotno mnenje ZZZS, dodatno mnenje in sklep Sveta ZPIZ; navedbe preveri ob slikah strani. | E-ZZZS, E-ZZZS-DODATNO, E-ZPIZ | aktualno |
 | `V-SLEDENJE` | PRIDOBI DOKAZE | trditev P-115A-BOLNISKA | Za vsak predlog primerjaj predlog, amandma z obrazložitvijo in sprejeto besedilo (evidence/ziurs-changes-in-procedure.csv); navedbe preveri ob slikah strani. | E-AMANDMA-19, E-SPREJETO | aktualno |
 | `V-ISKANJE` | PRIDOBI DOKAZE | trditev P-NI-ANALIZE-V-SPISU | Preišči seznam prilog spisa EPA 15-X po naslovih in avtorjih. | E-ISKANJE-SPIS | aktualno |
-| `V-PRAG` | RAZREŠI | vprašanje Q-BOLNISKA-PRAG | Zajemi veljavno prečiščeno besedilo ZPIZ-2 (PISRS) in preberi prag v 39.a členu. Izvedeno: prag ni v 39.a, temveč v tretjem odstavku 40.a člena; prebran v uradnem prečiščenem besedilu ZPIZ-2-UPB18 in v poznejši spremembi ZPIZ-2O, z neuradnim NPB 27 kot kontrolo, ter primerjan s sprejetim besedilom (16., 18. in 19. člen). | E-UL-UPB18, E-UL-ZPIZ2O, E-NPB27, E-SPREJETO-CRTANJE | ni več aktualno: vprašanje Q-BOLNISKA-PRAG je odgovorjeno s trditvijo P-PRAG-SPREMENJEN |
+| `V-PRAG` | RAZREŠI | vprašanje Q-BOLNISKA-PRAG | Zajemi veljavno prečiščeno besedilo ZPIZ-2 (PISRS) in preberi prag v 39.a členu. Izvedeno: prag ni v 39.a, temveč v tretjem odstavku 40.a člena; prebran v uradnem prečiščenem besedilu ZPIZ-2-UPB18 in v poznejši spremembi ZPIZ-2O, z neuradnim NPB 27 kot kontrolo, ter primerjan s sprejetim besedilom (16., 18. in 19. člen). | E-UL-UPB18, E-UL-ZPIZ2O, E-NPB27, E-SPREJETO-CRTANJE | ni več aktualno: vprašanje Q-BOLNISKA-PRAG je odgovorjeno s trditvijo P-40A-DELOVNI |
 | `V-ANALIZA` | RAZREŠI | vprašanje Q-ANALIZA-ZPIZ | Poišči objavo analize na spletni strani ZPIZ in IER; sicer vprašaj ZPIZ. | nič zabeleženega | aktualno |
 
 ## Kaj je bilo ugotovljeno
@@ -183,10 +197,15 @@ Odgovori ponovijo kanonične trditve, njihove izpeljane opredelitve pa so prikaz
   - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
   - izkazuje: E-SPREJETO, E-SPREJETO-CRTANJE
   - prebrano pri dz
-- `P-PRAG-SPREMENJEN` Kanonična trditev: Veljavni ZPIZ-2 prag za izplačilo dela pokojnine določa v 30 delovnih dneh, kot navaja ZZZS; sprejeto besedilo to ureditev odpravi in za izplačilo 100 % pokojnine določi prag 30 koledarskih dni, ki je krajši.
-  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
-  - izkazuje: E-SPREJETO, E-SPREJETO-CRTANJE, E-UL-UPB18
-  - prebrano pri dz, ul
+- `P-PRAG-SPREMENJEN` Kanonična trditev: Prag 30 koledarskih dni, ki ga za izplačilo 100 % pokojnine določa sprejeti 115.a člen ZPIZ-2, je krajši od praga 30 delovnih dni, ki ga je za izplačilo dela pokojnine in sorazmernih zneskov določal veljavni tretji odstavek 40.a člena ZPIZ-2; določbi urejata različni izplačili.
+  - Opredelitev: Analitični sklep iz zabeleženih premis; sklepanje ni strojno preverjeno.
+  - NEPODPRTO; podlaga SKLEPANJE: analitični sklep; premisam je mogoče slediti ločeno in ne prenašajo dokaznega statusa.
+  - brez dokazne povezave
+  - Analitični sklep P-PRAG-SPREMENJEN. Utemeljitev (zapisana, ne preverjena): Analitikova primerjava dolžin: tretji odstavek 40.a člena šteje 30 delovnih dni ob petdnevnem delovnem tednu od ponedeljka do petka, kar je najmanj šest koledarskih tednov (42 koledarskih dni); sprejeti 115.a člen šteje 30 koledarskih dni. Predpostavka: obe določbi štejeta odsotnost enako, saj se besedilo razlikuje le v enoti (»daljše od 30 … dni« oziroma ob vložitvi zahteve »več kot 30 … dni«). Ali se prazniki med tednom štejejo za delovne dni, besedilo ne pove; na sklep ne vpliva, ker bi štetje praznikov kot nedelovnih dni obdobje le podaljšalo. Omejitev: določbi urejata različni izplačili (del pokojnine in sorazmerna zneska po 40. in 116. členu proti izplačilu 100 % pokojnine po 115.a) in različne skupine upravičencev, zato primerjava ne pove, da se je skrajšal prag za isto izplačilo; zaradi 18. člena ZIURS, ki 40.a člen črta, pa veljata zaporedoma, ne hkrati.
+  - Zapisane premise imajo dokazno podporo; sklepanje ni strojno preverjeno.
+  - Premisa P-40A-DELOVNI: Veljavni tretji odstavek 40.a člena ZPIZ-2 določa, da se izplačilo dela pokojnine, sorazmerni del zneska po tretjem odstavku 40. člena in sorazmerni del zneska po četrtem odstavku 116. člena ne izplačujejo, če zavarovanec ne dela zaradi začasne zadržanosti z dela, »daljše od 30 delovnih dni«, pri čemer se kot tedenska delovna obveznost šteje pet delovnih dni v tednu, od ponedeljka do petka.; IZKAZANO; dokazi predmeta obravnave
+  - Premisa P-115A-BOLNISKA: Sprejeti 115.a člen ZPIZ-2 določa, da se izplačilo 100 % pokojnine ne izplačuje pri začasni zadržanosti z dela, »daljše od 30 koledarskih dni«; obrazložitev amandmaja k 19. členu prag utemeljuje s prehodom pristojnosti na imenovanega zdravnika po ZZVZZ in ZZZS ne navaja.; IZKAZANO; dokazi predmeta obravnave
+  - Premisa P-ZIURS-CRTA-40A: Sprejeto besedilo s 16. členom črta 39.a člen ZPIZ-2, z 18. členom črta 40.a člen ZPIZ-2, z 19. členom pa doda novi 115.a člen, ki prag začasne zadržanosti z dela za izplačilo 100 % pokojnine določa v koledarskih dneh.; IZKAZANO; dokazi predmeta obravnave
 - `P-ZZZS-119A` Kanonična trditev: ZZZS je pri 119.a členu ZDR-1 predlagal črtanje obveznosti delodajalca, da utemelji nestrinjanje, in sodnega varstva, predlagal obvezen zdravstveni pregled pred nadaljevanjem dela in opozoril, da podatke o izpolnjevanju pogojev za upokojitev ima le ZPIZ.
   - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
   - izkazuje: E-ZZZS
@@ -239,6 +258,7 @@ Odgovori ponovijo kanonične trditve, njihove izpeljane opredelitve pa so prikaz
 
 Ni ugotovljeno in je tako tudi navedeno:
 
+- Ali je prag po sprejetem 115.a členu krajši od praga po veljavnem 40.a členu ZPIZ-2, in ali sta ureditvi za to primerjavo primerljivi, glede na to, da urejata različni izplačili? (pravna presoja ZPIZ ali ministrstva za delo; analitikova primerjava v odgovoru vprašanja ne zapre)
 - Ali sta analiza ZPIZ s scenariji in izračun Inštituta za ekonomska raziskovanja nastala, in ali sta bila na voljo pred glasovanjem 11. 5. 2026? (ZPIZ, ministrstvo za delo, Inštitut za ekonomska raziskovanja (zahteva za informacije javnega značaja))
 - Ali je bil izpad prispevkov upokojencev za dolgotrajno oskrbo, na katerega je ZZZS opozoril 8. 5. 2026, pred glasovanjem 11. 5. 2026 obravnavan, in kako je pokrit po 58. členu ZDOsk-1? (magnetogram seje DZ 11. 5. 2026; ministrstvo za finance in ZZZS (proračun in finančni načrt OZDO))
 
@@ -267,9 +287,7 @@ Izjava v odgovoru, trditev, ki jo izraža, njena podlaga, pripadajoči dokazi z 
 | Kanonična trditev: Tretji odstavek novega 40.a člena je določil ZPIZ-2G (Uradni list RS, št. 75/19) in se uporablja od 1. maja 2020; ZPIZ-2O (Uradni list RS, št. 90/25) je v 40.a členu spremenil le sedmi odstavek in črtal drugi stavek osmega odstavka. |  | `P-40A-UPORABA` | PREDMET | E-UL-ZPIZ2O (PREDMET, OPAZOVANJE, izkazuje) | V-PRAG RAZREŠI | Q-BOLNISKA-PRAG |
 | Kanonična trditev: Sprejeto besedilo s 16. členom črta 39.a člen ZPIZ-2, z 18. členom črta 40.a člen ZPIZ-2, z 19. členom pa doda novi 115.a člen, ki prag začasne zadržanosti z dela za izplačilo 100 % pokojnine določa v koledarskih dneh. |  | `P-ZIURS-CRTA-40A` | PREDMET | E-SPREJETO-CRTANJE (PREDMET, OPAZOVANJE, izkazuje) | V-PRAG RAZREŠI | Q-BOLNISKA-PRAG |
 | Kanonična trditev: Sprejeto besedilo s 16. členom črta 39.a člen ZPIZ-2, z 18. členom črta 40.a člen ZPIZ-2, z 19. členom pa doda novi 115.a člen, ki prag začasne zadržanosti z dela za izplačilo 100 % pokojnine določa v koledarskih dneh. |  | `P-ZIURS-CRTA-40A` | PREDMET | E-SPREJETO (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE | Q-BOLNISKA-PRAG |
-| Kanonična trditev: Veljavni ZPIZ-2 prag za izplačilo dela pokojnine določa v 30 delovnih dneh, kot navaja ZZZS; sprejeto besedilo to ureditev odpravi in za izplačilo 100 % pokojnine določi prag 30 koledarskih dni, ki je krajši. |  | `P-PRAG-SPREMENJEN` | PREDMET | E-UL-UPB18 (PREDMET, OPAZOVANJE, izkazuje) | V-PRAG RAZREŠI | Q-BOLNISKA-PRAG |
-| Kanonična trditev: Veljavni ZPIZ-2 prag za izplačilo dela pokojnine določa v 30 delovnih dneh, kot navaja ZZZS; sprejeto besedilo to ureditev odpravi in za izplačilo 100 % pokojnine določi prag 30 koledarskih dni, ki je krajši. |  | `P-PRAG-SPREMENJEN` | PREDMET | E-SPREJETO-CRTANJE (PREDMET, OPAZOVANJE, izkazuje) | V-PRAG RAZREŠI | Q-BOLNISKA-PRAG |
-| Kanonična trditev: Veljavni ZPIZ-2 prag za izplačilo dela pokojnine določa v 30 delovnih dneh, kot navaja ZZZS; sprejeto besedilo to ureditev odpravi in za izplačilo 100 % pokojnine določi prag 30 koledarskih dni, ki je krajši. |  | `P-PRAG-SPREMENJEN` | PREDMET | E-SPREJETO (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE | Q-BOLNISKA-PRAG |
+| Kanonična trditev: Prag 30 koledarskih dni, ki ga za izplačilo 100 % pokojnine določa sprejeti 115.a člen ZPIZ-2, je krajši od praga 30 delovnih dni, ki ga je za izplačilo dela pokojnine in sorazmernih zneskov določal veljavni tretji odstavek 40.a člena ZPIZ-2; določbi urejata različni izplačili. | Analitični sklep iz zabeleženih premis; sklepanje ni strojno preverjeno. | `P-PRAG-SPREMENJEN` | SKLEPANJE | brez dokazne povezave |  |  |
 | Kanonična trditev: ZZZS je pri 119.a členu ZDR-1 predlagal črtanje obveznosti delodajalca, da utemelji nestrinjanje, in sodnega varstva, predlagal obvezen zdravstveni pregled pred nadaljevanjem dela in opozoril, da podatke o izpolnjevanju pogojev za upokojitev ima le ZPIZ. |  | `P-ZZZS-119A` | PREDMET | E-ZZZS (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJA PRIDOBI DOKAZE |  |
 | Kanonična trditev: Sprejeti 119.a člen ZDR-1 delodajalcu dovoljuje pridobiti podatke iz zbirk ZPIZ; obveznost navesti utemeljene razloge in sodno varstvo sta ostala, zdravstveni pregled pa ni določen. |  | `P-119A-PODATKI` | PREDMET | E-SPREJETO (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE |  |
 | Kanonična trditev: Sprejeti 119.a člen ZDR-1 delodajalcu dovoljuje pridobiti podatke iz zbirk ZPIZ; obveznost navesti utemeljene razloge in sodno varstvo sta ostala, zdravstveni pregled pa ni določen. |  | `P-119A-PODATKI` | PREDMET | E-PRIMERJAVA (PREDMET, OPAZOVANJE, izkazuje) |  |  |
@@ -284,8 +302,32 @@ Izjava v odgovoru, trditev, ki jo izraža, njena podlaga, pripadajoči dokazi z 
 | Kanonična trditev: Svet ZPIZ je vodstvu zavoda naložil analizo predlaganih ukrepov s scenariji in pozval ministrstvo za delo, da Inštitut za ekonomska raziskovanja na podlagi 12.a člena ZPIZ-2 pripravi izračun dolgoročnih učinkov. |  | `P-ZPIZ-ANALIZA` | PREDMET | E-ZPIZ (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJA PRIDOBI DOKAZE |  |
 | Kanonična trditev: Zakonodajni spis EPA 15-X ne vsebuje analize ZPIZ ali izračuna Inštituta za ekonomska raziskovanja, ki ju je zahteval Svet ZPIZ. | Izpeljano iz omejenega pregleda, ne neodvisno preverjeno. | `P-NI-ANALIZE-V-SPISU` | PREDMET | E-ISKANJE-SPIS (PREDMET, ISKANJE, pregledano) | V-ISKANJE PRIDOBI DOKAZE |  |
 
+Analitični sklep P-PRAG-SPREMENJEN. Utemeljitev (zapisana, ne preverjena): Analitikova primerjava dolžin: tretji odstavek 40.a člena šteje 30 delovnih dni ob petdnevnem delovnem tednu od ponedeljka do petka, kar je najmanj šest koledarskih tednov (42 koledarskih dni); sprejeti 115.a člen šteje 30 koledarskih dni. Predpostavka: obe določbi štejeta odsotnost enako, saj se besedilo razlikuje le v enoti (»daljše od 30 … dni« oziroma ob vložitvi zahteve »več kot 30 … dni«). Ali se prazniki med tednom štejejo za delovne dni, besedilo ne pove; na sklep ne vpliva, ker bi štetje praznikov kot nedelovnih dni obdobje le podaljšalo. Omejitev: določbi urejata različni izplačili (del pokojnine in sorazmerna zneska po 40. in 116. členu proti izplačilu 100 % pokojnine po 115.a) in različne skupine upravičencev, zato primerjava ne pove, da se je skrajšal prag za isto izplačilo; zaradi 18. člena ZIURS, ki 40.a člen črta, pa veljata zaporedoma, ne hkrati.
+
+Zapisane premise imajo dokazno podporo; sklepanje ni strojno preverjeno.
+
+Premisa P-40A-DELOVNI: Veljavni tretji odstavek 40.a člena ZPIZ-2 določa, da se izplačilo dela pokojnine, sorazmerni del zneska po tretjem odstavku 40. člena in sorazmerni del zneska po četrtem odstavku 116. člena ne izplačujejo, če zavarovanec ne dela zaradi začasne zadržanosti z dela, »daljše od 30 delovnih dni«, pri čemer se kot tedenska delovna obveznost šteje pet delovnih dni v tednu, od ponedeljka do petka.; IZKAZANO; dokazi predmeta obravnave
+
+Premisa P-115A-BOLNISKA: Sprejeti 115.a člen ZPIZ-2 določa, da se izplačilo 100 % pokojnine ne izplačuje pri začasni zadržanosti z dela, »daljše od 30 koledarskih dni«; obrazložitev amandmaja k 19. členu prag utemeljuje s prehodom pristojnosti na imenovanega zdravnika po ZZVZZ in ZZZS ne navaja.; IZKAZANO; dokazi predmeta obravnave
+
+Premisa P-ZIURS-CRTA-40A: Sprejeto besedilo s 16. členom črta 39.a člen ZPIZ-2, z 18. členom črta 40.a člen ZPIZ-2, z 19. členom pa doda novi 115.a člen, ki prag začasne zadržanosti z dela za izplačilo 100 % pokojnine določa v koledarskih dneh.; IZKAZANO; dokazi predmeta obravnave
+
+Premise analize niso neposredni dokazi za sklep.
+
+P-PRAG-SPREMENJEN: NEPODPRTO; podlaga SKLEPANJE: analitični sklep; premisam je mogoče slediti ločeno in ne prenašajo dokaznega statusa.
+
+| oznaka | trditev | dokazni status | podlaga | dokazi | prek | za vprašanje |
+| --- | --- | --- | --- | --- | --- | --- |
+| P-40A-DELOVNI | Veljavni tretji odstavek 40.a člena ZPIZ-2 določa, da se izplačilo dela pokojnine, sorazmerni del zneska po tretjem odstavku 40. člena in sorazmerni del zneska po četrtem odstavku 116. člena ne izplačujejo, če zavarovanec ne dela zaradi začasne zadržanosti z dela, »daljše od 30 delovnih dni«, pri čemer se kot tedenska delovna obveznost šteje pet delovnih dni v tednu, od ponedeljka do petka. | IZKAZANO | PREDMET | E-UL-UPB18 (PREDMET, OPAZOVANJE, izkazuje) | V-PRAG RAZREŠI | Q-BOLNISKA-PRAG |
+| P-40A-DELOVNI | Veljavni tretji odstavek 40.a člena ZPIZ-2 določa, da se izplačilo dela pokojnine, sorazmerni del zneska po tretjem odstavku 40. člena in sorazmerni del zneska po četrtem odstavku 116. člena ne izplačujejo, če zavarovanec ne dela zaradi začasne zadržanosti z dela, »daljše od 30 delovnih dni«, pri čemer se kot tedenska delovna obveznost šteje pet delovnih dni v tednu, od ponedeljka do petka. | IZKAZANO | PREDMET | E-UL-ZPIZ2O (PREDMET, OPAZOVANJE, izkazuje) | V-PRAG RAZREŠI | Q-BOLNISKA-PRAG |
+| P-40A-DELOVNI | Veljavni tretji odstavek 40.a člena ZPIZ-2 določa, da se izplačilo dela pokojnine, sorazmerni del zneska po tretjem odstavku 40. člena in sorazmerni del zneska po četrtem odstavku 116. člena ne izplačujejo, če zavarovanec ne dela zaradi začasne zadržanosti z dela, »daljše od 30 delovnih dni«, pri čemer se kot tedenska delovna obveznost šteje pet delovnih dni v tednu, od ponedeljka do petka. | IZKAZANO | PREDMET | E-NPB27 (PREDMET, OPAZOVANJE, izkazuje) | V-PRAG RAZREŠI | Q-BOLNISKA-PRAG |
+| P-115A-BOLNISKA | Sprejeti 115.a člen ZPIZ-2 določa, da se izplačilo 100 % pokojnine ne izplačuje pri začasni zadržanosti z dela, »daljše od 30 koledarskih dni«; obrazložitev amandmaja k 19. členu prag utemeljuje s prehodom pristojnosti na imenovanega zdravnika po ZZVZZ in ZZZS ne navaja. | IZKAZANO | PREDMET | E-SPREJETO (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE |  |
+| P-115A-BOLNISKA | Sprejeti 115.a člen ZPIZ-2 določa, da se izplačilo 100 % pokojnine ne izplačuje pri začasni zadržanosti z dela, »daljše od 30 koledarskih dni«; obrazložitev amandmaja k 19. členu prag utemeljuje s prehodom pristojnosti na imenovanega zdravnika po ZZVZZ in ZZZS ne navaja. | IZKAZANO | PREDMET | E-AMANDMA-19 (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE |  |
+| P-ZIURS-CRTA-40A | Sprejeto besedilo s 16. členom črta 39.a člen ZPIZ-2, z 18. členom črta 40.a člen ZPIZ-2, z 19. členom pa doda novi 115.a člen, ki prag začasne zadržanosti z dela za izplačilo 100 % pokojnine določa v koledarskih dneh. | IZKAZANO | PREDMET | E-SPREJETO-CRTANJE (PREDMET, OPAZOVANJE, izkazuje) | V-PRAG RAZREŠI | Q-BOLNISKA-PRAG |
+| P-ZIURS-CRTA-40A | Sprejeto besedilo s 16. členom črta 39.a člen ZPIZ-2, z 18. členom črta 40.a člen ZPIZ-2, z 19. členom pa doda novi 115.a člen, ki prag začasne zadržanosti z dela za izplačilo 100 % pokojnine določa v koledarskih dneh. | IZKAZANO | PREDMET | E-SPREJETO (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE | Q-BOLNISKA-PRAG |
+
 ---
 
 Ustvarjeno iz zapisa poizvedbe z orodjem semantic-core. Če se ta stran in zapis razlikujeta, velja zapis; stran je treba znova ustvariti.
 
-Ustvarjeno iz modela `sha256:0279e2308b8ae8149248d87f53ecaabc9a1967e2e4ab485b67787a34841e3c2f` z orodjem nepripeto drevo semantic-core.
+Ustvarjeno iz modela `sha256:3e6d0d95338b1de42a5673c60f95323c1bbe765ecbb6d7170f6b21331b2d686e` z orodjem nepripeto drevo semantic-core.

@@ -33,7 +33,7 @@
       { "id": "P-40A-DELOVNI", "kind": "STATEMENT", "statement": "Veljavni tretji odstavek 40.a člena ZPIZ-2 določa, da se izplačilo dela pokojnine, sorazmerni del zneska po tretjem odstavku 40. člena in sorazmerni del zneska po četrtem odstavku 116. člena ne izplačujejo, če zavarovanec ne dela zaradi začasne zadržanosti z dela, »daljše od 30 delovnih dni«, pri čemer se kot tedenska delovna obveznost šteje pet delovnih dni v tednu, od ponedeljka do petka.", "about": ["ZPIZ40a"] },
       { "id": "P-40A-UPORABA", "kind": "STATEMENT", "statement": "Tretji odstavek novega 40.a člena je določil ZPIZ-2G (Uradni list RS, št. 75/19) in se uporablja od 1. maja 2020; ZPIZ-2O (Uradni list RS, št. 90/25) je v 40.a členu spremenil le sedmi odstavek in črtal drugi stavek osmega odstavka.", "about": ["ZPIZ40a"] },
       { "id": "P-ZIURS-CRTA-40A", "kind": "STATEMENT", "statement": "Sprejeto besedilo s 16. členom črta 39.a člen ZPIZ-2, z 18. členom črta 40.a člen ZPIZ-2, z 19. členom pa doda novi 115.a člen, ki prag začasne zadržanosti z dela za izplačilo 100 % pokojnine določa v koledarskih dneh.", "about": ["ZPIZ40a", "ZPIZ115a", "SprejetoBesedilo"] },
-      { "id": "P-PRAG-SPREMENJEN", "kind": "STATEMENT", "statement": "Veljavni ZPIZ-2 prag za izplačilo dela pokojnine določa v 30 delovnih dneh, kot navaja ZZZS; sprejeto besedilo to ureditev odpravi in za izplačilo 100 % pokojnine določi prag 30 koledarskih dni, ki je krajši.", "about": ["ZPIZ40a", "ZPIZ115a", "SprejetoBesedilo"] },
+      { "id": "P-PRAG-SPREMENJEN", "kind": "STATEMENT", "statement": "Prag 30 koledarskih dni, ki ga za izplačilo 100 % pokojnine določa sprejeti 115.a člen ZPIZ-2, je krajši od praga 30 delovnih dni, ki ga je za izplačilo dela pokojnine in sorazmernih zneskov določal veljavni tretji odstavek 40.a člena ZPIZ-2; določbi urejata različni izplačili.", "about": ["ZPIZ40a", "ZPIZ115a", "SprejetoBesedilo"] },
       { "id": "P-ZZZS-119A", "kind": "STATEMENT", "statement": "ZZZS je pri 119.a členu ZDR-1 predlagal črtanje obveznosti delodajalca, da utemelji nestrinjanje, in sodnega varstva, predlagal obvezen zdravstveni pregled pred nadaljevanjem dela in opozoril, da podatke o izpolnjevanju pogojev za upokojitev ima le ZPIZ.", "about": ["ZZZS", "ZDR119a"] },
       { "id": "P-119A-PODATKI", "kind": "STATEMENT", "statement": "Sprejeti 119.a člen ZDR-1 delodajalcu dovoljuje pridobiti podatke iz zbirk ZPIZ; obveznost navesti utemeljene razloge in sodno varstvo sta ostala, zdravstveni pregled pa ni določen.", "about": ["ZDR119a", "SprejetoBesedilo"] },
       { "id": "P-ZZZS-145A", "kind": "STATEMENT", "statement": "ZZZS je predlagal črtanje znižane najnižje osnove za samozaposlene in kmete (145.a člen ZPIZ-2).", "about": ["ZZZS", "ZPIZ145a"] },
@@ -79,9 +79,6 @@
       { "evidence": "E-UL-ZPIZ2O", "proposition": "P-40A-UPORABA", "stance": "SUPPORTS", "note": "Str. 10208, slika." },
       { "evidence": "E-SPREJETO-CRTANJE", "proposition": "P-ZIURS-CRTA-40A", "stance": "SUPPORTS", "note": "Str. 7, slika." },
       { "evidence": "E-SPREJETO", "proposition": "P-ZIURS-CRTA-40A", "stance": "SUPPORTS", "note": "115.a(6), str. 8, slika." },
-      { "evidence": "E-UL-UPB18", "proposition": "P-PRAG-SPREMENJEN", "stance": "SUPPORTS" },
-      { "evidence": "E-SPREJETO-CRTANJE", "proposition": "P-PRAG-SPREMENJEN", "stance": "SUPPORTS" },
-      { "evidence": "E-SPREJETO", "proposition": "P-PRAG-SPREMENJEN", "stance": "SUPPORTS" },
       { "evidence": "E-ZZZS", "proposition": "P-ZZZS-119A", "stance": "SUPPORTS", "note": "Str. 5–6." },
       { "evidence": "E-SPREJETO", "proposition": "P-119A-PODATKI", "stance": "SUPPORTS" },
       { "evidence": "E-PRIMERJAVA", "proposition": "P-119A-PODATKI", "stance": "SUPPORTS" },
@@ -113,7 +110,8 @@
     "P-ZPIZ-NASPROTUJE": "TARGET", "P-ZPIZ-ANALIZA": "TARGET", "P-ZPIZ-OSTALO": "TARGET", "P-NI-ANALIZE-V-SPISU": "TARGET"
   },
   "questions": [
-    { "id": "Q-BOLNISKA-PRAG", "text": "Ali veljavni ZPIZ-2 pri izplačilu dela pokojnine prag začasne zadržanosti od dela določa v delovnih dneh, kot navaja ZZZS, ali v koledarskih, kot ga za 100 % izplačilo določa sprejeti 115.a člen, in ali sta ureditvi zato različni?", "about": ["ZPIZ115a", "P-BOLNISKA-PRAG"], "settledBy": "veljavno besedilo 39.a člena ZPIZ-2 (zajem prečiščenega besedila); ZPIZ", "exposedBy": ["E-ZZZS", "E-SPREJETO", "E-AMANDMA-19"], "answeredBy": "P-PRAG-SPREMENJEN" },
+    { "id": "Q-BOLNISKA-PRAG", "text": "Ali veljavni ZPIZ-2 pri izplačilu dela pokojnine prag začasne zadržanosti od dela določa v delovnih dneh, kot navaja ZZZS, ali v koledarskih?", "about": ["ZPIZ40a", "P-BOLNISKA-PRAG"], "settledBy": "veljavno besedilo 39.a člena ZPIZ-2 (zajem prečiščenega besedila); ZPIZ", "exposedBy": ["E-ZZZS", "E-SPREJETO", "E-AMANDMA-19"], "answeredBy": "P-40A-DELOVNI" },
+    { "id": "Q-PRAG-PRIMERJAVA", "text": "Ali je prag po sprejetem 115.a členu krajši od praga po veljavnem 40.a členu ZPIZ-2, in ali sta ureditvi za to primerjavo primerljivi, glede na to, da urejata različni izplačili?", "about": ["ZPIZ115a", "ZPIZ40a", "P-PRAG-SPREMENJEN"], "settledBy": "pravna presoja ZPIZ ali ministrstva za delo; analitikova primerjava v odgovoru vprašanja ne zapre", "exposedBy": ["E-UL-UPB18", "E-SPREJETO"] },
     { "id": "Q-ANALIZA-ZPIZ", "text": "Ali sta analiza ZPIZ s scenariji in izračun Inštituta za ekonomska raziskovanja nastala, in ali sta bila na voljo pred glasovanjem 11. 5. 2026?", "about": ["AnalizaZPIZ", "P-ZPIZ-ANALIZA", "P-NI-ANALIZE-V-SPISU"], "settledBy": "ZPIZ, ministrstvo za delo, Inštitut za ekonomska raziskovanja (zahteva za informacije javnega značaja)", "exposedBy": ["E-ZPIZ", "E-ISKANJE-SPIS"] },
     { "id": "Q-DOSK-KRITJE", "text": "Ali je bil izpad prispevkov upokojencev za dolgotrajno oskrbo, na katerega je ZZZS opozoril 8. 5. 2026, pred glasovanjem 11. 5. 2026 obravnavan, in kako je pokrit po 58. členu ZDOsk-1?", "about": ["DOskPokojnine", "P-ZZZS-DOSK-IZPAD"], "settledBy": "magnetogram seje DZ 11. 5. 2026; ministrstvo za finance in ZZZS (proračun in finančni načrt OZDO)", "exposedBy": ["E-ZZZS-DODATNO"] }
   ],
@@ -136,6 +134,9 @@
     { "procedure": "V-PRAG", "evidence": "E-NPB27" },
     { "procedure": "V-PRAG", "evidence": "E-SPREJETO-CRTANJE" }
   ],
+  "analyses": [
+    { "proposition": "P-PRAG-SPREMENJEN", "premises": ["P-40A-DELOVNI", "P-115A-BOLNISKA", "P-ZIURS-CRTA-40A"], "rationale": "Analitikova primerjava dolžin: tretji odstavek 40.a člena šteje 30 delovnih dni ob petdnevnem delovnem tednu od ponedeljka do petka, kar je najmanj šest koledarskih tednov (42 koledarskih dni); sprejeti 115.a člen šteje 30 koledarskih dni. Predpostavka: obe določbi štejeta odsotnost enako, saj se besedilo razlikuje le v enoti (»daljše od 30 … dni« oziroma ob vložitvi zahteve »več kot 30 … dni«). Ali se prazniki med tednom štejejo za delovne dni, besedilo ne pove; na sklep ne vpliva, ker bi štetje praznikov kot nedelovnih dni obdobje le podaljšalo. Omejitev: določbi urejata različni izplačili (del pokojnine in sorazmerna zneska po 40. in 116. členu proti izplačilu 100 % pokojnine po 115.a) in različne skupine upravičencev, zato primerjava ne pove, da se je skrajšal prag za isto izplačilo; zaradi 18. člena ZIURS, ki 40.a člen črta, pa veljata zaporedoma, ne hkrati." }
+  ],
   "answer": [
     { "proposition": "P-ZZZS-NASPROTUJE" },
     { "proposition": "P-ZPIZ-NASPROTUJE" },
@@ -149,7 +150,7 @@
     { "proposition": "P-40A-DELOVNI" },
     { "proposition": "P-40A-UPORABA" },
     { "proposition": "P-ZIURS-CRTA-40A" },
-    { "proposition": "P-PRAG-SPREMENJEN" },
+    { "proposition": "P-PRAG-SPREMENJEN", "qualification": "ANALYST_INFERENCE" },
     { "proposition": "P-ZZZS-119A" },
     { "proposition": "P-119A-PODATKI" },
     { "proposition": "P-ZZZS-KAPICA" },

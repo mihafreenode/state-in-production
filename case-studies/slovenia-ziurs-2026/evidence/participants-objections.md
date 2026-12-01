@@ -73,8 +73,9 @@ za nadurno delo (str. 6–7), v zapisu ni posebej izsleden.
 **Prag v delovnih ali koledarskih dneh.** ZZZS pravi, da se po veljavni ureditvi pokojnina
 ne izplačuje nad 30 delovnih dni. Obrazložitev amandmaja k 19. členu pravi, da se »tako kot
 v veljavnem sistemu dela pokojnine v višini 40 % ali 20 %« določi ustavitev, in prag opredeli
-v koledarskih dneh (`dz-15x-37343fba1187-1`, str. 5, preverjeno ob sliki). Vprašanje je razrešeno
-(`Q-BOLNISKA-PRAG`):
+v koledarskih dneh (`dz-15x-37343fba1187-1`, str. 5, preverjeno ob sliki). Dejstveno vprašanje je
+razrešeno (`Q-BOLNISKA-PRAG`), primerjava ostaja analitični sklep z odprtim vprašanjem
+(`Q-PRAG-PRIMERJAVA`):
 
 1. **Veljavna ureditev (preverjeno dejstvo).** Prag ni v 39.a členu, kot je predvidevala
    prvotna sled, temveč v tretjem odstavku 40.a člena ZPIZ-2. Izplačilo dela pokojnine in
@@ -91,9 +92,21 @@ v koledarskih dneh (`dz-15x-37343fba1187-1`, str. 5, preverjeno ob sliki). Vpra�
    (str. 8, `P-ZIURS-CRTA-40A`). Obe ureditvi torej ne bosta veljali hkrati; ena nadomesti
    drugo.
 3. **Naš sklep (analitični sklep, ne dejstvo iz vira).** ZZZS je veljavno ureditev opisal
-   pravilno. Ker se prag z delovnih dni spremeni v koledarske, je novi prag krajši
-   (`P-PRAG-SPREMENJEN`). Obrazložitev amandmaja ohranitev ureditve »kot v veljavnem
-   sistemu« omenja, spremembe enote pa ne.
+   pravilno. Prag 30 koledarskih dni po 115.a členu je krajši od praga 30 delovnih dni po 40.a
+   členu: 30 delovnih dni ob petdnevnem tednu je najmanj šest koledarskih tednov. Določbi pa
+   urejata različni izplačili (del pokojnine in sorazmerna zneska po 40. in 116. členu proti
+   izplačilu 100 % pokojnine) in različne upravičence, zato sklep ne pove, da se je skrajšal prag za
+   isto izplačilo (`P-PRAG-SPREMENJEN`). Obrazložitev amandmaja ohranitev ureditve »kot v
+   veljavnem sistemu« omenja, spremembe enote pa ne.
+
+   **Popravek 1. 12. 2026.** Prejšnje besedilo tega sklepa in trditve `P-PRAG-SPREMENJEN` je trdilo,
+   da sprejeto besedilo »to ureditev« odpravi in določi krajši prag, kot da gre za isti prag. Trditev
+   je zdaj le primerjava, zapisana kot analitikov sklep (`analyses` v preiskavi, od pina 655e82e):
+   dejstva so na premisah `P-40A-DELOVNI`, `P-115A-BOLNISKA` in `P-ZIURS-CRTA-40A`, sklep nima lastne
+   dokazne podpore in je v odgovoru označen kot sklep analitika, ki ni strojno preverjen.
+   `Q-BOLNISKA-PRAG` je zožen na dejstveno vprašanje (enota praga v veljavnem ZPIZ-2), odgovarja mu
+   `P-40A-DELOVNI`; vprašanje o primerjavi in primerljivosti je novo in odprto, ker analitikov sklep
+   vprašanja ne more zapreti.
 
 To ni ugotovljena napaka. Obrazložitev izbiro koledarskih dni utemeljuje s pristojnostjo
 imenovanega zdravnika po ZZVZZ. Ali je bila sprememba enote nameravana, iz spisa ni razvidno.
