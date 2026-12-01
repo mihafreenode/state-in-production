@@ -99,8 +99,11 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   IMAD's diagnosis against the measures. An adversarial review was run and its corrections
   applied (`evidence/reviews/2026-11-30-adversarial-review.md`, with a response table). Next: the hypothesis review (E), the alternative architecture (G),
   the limits of the engineering analogy, the report (A), summary (B), critical review (H)
-  and article (I). Still open: the four unreconciled index notes in the manifest, OECD/EC/IMF
-  sources, the literature on high-skill mobility for the cap.
+  and article (I). Then open: the four unreconciled index notes in the manifest, OECD/EC/IMF
+  sources, the literature on high-skill mobility for the cap. Since done: OECD/EC/IMF
+  (`evidence/international-assessments.md`), the mobility literature (`evidence/cap-study.md`), three
+  of the four notes; the article 27 note stays open as a question of interpretation
+  (`evidence/change-manifest.md`).
 - Deliverables, version 1: `report/report.md` (A), `report/executive-summary.md` (B),
   `evidence/change-manifest.md` (C), the evidence register in `evidence/` (D),
   `report/hypothesis-review.md` (E), `evidence/dependencies.md` (F),

@@ -110,8 +110,9 @@ Agenti so opozorili na štiri neskladja s prejšnjimi popisi:
   naslovom člena, besedilo je na naslednji strani. To je lastnost orodja, ne napaka vsebine.
 - **27. člen:** v popisu sprememb je `technical`, amandma pa je črtal drugi odstavek predloga.
   Ali je to vsebinska sprememba, je vprašanje razlage; ostaja odprto.
-- **34. člen:** opis spremembe ne omenja razširitve na zdravstvene sodelavce. Ostaja kot dopolnitev
-  opisa.
+- **34. člen:** opis spremembe ne omenja razširitve na zdravstvene sodelavce. Urejeno: vrstica 34
+  (`change-manifest.csv`) navaja delavce in sodelavce, namen pa razširitev z amandmajem (preverjeno
+  1. 12. 2026).
 
 ## Odprto
 
