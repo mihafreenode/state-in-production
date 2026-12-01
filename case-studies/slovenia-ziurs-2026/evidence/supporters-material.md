@@ -7,9 +7,11 @@ the research had lacked. Captured:
 - the NSi FAQ, which repeats the site's questions;
 - the SDS call to vote for;
 - the joint statement of five employer organisations and a ZDS letter;
-- the new government's and the Ministry of Finance's pages, with its fiscal estimate.
+- the new government's and the Ministry of Finance's pages, with its fiscal estimate;
+- the SDS campaign site 4za.si (home page and advertising notice), which first could not be reached from
+  this network and was captured on 1 December 2026.
 
-Every factual claim in the campaign pages was checked against the evidence register: 151 claim rows.
+Every factual claim in the campaign pages was checked against the evidence register: 165 claim rows.
 
 Descriptions of what the act does are mostly accurate. Most qualifications are lost in headline tables
 and household calculators:
@@ -24,7 +26,7 @@ was first marked as contradicted and changed to partly, so that one rule applies
 opponents' claims are checked the same way in [`opponents-material.md`](opponents-material.md), and the
 comparison is in [`campaign-claims.md`](campaign-claims.md).
 
-Stanje: 30. 11. 2026. Zapisi: [`supporters-claims.csv`](supporters-claims.csv) (vir, mesto, povzetek trditve,
+Stanje: 30. 11. 2026; 4za.si dodan 1. 12. 2026. Zapisi: [`supporters-claims.csv`](supporters-claims.csv) (vir, mesto, povzetek trditve,
 navedek do 15 besed, presoja, sklic na register, opomba); štetje:
 [`../analysis/campaign-claims-summary.mjs`](../analysis/campaign-claims-summary.mjs) →
 [`../data/derived/campaign-claims-summary.csv`](../data/derived/campaign-claims-summary.csv). Viri so v
@@ -40,6 +42,7 @@ naštete spodaj. Presoje so lastne analitične presoje, ne ugotovitve sodišča 
 | `camp-nsi-vprasali-ste` | NSi | 15. 10. 2026 | vprašanja in odgovori; besedilo se ujema z vprašanji na zaslovenijo.si |
 | `camp-sds-za-na-referendumu` | SDS | 27. 11. 2026 | poziv h glasovanju za |
 | `camp-ozs-skupna-izjava` | OZS v imenu OZS, GZS, TZS, ZDS, ZDOPS | 24. 11. 2026 | zavrnitev diskreditacije gospodarstva; vključitev v kampanjo za zakon; poziv vladi k načrtu financiranja |
+| `camp-4za-domov`, `camp-4za-preglednost` | 4za.si; naročnik po obvestilu SDS | spremenjeni 22. 10. in 12. 10. 2026 (WordPress) | stran »4x ZA« za zakonodajni in tri posvetovalne referendume; obvestilo o političnem oglaševanju |
 | `camp-zds-prvi-korak` | ZDS | 30. 11. 2026 | pismo članom: zakon je prvi korak; odločitev na referendumu je osebna |
 | `mf-vlada-2026-10-14-novica`, `mf-2026-11-02-novica-sircelj`, `mf-2026-11-06-pojasnilo`, `mf-2026-11-ocena-ucinkov-ziurs` | Vlada, Ministrstvo za finance | 14. 10.–6. 11. 2026 | podpora zakonu; ocena učinkov ([`fiscal-estimates.md`](fiscal-estimates.md)) |
 
@@ -87,6 +90,13 @@ Lastni sklepi na podlagi [`supporters-claims.csv`](supporters-claims.csv):
 - **Ustavno sodišče.** Trditev, da je jedro zakona davčno, je delna: sodišče je presodilo, da
   pokojninski, delovnopravni, zdravstveni deli in dolgotrajna oskrba niso izvzeti in niso
   podrejenega pomena ([`constitutional-court.md`](constitutional-court.md)).
+- **4za.si opisuje predlog, ne sprejetega besedila.** Seznam živil v razdelku o DDV navaja »pšenično belo
+  moko« in »brezglutenska živila«, kot je bilo v predlogu. Sprejeto besedilo ima »pšenično moko« in širšo
+  skupino izdelkov, prilagojenih posebnim zdravstvenim, presnovnim ali fiziološkim potrebam
+  ([`ziurs-changes-in-procedure.csv`](ziurs-changes-in-procedure.csv), 25. člen). Presoja je »deloma«.
+  Pri DDV na energente stran v razdelku o DDV pravilno navede, da gre za možnost vlade za devet mesecev.
+  V razdelku o zakonu tega ne pove. Na strani so tudi trije posvetovalni referendumi; ti niso predmet
+  raziskave. Zajete so le trditve, ki opisujejo ZIURS.
 - **Socialni dialog.** Trditev, da so sindikati onemogočili obravnavo na ESS, register vodi kot
   nepreverjeno navedbo ene strani ([`timeline.md`](timeline.md)).
 
@@ -115,6 +125,10 @@ Lastni sklepi na podlagi [`supporters-claims.csv`](supporters-claims.csv):
 
 ## Česa ne vemo
 
-- Kdo upravlja stran 4za.si, na katero kaže stran SDS (stran se ni naložila; 1. 12. 2026 se ni odzvala prek varne povezave, ime pa se razreši v naslov, ki je
-  videti kot blokada omrežnega filtra; obhoda nismo poskusili).
-- Ali so se strani kampanje po zajemu spremenile; zajeti so bajti z dne 30. 11. 2026.
+- Kdo upravlja stran 4za.si, je zdaj delno znano. Obvestilo o političnem oglaševanju kot naročnika navaja
+  SDS (`camp-4za-preglednost`). Obvestilo pa govori o referendumih 11. oktobra 2026 in kampanji od 11. 9. do
+  9. 10. 2026, domača stran pa o glasovanju decembra 2026. Med tremi stranmi, ki jih spletišče
+  navaja (WordPress REST API), obvestila za decembrske referendume ni. Stran se 1. 12. 2026 sprva ni naložila (ime se je razrešilo v naslov, ki je bil videti kot
+  blokada omrežnega filtra). Pozneje istega dne se je razrešila v drug naslov in odgovorila prek varne
+  povezave; obhoda nismo uporabili.
+- Ali so se strani kampanje po zajemu spremenile; zajeti so bajti z dne 30. 11. 2026 (4za.si 1. 12. 2026).
