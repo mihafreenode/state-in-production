@@ -123,7 +123,7 @@ neodvisnem pregledu (Gemini, P3-3).
 
 ## Česa še ni
 
-- Pripombe drugih udeležencev še niso izsledene do besedila. Pripombe Vlade so v
+- Pripombe interesnih združenj so izsledene v [`stakeholder-positions.md`](stakeholder-positions.md) (1. 12. 2026). Pripombe Vlade so v
   [ločenem povzetku](government-objections.md), pripombe ZZZS in Sveta ZPIZ v
   [svojem](participants-objections.md).
 - Od 18 vsebinskih sprememb jih je pet povezanih s konkretno pripombo ZPS; za ostale je

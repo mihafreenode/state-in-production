@@ -154,8 +154,10 @@ iskanja po naslovih in avtorjih, zato analiza lahko obstaja zunaj spisa (`Q-ANAL
 
 ## Česa še ni
 
-Pripombe drugih udeležencev (Državni svet, Fiskalni svet, interesna združenja) še niso
-izsledene.
+Pripombe interesnih združenj so izsledene v [`stakeholder-positions.md`](stakeholder-positions.md)
+(1. 12. 2026). Zajeti dokumenti Državnega sveta in Fiskalnega sveta so nastali po sprejetju zakona (veto 18. 5. 2026,
+analiza septembra 2026), zato jih ni mogoče slediti do besedila. Ali sta se pred sprejetjem izrekla
+drugje, ni izsledeno.
 
 Sled za seznam sprememb s prejšnjim pravom: sprejeto besedilo med predpisi, ki spreminjajo ZPIZ-2,
 navaja »109/24 – ZMEPIZ-1« (1. člen, str. 1, in str. 7). Navedba PISRS za ZPIZ-2 te objave ne navaja,

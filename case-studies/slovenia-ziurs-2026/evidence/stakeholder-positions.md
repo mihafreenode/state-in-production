@@ -15,7 +15,9 @@ Among the documents filed in EPA 15-X and on the National Council's pages, suppo
 measure-specific. That reflects who filed documents, not the distribution of support: the main
 employer organisations (GZS, ZDS, OZS) and the proposers' referendum material are not in the
 register. The exception is the National Council's employers' group, which supports the act as a
-whole.
+whole. Of the specific changes the groups asked for before adoption, only the doctors' organisations'
+request to extend the 2025 health reform's deadlines reached the act, through the proposers' own
+amendments, which do not cite them (traced 1 December 2026).
 - the technology forum backs the cap;
 - doctors' organisations back reversing parts of the 2025 health reform;
 - the farmers' chamber backs the farm measures;
@@ -78,6 +80,34 @@ povzema z lastnimi besedami in kratkimi navedki.
 3. **Dokazi.** Malo dokumentov navaja izračune. Najkonkretnejše številke so sindikalne
    (podcenjenost stroškov, primerjava vplačanih in prejetih zneskov pri znižani osnovi). Še
    niso primerjane z registrom javnofinančnih ocen ([`fiscal-estimates.md`](fiscal-estimates.md)).
+
+## Ali so bile konkretne zahteve upoštevane (1. 12. 2026)
+
+Lasten sklep na podlagi primerjave predloga in sprejetega besedila
+([`ziurs-changes-in-procedure.csv`](ziurs-changes-in-procedure.csv)) in obrazložitev amandmajev
+([`bill-vs-adopted.md`](bill-vs-adopted.md), [`amendment-tracing.md`](amendment-tracing.md)). Zajete so
+zahteve, vložene pred sprejetjem, ki predlagajo določeno spremembo. Pripombe ZZZS in Sveta ZPIZ so v
+[`participants-objections.md`](participants-objections.md), pripombe Vlade v
+[`government-objections.md`](government-objections.md).
+
+| zahteva (vrstica CSV) | sprejeto besedilo |
+| --- | --- |
+| KZO: podaljšati roke ZZDej-N, 23. 4. za eno leto, 6. 5. na 24 mesecev od uveljavitve ZZDej-N; do 21. 5. 2027 črtati pogoj delovnih izkušenj odgovornega nosilca (7, 32) | **v smeri zahteve.** Novi 47. člen določa 24 mesecev za dokazila in sporočanje podatkov koncesionarjev; novi 28. člen pogoj izkušenj črta trajno. Oba sta dodana z amandmajema PS NSi, SLS, FOKUS (27.a in 43.a), katerih obrazložitvi KZO ne omenjata. |
+| ZD Ljubljana: izjeme za nujno zdravstveno varstvo pri delu drugje (9) | ni upoštevano; 53.b je le redakcijsko spremenjen |
+| ZD Ljubljana: črtati pogodbe s s.p. (10) | ni upoštevano; 53.c jih dopušča |
+| ZD Ljubljana: ohraniti regresno odgovornost delodajalcev (11) | ni upoštevano (37. in 38. člen) |
+| ZD Ljubljana, SOS: enotna pravila o presežkih za vse izvajalce (8, 35) | ni upoštevano; 27. člen le redakcijsko spremenjen |
+| SOS: ne zamrzniti ZGos-1 (34) | ni upoštevano; neuporaba je razširjena na podzakonske akte (42. člen) |
+| Slovenski razvojni svet: splošna stopnja DDV 26 % (2) | ni upoštevano |
+| Slovenski tehnološki forum: javna objava letnih poročil normirancev v AJPES (39) | ni upoštevano |
+| SOPS: postopna ali časovno omejena uvedba polne pokojnine ob delu (51) | ni upoštevano kot časovna omejitev; krog upravičencev je zožen na pogoje iz tretjega in četrtega odstavka 27. člena ZPIZ-2 (19. člen) |
+| Skupnost socialnih zavodov: nadomestni vir za dolgotrajno oskrbo (43) | ni upoštevano; zakon vira ne določa |
+| KGZS: ugodnost za nosilce dopolnilne dejavnosti na kmetiji (150.000 EUR, devet mesecev) (55) | ni upoštevano v predlagani obliki; meja 150.000 EUR za kmečko gospodinjstvo je bila že v predlogu |
+| KGZS: pavšalno nadomestilo 10 %, brez časovne omejitve nižje stopnje za gnojila in FFS (56) | ni upoštevano; seznam DDV za semena, sadike in gnojila živalskega ali rastlinskega izvora je bil že v predlogu |
+
+Sklep: od teh zahtev je v sprejeto besedilo prišla le zahteva zdravniških organizacij, in še ta prek
+amandmajev predlagateljev, ki je ne navajajo. To je opažanje o besedilih, ne o tem, ali je amandma
+nastal na pobudo KZO.
 
 ## Omejitve
 

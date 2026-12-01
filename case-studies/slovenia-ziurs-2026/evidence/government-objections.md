@@ -151,7 +151,8 @@ Stavek, ki ga je Vlada označila za jezikovno neustreznega, je v spremenjeni obl
 - **Fiskalne ocene:** ocen Vlade nismo preverjali. Ocena izpada prihodkov je Vladina
   trditev, ne naša ugotovitev.
 - **Drugi udeleženci:** pripombe ZZZS in Sveta ZPIZ so v
-  [ločenem povzetku](participants-objections.md); drugih še niso izsledene.
+  [ločenem povzetku](participants-objections.md), interesnih združenj v
+  [`stakeholder-positions.md`](stakeholder-positions.md).
 
 ## Mnenje nove vlade (14. 10. 2026)
 
