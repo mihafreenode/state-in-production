@@ -1,7 +1,8 @@
 # Razvojna kapica: koga zajame prag 7.500 EUR
 
-**English abstract.** The adopted act caps the base for all social contributions at EUR 7,500
-gross a month (new article 6.a ZPSV). In October 2025, between 1.34 % and 1.37 % of employees earned more
+**English abstract.** The adopted act caps the base for the social security contributions under
+ZPSV at EUR 7,500 gross a month (new article 6.a ZPSV), for all contribution payers; whether the
+long-term care contribution is covered is open. In October 2025, between 1.34 % and 1.37 % of employees earned more
 than that (the threshold cuts one 50 EUR pay class). Where the threshold falls in each occupation's pay distribution:
 - mechanical, electrical and electronics engineers, software developers and systems analysts:
   between the 90th and 99th percentile, so 1–10 % of each group earn above it; their medians are

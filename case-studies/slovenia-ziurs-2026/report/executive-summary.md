@@ -20,8 +20,9 @@ Zakon o interventnih ukrepih za razvoj Slovenije je Državni zbor sprejel 11. ma
 ga je skupina poslancev v času, ko je vlada opravljala le tekoče posle. En zakon spreminja deset
 drugih in uvaja tri začasne ukrepe. Najpomembnejše spremembe:
 
-- **Razvojna kapica.** Prispevki za socialno varnost se ne plačujejo od dela bruto plače nad 7.500
-  EUR na mesec.
+- **Razvojna kapica.** Prispevki za socialno varnost po ZPSV se ne plačujejo od dela osnove nad
+  7.500 EUR bruto na mesec, za vse zavezance, ne le za zaposlene; ali kapica zajame tudi prispevek za
+  dolgotrajno oskrbo, je odprto.
 - **Polna pokojnina ob delu.** Kdor izpolni pogoje za starostno pokojnino in dela naprej, lahko
   dobi celo pokojnino. Hkrati mu pogodba o zaposlitvi takrat preneha po samem zakonu, razen če se z
   delodajalcem dogovorita za nadaljevanje.
