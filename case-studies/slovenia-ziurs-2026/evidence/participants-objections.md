@@ -93,7 +93,10 @@ razrešeno (`Q-BOLNISKA-PRAG`), primerjava ostaja analitični sklep z odprtim vp
    drugo.
 3. **Naš sklep (analitični sklep, ne dejstvo iz vira).** ZZZS je veljavno ureditev opisal
    pravilno. Prag 30 koledarskih dni po 115.a členu je krajši od praga 30 delovnih dni po 40.a
-   členu: 30 delovnih dni ob petdnevnem tednu je najmanj šest koledarskih tednov. Določbi pa
+   členu: pogoj »daljše od 30 delovnih dni« je ob petdnevnem tednu izpolnjen najprej 43. koledarski
+   dan odsotnosti, pogoj »daljše od 30 koledarskih dni« 31. dan
+   ([`../analysis/sick-leave-threshold-days.mjs`](../analysis/sick-leave-threshold-days.mjs); prazniki
+   bi obdobje v delovnih dneh le podaljšali). Določbi pa
    urejata različni izplačili (del pokojnine in sorazmerna zneska po 40. in 116. členu proti
    izplačilu 100 % pokojnine) in različne upravičence, zato sklep ne pove, da se je skrajšal prag za
    isto izplačilo (`P-PRAG-SPREMENJEN`). Obrazložitev amandmaja ohranitev ureditve »kot v
@@ -107,6 +110,10 @@ razrešeno (`Q-BOLNISKA-PRAG`), primerjava ostaja analitični sklep z odprtim vp
    `Q-BOLNISKA-PRAG` je zožen na dejstveno vprašanje (enota praga v veljavnem ZPIZ-2), odgovarja mu
    `P-40A-DELOVNI`; vprašanje o primerjavi in primerljivosti je novo in odprto, ker analitikov sklep
    vprašanja ne more zapreti.
+
+   **Popravek po neodvisnem pregledu različice 3 (Codex N4).** Prejšnje besedilo je navajalo, da je 30
+   delovnih dni najmanj šest koledarskih tednov (42 dni). Če se odsotnost začne v ponedeljek, je 30.
+   delovni dan že 40. koledarski dan. Sklep, da je novi prag krajši, ostane; spremenjen je le izračun.
 
 To ni ugotovljena napaka. Obrazložitev izbiro koledarskih dni utemeljuje s pristojnostjo
 imenovanega zdravnika po ZZVZZ. Ali je bila sprememba enote nameravana, iz spisa ni razvidno.
