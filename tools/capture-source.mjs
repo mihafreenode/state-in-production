@@ -11,7 +11,13 @@
  *   node tools/capture-source.mjs --verify      re-hash every captured file against the manifest
  *   node tools/capture-source.mjs --fetch-missing   download every file that is in the manifest but
  *                                                   not on this machine, and keep it only if its
- *                                                   sha256 equals the recorded one
+ *                                                   sha256 equals the recorded one; a failed
+ *                                                   download is reported and the run goes on, and
+ *                                                   rows saved through a browser are only listed
+ *
+ * Whether a source is public is read from sources/rights.csv; a row not yet in it is public
+ * unless it was captured with --no-git. A public file belongs in sources/files/, any other in
+ * sources/local/, whichever directory the manifest row recorded at capture.
  *
  * The captured bytes are written unchanged to sources/files/<id>.<ext> (or
  * sources/local/ with --no-git, which is gitignored). A source id is never reused:
@@ -26,7 +32,7 @@ import { createHash } from "node:crypto";
 import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { locate, privateIds } from "./lib-env.mjs";
+import { inFiles, inLocal, locate, parseCsv as parseTable } from "./lib-env.mjs";
 
 const ROOT = process.cwd(); // run from a case-study directory
 const MANIFEST = path.join(ROOT, "sources", "manifest.csv");
@@ -75,29 +81,39 @@ const EXTENSIONS = { "application/pdf": "pdf", "text/html": "html", "application
 
 const opt = options(process.argv.slice(2));
 
+const BROWSER_NOTE = "Saved through a web browser because the publisher refused automated download; the HTTP response was not observed by this tool and retrieved_utc is the time of recording.";
+
 const UA = { "user-agent": "Mozilla/5.0 (research source archiver)", accept: "*/*" };
 
 if (opt.verify || opt["fetch-missing"]) {
   process.chdir(ROOT);
-  const rows = readManifest(), restricted = privateIds();
+  const rows = readManifest();
+  const rights = existsSync("sources/rights.csv") ? new Map(parseTable(readFileSync("sources/rights.csv", "utf8")).map((r) => [r.id, r.public])) : new Map();
   let bad = 0, present = 0, absent = 0, fetched = 0;
   for (const row of rows) {
     if (row.path === "") continue;
-    const priv = restricted.has(row.id) || row.in_git === "no";
+    const priv = rights.has(row.id) ? rights.get(row.id) !== "yes" : row.in_git === "no";
+    const home = priv ? inLocal(row.path) : inFiles(row.path);
     let file = locate(row.path);
     if (file === null && opt["fetch-missing"]) {
-      const response = await fetch(row.url, { redirect: "follow", headers: UA });
-      const body = Buffer.from(await response.arrayBuffer());
-      if (response.ok && sha256(body) === row.sha256) {
-        file = priv ? row.path.replace(/^sources\/files\//, "sources/local/") : row.path;
-        mkdirSync(path.dirname(file), { recursive: true }); writeFileSync(file, body); fetched++;
-      } else console.error("NOT RETRIEVED " + row.id + ": " + (response.ok ? "the publisher now serves different bytes" : "HTTP " + response.status));
-      await new Promise((r) => setTimeout(r, 700));
+      if (row.limitations.includes(BROWSER_NOTE)) console.error("NOT RETRIEVED " + row.id + ": saved through a browser at capture; save it again from " + row.url + " and compare its sha256");
+      else {
+        try {
+          const response = await fetch(row.url, { redirect: "follow", headers: UA });
+          const body = Buffer.from(await response.arrayBuffer());
+          if (response.ok && sha256(body) === row.sha256) {
+            file = home;
+            mkdirSync(path.dirname(file), { recursive: true }); writeFileSync(file, body); fetched++;
+          } else console.error("NOT RETRIEVED " + row.id + ": " + (response.ok ? "the publisher now serves different bytes" : "HTTP " + response.status));
+        } catch (error) {
+          console.error("NOT RETRIEVED " + row.id + ": " + (error.cause?.code ?? error.message));
+        }
+        await new Promise((r) => setTimeout(r, 700));
+      }
     }
     if (file === null) { if (priv) absent++; else { console.error("MISSING " + row.id + ": " + row.path); bad++; } continue; }
     present++;
-    if (!priv && file !== row.path) { console.error("MISPLACED " + row.id + ": public source found in " + file); bad++; }
-    if (priv && file === row.path && row.in_git !== "no") { console.error("EXPOSED " + row.id + ": non-public source is in sources/files/"); bad++; }
+    if (file !== home) { console.error(priv ? "EXPOSED " + row.id + ": non-public source is in sources/files/" : "MISPLACED " + row.id + ": public source found in " + file); bad++; }
     const actual = sha256(readFileSync(file));
     if (actual !== row.sha256) { console.error("CHANGED " + row.id + ": recorded " + row.sha256 + ", actual " + actual); bad++; }
   }
@@ -115,7 +131,6 @@ if (readManifest().some((row) => row.id === opt.id)) { console.error(`capture-so
 // automated download. The tool then never sees the HTTP response: status and final URL stay
 // empty, the content type comes from the extension, and the limitation is written into the row.
 const fromFile = typeof opt["from-file"] === "string";
-const BROWSER_NOTE = "Saved through a web browser because the publisher refused automated download; the HTTP response was not observed by this tool and retrieved_utc is the time of recording.";
 let response, body, contentType;
 if (fromFile) {
   body = readFileSync(opt["from-file"]);

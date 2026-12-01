@@ -44,8 +44,9 @@ Ob prvem zajemu 99 virov, 35 MB; pozneje dodanih 8 pravnih virov za pregled prav
 poročilo UMAR, literatura, objave Uradnega lista o povprečni stopnji, mnenje nove vlade, koalicijska
 pogodba, novinarsko poročilo in Poslovnik DZ (skupaj 157); nato dokumenti evropskega semestra, ocene OECD,
 IMF in Banke Slovenije, osnutek proračunskega načrta za 2027 in pogoji uporabe (skupaj 169). Štirje viri
-razreda 1 ali 2 (dokumenti Komisije in Sveta 2026, poročilo OECD) so zajeti kot zasebni in tam ostanejo,
-ker jih ni mogoče premakniti brez novega zajema; po pravicah bi smeli biti javni.
+razreda 1 ali 2 (dokumenti Komisije in Sveta 2026, poročilo OECD) so bili zajeti kot zasebni; po
+neodvisnem pregledu različice 2 (Gemini P2-3) so z nespremenjenimi bajti premaknjeni v `files/`.
+Njihova vrstica manifesta še navaja pot ob zajemu (`sources/local/`).
 
 | sklop | št. | id | opomba |
 | --- | --- | --- | --- |

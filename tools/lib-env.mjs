@@ -70,14 +70,17 @@ export function parseCsv(text) {
 
 /**
  * Where a captured file is. The manifest records the path a file was captured to
- * (sources/files/). A source whose redistribution right is not established is kept
- * in sources/local/ instead, which git ignores; sources/rights.csv says which.
+ * (sources/files/, or sources/local/ when captured with --no-git). A source whose
+ * redistribution right is not established is kept in sources/local/, which git ignores;
+ * one whose right is established is kept in sources/files/; sources/rights.csv says which,
+ * so a file may sit in the other directory than the one it was captured to.
  * Returns the existing path, or null when the file is not on this machine.
  */
+export const inFiles = (p) => p.replace(/^sources\/local\//, "sources/files/");
+export const inLocal = (p) => p.replace(/^sources\/files\//, "sources/local/");
 export function locate(manifestPath) {
-  if (existsSync(manifestPath)) return manifestPath;
-  const local = manifestPath.replace(/^sources\/files\//, "sources/local/");
-  return existsSync(local) ? local : null;
+  for (const candidate of [manifestPath, inLocal(manifestPath), inFiles(manifestPath)]) if (existsSync(candidate)) return candidate;
+  return null;
 }
 
 /** Source ids that sources/rights.csv keeps out of the public repository. */

@@ -4,7 +4,9 @@
  *   node tools/rights-register.mjs            writes sources/rights.csv
  *   node tools/rights-register.mjs --apply    also moves every non-public file from
  *                                             sources/files/ to sources/local/ and its
- *                                             recognised text to data/local/ocr/
+ *                                             recognised text to data/local/ocr/, and every
+ *                                             public file kept in sources/local/ (captured
+ *                                             with --no-git) the other way
  *
  * Classes 1 and 2 are kept in the public repository (column public = yes). Class 3
  * and 4 files stay on the machine that captured them, in directories git ignores;
@@ -105,12 +107,16 @@ const by = {}; for (const r of rows.filter((r) => r.status === 3)) by[r.category
 console.log("class 3 by category: " + JSON.stringify(by));
 
 if (process.argv.includes("--apply")) {
-  let moved = 0;
-  for (const r of rows.filter((r) => r.public === "no")) {
-    const local = r.path.replace(/^sources\/files\//, "sources/local/");
-    if (existsSync(r.path)) { mkdirSync("sources/local", { recursive: true }); renameSync(r.path, local); moved++; }
-    const text = "data/derived/ocr/" + r.id + ".txt";
-    if (existsSync(text)) { mkdirSync("data/local/ocr", { recursive: true }); renameSync(text, "data/local/ocr/" + r.id + ".txt"); moved++; }
+  // Each file goes where its class puts it, in both directions: a source captured with --no-git
+  // whose right is later established moves into the public tree, as a reclassified one moves out.
+  // The bytes are not changed, so the manifest's sha256 still holds.
+  let out = 0, into = 0;
+  const move = (from, to) => { if (existsSync(from) && !existsSync(to)) { mkdirSync(to.slice(0, to.lastIndexOf("/")), { recursive: true }); renameSync(from, to); return 1; } return 0; };
+  for (const r of rows) {
+    const files = r.path.replace(/^sources\/local\//, "sources/files/"), local = r.path.replace(/^sources\/files\//, "sources/local/");
+    const publicText = "data/derived/ocr/" + r.id + ".txt", localText = "data/local/ocr/" + r.id + ".txt";
+    if (r.public === "no") out += move(files, local) + move(publicText, localText);
+    else into += move(local, files) + move(localText, publicText);
   }
-  console.log("applied: " + moved + " files moved out of the public tree.");
+  console.log("applied: " + out + " files moved out of the public tree, " + into + " into it.");
 }

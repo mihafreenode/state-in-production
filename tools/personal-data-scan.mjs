@@ -14,7 +14,7 @@
 
 import { execFileSync } from "node:child_process";
 import { existsSync, readFileSync } from "node:fs";
-import { parseCsv, requirePoppler, privateIds } from "./lib-env.mjs";
+import { locate, parseCsv, requirePoppler, privateIds } from "./lib-env.mjs";
 
 const PDFTOTEXT = requirePoppler("pdftotext");
 const restricted = privateIds();
@@ -28,12 +28,13 @@ const CHECKS = [
 
 let hits = 0, scanned = 0;
 for (const s of parseCsv(readFileSync("sources/manifest.csv", "utf8"))) {
-  if (restricted.has(s.id) || !existsSync(s.path)) continue;
+  const file = locate(s.path); // a public source may have been captured to sources/local/ and moved
+  if (restricted.has(s.id) || file === null) continue;
   let text = "";
   const ocr = `data/derived/ocr/${s.id}.txt`;
   if (existsSync(ocr)) text = readFileSync(ocr, "utf8");
-  else if (s.path.endsWith(".pdf")) text = execFileSync(PDFTOTEXT, ["-enc", "UTF-8", s.path, "-"], { encoding: "utf8", maxBuffer: 1 << 28 });
-  else text = readFileSync(s.path, "utf8").replace(/<script[\s\S]*?<\/script>/g, " ").replace(/<[^>]+>/g, " ");
+  else if (file.endsWith(".pdf")) text = execFileSync(PDFTOTEXT, ["-enc", "UTF-8", file, "-"], { encoding: "utf8", maxBuffer: 1 << 28 });
+  else text = readFileSync(file, "utf8").replace(/<script[\s\S]*?<\/script>/g, " ").replace(/<[^>]+>/g, " ");
   scanned++;
   for (const [label, pattern, keep] of CHECKS) {
     const found = [...new Set([...text.matchAll(pattern)].map((m) => m[0]).filter(keep))];

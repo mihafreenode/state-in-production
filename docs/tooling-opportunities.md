@@ -139,7 +139,20 @@ reading), **C** reusable reasoning procedure, **D** human expert judgment.
   and the row's limitations say the response was not observed. Tested in
   `tools/capture-source.test.mjs`.
 - **Limits.** Nothing proves the saved bytes are what the server sent; the hash only fixes
-  them from the moment of recording. `--fetch-missing` cannot restore such a file either.
+  them from the moment of recording. `--fetch-missing` cannot restore such a file either; it
+  lists such rows and goes on.
+
+## 10. Failed downloads and sources captured privately but public by class — fixed, shared
+
+- **Problem.** The independent review of version 2 (Gemini P2-3) found that one failed download
+  stopped `--fetch-missing` for every later row, and that four class 1 and 2 sources captured with
+  `--no-git` stayed out of the public tree, because `rights-register.mjs --apply` only moved files
+  out of it and `--verify` judged publicness by the capture directory.
+- **What exists.** `--fetch-missing` reports a failed or refused download and continues;
+  `--verify` and `personal-data-scan.mjs` take publicness from `sources/rights.csv`;
+  `rights-register.mjs --apply` moves files both ways. Tested in `tools/capture-source.test.mjs`.
+- **Limits.** The manifest's `path` and `in_git` keep what was true at capture, so for a moved
+  source they name the other directory; `lib-env.mjs` `locate()` looks in both.
 
 ## What is not here
 
