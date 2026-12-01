@@ -55,7 +55,11 @@ napovedujejo predloge popravkov po referendumu.
 Neodvisni Fiskalni svet ocenjuje neposredni strošek za leto 2027 na okoli 1,2 milijarde EUR, kar je
 1,5 % bruto domačega proizvoda; vsota vključuje začasne ukrepe in ni trajni letni strošek. Največja dela
 sta kapica in polna pokojnina ob delu. Predlagatelji so ocenili manj kot polovico tega, za predlog in
-za drugo leto, predvsem ker polne pokojnine ob delu niso ovrednotili.
+za drugo leto, predvsem ker polne pokojnine ob delu niso ovrednotili. Ministrstvo za finance nove vlade
+je novembra 2026 sprejeto besedilo ocenilo na 647 mio EUR letno (0,8 % BDP), po odštetju nekaterih
+povratnih učinkov na prihodke; pri vsakem ukrepu je njegova ocena nižja od ocene Fiskalnega sveta.
+Evropska komisija ocenjuje ukrepe za leto 2026 na 0,5–1,0 % BDP. Ocene so izračunane z različnimi
+metodami in za različna leta, zato niso neposredno primerljive.
 
 Gospodarska rast, ki jo ukrepi spodbudijo, povrne le del stroška: v povprečju simulacij Fiskalnega
 sveta okoli polovico v desetih letih, eden od modelov pa kaže celo padec BDP. Javni dolg bi bil čez deset let višji. Izračuni so modeli

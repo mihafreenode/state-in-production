@@ -97,6 +97,10 @@ drugih povezav med sklopi, je preverjeno le delno. Kot politični paket je lahko
 - Ocena ne upošteva, da država kot delodajalec plača manj prispevkov.
 - Pri višjih multiplikatorjih bi se povrnilo več kot polovica stroška.
 - Ocena predlagateljev je bistveno nižja, a večinoma zato, ker ne zajame polne pokojnine ob delu.
+- Ministrstvo za finance nove vlade (november 2026) ocenjuje sprejeto besedilo na 766 mio EUR kot vsoto
+  bruto učinkov ukrepov in na 647 mio EUR (0,8 % BDP) po odštetju nekaterih povratnih učinkov; tudi
+  polno pokojnino ob delu (234 mio EUR) oceni nižje kot Fiskalni svet. Metoda in delitev med statičnim
+  in dinamičnim učinkom nista enaki kot pri Fiskalnem svetu ([`fiscal-estimates.md`](../evidence/fiscal-estimates.md)).
 
 **Negotovost.** »Nesorazmerno« je vrednostna sodba. Dejstvo je, da noben model Fiskalnega sveta
 ne kaže samofinanciranja. Samofinanciranje pa ni merilo sorazmernosti: tudi upravičen ukrep se

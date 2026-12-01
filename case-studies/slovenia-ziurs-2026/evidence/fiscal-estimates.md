@@ -1,8 +1,8 @@
 # Ocene javnofinančnih učinkov
 
-**English abstract.** Three bodies estimated the static fiscal cost. The proposers (April) and
-the Government (May) estimated the bill; the Fiscal Council (September) estimated the adopted
-act for 2027. The proposers put the annual cost at about EUR 572 million; the Fiscal Council
+**English abstract.** Four bodies estimated the static fiscal cost by measure. The proposers
+(April) and the outgoing Government (May) estimated the bill; the Fiscal Council (September) and the
+new government's Ministry of Finance (November) estimated the adopted act. The proposers put the annual cost at about EUR 572 million; the Fiscal Council
 at EUR 1,195 million (1.48 % of GDP) for 2027, including temporary measures. Most of the
 difference comes from two measures:
 - the full pension while working, which the proposers did not count at all and the Fiscal
@@ -43,19 +43,22 @@ dolgotrajno oskrbo od pokojnin ukine, predlog pa je plačilo le prenesel na ZPIZ
 
 ## Statični učinek, mio EUR
 
-| ukrep (členi sprejetega besedila) | predlagatelji | Vlada | Fiskalni svet | FS / predlagatelji |
-| --- | ---: | ---: | ---: | ---: |
-| normiranci (2., 3.) | 59 | 60–100 | 79 | 1,3 |
-| najem (4.) | 30 | 30 | 40 | 1,3 |
-| razvojna kapica (14.) | 55,7 | 146 | 265 | 4,8 |
-| polna pokojnina ob delu (19.) | ni ocenjeno | ni številke | 257 | |
-| mikro s.p. (21.) | 90 | 70 | 132 | 1,5 |
-| dolgotrajna oskrba (22., 23.) | 65 | 76,3 | 81 | 1,2 |
-| DDV, hrana (25., 26.) | 100 | do 100 | 159 | 1,6 |
-| DDV, energenti, 9 mesecev (40.) | 172 | 130 | 183 | 1,1 |
-| **skupaj** | **571,7** | | **1.195** | **2,1** |
+| ukrep (členi sprejetega besedila) | predlagatelji | Vlada | Fiskalni svet | MF (nova vlada) | FS / predlagatelji |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| normiranci (2., 3.) | 59 | 60–100 | 79 | 53 | 1,3 |
+| najem (4.) | 30 | 30 | 40 | 21 | 1,3 |
+| razvojna kapica (14.) | 55,7 | 146 | 265 | 158 | 4,8 |
+| polna pokojnina ob delu (19.) | ni ocenjeno | ni številke | 257 | 234 | |
+| mikro s.p. (21.) | 90 | 70 | 132 | 64 | 1,5 |
+| dolgotrajna oskrba (22., 23.) | 65 | 76,3 | 81 | 69 | 1,2 |
+| DDV, hrana (25., 26.) | 100 | do 100 | 159 | 92 | 1,6 |
+| DDV, energenti, 9 mesecev (40.) | 172 | 130 | 183 | 75 | 1,1 |
+| **skupaj** | **571,7** | | **1.195** | **766** (vsota ukrepov) | **2,1** |
 
-Seštevki in razmerja so izračunani. Vladin znesek za dolgotrajno oskrbo (76,3) ni primerljiv z
+Seštevki in razmerja so izračunani ([`../data/derived/fiscal-comparison.csv`](../data/derived/fiscal-comparison.csv)).
+Za MF je v vrstici skupaj vsota bruto učinkov ukrepov; ministrstvo samo kot letni učinek navaja 647 mio
+EUR, ker odšteje nekatere povratne učinke na prihodke (spodaj). Vsota FS iz zaokroženih postavk je 1.196,
+FS sam navaja 1.195. Vladin znesek za dolgotrajno oskrbo (76,3) ni primerljiv z
 drugima: je vsota dveh postavk, od katerih Vlada le prvo opiše kot izpad. Postavki: 6,3 za postranski poklic in okoli 70, kolikor prispevki upokojencev letno prinesejo
 v blagajno. Slednjih Vlada ne opiše kot izpad, temveč kot prenos bremena na ZPIZ in prek
 njega na proračun.
@@ -198,8 +201,9 @@ Lastni sklepi:
   0,7 do 1,4 % BDP (z modeli SVAR in QUEST 0,8 do 1,2 %). Navedba »1,1 % BDP« je znotraj teh razponov,
   a ni številka iz analize Fiskalnega sveta.
 - Pojasnilo o izvrševanju proračuna v letu 2026 ne pove ničesar o učinku zakona, ki še ne velja.
-- Ocena nove vlade, ki zakon podpira, je nižja od ocen Fiskalnega sveta in Komisije in višja od ocene
-  predlagateljev. Razlike po ukrepih so v tabeli; največji sta pri kapici in DDV na energente. Viri razlik niso pojasnjeni.
+- Ocena nove vlade, ki zakon podpira, je nižja od ocene Fiskalnega sveta in višja od ocene
+  predlagateljev. Z 0,8 % BDP je znotraj razpona Komisije (0,5–1,0 % BDP), ki velja za leto 2026 in je
+  izračunan z drugo metodo, zato razvrstitev glede na Komisijo ni mogoča. Razlike po ukrepih so v tabeli; največji sta pri kapici in DDV na energente. Viri razlik niso pojasnjeni.
 
 ## Česar nobena ocena ne zajame
 

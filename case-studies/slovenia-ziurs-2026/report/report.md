@@ -21,8 +21,11 @@ What the research finds:
   simple drafting task, while recognising that the legislative technique is in principle the
   legislature's choice.
 - **Public finances.** The Fiscal Council estimates a direct cost of EUR 1.2 billion in 2027
-  (1.48 % of GDP). Growth recovers about a quarter in the short run and about half over ten years in
-  its average simulations, with wide model uncertainty.
+  (1.48 % of GDP), including temporary measures. Growth recovers about a quarter in the short run and
+  about half over ten years in its average simulations, with wide model uncertainty. The new
+  government's Ministry of Finance puts the annual effect at EUR 647 million (0.8 % of GDP), lower on
+  every measure, and the European Commission puts the measures at 0.5 to 1.0 % of GDP in 2026; the
+  estimates differ in method and year.
 - **The cap.** It sits between the 90th and 99th percentile of pay for typical engineers and
   developers, and below the median for chief executives.
 - **Pace of procedure.** The procedure took about as long as urgent-procedure bills.
