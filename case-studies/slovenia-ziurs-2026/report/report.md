@@ -14,9 +14,9 @@ farmers, the abolition of the long-term care contribution on pensions, lower VAT
 temporarily, energy, changes to the 2025 health reform, and the suspension of a new catering act.
 
 What the research finds:
-- **Structure.** The articles form 12 legally linked clusters. Two reviews covered all 66 pairs of
+- **Structure.** The articles form 11 legally linked clusters. Two reviews covered all 55 pairs of
   clusters (117 article-pair records, not every pair of articles); between clusters they found only
-  shared funds and shared goals, with five records left open.
+  shared funds and shared goals, with three records left open.
 - **Constitutional Court.** It held that the act mixed referendum-exempt tax content with non-exempt
   content that is neither negligible nor subordinate. It said separating them would have been a
   simple drafting task, while recognising that the legislative technique is in principle the
@@ -293,9 +293,10 @@ plačal strošek, zakon ne določa.
 Podrobno v [`../evidence/dependencies.md`](../evidence/dependencies.md) (rezultat F) in
 [`alternative-architecture.md`](alternative-architecture.md) (rezultat G).
 
-63 členov tvori 12 sklopov, povezanih s pravnimi odvisnostmi, ki so v popisu zapisane. Med sklopi so
-zapisane le skupne blagajne in cilji. Dva pregleda sta s 117 zapisi parov členov zajela vseh 66 parov
-sklopov; drugi je našel dve pravni vezi v zdravstvu, ki sta združili tri sklope, pet zapisov je odprtih ([`../data/derived/dependency-review-coverage.csv`](../data/derived/dependency-review-coverage.csv)). Najbolj povezan sklop je polna pokojnina ob delu skupaj s
+63 členov tvori 11 sklopov, povezanih s pravnimi odvisnostmi, ki so v popisu zapisane. Med sklopi so
+zapisane le skupne blagajne in cilji. Dva pregleda sta s 117 zapisi parov členov zajela vseh 55 parov
+sklopov; drugi je našel dve pravni vezi v zdravstvu, ki sta združili tri sklope, po zajemu ZZDej pa je
+pravna vez med 28. in 47. členom združila še dva; trije zapisi so odprti ([`../data/derived/dependency-review-coverage.csv`](../data/derived/dependency-review-coverage.csv)). Najbolj povezan sklop je polna pokojnina ob delu skupaj s
 prenehanjem pogodbe po 119.a ZDR-1.
 
 Alternativa: enajst manjših zakonov. Trije (dohodnina, DDV na živila, DDV na energente) bi lahko šli

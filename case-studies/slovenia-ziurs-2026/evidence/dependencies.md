@@ -1,6 +1,6 @@
 # Odvisnosti med ukrepi
 
-**English abstract.** Deliverable F. The 63 articles fall into 12 clusters held together by legal
+**English abstract.** Deliverable F. The 63 articles fall into 11 clusters held together by legal
 or operational dependencies:
 - income tax and the lump-sum regime;
 - the contribution cap;
@@ -11,13 +11,16 @@ or operational dependencies:
 - the temporary energy VAT;
 - health insurance recovery claims;
 - the catering suspension;
-- four health-sector clusters, the largest joining the new consent rules for outside work of
-  public-institute staff with the director's eligibility and the concession contracts.
+- three health-sector clusters, the largest joining the new consent rules for outside work of
+  public-institute staff with the director's eligibility, the concession contracts and the responsible
+  holder of a health-care provider.
 
 Clusters are, by construction, the groups that legal links join, so the substantive finding is
 narrower than "no legal dependency between clusters". Two reviews examined 117 article-pair records;
-every one of the 66 pairs of the final clusters has at least one. The second review found two legal
-links that merged three health clusters, so 14 clusters became 12; five records stay open. The remaining ties are shared
+every one of the 55 pairs of the final clusters has at least one. The second review found two legal
+links that merged three health clusters, so 14 clusters became 12. Two of its five open records were
+settled on 1 December 2026, once ZZDej was captured, as a legal link between articles 28 and 47, so
+12 clusters became 11; three records stay open. The remaining ties are shared
 funds (the pension fund, the health insurance fund, VAT revenue) and, among the health clusters, a
 shared stated goal. On this reading the clusters are separable from each other and could have been
 separate acts, possibly entering into force on the same day. This agrees with the Constitutional
@@ -29,7 +32,7 @@ social insurance acts. The dependency judgments are analytical, made by agents a
 agents; a reviewed pair of articles is not every link between two clusters; a lawyer specialising in each area
 could see links we did not.
 
-Stanje: 30. 11. 2026. Odvisnosti so v stolpcu `dependencies` v
+Stanje: 1. 12. 2026. Odvisnosti so v stolpcu `dependencies` v
 [`change-manifest.csv`](change-manifest.csv), dopolnjene po neodvisnem pregledu
 [`dependency-review.csv`](dependency-review.csv). Sklope izračuna
 [`analysis/dependency-clusters.mjs`](../analysis/dependency-clusters.mjs)
@@ -70,8 +73,8 @@ Pregledovalec je dobil seznam področij, kjer so povezave verjetne (skupne osnov
 samozaposleni, pokojnine in delovno pravo, zdravstvo in regresni zahtevki, datumi uporabe, tokovi
 podatkov, DDV), in sam izbral pare. Prvi pregled je zajel 30 usmerjenih zapisov parov členov in segel do 11 od takratnih 91 parov
 sklopov (prva različica je to napačno navajala kot »30 od 91 parov sklopov«; neodvisni pregled Codex,
-R3). Drugi pregled je zato pregledal vse preostale pare sklopov. Zdaj je zapisov 117: 12 znotraj
-istega sklopa, 4 s členom zunaj sklopov (63. člen) in 101 med sklopi; ti zadenejo vseh 66 parov
+R3). Drugi pregled je zato pregledal vse preostale pare sklopov. Zdaj je zapisov 117: 16 znotraj
+istega sklopa, 4 s členom zunaj sklopov (63. člen) in 97 med sklopi; ti zadenejo vseh 55 parov
 končnih sklopov ([`../analysis/dependency-review-coverage.mjs`](../analysis/dependency-review-coverage.mjs) →
 [`../data/derived/dependency-review-coverage.csv`](../data/derived/dependency-review-coverage.csv)).
 Pregled para členov ni pregled vseh povezav med njunima sklopoma.
@@ -98,14 +101,26 @@ obema) so pregledali 80 parov sklopov, ki jih prvi pregled ni zajel. Vsak zapis 
   vez šteje le, kadar ukrepa posegata v isto blagajno ali isti davek. Skupni proračun bi povezal vsak
   ukrep z vsakim in o ločljivosti ne bi povedal ničesar. To je metodološka odločitev, sprejeta pri
   tem pregledu; zapisi so ohranjeni z razlogom.
-- **Odprto (5 zapisov).** Vez 28. in 47. člena (odgovorni nosilec zdravstvene dejavnosti) je odvisna od
-  besedila 3.a člena ZZDej, ki ni zajeto. Vezi 31. člena z zdravstveno blagajno (pari s kapico, znižano
-  osnovo in regresnimi zahtevki) so odprte, ker učinek 31. člena na izdatke ZZZS ni ocenjen ne po
-  velikosti ne po predznaku.
+- **Odprto (ob drugem pregledu 5 zapisov, zdaj 3).** Vez 28. in 47. člena (odgovorni nosilec
+  zdravstvene dejavnosti) je bila odvisna od besedila 3.a člena ZZDej; razrešena je 1. 12. 2026 (spodaj).
+  Vezi 31. člena z zdravstveno blagajno (pari s kapico, znižano osnovo in regresnimi zahtevki) ostajajo
+  odprte, ker učinek 31. člena na izdatke ZZZS ni ocenjen ne po velikosti ne po predznaku; besedilo
+  zakona tega ne more razrešiti.
 - **Brez vezi.** 75 zapisov izrecno potrjuje, da vezi ni.
 
 Pregledovalec za zdravstvo je prejšnje besedilo ZZDej v PISRS prebral v brskalniku le kot napotek;
 odločitve se opirajo na zajete vire.
+
+## Dopolnitev 1. 12. 2026: vez 28. in 47. člena
+
+Zajeto neuradno prečiščeno besedilo ZZDej (`pisrs-zzdej-npb-427581289`, NPB 36, zasebni korpus)
+potrdi napotek: 1. točka četrtega odstavka 3.a člena zahteva odgovornega nosilca zdravstvene
+dejavnosti, tretja alineja petega odstavka pa, da ima najmanj dve leti delovnih izkušenj po izpolnitvi
+pogojev za samostojno delo. 28. člen to alinejo črta; 47. člen podaljša roke, v katerih izvajalci
+dokažejo pogoje iz 1. točke in koncesionarji sporočijo podatke o odgovornem nosilcu. Kdo je lahko
+odgovorni nosilec v rokih 47. člena, je zato odvisno od 28. člena. Vez je zapisana kot pravna v obe
+smeri; sklop z 28. členom se je združil z največjim zdravstvenim sklopom, sklopov je 11. Štetje zapisov
+po presoji je v [`../data/derived/dependency-review-coverage.csv`](../data/derived/dependency-review-coverage.csv).
 
 ## Kaj iz tega sledi in česa ne
 
@@ -121,7 +136,7 @@ odločitve se opirajo na zajete vire.
   naloge, ki ga ta analiza ne razreši.
 - **Ustavno sodišče.** Sodišče je presodilo, da bi bila ločitev referendumsko izvzetih vsebin od
   drugih »nomotehnično relativno enostavno opravilo«. To se nanaša na delitev na izvzeti in
-  neizvzeti del, ne na 12 sklopov tega popisa. Njegovo merilo iz 59. točke, da mora biti omnibus
+  neizvzeti del, ne na 11 sklopov tega popisa. Njegovo merilo iz 59. točke, da mora biti omnibus
   izjema, utemeljena z istovrstnostjo ali neločljivo povezanostjo, je merilo, ki ga ta analiza
   preverja ([`constitutional-court.md`](constitutional-court.md)).
 - **Stališče stranke v sporu.** Sindikati so predlagali, naj se ohrani le DDV. To je politično

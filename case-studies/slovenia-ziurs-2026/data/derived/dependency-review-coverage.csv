@@ -1,8 +1,12 @@
 measure,value
 reviewed_records,117
-within_cluster,12
+within_cluster,16
 outside_clusters,4
-between_clusters,101
-clusters,12
-cluster_pairs_possible,66
-cluster_pairs_touched,66
+between_clusters,97
+clusters,11
+cluster_pairs_possible,55
+cluster_pairs_touched,55
+verdict_add,20
+verdict_change,6
+verdict_confirm-absent,88
+verdict_open,3

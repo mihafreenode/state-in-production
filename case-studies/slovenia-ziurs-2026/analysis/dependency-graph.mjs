@@ -27,7 +27,7 @@ const COLS = 4, W = 250, H = 100, GX = 40, GY = 70, M = 30;
 // Fixed placement: tax, self-employed and long-term care, cap, pensions and labour; VAT, energy VAT,
 // health insurance claims, catering; then the health clusters. Clusters are named by their first
 // article, because cluster numbers change when dependencies are added. Unknown clusters go at the end.
-const ORDER = ["2", "21", "14", "15", "25", "39", "37", "42", "27", "31", "29", "28"];
+const ORDER = ["2", "21", "14", "15", "25", "39", "37", "42", "27", "31", "28"];
 const first = new Map(clusters.map((c) => [c.articles[0], c.id]));
 const known = ORDER.filter((a) => first.has(a)).map((a) => first.get(a));
 const ordered = [...known, ...clusters.map((c) => c.id).filter((id) => !known.includes(id))];

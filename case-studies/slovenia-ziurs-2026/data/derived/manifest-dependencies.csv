@@ -100,7 +100,7 @@ from,to,type,declared_both_ways
 26,59,pravna,da
 27,31,cilj,da
 27,32,cilj,ne
-28,47,cilj,da
+28,47,pravna,da
 29,33,cilj,da
 29,34,pravna,da
 29,35,pravna,da
@@ -150,7 +150,7 @@ from,to,type,declared_both_ways
 45,44,cilj,da
 46,42,pravna,da
 46,43,pravna,ne
-47,28,cilj,da
+47,28,pravna,da
 47,32,pravna,da
 47,63,pravna,da
 48,2,pravna,da

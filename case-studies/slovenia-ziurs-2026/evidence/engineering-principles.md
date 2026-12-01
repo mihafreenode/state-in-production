@@ -78,7 +78,7 @@ utemeljiti posebej. To je lastna analitična presoja, ne ugotovitev virov.
   učinkih je ločevanje vzrokov težko tudi pri ločenih zakonih, ker ukrepi delujejo hkrati v
   istem gospodarstvu.
 - **ZIURS.**
-  - Po popisu sprememb in neodvisnem pregledu odvisnosti tvori 63 členov 12 sklopov. Pravne
+  - Po popisu sprememb in neodvisnem pregledu odvisnosti tvori 63 členov 11 sklopov. Pravne
     odvisnosti so le znotraj sklopov, med njimi pa le skupni javnofinančni viri in cilji
     ([`dependencies.md`](dependencies.md)).
   - Ustavno sodišče je presodilo, da je zakon združil vsebine, o katerih referendum ni dopusten,

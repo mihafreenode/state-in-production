@@ -8,7 +8,8 @@
  * data/derived/dependency-clusters.csv (from analysis/dependency-clusters.mjs). Each reviewed
  * record is classed as within one cluster, touching an article outside the clusters (1 or 63),
  * or between two clusters; the last are also counted as distinct unordered cluster pairs.
- * Reviewing one article pair is not a review of every link between the two clusters.
+ * Reviewing one article pair is not a review of every link between the two clusters. The
+ * records are also counted by verdict (add, change, confirm-absent, open).
  */
 
 import { readFileSync, writeFileSync } from "node:fs";
@@ -36,6 +37,7 @@ const rows = [
   `clusters,${n}`,
   `cluster_pairs_possible,${(n * (n - 1)) / 2}`,
   `cluster_pairs_touched,${pairs.size}`,
+  ...["add", "change", "confirm-absent", "open"].map((v) => `verdict_${v},${review.filter((r) => r.verdict === v).length}`),
 ];
 writeFileSync("data/derived/dependency-review-coverage.csv", rows.join("\n") + "\n");
 console.log(rows.join("\n"));

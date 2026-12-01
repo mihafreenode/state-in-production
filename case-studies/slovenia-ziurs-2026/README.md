@@ -60,7 +60,7 @@ politične odločitve. Celotna naloga je shranjena dobesedno:
 | [Popis sprememb](evidence/change-manifest.md) | vseh 63 členov: prejšnja in nova ureditev, namen, učinek, prizadeti, odvisnosti, zahtevnost izvedbe, povratnost; referendum je prehitel več fiksnih rokov |
 | [Inženirska načela in ZIURS (osnutek)](evidence/engineering-principles.md) | majhne in ločene spremembe, nujne spremembe, postopno uvajanje, umik, opazljivost: pomen, moč dokazov, analogija, meje analogije in kaj kaže ZIURS |
 | [Stališča interesnih skupin](evidence/stakeholder-positions.md) | 20 dokumentov, stališča po ukrepih: sindikati nasprotujejo večini ukrepov in postopku, podpora je ožja in vezana na posamezne ukrepe |
-| [Odvisnosti med ukrepi](evidence/dependencies.md) | 63 členov tvori 12 sklopov s pravnimi odvisnostmi; med sklopi le skupne blagajne in cilji; graf odvisnosti |
+| [Odvisnosti med ukrepi](evidence/dependencies.md) | 63 členov tvori 11 sklopov s pravnimi odvisnostmi; med sklopi le skupne blagajne in cilji; graf odvisnosti |
 | [Razvojna izhodišča (UMAR)](evidence/development-baseline.md) | ključni strukturni izzivi po Poročilu o razvoju 2026 in kje so ukrepi ZIURS v smeri UMAR-jevih priporočil in kje ne |
 | [ZIURS in koalicijska pogodba](evidence/coalition-agreement.md) | kapica, normiranci, najem, dolgotrajna oskrba, zdravstvo in hkratno prejemanje pokojnine in plače (kot usmeritev) so v pogodbi; DDV, prenehanje pogodbe po samem zakonu in drugi ukrepi v njej niso najdeni |
 | [Porazdelitev učinkov](evidence/distribution.md) | nižji DDV na hrano: v evrih več za premožnejše, glede na porabo več za revnejše |

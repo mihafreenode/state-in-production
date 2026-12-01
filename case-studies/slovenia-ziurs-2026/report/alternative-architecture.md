@@ -1,7 +1,7 @@
 # Alternativna arhitektura zakonodajnega paketa (rezultat G)
 
 **English abstract.** How the same political goals could have been organised as smaller, self-contained
-acts, without slowing them down. The proposal starts from the 12 legally linked clusters of the change
+acts, without slowing them down. The proposal starts from the 11 legally linked clusters of the change
 manifest and groups them into eleven acts (revised after the critical review, which found that two
 proposed acts again mixed referendum-exempt and non-exempt content). Its organising principles:
 - separate legal fields;
@@ -54,10 +54,10 @@ vsebine) in [`../evidence/fiscal-estimates.md`](../evidence/fiscal-estimates.md)
 | 4 | novela ZPIZ-2 in ZDOsk-1: samozaposleni in dolgotrajna oskrba | sklop 4 (21–23, 54, 55) | dopusten (po presoji US) | – | pokojninska blagajna, blagajna DO |
 | 5 | novela ZDDV-1: DDV na osnovna živila | sklop 5 (25, 26, 57–59) | izvzet | – | proračun (DDV) |
 | 6a | novela ZZDej: odprava ugotovljene protiustavnosti | 33. člen in prvi odstavek 60. člena (prehodna določba za soglasja po 53.b ZZDej) | izvzet (četrta alineja, US 53. točka) | – | zdravstvena blagajna |
-| 6b | novela ZZDej in ZDIUPZ: druge spremembe zdravstvene dejavnosti | sklopi 6–9 brez 33. člena in prvega odstavka 60. člena (27–32, 34–36, 47, drugi odstavek 60, 61) | dopusten | – | zdravstvena blagajna |
-| 7 | novela ZZVZZ: regresni zahtevki | sklop 10 (37, 38, 62) | dopusten | – | zdravstvena blagajna |
-| 8 | interventni zakon: DDV na energente | sklop 11 (39–41) | izvzet | – | proračun (DDV) |
-| 9 | interventni zakon: začasna ureditev gostinstva in kratkotrajnega najema | sklop 12 (42–46) | dopusten | – | – |
+| 6b | novela ZZDej in ZDIUPZ: druge spremembe zdravstvene dejavnosti | sklopi 6–8 brez 33. člena in prvega odstavka 60. člena (27–32, 34–36, 47, drugi odstavek 60, 61) | dopusten | – | zdravstvena blagajna |
+| 7 | novela ZZVZZ: regresni zahtevki | sklop 9 (37, 38, 62) | dopusten | – | zdravstvena blagajna |
+| 8 | interventni zakon: DDV na energente | sklop 10 (39–41) | izvzet | – | proračun (DDV) |
+| 9 | interventni zakon: začasna ureditev gostinstva in kratkotrajnega najema | sklop 11 (42–46) | dopusten | – | – |
 
 Zakoni 2a, 3 in 4 posegajo v pokojninsko blagajno, zakoni 2a, 6a, 6b in 7 v zdravstveno. Zakone, ki si
 delijo blagajno, je smiselno sprejeti ob skupni oceni Fiskalnega sveta ali ministrstva za finance,
