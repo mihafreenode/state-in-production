@@ -13,11 +13,12 @@ campaign pages:
 - qualifications are lost where an answer persuades;
 - many claims rest on figures or effects the register cannot settle.
 
-Four claims are contradicted by the register:
+Six claims are contradicted by the register:
 - one supporter says a lease of at least three years lowers the rental tax; the act sets no such
   condition;
-- three opponents: the full pension while working is said to be only for employees, a minimum-wage
-  worker is said to gain the care contribution, and the cap is said to help only a handful of doctors.
+- five opponents: the full pension while working is said to be only for employees, a minimum-wage
+  worker is said to gain the care contribution, the cap is said to help only a handful of doctors, and
+  two organisers say the act was passed by the urgent procedure (it was the regular one).
 
 The counts do not measure honesty, for the reasons given in `campaign-claims.md`.
 
@@ -78,12 +79,15 @@ Lastni sklepi na podlagi [`campaign-chats-claims.csv`](campaign-chats-claims.csv
 | Socialni demokrati (proti) | ukrep je za zaposlene, ne za kmete, obrtnike in samostojne poklice | novi 115.a člen ZPIZ-2 zajame tudi tiste, ki opravljajo dejavnost; le prenehanje pogodbe po 119.a velja samo za zaposlene |
 | Stranka Nič od tega (proti) | delavcu z minimalno plačo zakon prinese le prispevek za dolgotrajno oskrbo | prispevek za DO se ukine le od pokojnin, postranskega poklica in pri že plačanih 2 %; zaposlenemu ostane |
 | Visokošolski sindikat (proti) | kapica koristi le peščici zdravnikov | prag leži med mediano in zgornjim kvartilom plač zdravnikov ([`cap-study.md`](cap-study.md)); enako kot pri CNVOS |
+| SZS Alternativa, ZSSS (proti) | zakon je bil sprejet po nujnem postopku | vložen in sprejet je bil po rednem postopku ([`timeline.md`](timeline.md)); da je omnibus, drži |
 
 ## Popravljene presoje
 
-- »Po nujnem postopku« (ZSSS, SZS Alternativa): agenta sta označila »v nasprotju«. Popravljeno v »deloma«:
-  zakon je bil vložen in sprejet po rednem postopku, a je po trajanju bližje nujnim zakonom
-  ([`timeline.md`](timeline.md)), zato drži jedro trditve o hitrosti. Enako za oba organizatorja.
+- »Po nujnem postopku« (ZSSS, SZS Alternativa): agenta sta označila »v nasprotju«. Pri pregledu je bilo to
+  spremenjeno v »deloma«, ker je zakon po trajanju bližje nujnim zakonom ([`timeline.md`](timeline.md)).
+  Neodvisni pregled različice 3 (Codex N1) je pokazal, da je to v nasprotju s pravilom 1: hitrost ne
+  spremeni vrste postopka, trditev pa govori o vrsti. Zato znova »v nasprotju«, za oba organizatorja;
+  opomba navede trajanje posebej, ne da bi ga presojala.
 - »Pogodba avtomatično preneha« brez pridržka (Slovenska filantropija, SZS Alternativa): agent je označil
   »podprto«. Popravljeno v »deloma«, enako kot pri drugih organizatorjih in na straneh kampanje (pravilo 5).
 

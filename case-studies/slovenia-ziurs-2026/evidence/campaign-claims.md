@@ -71,4 +71,4 @@ Primerljivejše gradivo so odgovori 33 organizatorjev na ista vprašanja bralcev
 objavila MMC RTV SLO ([`campaign-chats.md`](campaign-chats.md)). Presojeni so po istih pravilih; štetje je v
 vrsticah `klepeti` izpeljane tabele. Vzorec je enak kot na straneh kampanje: obe strani mehaniko ukrepov
 opišeta večinoma pravilno in izgubita pridržke tam, kjer prepričujeta. V nasprotju z registrom so ena
-trditev zagovornikov in tri trditve nasprotnikov; tudi tu je število za presojo strani premajhno.
+trditev zagovornikov in pet trditev nasprotnikov (dve o nujnem postopku); tudi tu je število za presojo strani premajhno.
