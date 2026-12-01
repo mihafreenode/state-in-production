@@ -23,6 +23,17 @@ Article 30 renumbers the points of article 29(2) ZZDej but leaves the references
 29.c unchanged, as the Legislative Service and the Government had warned; the captured ZZDej confirms
 that they now point to other points or to one that no longer exists.
 
+A systematic check, also on 1 December 2026, compared every amending instruction with the captured
+texts and listed every provision that cites what ZIURS deletes or renumbers. Apart from the ZPZR
+paragraph, every unit the instructions name exists and every wording to be replaced occurs. It found the
+references above and three more:
+- ZPIZ-2 202(8), on occupational insurance, still refers to article 39.a, which ZIURS deletes;
+- in ZDOsk-1 56, ZIURS inserts a new fourth paragraph, but paragraph (10) still begins
+  "notwithstanding the fourth paragraph", which then means the new one. Both texts are checked in the
+  Official Gazette, so this is a confirmed defect;
+- the ZZDej penalty in 88(1), point 11, still cites point 10 of 44.f(1), which becomes point 9.
+The meaning is clear from the purpose in each case; the legal effect is not ours to judge.
+
 Stanje: 1. 12. 2026.
 
 ## Kako beremo spodnje oznake
@@ -49,10 +60,37 @@ zakonov) in za vsakega preveri, ali ciljni člen obstaja in ali sodi v isti odde
 - 1 je označen: 41. člen (začasni ukrep DDV) → 37. člen (ZZVZZ).
 
 Skript ne presoja, ali je sklic napačen. Označi le, da člena obravnavata različno snov.
-Sklicev znotraj navedenega besedila (na člene spremenjenih zakonov) ne preverja. Veljavna besedila
-spremenjenih zakonov so zajeta od 1. 12. 2026 (neuradna prečiščena besedila iz PISRS in uradne objave,
-navedene v `change-manifest.csv`), sistematično pa ti sklici niso preverjeni. Ob branju so najdene tri
-neusklajenosti (ZPZR, dvakrat ZZDej; spodaj).
+Sklicev znotraj navedenega besedila (na člene spremenjenih zakonov) ne preverja; to dela naslednji
+skript.
+
+## Strojno preverjanje navodil in sklicev na druge zakone (1. 12. 2026)
+
+`node tools/check-amending-instructions.mjs` bere neuradna prečiščena besedila spremenjenih zakonov
+iz PISRS (zasebni korpus; za ZPSV je bilo zajeto NPB 14, `pisrs-zpsv-npb-10621331`) z orodjem
+[`../../../tools/pisrs-structure.mjs`](../../../tools/pisrs-structure.mjs) in preveri:
+- ali členi, odstavki, točke in alineje, ki jih navodila ZIURS imenujejo, obstajajo;
+- ali preštevilčenje (»Dosedanji … postanejo …«) seže do zadnje enote;
+- ali besedilo, ki naj se nadomesti ali črta, v imenovanem odstavku obstaja;
+- ali obstajajo enote drugih zakonov, na katere se sklicujejo začasni in prehodni členi.
+
+Nato izpiše vse sklice v spremenjenih in drugih zajetih zakonih na enote, ki jih ZIURS črta ali
+preštevilči. Rezultata: [`../data/derived/ziurs-amending-checks.csv`](../data/derived/ziurs-amending-checks.csv)
+in [`../data/derived/ziurs-affected-references.csv`](../data/derived/ziurs-affected-references.csv).
+
+- **Navodila (185 preverjanj).** Kot neobstoječa je označena le enota iz 6. člena (četrti odstavek
+  4. člena ZPZR; spodaj). Pet sklicev kaže na člene, ki jih ZIURS sam doda (6.a ZPSV, 145.a ZPIZ-2,
+  119.a ZDR-1). Nepreverjeni so naslov III. poglavja ZPZR ter prilogi I in IV ZDDV-1, ki ju struktura
+  ne vsebuje (prilogi sta preverjeni ob slikah, `change-manifest.csv`). Vsa druga imenovana mesta
+  obstajajo, vsako besedilo, ki naj se zamenja, se v njih pojavi, in vsako preštevilčenje seže do
+  zadnje enote.
+- **Sklici na črtano ali preštevilčeno (23).** Sedem jih je v določbah, ki jih ZIURS sam spremeni
+  (8. člen ZPZR, sedmi odstavek 116. člena ZPIZ-2 in četrti odstavek 29. člena ZZDej). Šestnajst jih je v določbah, ki jih ne
+  spremeni: v 29.a, 29.c, 51.a, 53.e, 83.a in 88. členu ZZDej (spodaj), v 202. členu ZPIZ-2 in v 56.
+  členu ZDOsk-1 (oba spodaj).
+
+Označeno mesto je sled, ne ugotovitev: besedila so neuradna, prepoznava je mehanska. Vsako mesto spodaj
+je prebrano in, kjer je bilo mogoče, preverjeno ob uradni objavi. Meje orodja (odnosni sklici, sklici
+z opisom zakona brez naslova, nezajeti zakoni) so v glavi skripta.
 
 ## Sklic v 41. členu
 
@@ -156,6 +194,50 @@ besedilu (`pisrs-zzdej-npb-427581289`, NPB 36) glasita:
 - **Potrjena napaka.** Sklica nista usklajena s preštevilčenjem. Na to sta opozorili ZPS in Vlada
   (`dz-15x-20aa4c2676bd-1`, str. 20; `dz-15x-59cf07104085-2`, str. 40). O pravnem učinku to ne pove ničesar; pomen bi lahko razjasnila
   razlaga po namenu.
+
+## Sklic na črtani člen: 202. člen ZPIZ-2 (16. člen ZIURS)
+
+16. člen ZIURS črta 39.a člen ZPIZ-2 (izplačilo dela pokojnine). Osmi odstavek 202. člena ZPIZ-2
+(pravice iz poklicnega zavarovanja) določa, da zavarovanec-član, ki pogoj pokojninske dobe izpolni le z
+dodano dobo, »ni upravičen do pravic iz 39.a člena tega zakona«, dokler pogoja ne izpolni brez nje
+(`ul-2022-48-zpiz2-upb18`, str. 2828, preverjeno ob sliki strani). ZPIZ-2O (`ul-2025-90-zpiz2o`) 202.
+člena ne spreminja, ZIURS tudi ne.
+
+- **Potrjena napaka** (v uradnih besedilih). Po ZIURS se sklic nanaša na člen, ki ga ni.
+- **Odprto vprašanje.** Novi 115.a člen (izplačilo 100 % pokojnine) podobne omejitve za dodano dobo
+  nima; pogoj je 40 let pokojninske dobe brez dokupa. Ali se dodana doba poklicnega zavarovanja za ta
+  pogoj šteje, in ali je bil namen omejitev prenesti, je pravno vprašanje (ZPIZ, ministrstvo za delo).
+
+## Sklic na preštevilčeni odstavek: 56. člen ZDOsk-1 (23. člen ZIURS)
+
+23. člen ZIURS v 56. členu ZDOsk-1 doda nov četrti odstavek (»Zavarovanci, za katere je že plačan
+prispevek … po stopnji 2 odstotka, prispevka za DO od dohodkov iz drugega pravnega razmerja ne
+plačajo«) in dosedanji četrti do dvanajsti odstavek preštevilči v peti do trinajsti (sprejeto
+besedilo, str. 10, preverjeno ob sliki strani). Deseti odstavek, ki ga je dodal ZDOsk-1B, se začne
+»Ne glede na četrti odstavek tega člena se prispevki za zavarovance iz 10. točke prvega odstavka 15.
+člena ZZVZZ plačujejo od osnove iz drugega odstavka 53. člena ZZVZZ« (`ul-2025-44-zdosk1b`, str. 4920,
+35. člen ZDOsk-1B, preverjeno ob sliki strani). Dosedanji četrti odstavek določa osnovo za prispevek.
+
+- **Potrjena napaka** (v uradnih besedilih). Po ZIURS postane deseti odstavek enajsti in se še vedno
+  sklicuje na četrti odstavek, ki je zdaj novi odstavek o oprostitvi pri že plačanih 2 %, ne pa na
+  določbo o osnovi (zdaj peti odstavek). Namen je jasen.
+
+## Sklic na preštevilčeno točko: 88. člen ZZDej (32. člen ZIURS)
+
+32. člen ZIURS v prvem odstavku 44.f člena ZZDej črta 7. točko in dosedanje 8. do 20. točko preštevilči
+v 7. do 19. (sprejeto besedilo, str. 12, preverjeno ob sliki strani). Kazenska določba v 11. točki
+prvega odstavka 88. člena ZZDej kaznuje pravno osebo, ki »ne vodi ločene evidence prihodkov in
+odhodkov iz javnih sredstev in zasebne zdravstvene dejavnosti iz 10. točke prvega odstavka 44.f člena
+tega zakona«; 10. točka je obveznost voditi ločene računovodske evidence (osnovno besedilo ZZDej-N v
+PISRS, `pisrs-zzdejn-osnovni-270002954`, in NPB 36). ZIURS 88. člena ne spreminja.
+
+- **Možna napaka.** Po preštevilčenju je obveznost ločenih evidenc 9. točka, sklic v kazenski določbi
+  pa kaže na 10., tj. dosedanjo 11. točko (notranji nadzor in sistem kakovosti). Gre za isti vzorec kot
+  v 41. členu ZIURS in v 29.a in 29.c členu ZZDej, tokrat v kazenski določbi drugega zakona.
+- Uradna objava ZZDej-N (Uradni list RS, št. 32/25) ni preverjena: povezava PISRS na izdajo
+  (`api/uradni-list/objava/u2025032.pdf`) je vrnila drugo publikacijo (Mednarodne pogodbe, št. 5/25),
+  zato ta zajem ni bil zapisan; stran uradni-list.si v tem omrežju ne prestane preverjanja certifikata
+  (ni obideno).
 
 ## Uporaben stranski podatek
 

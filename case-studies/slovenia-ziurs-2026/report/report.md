@@ -113,6 +113,9 @@ organ:
   [`../evidence/structural-integrity.md`](../evidence/structural-integrity.md));
 - sklici v štirih členih ZZDej (51.a, 53.e, 83.a, 88) na odstavke 5. člena, ki jih 29. člen črta, in
   sklici v 29.a in 29.c členu ZZDej, ki jih 30. člen ob preštevilčenju ne uskladi (prav tam);
+- po strojnem pregledu vseh navodil še trije neusklajeni sklici: na črtani 39.a člen v 202. členu
+  ZPIZ-2, na preštevilčeni četrti odstavek v 56. členu ZDOsk-1 in na preštevilčeno točko 44.f člena v
+  kazenski določbi 88. člena ZZDej (prav tam);
 - 32. člen ZDIUPZ, ki ga ZIURS črta, velja le do 31. 12. 2026, zato črtanje po referendumu nima
   dolgega učinka.
 
