@@ -128,10 +128,14 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   new rate; 28-47 legal link, 11 clusters, 3 open records; 58 ZDOsk-1 budget backstop up to EUR 190
   million); the RTV referendum chats (33 organisers, same questions, 880 claim rows checked by the
   campaign rules: `evidence/campaign-chats.md`); the Commission's opinion on the 2027 draft budgetary plan captured (ZIURS about 1.2 % of
-  GDP, deficit 4.5 % in 2027, risk of material non-compliance); Levica's page captured. Still open: the
-  ZSSS calculator and zakonzabogate.si (browser only), Pergam, KSJS and 4za.si (no verified connection),
-  the three open dependency records (effect of art. 31 on ZZZS spending), the ZZVZZ consolidation
-  (ZDoh-2 captured: 135.a 20 % verified), the outcome of the referendum on 6 December 2026.
+  GDP, deficit 4.5 % in 2027, risk of material non-compliance); Levica's page captured. Later the same day: ZZVZZ,
+  ZDavP-2, ZGos-1, ZDIUPZ, ZZDej-N, ZPZR, ZDR-1, ZDDV-1 annexes and the pre-2013 Constitution captured;
+  prior wording of 13 change rows checked; art. 6 refers to a missing paragraph of ZPZR
+  (`evidence/structural-integrity.md`); blind audit of 60 chat rows (51 agreed); ZSSS calculator and
+  zakonzabogate.si checked (374 opponents' rows, 4 contradicted); Kaučič on the post-referendum bar
+  (`evidence/constitutional-court.md`). Still open: 4za.si (no verified connection), the three open
+  dependency records (effect of art. 31 on ZZZS spending, needs ZZZS data), the outcome of the referendum
+  on 6 December 2026.
 - Independent review of version 2 (candidate 6e300b5) prepared in `docs/reviews/ziurs-research-v2/`
   (brief and identical prompt for Codex and Gemini; each writes only to its own subfolder). Both reviews
   are in (16 of 21 version-1 corrections hold, 5 partly; 13 new findings, no P1). All were corrected in
