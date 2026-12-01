@@ -137,8 +137,10 @@ vzorec je majhen.
 Ob seji odbora sta bili mnenji ZPS in Vlade stari dan oziroma nekaj ur. Odbor je zavrnil predlog za
 javno predstavitev mnenj in omejil razpravo. Po navedbi Interesne skupine delojemalcev je bila zaradi
 sklica odbora odpovedana skupna seja komisij Državnega sveta s 30 vabljenimi. Predlagatelji pa
-navajajo, da so sindikati obravnavo zavrnili v Ekonomsko-socialnem svetu. Nobena od obeh navedb ni
-preverjena.
+navajajo, da so sindikati obravnavo zavrnili v Ekonomsko-socialnem svetu. Prva navedba ni preverjena.
+O drugi poročilo STA s seje ESS 17. 4. 2026 pove, da razprave ni bilo. Sindikati niso pristali na obliko
+iz dnevnega reda, predsedujoči in predsednik ZSSS pa navajata tudi pravila ESS in položaj vlade
+([`../evidence/timeline.md`](../evidence/timeline.md)). Zapisnika ESS nismo našli.
 
 Državni svet veta ni sprejel (14 ZA, 21 PROTI). Državni zbor je razglasil referendum za nedopusten,
 Ustavno sodišče je to odločitev odpravilo, referendum je 6. 12. 2026.

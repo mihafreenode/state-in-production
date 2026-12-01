@@ -97,8 +97,10 @@ Lastni sklepi na podlagi [`supporters-claims.csv`](supporters-claims.csv):
   Pri DDV na energente stran v razdelku o DDV pravilno navede, da gre za možnost vlade za devet mesecev.
   V razdelku o zakonu tega ne pove. Na strani so tudi trije posvetovalni referendumi; ti niso predmet
   raziskave. Zajete so le trditve, ki opisujejo ZIURS.
-- **Socialni dialog.** Trditev, da so sindikati onemogočili obravnavo na ESS, register vodi kot
-  nepreverjeno navedbo ene strani ([`timeline.md`](timeline.md)).
+- **Socialni dialog.** Trditev, da so sindikati onemogočili obravnavo na ESS, je »deloma«. Poročilo STA
+  s seje 17. 4. 2026 kaže, da sindikati niso pristali na obliko obravnave iz dnevnega reda. Predsedujoči
+  in predsednik ZSSS pa navajata tudi pravila ESS in položaj vlade ([`timeline.md`](timeline.md)).
+  Zapisnika ESS nismo našli.
 
 ## Popravljene presoje
 

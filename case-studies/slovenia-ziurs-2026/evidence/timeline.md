@@ -100,8 +100,24 @@ Kaj sledi glasovanju (ZRLI, neuradno prečiščeno besedilo `pisrs-zrli-npb-5313
   z nujnim postopkom, javnost je bila skoraj izključena, sindikati so imeli pet minut.
 - **Predlagatelji** (poročilo, str. 4, preverjeno ob sliki): splošna razprava je bila
   opravljena na seji DZ, sindikati pa so možnost razprave zavrnili, ker so na
-  Ekonomsko-socialnem svetu onemogočili obravnavo predloga. To ni preverjeno; odgovor dajo
-  zapisniki Ekonomsko-socialnega sveta iz aprila in maja 2026.
+  Ekonomsko-socialnem svetu onemogočili obravnavo predloga. Zapisnikov ESS iz aprila in maja 2026
+  nismo našli; zapisnik bi dal uradni odgovor.
+- **Poročilo STA z dne seje** (`sta-2026-04-17-ess-brez-razprave`, zasebni korpus; poročilo o izjavah, ne
+  zapisnik ESS). ESS na izredni seji 17. 4. 2026 vsebinske razprave o predlogu ni opravil; večino časa je
+  porabil za potrjevanje dnevnega reda.
+  - Predsedujoči Mitja Gorenšček (GZS) je dejal, da pogoji niso bili izpolnjeni: zakon so vložili
+    poslanci, socialni partnerji besedila niso dobili uradno, vlada se ni opredelila. Razpravo bi dopustil,
+    če bi sindikati pristali, da se opravi kot mnenje ESS. Sindikati so želeli, da gre vsebina še na
+    druge organe ESS, česar pravila ne predvidevajo.
+  - Predsednik ZSSS Andrej Zorko je potrdil, da pravila tega položaja ne pokrivajo. Menil je, da bi se
+    predlog ob volji predlagateljev lahko obravnaval tudi po obstoječih pravilih.
+  - Predstavnik predlagateljev ni prišel do besede. Po Zorkovih besedah je dejal, da ima mandat le za
+    predstavitev in poslušanje.
+  - ESS je sklenil preučiti svoja pravila.
+
+  Lasten sklep: poročilo potrjuje, da do razprave ni prišlo in da sindikati niso pristali na obliko, ki jo
+  je predlagal dnevni red. Ne potrjuje pa, da so obravnavo »onemogočili« sami; obe strani navajata tudi
+  pravila ESS in položaj vlade.
 
 Trajanje je izračunano. Ali je bilo prekratko, je vprašanje meril.
 
