@@ -30,9 +30,15 @@ What the research finds:
   estimates differ in method and year.
 - **The cap.** It sits between the 90th and 99th percentile of pay for typical engineers and
   developers, and below the median for chief executives.
-- **Pace of procedure.** The procedure took about as long as urgent-procedure bills.
-- **Observations.** Several possible defects and transitional gaps were found, some caused by the
-  referendum delay; they are our observations, not established defects.
+- **Pace of procedure.** The procedure took about as long as urgent-procedure bills. File metadata show
+  the Government's opinion was sent at most about an hour before the committee session, and a National Council
+  hearing set for the same day was cancelled because of that session.
+- **Objections.** Most of the Government's objections were not followed; five changes moved in their
+  direction without citing them. Of the interest groups' specific requests, only the doctors' reached
+  the act.
+- **Defects and gaps.** Several reference errors are confirmed in the texts, most of them left by
+  renumbering; their legal effect is not ours to judge. Other possible defects and transitional gaps,
+  some caused by the referendum delay, are our observations, not established defects.
 
 The engineering lens helps on decision granularity, emergency change and monitoring. It helps less on
 testing and rollback, which have weak legal analogues. The report does not recommend a referendum
@@ -99,30 +105,41 @@ rezultat C naloge. Glavne vsebine po sklopih:
 | gostinstvo (ZGos-1) | začasna neuporaba novega zakona in ponovna uporaba starega do 31. 12. 2026 | začasno |
 
 Med postopkom se je spremenilo 19 vsebinskih določb. Vse so prišle z amandmaji, večina od PS NSi,
-SLS, FOKUS ([`../evidence/amendment-tracing.md`](../evidence/amendment-tracing.md)).
+SLS, FOKUS ([`../evidence/amendment-tracing.md`](../evidence/amendment-tracing.md)). Tako so nastali
+tudi štirje novi členi (28., 31., 36. in 47.), vsi v zdravstvu; obrazložitve navajajo zaposlovanje
+mladih specialistov, plačilo storitev nad obsegom koncesije, nepotreben 32. člen ZDIUPZ in daljše roke
+iz ZZDej-N ([`../evidence/bill-vs-adopted.md`](../evidence/bill-vs-adopted.md)). Tehničnih sprememb je 11.
 
-Popis je odkril tudi pomanjkljivosti. Vse so lastna analitična presoja, ki jo mora potrditi pristojni
-organ:
+Popis in strojni pregled vseh navodil sta odkrila tudi pomanjkljivosti
+([`../evidence/structural-integrity.md`](../evidence/structural-integrity.md)). Potrjene napake v sklicih
+(neskladje je ugotovljeno v besedilih, o pravnem učinku pa ne povedo ničesar; pomen je večinoma jasen
+iz namena, pri 29.c pa se spremeni, kateri pogoji veljajo):
+- zastarel sklic v 41. členu na 37. člen; po lastnem sklepu je nastal ob preštevilčenju sprejetega
+  besedila;
+- sklic 6. člena na četrti odstavek 4. člena ZPZR, ki ga ni (nomotehnična napaka, prevzeta iz predloga);
+- sklici v 29.a in 29.c členu ZZDej, ki jih 30. člen ob preštevilčenju, dodanem v odboru, ne uskladi; v
+  29.c se s tem spremeni, kateri pogoji veljajo;
+- sklic na preštevilčeni četrti odstavek v 56. členu ZDOsk-1;
+- sklic na preštevilčeno točko 44.f člena v kazenski določbi 88. člena ZZDej (potrjeno ob besedilu, ki ga
+  je Državni zbor poslal Uradnemu listu; na to je Vlada opozorila v mnenju, str. 41).
+
+Napaka, a ne potrjena v enakem pomenu: sklic na črtani 39.a člen v 202. členu ZPIZ-2. Vmesne novele so
+preverjene le v neuradnem prečiščenem besedilu; praktični učinek je majhen, ker isto omejitev prenese
+115.a člen.
+
+Druge pomanjkljivosti so lastna analitična presoja, ki jo mora potrditi pristojni organ:
+- sklici v štirih členih ZZDej (51.a, 53.e, 83.a, 88) na odstavke 5. člena, ki jih 29. člen črta (možna
+  napaka; kako se obveznost iz 51.a izvaja brez črtane pogodbene podlage, je pravno vprašanje);
 - datumi, ki jih je prehitel referendum, npr. kapica od 1. 7. 2026 in roki za normirance;
 - vrzeli za uživalce starostne in vdovske pokojnine, ki delajo, in za dosedanje prejemnike delne
   pokojnine;
-- morebitno neskladje v ZDOsk-1;
+- morebitno neskladje med desetim odstavkom 56. člena in spremenjenim 55. členom ZDOsk-1;
 - mogoča napaka v 145.a členu ZPIZ-2 (mesečna proti letni minimalni plači);
-- zastarel sklic v 41. členu;
-- sklic 6. člena na četrti odstavek 4. člena ZPZR, ki ga ni (nomotehnična napaka, prevzeta iz predloga;
-  [`../evidence/structural-integrity.md`](../evidence/structural-integrity.md));
-- sklici v štirih členih ZZDej (51.a, 53.e, 83.a, 88) na odstavke 5. člena, ki jih 29. člen črta, in
-  sklici v 29.a in 29.c členu ZZDej, ki jih 30. člen ob preštevilčenju ne uskladi (prav tam);
-- po strojnem pregledu vseh navodil še trije neusklajeni sklici:
-  - na črtani 39.a člen v 202. členu ZPIZ-2 (z majhnim praktičnim učinkom, ker isto omejitev prenese
-    115.a člen);
-  - na preštevilčeni četrti odstavek v 56. členu ZDOsk-1;
-  - na preštevilčeno točko 44.f člena v kazenski določbi 88. člena ZZDej (potrjeno ob besedilu, ki ga
-    je Državni zbor poslal Uradnemu listu);
-
-  vse tri so v [`../evidence/structural-integrity.md`](../evidence/structural-integrity.md);
 - 32. člen ZDIUPZ, ki ga ZIURS črta, velja le do 31. 12. 2026, zato črtanje po referendumu nima
   dolgega učinka.
+
+Navedba »ZMEPIZ-1« med predpisi, ki spreminjajo ZPIZ-2, je opažanje o nomotehniki, ne napaka v sklicu
+([`../evidence/participants-objections.md`](../evidence/participants-objections.md)).
 
 ## 3. Postopek in časovnica
 
@@ -134,16 +151,30 @@ V 10. mandatu je bil po rednem postopku sprejet še en zakon, ki je potreboval 1
 po nujnem postopku so potrebovali mediano 28 dni. Po hitrosti je bil ZIURS bližje nujnim postopkom;
 vzorec je majhen.
 
-Ob seji odbora sta bili mnenji ZPS in Vlade stari dan oziroma nekaj ur. Odbor je zavrnil predlog za
-javno predstavitev mnenj in omejil razpravo. Po navedbi Interesne skupine delojemalcev je bila zaradi
-sklica odbora odpovedana skupna seja komisij Državnega sveta s 30 vabljenimi. Predlagatelji pa
-navajajo, da so sindikati obravnavo zavrnili v Ekonomsko-socialnem svetu. Prva navedba ni preverjena.
-O drugi poročilo STA s seje ESS 17. 4. 2026 pove, da razprave ni bilo. Sindikati niso pristali na obliko
-iz dnevnega reda, predsedujoči in predsednik ZSSS pa navajata tudi pravila ESS in položaj vlade
-([`../evidence/timeline.md`](../evidence/timeline.md)). Zapisnika ESS nismo našli.
+Mnenje ZPS je bilo ob seji odbora staro dan. Vlada je mnenje sprejela na dopisni seji 7. 5.; po
+metapodatkih datoteke je bil spremni dopis ustvarjen ob 8.03, zato ni mogel biti poslan prej kot
+približno uro pred sejo. To je opažanje iz metapodatkov; točna ura prejema ni znana. Odbor je zavrnil predlog za javno
+predstavitev mnenj in omejil razpravo. Po dobesednem zapisu seje je predsednik omejitev predlagal, potem
+ko je minister za finance po njegovih besedah mnenje Vlade bral več kot uro; govorci so dobili po pet
+minut. Komisiji Državnega sveta sta imeli za isti dan ob 13. uri sklicano skupno sejo o ZIURS (26 vnosov
+na seznamu vabljenih, 32 organizacij ali oseb). Odpovedali sta jo 5. 5., ker je bila za 7. 5. sklicana
+seja odbora DZ. Da Državni svet zato mnenja ni mogel oblikovati, je sklep Interesne skupine delojemalcev.
+
+Predlagatelji navajajo, da so sindikati obravnavo zavrnili v Ekonomsko-socialnem svetu. Poročilo STA s
+seje ESS 17. 4. 2026 pove, da vsebinske razprave ni bilo. Predsedujoči je dejal, da pogoji niso bili
+izpolnjeni, razpravo pa bi dopustil kot mnenje ESS, če bi sindikati pristali. Predsednik ZSSS je potrdil,
+da pravila tega položaja ne pokrivajo, a menil, da bi predlog ob volji predlagateljev lahko obravnavali.
+V prid predlagateljem: večino časa je ESS porabil za potrjevanje dnevnega reda, predstavnik
+predlagateljev ni prišel do besede, predlagatelj Janez Cigler Kralj pa je na seji odbora 7. 5. dejal, da
+sindikati dve uri in dvajset minut niso dovolili sprejeti dnevnega reda (njegova navedba). Lasten sklep: sindikati
+niso pristali na predlagano obliko; da so obravnavo onemogočili sami, poročilo ne pokaže. Zapisnika ESS
+nismo našli ([`../evidence/timeline.md`](../evidence/timeline.md)).
 
 Državni svet veta ni sprejel (14 ZA, 21 PROTI). Državni zbor je razglasil referendum za nedopusten,
-Ustavno sodišče je to odločitev odpravilo, referendum je 6. 12. 2026.
+Ustavno sodišče je to odločitev odpravilo, referendum je 6. 12. 2026. Do konca referendumskega postopka
+zakon ni objavljen. Po ZRLI je zavrnjen, če proti glasuje večina veljavnih glasov in najmanj petina
+vseh volivcev. Odločitev se razglasi po dvajsetih dneh od objave izida, ob tožbi pozneje; zakon, ki ni
+zavrnjen, gre nato v razglasitev. Po zavrnitvi velja enoletna omejitev (10. poglavje).
 
 ## 4. Pravni in ustavni vidik
 
@@ -160,7 +191,8 @@ Hkrati je sodišče ponovilo dve načeli:
   neločljive povezanosti;
 - izbira tehnike je načeloma v polju presoje zakonodajalca.
 
-Odklonilno mnenje meni, da bi morala biti presoja vsebinska.
+Odklonilno mnenje meni, da bi morala biti presoja vsebinska. Trije sodniki so v pritrdilnih mnenjih
+podprli izrek, ne pa vseh razlogov.
 
 Zakonodajno-pravna služba je opozorila:
 - zakon kljub oznaki interventni ni interventne narave;
@@ -168,18 +200,33 @@ Zakonodajno-pravna služba je opozorila:
 
 Vlada je zakonu nasprotovala, tudi z ustavnimi in mednarodnimi ugovori zoper prenehanje pogodbe o
 zaposlitvi po samem zakonu ([`../evidence/government-objections.md`](../evidence/government-objections.md)).
-Ta vprašanja ostajajo odprta, dokončno o njih odloči sodišče. Domači precedens je ZUJF (2012), ki je
+Ugovori Vlade k posameznim členom so izsledeni do sprejetega besedila, razen opozorila (str. 44), da
+spremembe 53.b in 53.c niso usklajene s 53.č, 83.a, 88. in 89. členom ZZDej; to ni posebej preverjeno.
+Večina ni upoštevana. Pet
+sprememb gre v smer ugovora Vlade, ne da bi se obrazložitve nanjo sklicevale: DDV na energente je postal
+odločitev Vlade, pogoji za podjemne pogodbe veljajo tudi za lastne zaposlene, nadaljevanje za določen čas
+je iz 119.a črtano, pri 145.a je dodano »največ« zaradi kmetov, v 115.a pa čas med izplačilom 100 %
+pokojnine ne šteje za ugodnejše vrednotenje dobe. Na neusklajenost 88. člena ZZDej s preštevilčenjem 44.f
+je Vlada opozorila; napaka je ostala (2. poglavje).
+
+Ustavna in mednarodna vprašanja prenehanja pogodbe ostajajo odprta, dokončno o njih odloči sodišče. Domači precedens je ZUJF (2012), ki je
 javnim uslužbencem ob izpolnitvi pogojev za pokojnino pogodbo prav tako končal po zakonu, z dogovorom o
 nadaljevanju in skoraj enako določbo o podatkih ZPIZ. Za razliko od ZIURS je izrecno določil odpravnino.
 Ustavno sodišče v U-I-146/12 neskladja z Ustavo ni ugotovilo, razen za ženske s takrat drugačnimi
 pogoji (šest glasov proti trem, tri odklonilna ločena mnenja). Oprlo se je na cilje, vezane na starostno
 strukturo javnih uslužbencev, na nezmanjšano pokojnino ter na dvomesečni zamik in posebno odpravnino.
 Sodnice v manjšini so menile, da je bil resnični cilj proračunski, da so izjeme ukrep naredile nedosleden
-in (dve od treh) da bi bilo treba vprašati Sodišče EU.
-ZIURS pogodbo konča z dnem izpolnitve pogojev in odpravnine ne določa. Ali presoja velja za 119.a, ki
-zajema tudi zasebni sektor, je odprto
+in (dve od treh) da bi bilo treba vprašati Sodišče EU. Konvencije MOD št. 158 in 24. člena
+spremenjene Evropske socialne listine sodišče ni presojalo posebej. ZUPPJS17 (2016) je vzorec ponovil
+za javne uslužbence, prav tako z izrecno odpravnino.
+ZIURS pogodbo konča z dnem izpolnitve pogojev in odpravnine ne določa; predlog je napotil na
+odpravnino po 108. členu ZDR-1, sprejeto besedilo ne. Ali ob prenehanju po 119.a pripada splošna
+odpravnina ob upokojitvi po 132. členu ZDR-1, je odprto pravno vprašanje (`Q-132`). Dvomesečnega zamika nima; tistim, ki pogoje že
+izpolnjujejo, prehodni 56. člen daje leto dni. Ali presoja velja za 119.a, ki
+zajema tudi zasebni sektor, je pravno vprašanje, ki ga raziskava ne razreši
 ([`../evidence/zujf-precedent.md`](../evidence/zujf-precedent.md)). Vlada je mnenje dala kot vlada, ki je
-opravljala tekoče posle. Nova vlada koalicije SDS, NSi, SLS, FOKUS in Demokrati je 14. 10. 2026 zakon
+opravljala tekoče posle; po lastnem sklepu iz dveh dokumentov je bila to vlada koalicije Gibanja
+Svoboda, SD in Levice ([`../evidence/timeline.md`](../evidence/timeline.md)). Nova vlada koalicije SDS, NSi, SLS, FOKUS in Demokrati je 14. 10. 2026 zakon
 podprla (mnenje k odloku o referendumu). Mnenje ne vsebuje številčne javnofinančne ocene; kapico opiše kot
 nekaj manj kot trikratnik povprečne plače. Napove, da bo preverila roke, ki so morda potekli. Njene trditve
 niso neodvisno preverjene ([`../evidence/government-objections.md`](../evidence/government-objections.md)).
@@ -293,6 +340,12 @@ vezana na posamezne ukrepe:
 - zdravniške organizacije podpirajo spremembe ZZDej;
 - KGZS podpira kmetijske ukrepe.
 
+Zveza društev upokojencev (ZDUS) ne nasprotuje ukinitvi prispevka upokojencev in kapici, če je v
+dohodninski zakonodaji, nasprotuje pa prenehanju pogodbe po samem zakonu. Od konkretnih zahtev, ki so
+jih skupine vložile pred sprejetjem, je v zakon prišla le zahteva zdravniških organizacij (KZO: daljši
+roki ZZDej-N, brez pogoja delovnih izkušenj), in to prek amandmajev predlagateljev za nova 28. in 47.
+člen, ki KZO ne navajata. To je opažanje o besedilih, ne o tem, na čigavo pobudo sta amandmaja nastala.
+
 Interesna skupina delodajalcev Državnega sveta podpira zakon v celoti. Glavne delodajalske organizacije
 (GZS, OZS, TZS, ZDS, ZDOPS) so po poročilu RTV Slovenija 5. 11. 2026 pozvale h glasovanju za zakon, hkrati
 pa priznale, da način sprejemanja ni bil takšen, kot bi si ga želele, in napovedale predloge popravkov in
@@ -300,17 +353,29 @@ socialni dialog po referendumu. V skupnem sporočilu z dne 24. 11. 2026 od vlade
 financiranja.
 
 Gradivo zagovornikov v kampanji ([`../evidence/supporters-material.md`](../evidence/supporters-material.md)): skupna stran šestih koalicijskih strank, vprašanja in odgovori
-NSi, poziv SDS, sporočila gospodarskih organizacij in strani vlade. Opisi ukrepov so večinoma pravilni,
+NSi, poziv SDS, stran 4za.si (naročnik SDS; njen seznam živil sledi predlogu, ne sprejetemu besedilu),
+sporočila gospodarskih organizacij in strani vlade. Opisi ukrepov so večinoma pravilni,
 pridržki pa se izgubijo v naslovnih tabelah in izračunih za gospodinjstva (začasnost DDV na energente,
 pogoji pri najemu in znižani osnovi, popoln prenos DDV v cene). Navedba, da kapica stane 50 do 60 mio
-EUR, ustreza le oceni predlagateljev. Gradivo nasprotnikov ([`../evidence/opponents-material.md`](../evidence/opponents-material.md))
+EUR, ustreza le oceni predlagateljev. Trditev, da so sindikati onemogočili obravnavo na ESS, je
+»deloma« (3. poglavje). Gradivo nasprotnikov ([`../evidence/opponents-material.md`](../evidence/opponents-material.md))
 je preverjeno po istem postopku: opisi ukrepov so večinoma pravilni, pridržki se izgubijo pri »1,2
 milijarde vsako leto« (ocena Fiskalnega sveta velja za 2027 in vključuje začasne ukrepe) in pri tem,
 kdo pridobi. Obe strani se oprata na oceno, ki jima ustreza; primerjava je v
-[`../evidence/campaign-claims.md`](../evidence/campaign-claims.md). Enak vzorec kažejo odgovori 33 organizatorjev obeh strani na ista
-vprašanja v referendumskih klepetih RTV ([`../evidence/campaign-chats.md`](../evidence/campaign-chats.md)).
+[`../evidence/campaign-claims.md`](../evidence/campaign-claims.md). Na straneh kampanje je pri
+zagovornikih 165 vrstic trditev (skupaj s tistimi, ki jih register ne obravnava), nobena v nasprotju z registrom, pri nasprotnikih 380, od tega štiri
+v nasprotju; števila ne merijo poštenosti, ker sta strani objavili različno gradivo
+([`../data/derived/campaign-claims-summary.csv`](../data/derived/campaign-claims-summary.csv)). Enak vzorec kažejo odgovori 33 organizatorjev obeh strani na ista
+vprašanja v referendumskih klepetih RTV (880 vrstic trditev; [`../evidence/campaign-chats.md`](../evidence/campaign-chats.md)).
 
-ZZZS je po amandmaju o dolgotrajni oskrbi opozoril na izpad, ki ga ocenjuje na 74 mio EUR letno.
+ZZZS je po amandmaju o dolgotrajni oskrbi opozoril na izpad, ki ga ocenjuje na 74 mio EUR letno. Po
+sejnem zapisu z dne 11. 5. 2026 so poslanci opozicije na izpad opozorili pred glasovanjem; eden je
+navedel izračun ZZZS o 136.964.962 EUR pričakovanega minusa (ta izračun v registru ni zajet). Amandma
+Levice Vesne in Svobode k 22. členu je bil zavrnjen s 29 glasovi za in 47 proti. Izjave predlagateljev,
+kako bo izpad pokrit, iskanje po zapisu ne najde. Zakonska podlaga za kritje obstaja: po prvem odstavku
+58. člena ZDOsk-1 državni proračun krije primanjkljaj tega zavarovanja do 190 mio EUR letno; koliko tega
+okvira je že porabljenega, je odprto. Kako je izpad pokrit, ostaja odprto
+([`../evidence/participants-objections.md`](../evidence/participants-objections.md)).
 
 Porazdelitev ([`../evidence/distribution.md`](../evidence/distribution.md)): po scenariju iz podatkov SURS
 (2022) bi nižji DDV na hrano najvišjemu dohodkovnemu kvintilu v evrih prinesel okoli dvakrat več kot
@@ -363,9 +428,10 @@ Podrobno v [`../evidence/engineering-principles.md`](../evidence/engineering-pri
   omejitev: zakonodajalec eno leto ne sme sprejeti zakona, ki bi bil vsebinsko v nasprotju z odločitvijo
   volivcev (25. člen ZRLI). V kolikšnem obsegu bi ga ob zavrnitvi ZIURS vezala, sodišče ni presojalo
   (US 64. točka); po Igorju Kaučiču je stroka razdeljena, večinsko meni, da vezanost velja, sam pa 25. člen
-  ZRLI šteje za neustaven. Pritrdilni mnenji sodnikov sta si nasprotni. Po Svetliču prepoved ne zajema
-  davčnih vsebin in vsebin, ki odpravljajo protiustavnost. Po Šugman Stubbs bi referendum potegnil za
-  seboj vse posledice ([`../evidence/constitutional-court.md`](../evidence/constitutional-court.md)).
+  ZRLI šteje za neustaven. Pritrdilni mnenji sodnikov Svetliča in Šugman Stubbs sta si nasprotni. Po
+  Svetliču prepoved ne zajema davčnih vsebin in vsebin, ki odpravljajo protiustavnost. Po Šugman Stubbs
+  bi referendum potegnil za seboj vse posledice. Gorkič vprašanje pušča odprto
+  ([`../evidence/constitutional-court.md`](../evidence/constitutional-court.md)).
 - **Vzročnost.** Hkratna uveljavitev več ukrepov oteži pripisovanje učinkov ne glede na to, ali so v
   enem zakonu ali v več.
 - **Preveč inkrementalnosti.** Lahko vodi v reformno paralizo, ohranjanje neučinkovitih ureditev,
@@ -409,9 +475,14 @@ paket. Ta raziskava jih uporablja za način sprejemanja, ne za vsebino ukrepov.
 - razbremenitev ni financirana tako, kot priporoča UMAR (strokovna ocena UMAR);
 - tipični razvojni inženirji so pod pragom kapice (podatki SURS);
 - sindikati, ZZZS, Svet ZPIZ, Vlada in ZPS so opozorili na tveganja. Od petih izsledenih pripomb ZPS so
-  bile tri upoštevane, ena delno, ena ne; ZZZS je bil upoštevan pri dveh predlogih;
+  bile tri upoštevane, ena delno, ena ne; ZZZS je bil upoštevan pri dveh predlogih; večina ugovorov
+  Vlade ni upoštevana; od konkretnih zahtev interesnih skupin je v zakon prišla le zahteva zdravniških
+  organizacij;
 - po navedbi sindikatov in Interesne skupine delojemalcev socialni dialog ni bil omogočen;
-  predlagatelji navajajo, da so ga sindikati zavrnili (oboje navedbe);
+  predlagatelji navajajo, da so ga sindikati zavrnili (oboje navedbe; poročilo STA potrjuje le, da
+  razprave na ESS ni bilo in da sindikati niso pristali na predlagano obliko);
+- mnenje Vlade je bilo po metapodatkih poslano največ približno uro pred sejo odbora, seja komisij Državnega sveta je bila
+  zaradi seje odbora odpovedana;
 - postopek je bil po trajanju bližje nujnim kot rednim (majhen vzorec);
 - Ustavno sodišče je ugotovilo, da je sklep Državnega zbora o nedopustnosti referenduma ogrozil
   pravico do referenduma (61. točka), potem ko je zakonodajalec združil izvzete in neizvzete vsebine.
@@ -502,4 +573,8 @@ Ostajajo omejitve:
 - vzorec za primerjavo trajanja postopka je majhen;
 - vse ugotovitve o učinkih so ocene, ne opazovanja.
 
-Neodvisni pregled po Codexu in Geminiju ter pregled pravnika in ekonomista sta naslednja koraka.
+Opravljeni so trije krogi neodvisnega pregleda (Codex in Gemini), vsak z odzivom
+([`../../../docs/reviews/ziurs-research-v3/response.md`](../../../docs/reviews/ziurs-research-v3/response.md)),
+in kritični pregled ugotovitev z dne 1. 12. 2026
+([`../evidence/reviews/2026-12-01-adversarial-review.md`](../evidence/reviews/2026-12-01-adversarial-review.md)).
+Pregleda pravnika in ekonomista še ni.
