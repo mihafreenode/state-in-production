@@ -2,7 +2,7 @@
 
 *Kaj nas programsko inženirstvo lahko nauči o kakovosti zakonodaje*
 
-Osnutek javnega eseja (rezultat I), 30. 11. 2026. Esej ne priporoča, kako glasovati na referendumu.
+Osnutek javnega eseja (rezultat I), 1. 12. 2026. Esej ne priporoča, kako glasovati na referendumu.
 Vsaka dejstvena trditev ima vir v [raziskovalnem poročilu](../report/report.md) in dokumentih v
 `evidence/`.
 
@@ -65,31 +65,48 @@ ponovno temeljito pregledamo. Ni nujno, če bi jo radi uvedli ta teden namesto n
 
 ZIURS se imenuje interventni zakon. Večina njegovih ukrepov pa je trajnih. Zakonodajno-pravna služba je
 opozorila, da po vsebini ni interventni. Šel je po rednem postopku, a je trajal približno toliko kot redki
-zakoni, sprejeti po nujnem postopku v tem mandatu. Mnenje Vlade je prišlo na dan seje odbora. Interventni so le nekateri ukrepi, na primer
-začasno znižanje DDV na energente. Zanje bi bil hiter postopek razumljiv.
+zakoni, sprejeti po nujnem postopku v tem mandatu. Mnenje Vlade je prišlo na dan seje odbora. Vlada ga
+je sprejela na dopisni seji isti dan. Po podatkih v datoteki je bil spremni dopis izdelan ob 8.03,
+torej največ približno uro pred začetkom seje ob 9. uri; točne ure prejema ne poznamo. Na seji je
+minister za finance mnenje po besedah predsednika odbora bral več kot uro. Nato je odbor govorcem
+omejil čas na pet minut. Komisiji Državnega sveta sta imeli za isti dan sklicano skupno sejo o zakonu
+z 32 vabljenimi organizacijami in osebami. Odpovedali sta jo dva dni prej zaradi sklica seje odbora. Interventni
+so le nekateri ukrepi, na primer začasno znižanje DDV na energente. Zanje bi bil hiter postopek razumljiv.
 
 Hitrost sama po sebi ni napaka. Večina v Državnem zboru ima pravico hitro uresničiti svoj program. Vprašanje je, ali je hitrost potrebna za vse, kar je v zakonu, ali le za del.
 
 Predlagatelji so postopek branili: v odboru so odgovorili, da je bila v Državnem zboru opravljena
-splošna razprava in da so obravnavo na Ekonomsko-socialnem svetu onemogočili sindikati. Pet gospodarskih
-organizacij, ki pozivajo h glasovanju za zakon, pa je po poročilu RTV Slovenija priznalo, da način
+splošna razprava in da so obravnavo na Ekonomsko-socialnem svetu onemogočili sindikati. Zapisnika te
+seje nismo našli. Po poročilu STA vsebinske razprave ni bilo: predsedujoči je menil, da pogoji niso
+izpolnjeni, sindikati pa niso pristali na obliko, ki jo je predlagal. Večino časa je svet porabil za
+dnevni red, predstavnik predlagateljev pa ni prišel do besede. Po naši presoji iz tega ne
+izhaja, da so obravnavo onemogočili sami sindikati: obe strani sta omenjali tudi pravila sveta in
+položaj vlade.
+
+Pet gospodarskih organizacij, ki pozivajo h glasovanju za zakon, pa je po poročilu RTV Slovenija priznalo, da način
 sprejemanja ni bil takšen, kot bi si ga želele, in od vlade pričakuje, da bo spremljala učinke in
 popravila, kar se ne bo obneslo. To je v inženirstvu znano kot spremljanje po uvedbi in popravna
 različica. Za te organizacije vprašanje ni, ali je imel postopek pomanjkljivosti, temveč ali jih je varno
 popravljati po uveljavitvi.
 
-## Napake, ki jih nihče ni iskal
+## Napake, ki so ostale
 
-Pri pregledu zakona so se pokazale mogoče napake in vrzeli, ki so tipične za velike spremembe. Gre za
-analitično presojo raziskave; potrdi jih lahko šele pristojni organ ali sodišče:
+Pri pregledu zakona so se pokazale napake in vrzeli, ki so tipične za velike spremembe. Nekatere so v
+besedilih ugotovljene:
 - nekateri roki in datumi so vezani na leto 2026, a jih je referendum prehitel, še preden bi zakon
   začel veljati; kapica naj bi veljala od 1. julija 2026;
-- pri upokojencih, ki se vrnejo na delo, ni jasno, kaj velja za tiste, ki ne izpolnjujejo novih
-  pogojev;
-- en člen se sklicuje na napačen člen.
+- več sklicev kaže na napačno mesto. Kazenska določba v 41. členu se sklicuje na napačen člen; po našem
+  sklepu zato, ker so člene ob pripravi sprejetega besedila preštevilčili, sklica pa ne. Po enakem vzorcu kazenska določba
+  zakona o zdravstveni dejavnosti po spremembi kaže na napačno točko; na to je Vlada v mnenju
+  opozorila, a je ostalo. 6. člen spreminja četrti odstavek člena, ki ima le tri.
 
-Nič od tega ni katastrofa in podobne napake se zgodijo tudi pri manjših zakonih. A v inženirstvu vemo,
-da se napake v veliki spremembi lažje skrijejo, ker je pregledovalčeva pozornost razpršena.
+Pomen je v teh primerih jasen. Kakšen je pravni učinek, morata presoditi pravnik ali sodišče. Druge
+pomanjkljivosti so analitična presoja raziskave, ki jo lahko potrdi šele pristojni organ: na primer pri
+upokojencih, ki se vrnejo na delo, ni jasno, kaj velja za tiste, ki ne izpolnjujejo novih pogojev.
+
+Nič od tega ni katastrofa in podobne napake se zgodijo tudi pri manjših zakonih. Ali so pri ZIURS
+posledica obsega in hitrosti, ni dokazano, ker drugih zakonov nismo pregledali enako natančno.
+A v inženirstvu vemo, da se napake v veliki spremembi lažje skrijejo, ker je pregledovalčeva pozornost razpršena.
 
 ## Kje se primerjava konča
 
