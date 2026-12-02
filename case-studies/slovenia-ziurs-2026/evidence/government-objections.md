@@ -46,7 +46,9 @@ base for future rights. It describes the base for the self-employed and farmers 
 wage, which matches the amendment rationale but not the adopted text. These are the new government's
 claims, not findings.
 
-Stanje: 30. 11. 2026, dopolnjeno 1. 12. 2026. Vse spodaj je zapisano v [zapisu preiskave](../model/government-inquiry.json),
+Stanje: 30. 11. 2026, dopolnjeno 1. in 2. 12. 2026. Vse spodaj razen dopolnitve z dne 2. 12. 2026 o regresnih
+zahtevkih (U-I-181/16, 191. člen ZPIZ-2, `Q-REGRES-USTAVA`), ki je za zdaj le v tem besedilnem registru
+(neodvisni pregled v6, Codex N5), je zapisano v [zapisu preiskave](../model/government-inquiry.json),
 ki ga preveri orodje semantic-core (stroga slovenska jezikovna politika); izrisan dokument
 z dokazi in sledjo je [`data/derived/government-inquiry.md`](../data/derived/government-inquiry.md).
 Vir je mnenje Vlade `dz-15x-59cf07104085-2` (besedilna plast izvirnega dokumenta); vsak
