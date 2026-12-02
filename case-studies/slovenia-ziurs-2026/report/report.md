@@ -10,8 +10,8 @@ What the act does: 63 articles amend ten acts and add three temporary measures. 
 a cap on the base for social contributions, a full pension for those who keep working after
 qualifying for retirement together with the end of employment by law at that point, lower taxes for
 lump-sum self-employed and rental income, a reduced contribution base for low-income self-employed and
-farmers, the abolition of the long-term care contribution on pensions, lower VAT on food and,
-temporarily, energy, changes to the 2025 health reform, and the suspension of a new catering act.
+farmers, the abolition of the long-term care contribution on pensions, lower VAT on food, an option
+for the Government to lower VAT on energy temporarily, changes to the 2025 health reform, and the suspension of a new catering act.
 
 What the research finds:
 - **Structure.** The articles form 11 legally linked clusters. Two reviews covered all 55 pairs of
