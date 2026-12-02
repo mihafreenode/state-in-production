@@ -33,7 +33,9 @@ The employer organisations, as reported, admit that the procedure was not what t
 propose monitoring the effects and correcting the act after it takes effect. GZS, the Gospodarski
 krog and one economist (Masten) support the act as a direction, not a final solution. All three
 would set the cap lower (EUR 6,000, twice the average wage, EUR 5,500), which is broader and more
-costly. None names a source to replace the lost revenue; GZS asks the government for one.
+costly. GZS names where it expects replacement revenue (taxes from added growth, a better structure of
+public spending) and asks the government for a transparent financing plan; Masten would offset the food
+VAT cut with a higher rate on other goods. None presents a costed plan that covers the whole act.
 
 Stanje: 30. 11. 2026, dopolnjeno 2. 12. 2026. Register je [`stakeholder-positions.csv`](stakeholder-positions.csv), ena
 vrstica na par dokument–ukrep, z lokatorjem in oznako, ali so številke in navedki preverjeni ob
@@ -180,7 +182,10 @@ z dne 29. 11. 2026 (`news-siol-707296-masten`, zasebni korpus; strokovno mnenje)
 
 Kaj to pomeni (lastni sklep): zagovorniki iz gospodarstva in ekonomist, naklonjen razbremenitvi, zakon
 podpirajo kot smer, ne kot dokončno rešitev; kapico bi vsi trije postavili nižje (6.000 EUR, dvakratnik
-povprečne plače, 5.500 EUR), torej širše in dražje. Nobeden ne navaja vira za nadomestitev izpada; GZS ga
-zahteva od vlade. Ekonomistova zadržanost do znižanja DDV na hrani se ujema s priporočili OECD in IMF
+povprečne plače, 5.500 EUR), torej širše in dražje. Vire omenjata dva: GZS pričakuje nadomestilo izpada iz
+davkov zaradi dodatne rasti in iz boljše strukture izdatkov ter od vlade zahteva pregleden in verodostojen
+načrt financiranja; Masten bi znižanje DDV na hrani izravnal z višjo stopnjo za druge dobrine. Ovrednotenega
+načrta, ki bi pokril celoten zakon, ne predstavi nobeden. To so njihova stališča; register ne preverja,
+koliko bi taki viri prinesli. Ekonomistova zadržanost do znižanja DDV na hrani se ujema s priporočili OECD in IMF
 ([`international-assessments.md`](international-assessments.md)). Zajeta je le ena izjava ekonomista;
 to ni pregled stroke.
