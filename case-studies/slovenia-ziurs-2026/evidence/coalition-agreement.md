@@ -22,11 +22,23 @@ the cap and the pension while working, are both in the agreement in some form.
 So ZIURS overlaps with the coalition programme in part, and in part goes beyond it. The agreement
 itself also promises a unified regulatory impact assessment system.
 
+A full reading of the agreement on 2 December 2026 replaced the keyword search. Of 13 groups of ZIURS
+measures:
+- four are named in the agreement: the cap, the lump-sum regime, rental tax and the long-term care
+  contribution, including ending double payment;
+- four are covered only as a direction: side-activity sole traders (with a different design), the
+  pension while working, the reduced base and health care;
+- five are absent: article 119.a, the two VAT cuts, the ZZZS recovery claims and the catering act.
+
+Even the named measures differ in parameters or conditions. The agreement also commits the coalition to
+measures that do not endanger fiscal sustainability; ZIURS sets no source for its revenue loss.
+
 Stanje: 30. 11. 2026. Vir je kopija pogodbe na gov.si (`kp26-koalicijska-pogodba`, Word; zasebni korpus,
 ker pogoji ponovne uporabe niso prebrani). Besedilo je izluščeno iz datoteke Word, ne prepoznano. Mesta so
 zaporedne številke odstavkov v izluščenem besedilu, ki ga da `unzip -p kp26-koalicijska-pogodba.docx
 word/document.xml`, razdeljen na vrstice po koncu odstavka (`</w:p>`), brez oznak. Primerjava je
-iskanje po ključnih besedah: odsotnost pomeni »ni najdeno«, ne »ni v pogodbi«.
+iskanje po ključnih besedah: odsotnost pomeni »ni najdeno«, ne »ni v pogodbi«. 2. 12. 2026 je
+dopolnjena z branjem celotne pogodbe (razdelek »Branje po ukrepih«).
 
 ## Primerjava po ukrepih
 
@@ -71,6 +83,43 @@ turist, regres, interventn, pokojnin, upokojen.
   koalicijske pogodbe), ni preverjeno.
 - Ali se besedilo na gov.si ujema s podpisano pogodbo, ni preverjeno. Kopije strank (NSi, SLS) niso
   zajete.
+
+## Branje po ukrepih (2. 12. 2026)
+
+Iskanje po ključnih besedah je bilo 2. 12. 2026 nadomeščeno z branjem celotne pogodbe (376 odstavkov, vsa
+poglavja). Vsaka skupina ukrepov ZIURS iz popisa sprememb ([`change-manifest.csv`](change-manifest.csv),
+vrstice po številki spremembe) je primerjana z odstavki, ki o njej govorijo. Oznake: **izrecno** (pogodba
+ukrep imenuje), **smer** (pogodba napoveduje cilj ali področje, ne ukrepa), **ni** (pogodba o tem ne govori).
+Mesta so zaporedne številke odstavkov kot zgoraj.
+
+| skupina ukrepov ZIURS | vrstice popisa | pogodba | mesto | razlika |
+| --- | --- | --- | --- | --- |
+| kapica | 14, 52 | izrecno | 48 | pogodba: 2,5- do 3-kratnik povprečne plače »v roku enega leta«; ZIURS: nominalno 7.500 EUR |
+| normiranci | 2, 3, 50 | izrecno, splošno | 49, 50 | pogodba napoveduje tudi pavšalno obdavčitev po panogah do 350.000 EUR prihodkov; ZIURS spremeni obstoječi sistem |
+| popoldanski s.p. (ZPZR; prispevek za DO) | 8, 9, 22, 23 | smer, drugačna zasnova | 50 | pogodba: preoblikovanje popoldanskih s.p. »v enoten sistem dopolnilne dejavnosti«; ZIURS ohrani status in mu spremeni osnovo, stopnjo in prispevek |
+| dohodnina od dolgoročnega najema | 4 | izrecno | 63, 187 | pogodba veže znižanje na sankcioniranje oddaje na črno in hitrejšo izpraznitev stanovanja; ZIURS le davek |
+| pokojnina ob delu (100 %), delna pokojnina | 16–20, 53 | smer | 215 | »možnostjo hkratnega prejemanja pokojnine in plače ob izpolnjevanju pogojev«; brez parametrov |
+| znižana osnova za samozaposlene in kmete (145.a ZPIZ-2) | 21, 54 | smer | 49, 71, 258 | splošna podpora malim podjetjem, obrtnikom in mladim kmetom; za kmete v območjih OMD z 700 točkami poseben model pokojninske in socialne varnosti; znižane osnove ni |
+| prispevek za DO: upokojenci, dvojno plačilo | 22, 23, 55 | izrecno | 219 | »ob ukinitvi prispevka za upokojence, odpravi dvojnega plačevanja«; pogodba to veže na »postopno uvedbo, vezano na dejanski začetek izvajanja storitev«, ZIURS ne; o nadomestnem viru ne govori nobeno besedilo |
+| prenehanje pogodbe o zaposlitvi po samem zakonu (119.a ZDR-1) | 24, 56 | ni | (215, 80) | pogodba govori o »spodbujanju daljše delovne aktivnosti« in prožnosti pri prehodu v upokojitev ter o modelu flexicurity, ne o prenehanju po samem zakonu |
+| DDV na osnovna živila | 25, 26, 57–59 | ni | (42) | le splošno »sprejemanje ukrepov za blažitev inflacije« |
+| DDV na energente | 39–41 | ni | (131) | le splošno »cenovno dostopne oskrbe z energijo« |
+| zdravstvo: ZZDej, ZDIUPZ, rok iz ZZDej-N | 27–36, 47, 60, 61 | smer | 161, 164, 165, 167 | »popravki zakonodaje in odprava najbolj škodljivih ukrepov« prejšnje vlade; vključitev vseh licenciranih izvajalcev; posamezne spremembe niso imenovane |
+| regresni zahtevki ZZZS (ZZVZZ) | 37, 38, 62 | ni | – | – |
+| začasna neuporaba ZGos-1 | 42–46 | ni | – | pogodba turizma kot poglavja nima |
+
+Seštevek po 13 skupinah: izrecno štiri (kapica, normiranci, najem, prispevek za DO), smer štiri (popoldanski
+s.p. z drugačno zasnovo, pokojnina ob delu, znižana osnova, zdravstvo), ni pet (119.a, DDV na živila, DDV na
+energente, regresni zahtevki, ZGos-1). Tudi pri izrecnih ukrepih se parametri ali pogoji razlikujejo.
+
+Branje je pokazalo še dve stvari, ki ju iskanje ni:
+- **Odprava dvojnega plačevanja prispevka za DO** je v pogodbi izrecno (odst. 219), ne le ukinitev za
+  upokojence.
+- **Fiskalna zaveza pogodbe.** Pogodba zahteva, da so »vsi ukrepi in predlogi«, ki zmanjšujejo prihodke
+  proračunov ali javnih blagajn, »pripravljeni tako, da ne ogrožajo fiskalne vzdržnosti« (odst. 35), in
+  novih davkov ne uvaja razen ob »sočasni razbremenitvi« drugje (odst. 39). Lasten sklep: ZIURS je bil
+  sprejet pred pogodbo, a vir za nadomestitev izpada ni določen ([`fiscal-estimates.md`](fiscal-estimates.md));
+  koalicija si je torej zavezo dala za ukrepe, ki jih je del že uveljavljal brez nje.
 
 ## Popravek
 

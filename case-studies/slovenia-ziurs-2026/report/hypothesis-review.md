@@ -18,7 +18,7 @@ Constitutional Court's separate opinions on the post-referendum bar; no verdict 
 | **H1** (no long-term breakthrough) | undecided: "breakthrough" has no measurable definition; the modelled GDP effects are small and widely uncertain |
 | **H7** (small-change principles partly transferable) | supported with explicit limits |
 | **H10** (stability and predictability as development factors) | supported by expert assessment, not by causal evidence |
-| **H5** (resembles a political programme) | partly supported: the two costliest measures are in the coalition agreement in general form, several others are not |
+| **H5** (resembles a political programme) | partly supported: of 13 groups of measures, four are named in the coalition agreement (with other parameters), four appear only as a direction and five are absent |
 | **H8** (precedent) | not testable yet |
 | **H9** (personal gain is a poor welfare measure) | a conceptual claim that the evidence can illustrate but not settle |
 
@@ -155,13 +155,14 @@ porazdelitve; o tem cilju brez števil upravičencev ni mogoče odločiti.
 **Proti.** Zakon vsebuje tudi podrobne sistemske rešitve, npr. dvojni status in 119.a ZDR-1, ki so
 več kot programska napoved.
 
-**Primerjava s koalicijsko pogodbo** ([`coalition-agreement.md`](../evidence/coalition-agreement.md)): kapica,
-normiranci, dohodnina od dolgoročnega najema, ukinitev prispevka za DO za upokojence, sobivanje javnega in
-zasebnega zdravstva ter hkratno prejemanje pokojnine in plače (kot usmeritev, brez višine) so v pogodbi.
-Znižanje DDV, prenehanje pogodbe o zaposlitvi po samem zakonu, znižana osnova za samozaposlene, ZGos-1 in
-regresni zahtevki v njej niso najdeni.
+**Primerjava s koalicijsko pogodbo** ([`coalition-agreement.md`](../evidence/coalition-agreement.md), branje
+celotne pogodbe po 13 skupinah ukrepov): izrecno so v pogodbi kapica, normiranci, dohodnina od dolgoročnega
+najema in prispevek za DO (ukinitev za upokojence in odprava dvojnega plačevanja), a z drugimi parametri ali
+pogoji. Kot smer so v njej pokojnina ob delu, zdravstvo, znižana osnova za samozaposlene in popoldanski s.p.
+(z drugačno zasnovo). Ni je o 119.a ZDR-1, obeh znižanjih DDV, regresnih zahtevkih in ZGos-1. Pogodba
+zahteva, da ukrepi, ki zmanjšujejo prihodke, ne ogrožajo fiskalne vzdržnosti; ZIURS vira za izpad ne določa.
 
-**Negotovost.** Primerjava je iskanje po ključnih besedah. Lastni sklep: zakon je deloma programski (ukrepi
+**Negotovost.** Primerjava je z besedilom pogodbe, ne z volilnimi programi strank. Lastni sklep: zakon je deloma programski (ukrepi
 pogodbe, sprejeti pred oblikovanjem vlade, med njimi oba po oceni Fiskalnega sveta največja po strošku, a s
 parametri, ki jih pogodba ne določa), deloma pa vsebuje ukrepe, ki jih pogodba ne omenja. H5 je zato podprta
 le deloma. Prva različica je pokojnino ob delu napačno štela med ukrepe, ki jih v pogodbi ni (neodvisni
@@ -303,7 +304,7 @@ ki jih predlaga izvršilna oblast ([`international-assessments.md`](../evidence/
 
 ## Kaj manjka za trdnejše sklepe
 
-- Primerjava s koalicijsko pogodbo je le po ključnih besedah (H5).
+- Primerjava z volilnimi programi koalicijskih strank (H5); s koalicijsko pogodbo je narejena po ukrepih.
 - Širše neposredno gradivo delodajalskih organizacij (zajeti sta skupna izjava petih organizacij in
   pismo ZDS, sicer novinarsko poročilo) in stališča ekonomistov,
   naklonjenih davčnim razbremenitvam.
