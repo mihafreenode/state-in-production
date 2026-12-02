@@ -18,7 +18,7 @@ Constitutional Court's separate opinions on the post-referendum bar; no verdict 
 | **H1** (no long-term breakthrough) | undecided: "breakthrough" has no measurable definition; the modelled GDP effects are small and widely uncertain |
 | **H7** (small-change principles partly transferable) | supported with explicit limits |
 | **H10** (stability and predictability as development factors) | supported by expert assessment, not by causal evidence |
-| **H5** (resembles a political programme) | partly supported: of 13 groups of measures, four are named in the coalition agreement (with other parameters), four appear only as a direction and five are absent |
+| **H5** (resembles a political programme) | partly supported, strengthened: the coalition agreement names four of 13 groups of measures; the parties' own programmes supply most of the rest and the exact parameters (cap, lump-sum thresholds, rental rate, food list); 119.a, the ZZZS recovery claims and the energy VAT option have no programme source |
 | **H8** (precedent) | not testable yet; among 28 intervention laws of terms VI to X, ZIURS is the only members' bill adopted, the only one under the regular procedure and the only one with a referendum |
 | **H9** (personal gain is a poor welfare measure) | a conceptual claim that the evidence can illustrate but not settle |
 
@@ -162,10 +162,18 @@ pogoji. Kot smer so v njej pokojnina ob delu, zdravstvo, znižana osnova za samo
 (z drugačno zasnovo). Ni je o 119.a ZDR-1, obeh znižanjih DDV, regresnih zahtevkih in ZGos-1. Pogodba
 zahteva, da ukrepi, ki zmanjšujejo prihodke, ne ogrožajo fiskalne vzdržnosti; ZIURS vira za izpad ne določa.
 
-**Negotovost.** Primerjava je z besedilom pogodbe, ne z volilnimi programi strank. Lastni sklep: zakon je deloma programski (ukrepi
+**Volilni programi** ([`coalition-agreement.md`](../evidence/coalition-agreement.md), razdelek »Volilni
+programi«): natančni parametri ZIURS so iz strankarskih gradiv (kapica 7.500 EUR in meje za normirance iz
+programa NSi iz decembra 2025, stopnja 15 % za najem iz programa Demokratov), DDV na živila je ponovitev
+predloga NSi ZDDV-1P iz leta 2025 z istimi 15 živili, ukinitev omejitev kratkoročnega oddajanja je obljuba
+SDS. 119.a ZDR-1, regresnih zahtevkov in DDV na energente ni v nobenem zajetem gradivu (DDV na energente ima
+predhodnika v vladnem zakonu iz leta 2022).
+
+**Negotovost.** Programi SLS in FOKUS niso zajeti ločeno; program SDS je zajet le kot povzetek predstavitev.
+Lastni sklep: zakon je deloma programski (ukrepi
 pogodbe, sprejeti pred oblikovanjem vlade, med njimi oba po oceni Fiskalnega sveta največja po strošku, a s
 parametri, ki jih pogodba ne določa), deloma pa vsebuje ukrepe, ki jih pogodba ne omenja. H5 je zato podprta
-le deloma. Prva različica je pokojnino ob delu napačno štela med ukrepe, ki jih v pogodbi ni (neodvisni
+deloma; strankarski programi jo krepijo, ker pokažejo izvor večine ukrepov in njihovih parametrov. Prva različica je pokojnino ob delu napačno štela med ukrepe, ki jih v pogodbi ni (neodvisni
 pregled Gemini, P1-1).
 
 ## H6: združevanje heterogenih sprememb ustvarja dodatna institucionalna in operativna tveganja
@@ -316,7 +324,8 @@ ki jih predlaga izvršilna oblast ([`international-assessments.md`](../evidence/
 
 ## Kaj manjka za trdnejše sklepe
 
-- Primerjava z volilnimi programi koalicijskih strank (H5); s koalicijsko pogodbo je narejena po ukrepih.
+- Ločena programa SLS in FOKUS ter celoten volilni program SDS (H5); primerjava s pogodbo in zajetimi
+  strankarskimi gradivi je narejena.
 - Stališča ekonomistov, naklonjenih davčnim razbremenitvam, so zajeta le v eni izjavi (Masten); gradivo
   delodajalskih organizacij je zajeto (skupna izjava, pismo ZDS, stališča GZS in Gospodarskega kroga).
 - Celovita analiza porazdelitve učinkov po gospodinjstvih; narejena sta scenarija za DDV na hrano in na energente, za

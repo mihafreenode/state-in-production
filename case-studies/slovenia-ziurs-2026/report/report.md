@@ -79,7 +79,7 @@ pregledal agentni adversarialni pregled dokazov ([`../evidence/reviews/2026-11-3
 **Omejitve.** Raziskavo izvajajo AI agenti brez pravnega in ekonomskega strokovnega pregleda človeka.
 Viri so večinoma uradni dokumenti in javni podatki. Stanje dokazov:
 - ni zajeto: morebitne poznejše objave IMF;
-- zajeto in uporabljeno z omejitvami: koalicijska pogodba (primerjava po ukrepih, ne z volilnimi programi); Poslovnik DZ
+- zajeto in uporabljeno z omejitvami: koalicijska pogodba in gradiva koalicijskih strank (primerjava po ukrepih; SLS in FOKUS nista zajeti ločeno); Poslovnik DZ
   (neuradno prečiščeno besedilo); stališče delodajalskih organizacij (novinarsko poročilo o konferenci 5. 11. 2026 ter skupna izjava petih
   organizacij in pismo ZDS, zajeta s kampanjskim gradivom);
 - analizirano le delno: porazdelitev (scenarij za DDV na hrano; za druge ukrepe le, kdo je upravičen),
@@ -504,7 +504,7 @@ Pregled je v [`hypothesis-review.md`](hypothesis-review.md) (rezultat E). Na kra
 | H2, H4, H6, H7 | večinoma podprte, z mejami |
 | H1, H3 | neodločeni: modelirani učinki na BDP so majhni in negotovi, samofinanciranja ni v nobeni simulaciji; merila za »preboj« in primerjave z alternativami ni |
 | H10 | podprta kot strokovna ocena |
-| H5 | deloma podprta: od 13 skupin ukrepov so štiri v koalicijski pogodbi izrecno (z drugimi parametri), štiri kot smer, pet jih ni; kapica je izrecno, pokojnina ob delu kot smer |
+| H5 | deloma podprta in okrepljena: od 13 skupin ukrepov so štiri v koalicijski pogodbi izrecno, štiri kot smer; strankarski programi dajo večino drugih in natančne parametre (kapica 7.500 EUR in normiranci iz programa NSi, najem 15 % Demokratov, živila iz predloga NSi ZDDV-1P, ZGos-1 SDS); brez programskega vira so 119.a, regresni zahtevki in DDV na energente |
 | H8 | še ni preizkusljiva; med 28 interventnimi zakoni mandatov VI–X je ZIURS edini sprejeti poslanski predlog, edini po rednem postopku in edini z referendumom, torej nova oblika, še ne precedens |
 | H9 | konceptualna |
 

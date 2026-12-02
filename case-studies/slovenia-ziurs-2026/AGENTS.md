@@ -65,7 +65,7 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
 
 ## Status, 30 November 2026
 
-- 298 sources captured (2 December 2026; 285 on 30 November) (127 at the first layer; 132 public): the complete National Assembly file (EPA 15-X), Official Gazette
+- 303 sources captured (2 December 2026; 285 on 30 November) (127 at the first layer; 132 public): the complete National Assembly file (EPA 15-X), Official Gazette
   items (including the official consolidated ZPIZ-2 and ZPIZ-2O), the Constitutional Court decision, Fiscal Council analyses. `sources/README.md`
   lists what is still missing.
 - The adopted text is indexed article by article in `evidence/`. Its README lists five
@@ -190,8 +190,11 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   5 absent); an energy VAT distribution scenario from Eurostat HBS 2020. The owner then approved adding the
   DZ open data for terms VI-IX (about 78 MB, public): `analysis/intervention-laws.mjs` compares ZIURS with
   28 intervention laws of terms VI-X (only members' bill adopted, only one under the regular procedure,
-  only one with a referendum stage; `evidence/timeline.md`). Not done: breadth (acts amended) is not in
-  the open data; electoral programmes; microdata for the other measures.
+  only one with a referendum stage; `evidence/timeline.md`). Coalition parties' programmes captured the
+  same day (SDS convention summary, NSi tax programme and bill ZDDV-1P, Demokrati economy page): they supply
+  most ZIURS measures and their exact parameters; 119.a, the ZZZS recovery claims and the energy VAT option
+  have no programme source (`evidence/coalition-agreement.md`). Not done: breadth (acts amended) is not in
+  the open data; separate SLS and FOKUS programmes; microdata for the other measures.
 - semantic-core re-pinned to 655e82e (PR #3) on 1 December 2026. `P-PRAG-SPREMENJEN` in
   `model/participants-inquiry.json` is now an analyst conclusion (`analyses`, answer qualified
   `ANALYST_INFERENCE`), corrected to say the two thresholds govern different payments;

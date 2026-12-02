@@ -33,6 +33,13 @@ measures:
 Even the named measures differ in parameters or conditions. The agreement also commits the coalition to
 measures that do not endanger fiscal sustainability; ZIURS sets no source for its revenue loss.
 
+The parties' own programmes, read on 2 December 2026, fill most of the gaps. The NSi programme of
+December 2025 has the cap at EUR 7,500 and the lump-sum thresholds exactly as adopted. NSi's 2025 bill
+(ZDDV-1P) proposed the same 15 foods at 5 %, and the Demokrati programme has the 15 % rental rate. SDS
+promised to repeal the short-term letting limits at once. Article 119.a, the ZZZS recovery claims and the
+energy VAT option appear in no captured programme; the energy option has a precedent in a 2022
+Government act.
+
 Stanje: 30. 11. 2026. Vir je kopija pogodbe na gov.si (`kp26-koalicijska-pogodba`, Word; zasebni korpus,
 ker pogoji ponovne uporabe niso prebrani). Besedilo je izluščeno iz datoteke Word, ne prepoznano. Mesta so
 zaporedne številke odstavkov v izluščenem besedilu, ki ga da `unzip -p kp26-koalicijska-pogodba.docx
@@ -120,6 +127,50 @@ Branje je pokazalo še dve stvari, ki ju iskanje ni:
   novih davkov ne uvaja razen ob »sočasni razbremenitvi« drugje (odst. 39). Lasten sklep: ZIURS je bil
   sprejet pred pogodbo, a vir za nadomestitev izpada ni določen ([`fiscal-estimates.md`](fiscal-estimates.md));
   koalicija si je torej zavezo dala za ukrepe, ki jih je del že uveljavljal brez nje.
+
+## Volilni programi strank in predhodni predlogi (2. 12. 2026)
+
+Zajeto (zasebni korpus, razen predloga zakona in odprtih podatkov DZ):
+- SDS: povzetek programskih predstavitev na predvolilni konvenciji 21. 2. 2026
+  (`party-sds-2026-programske-predstavitve`); enotnega programa za volitve 2026 stranka na svoji strani ne objavlja;
+- NSi (na skupni listi s SLS in FOKUS): »NSi akcija za konkurenčne in razumne davke«, december 2025
+  (`party-nsi-2025-12-akcija-davki`), po navedbi stranke nosilni steber volilnega programa; strani 9, 13 in
+  14 preverjene ob sliki. Akcijski načrt liste 2026–2030 ni več dosegljiv (stran skupajvakcijo.si zdaj nosi
+  drugo vsebino);
+- NSi: predlog ZDDV-1P (EPA 2412-IX, vložen 1. 10. 2025, prvopodpisani Janez Cigler Kralj, eden od
+  predlagateljev ZIURS; da je predlog NSi, pove stranka v odgovoru za MMC RTV SLO 11. 3. 2026,
+  `news-rtv-775888-stranke-hrana`; `dz-2412ix-osnovno-besedilo`, besedilo členov na str. 9 preverjeno ob sliki); po
+  odprtih podatkih DZ se je postopek končal v drugi obravnavi brez sprejetja (`dz-opendata-pz9-20261202`);
+- Demokrati: programska stran »Gospodarstvo in davki« (`party-demokrati-program-gospodarstvo`).
+
+Programov SLS in FOKUS ločeno nismo zajeli. Odsotnost pomeni »ni v zajetih besedilih«.
+
+| skupina ukrepov ZIURS | koalicijska pogodba | SDS | NSi | Demokrati |
+| --- | --- | --- | --- | --- |
+| kapica | 2,5- do 3-kratnik povprečne plače | »razvojna kapica za pokojninsko zavarovanje« (le pokojninsko) | zgornja meja »na mesečni ravni je najmanj 7500 EUR bruto« (str. 9) | razvojna kapica, brez zneska |
+| normiranci | smer | »ponovno ... enostaven sistem za normirance« in višji prihodkovni prag | 80 % do 100.000, 70 % do 120.000, 40 % do 150.000 EUR (str. 13); **enako kot ZIURS** | normirani popoldanski s.p. za študente in upokojence |
+| popoldanski s.p. | drugačna zasnova | – | 80 % do 50.000, 70 % do 70.000 EUR in odprava dvojnega plačevanja prispevkov za zdravstveno in pokojninsko zavarovanje (str. 14); **meje enake kot ZIURS**, prispevki ne (ZIURS ukine le prispevek za DO) | – |
+| dohodnina od najema | izrecno | nižja stopnja za dolgoročno oddajo | – | »s 25 % na 15 %«; **enako kot ZIURS** |
+| pokojnina ob delu | smer | »daljšo delovno aktivnost tistih, ki bodo že izpolnili pogoje za upokojitev« | – | – |
+| znižana osnova (145.a ZPIZ-2) | ni | pavšal za obrtnike in kmete do 100.000 EUR prometa (drug ukrep) | – | – |
+| prispevek za DO | izrecno | za upokojence ukiniti; kjer se podvaja, »prepolovili«; drugim zamrzniti do začetka storitev | odprava dvojnega plačevanja (za ZZ in PIZ, ne DO) | – |
+| 119.a ZDR-1 | ni | – | – | – |
+| DDV na osnovna živila | ni | – | predlog ZDDV-1P: 5 % za istih 15 živil kot v predlogu ZIURS (ZIURS je med postopkom dodal izdelke za posebne prehranske potrebe in »pšenično belo moko« spremenil v »pšenično moko«) | – |
+| DDV na energente | ni | – | – | – |
+| zdravstvo | smer | v čakalne vrste vključiti »vse licencirane izvajalce« | – | zasebni izvajalci v javni mreži pod enotnimi pogoji |
+| regresni zahtevki ZZZS | ni | – | – | – |
+| ZGos-1 | ni | omejitve kratkoročnega oddajanja »po volitvah bomo takoj razveljavili« | – | – |
+
+Kaj to pomeni (lastni sklep):
+- Od petih skupin, ki jih v koalicijski pogodbi ni, sta dve v gradivu posameznih strank: DDV na živila
+  (NSi, kot vložen predlog zakona z enakim seznamom) in ZGos-1 (SDS). DDV na energente ima predhodnika v
+  vladnem ZNUDDVE iz leta 2022 (EPA 0197-IX, nujni postopek; le naslov v odprtih podatkih), ne v zajetih
+  programih. 119.a ZDR-1 in regresnih zahtevkov ni v nobenem zajetem besedilu.
+- Natančni parametri ZIURS izvirajo iz strankarskih gradiv, ne iz pogodbe: znesek kapice 7.500 EUR in
+  meje pri normirancih iz programa NSi, stopnja 15 % za najem iz programa Demokratov.
+- ZIURS je torej v veliki meri sestavljen iz programskih predlogov posameznih koalicijskih strank. To
+  krepi H5: zakon je po izvoru zbirka strankarskih zavez, ne ena sistemska reforma. Dva ukrepa z
+  delovnopravnim in zdravstvenim učinkom (119.a, regresni zahtevki) v zajetih programih nimata predhodnika.
 
 ## Popravek
 
