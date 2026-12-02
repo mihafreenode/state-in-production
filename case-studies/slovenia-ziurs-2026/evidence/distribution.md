@@ -3,7 +3,8 @@
 **English abstract.** A first distributional reading of the main measures (assignment, section 8),
 limited to what data allow.
 
-Lower VAT on food is the one measure we can put in a scenario by income. Using SURS household
+Lower VAT on food, and since 2 December 2026 the optional lower VAT on energy, can be put in a scenario
+by income. Using SURS household
 budget data for 2022, and assuming that the foods listed in ZIURS are the same share of food spending
 in every quintile and that the cut passes fully into prices:
 - in euros, the richest fifth of households would gain about twice as much as the poorest fifth,
@@ -11,7 +12,9 @@ in every quintile and that the cut passes fully into prices:
 - as a share of total spending, the poorest fifth would gain most.
 
 Under these assumptions both the Government's objection (higher spenders gain more) and the
-proposers' claim (it relieves lower incomes) hold, each by a different measure. The data do not test
+proposers' claim (it relieves lower incomes) hold, each by a different measure. Eurostat's 2020 survey
+gives the same pattern for energy (electricity, gas and other fuels): in absolute terms the richest fifth
+gains most, relative to spending the poorest, and the relative gap is wider than for food. The data do not test
 the assumptions; the indices are a scenario, not measured incidence.
 
 For the other measures we can say who is eligible, not how much each household gains:
@@ -54,6 +57,39 @@ pokaže v evrih, hkrati pa je razbremenitev glede na porabo največja pri gospod
 dohodki. Lastni sklep, pogojen s predpostavkami: ukrep bi bil v evrih regresiven, glede na porabo
 progresiven. Indeksi so scenarij, ne izmerjena incidenca (neodvisni pregled Codex, R5). Kateri pogled je pomembnejši, je vrednostno vprašanje.
 
+## DDV na energente (dodano 2. 12. 2026)
+
+Izračun: [`../analysis/energy-vat-distribution.mjs`](../analysis/energy-vat-distribution.mjs) →
+[`../data/derived/energy-vat-distribution.csv`](../data/derived/energy-vat-distribution.csv). Vira: Eurostat,
+anketa o porabi v gospodinjstvih, zadnji val za Slovenijo 2020 (`eurostat-hbs-str-t223-si-cp045`, delež
+skupine COICOP CP045 »električna energija, plin in druga goriva« v izdatkih po dohodkovnih kvintilih, v
+promilih; `eurostat-hbs-exp-t133-si-2020`, povprečni izdatki na gospodinjstvo v SKM). Izpeljava je naša.
+
+| dohodkovni kvintil | delež CP045 v izdatkih (‰) | izdatki za CP045 na gospodinjstvo (SKM) | indeks absolutne koristi | indeks relativne koristi |
+| --- | ---: | ---: | ---: | ---: |
+| 1. (najnižji) | 96 | 1.275 | 0,74 | 1,34 |
+| 2. | 81 | 1.544 | 0,90 | 1,13 |
+| 3. | 70 | 1.783 | 1,03 | 0,98 |
+| 4. | 59 | 1.844 | 1,07 | 0,82 |
+| 5. (najvišji) | 52 | 2.169 | 1,26 | 0,73 |
+
+Indeksa sta glede na neuteženo povprečje petih kvintilov (Eurostat skupnega deleža v tej tabeli ne
+objavlja), zato nista neposredno primerljiva z indeksi pri hrani, ki so glede na vsa gospodinjstva.
+
+Predpostavke:
+- ZIURS (40. člen) vladi dovoli, da za največ devet mesecev zniža DDV na električno energijo, zemeljski
+  plin, daljinsko ogrevanje in drva; ali bo to storila, ni znano. Scenarij predpostavlja, da ga;
+- CP045 vsebuje tudi kurilno olje in druga trdna goriva, ki jih znižanje ne zajema; delež zajetih
+  energentov je predpostavljeno enak v vseh kvintilih. Ta predpostavka je šibkejša kot pri hrani, ker se
+  način ogrevanja med gospodinjstvi razlikuje (npr. drva ali kurilno olje na podeželju);
+- znižanje se v celoti prenese v cene, pri regulirani ceni tudi prek regulacije;
+- velja struktura porabe iz leta 2020; SKM se v isti državi izničijo, zato so izidi indeksi, ne evri.
+
+Lasten sklep, pogojen s predpostavkami: vzorec je enak kot pri hrani. V absolutnem znesku bi največ
+pridobila gospodinjstva z najvišjimi dohodki (indeks 1,26 proti 0,74), glede na porabo pa gospodinjstva z
+najnižjimi (1,34 proti 0,73). Pri energentih je razlika v relativni koristi med skrajnima kvintiloma
+večja kot pri hrani. Indeksi so scenarij, ne izmerjena incidenca.
+
 ## Drugi ukrepi: kdo je upravičen
 
 | ukrep | kdo je upravičen | kaj vemo o porazdelitvi |
@@ -63,7 +99,7 @@ progresiven. Indeksi so scenarij, ne izmerjena incidenca (neodvisni pregled Code
 | prenehanje pogodbe po samem zakonu | delavci s pogodbo o zaposlitvi ob izpolnitvi pogojev | prizadene starejše delavce, ki delodajalcu ne predlagajo nadaljevanja ali jim ta ne ugodi |
 | normiranci in najem | samostojni podjetniki z normiranimi odhodki, najemodajalci | porazdelitve po dohodku nismo našli |
 | znižana osnova (145.a ZPIZ-2) | samozaposleni in kmetje s prihodki do minimalne plače | korist je pri nižjih prihodkih; nižja osnova pomeni tudi nižje pravice |
-| ukinitev prispevka za DO od pokojnin | vsi uživalci pokojnin | porazdelitve po višini pokojnin nismo izračunali |
+| ukinitev prispevka za DO od pokojnin | vsi uživalci pokojnin | prispevek je bil 1 % od pokojnine (po obrazložitvi predloga; `change-manifest.csv`, vrstica 22), zato je korist v evrih sorazmerna pokojnini, kot delež pokojnine pa enaka za vse; porazdelitve pokojnin po višini nismo zajeli |
 
 ## Kdo plača
 
@@ -75,7 +111,8 @@ bo ostalo, ko bo strošek pokrit.
 
 ## Česa ne vemo
 
-- Porazdelitve po gospodinjstvih za druge ukrepe. Potrebni bi bili mikropodatki in mikrosimulacijski
-  model.
+- Porazdelitve po gospodinjstvih za druge ukrepe (kapica, pokojnina ob delu, normiranci, najem, znižana
+  osnova). Potrebni bi bili mikropodatki in mikrosimulacijski model. Za DDV na hrano in energente sta
+  narejena scenarija; za prispevek za DO od pokojnin velja sorazmernost iz zakona.
 - Medgeneracijske porazdelitve dolga.
 - Kolikšen delež znižanja DDV se res prenese v cene.

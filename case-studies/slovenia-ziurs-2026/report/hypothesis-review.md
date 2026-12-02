@@ -278,14 +278,19 @@ Pri ZIURS:
   Vesne in Svobode k 22. členu je bil zavrnjen s 29 glasovi proti 47, izjave predlagateljev o kritju
   iskanje po zapisu seje ne najde. Po prvem odstavku 58. člena ZDOsk-1 državni proračun krije
   primanjkljaj tega zavarovanja do 190 mio EUR letno; koliko tega okvira je že porabljenega, je odprto.
-  Kako je izpad pokrit, ostaja odprto (`Q-DOSK-KRITJE`;
-  [`participants-objections.md`](../evidence/participants-objections.md)).
+  Po navedbah ZZZS decembra 2026 je izpad v blagajni za DO 98 mio EUR letno (74 zaradi upokojencev) in ga
+  kratkoročno krije presežek, prenesen v leto 2027; trajnega vira zakon ne določa. Nižji prihodki iz
+  prispevkov otežijo pogoj, pod katerim lahko vlada odloži lastno udeležbo uporabnikov (10 oziroma 20 %),
+  ki se po 150. členu ZDOsk-1 začne 1. 1. 2028 (pravna vez, lastni sklep; ne napoved). Korist upokojencev
+  danes je tako lahko povezana z doplačili uporabnikov oskrbe pozneje (`Q-DOSK-KRITJE` ostaja odprt za čas
+  po porabi presežka; [`participants-objections.md`](../evidence/participants-objections.md)).
 
 **Proti.** Večja gospodarska dinamika lahko dolgoročno izboljša javne storitve. Modeli Fiskalnega
 sveta kažejo pozitiven, a majhen učinek na BDP.
 
-**Negotovost.** Hipoteza je konceptualna. Porazdelitev je analizirana le kot scenarij za DDV na hrano
-([`distribution.md`](../evidence/distribution.md)); celovite analize po gospodinjstvih ni. Lastni sklep: dokazi ponazarjajo napetost med osebno koristjo in javnimi viri, ne
+**Negotovost.** Hipoteza je konceptualna. Porazdelitev je analizirana le kot scenarija za DDV na hrano in
+na energente ([`distribution.md`](../evidence/distribution.md)); obe kažeta v evrih več za bogatejše, glede
+na porabo več za revnejše. Celovite analize po gospodinjstvih ni. Lastni sklep: dokazi ponazarjajo napetost med osebno koristjo in javnimi viri, ne
 odločijo pa o njej.
 
 ## H10: stabilnost institucij, predvidljivost in kakovost upravljanja sprememb so samostojni razvojni dejavniki
@@ -305,11 +310,13 @@ ki jih predlaga izvršilna oblast ([`international-assessments.md`](../evidence/
 ## Kaj manjka za trdnejše sklepe
 
 - Primerjava z volilnimi programi koalicijskih strank (H5); s koalicijsko pogodbo je narejena po ukrepih.
-- Širše neposredno gradivo delodajalskih organizacij (zajeti sta skupna izjava petih organizacij in
-  pismo ZDS, sicer novinarsko poročilo) in stališča ekonomistov,
-  naklonjenih davčnim razbremenitvam.
-- Morebitne poznejše objave IMF (H3); viri OECD, Komisije (tudi jesensko mnenje 2026), IMF in Banke Slovenije so zajeti.
-- Celovita analiza porazdelitve učinkov po gospodinjstvih; narejen je le scenarij za DDV na hrano (H9).
+- Stališča ekonomistov, naklonjenih davčnim razbremenitvam, so zajeta le v eni izjavi (Masten); gradivo
+  delodajalskih organizacij je zajeto (skupna izjava, pismo ZDS, stališča GZS in Gospodarskega kroga).
+- Celovita analiza porazdelitve učinkov po gospodinjstvih; narejena sta scenarija za DDV na hrano in na energente, za
+  druge ukrepe so potrebni mikropodatki (H9).
 - Primerjava z drugimi omnibus zakoni (H6, H8).
 - Pravna presoja učinka napak v sklicih (H6) in prenosljivosti odločbe U-I-146/12 na 119.a ZDR-1.
-- Zapisnik ESS z 17. 4. 2026 (H8) in podatek, kako je pokrit izpad pri dolgotrajni oskrbi (H9).
+- Zapisnik ESS z 17. 4. 2026 (H8); objavljen je le uradni povzetek seje.
+- Kako bo izpad pri dolgotrajni oskrbi pokrit po porabi presežka in ali bo vlada odložila lastno udeležbo
+  (H9); odgovor bosta dala finančni načrt ZZZS za 2027 in sklep vlade po 150. členu ZDOsk-1.
+- Morebitne poznejše objave IMF (H3): naslednja sklepna izjava bo po misiji januarja 2027.
