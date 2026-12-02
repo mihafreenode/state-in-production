@@ -181,7 +181,9 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   documents were checked against their Slovenian text and corrected (`c2a880f`), and the independent
   review of version 5 (candidate c2a880f) was prepared in `docs/reviews/ziurs-research-v5/` (brief and
   identical prompt for Codex and Gemini). The owner first chose both, then one review on 2 December 2026
-  (no Gemini quota): only Codex reviewed v5 (`docs/reviews/ziurs-research-v5/codex/`). Next: the referendum result (6 December). 4za.si became reachable later on 1 December 2026 and was
+  (no Gemini quota): only Codex reviewed v5 (no P1, 9 new findings and the rest of v4 N7, all held), corrected in commits
+  8711f6a to f4e11e3 with a response table in `docs/reviews/ziurs-research-v5/response.md`; no hypothesis
+  verdict changed. Next: the referendum result (6 December). 4za.si became reachable later on 1 December 2026 and was
   captured (SDS named as sponsor; 12 claim rows from its section on the act, one contradicted after review v5; two rows
   from its consultative-referendum section were removed after review v4: `evidence/supporters-material.md`).
 - Gaps from `report/hypothesis-review.md` ("Kaj manjka") worked on 2 December 2026: the ESS's own summary
