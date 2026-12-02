@@ -2,7 +2,7 @@
 
 **English abstract.** This folder prepares the fifth independent review of the ZIURS case study. The
 candidate is commit `c2a880f35e2b9cdeef268ba2f6d0e469ed16d3eb` on `main`. The brief and the prompt are
-the same for Codex and Gemini; the owner chose both reviewers.
+the same for Codex and Gemini; the owner first chose both reviewers, then only Codex (no Gemini quota).
 
 Version 5 differs from version 4 (`59ae89c`) in three ways:
 - it answers the findings of the fourth review (Codex only)
