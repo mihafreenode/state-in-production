@@ -70,7 +70,11 @@ povzema z lastnimi besedami in kratkimi navedki.
   razbremenitev plač.
 - **Interesna skupina delodajalcev Državnega sveta** podpira zakon v celoti
   (`ds-2026-25izr-stalisce-isdelodajalcev`).
-- **Zdravniške organizacije** podpirajo odpravo delov ZZDej-N in daljša prehodna obdobja.
+- **Zdravniške organizacije** podpirajo odpravo delov ZZDej-N in daljša prehodna obdobja. Koordinacija
+  zdravniških organizacij (Zdravniška zbornica, Fides, Slovensko zdravniško društvo, združenje zasebnih
+  zdravnikov) je septembra 2026 zapisala, da zakon »ni zdravstvena reforma«, do drugih delov se ne
+  opredeljuje, in opozorila, da bi zavrnitev po 25. členu ZRLI za leto dni lahko onemogočila tudi te
+  spremembe (`news-rtv-794160-zdravniki`; o obsegu prepovedi gl. [`constitutional-court.md`](constitutional-court.md)).
 - **Kmetijsko gozdarska zbornica** podpira ukrepe za kmete.
 - **Združenje sobodajalcev** si moratorij ZGos-1 pripisuje kot lastno pobudo. V gradivu za izredno sejo
   Državnega sveta (18. 5. 2026) podpira tudi odpravo 60-dnevne omejitve, ureditev normirancev in
@@ -128,7 +132,8 @@ nastal na pobudo KZO.
 
 - Register zajema samo dokumente v spisu DZ in na straneh Državnega sveta ter spodnja stališča
   gospodarskih organizacij. Gradiva referendumske kampanje so v [`supporters-material.md`](supporters-material.md)
-  in [`opponents-material.md`](opponents-material.md); drugi javni odzivi in mediji niso zajeti.
+  in [`opponents-material.md`](opponents-material.md); drugi javni odzivi niso zajeti, mediji le izbrano
+  (razdelek »Iz arhiva RTV o referendumu«).
 - Prilogi k pozivu sobodajalcev na strani Državnega sveta sta zajeti 1. 12. 2026 (zasebni korpus).
 - Tri vrstice (Slovenski razvojni svet, dokumenta, ki ZIURS ne omenjata) niso preverjene ob sliki;
   ostale so bile preverjene 1. 12. 2026. Te tri nimajo številk; stanje je označeno v CSV.
@@ -189,3 +194,22 @@ načrta, ki bi pokril celoten zakon, ne predstavi nobeden. To so njihova stališ
 koliko bi taki viri prinesli. Ekonomistova zadržanost do znižanja DDV na hrani se ujema s priporočili OECD in IMF
 ([`international-assessments.md`](international-assessments.md)). Zajeta je le ena izjava ekonomista;
 to ni pregled stroke.
+
+## Iz arhiva RTV o referendumu (dopolnitev 2. 12. 2026)
+
+Arhiv MMC RTV SLO o referendumu (73 člankov do 2. 12. 2026, brez klepetov, ki so v
+[`campaign-chats.md`](campaign-chats.md)) je bil pregledan za gradivo, ki registru doda nekaj novega.
+Zajetih je devet člankov (zasebni korpus); vneseni so v [`fiscal-estimates.md`](fiscal-estimates.md),
+[`distribution.md`](distribution.md), [`constitutional-court.md`](constitutional-court.md),
+[`government-objections.md`](government-objections.md) (regresni zahtevki, z odločbo U-I-181/16, ki jo je
+razkril eden od člankov) in tukaj. Večina drugih člankov poroča o stališčih strank, sindikatov in
+organizatorjev, ki so v registru že iz njihovih lastnih gradiv, ali o volilnih opravilih.
+
+- **Davčni svetovalec o normirancih.** Ivan Kranjec (CMS Slovenija) ocenjuje ureditev za normirance kot
+  »objektivno ugodnejšo« od veljavne; takojšen prihranek naj bi imeli polni normiranci nad 60.000 EUR in
+  popoldanski nad 12.500 EUR prihodkov (`news-rtv-801019-normiranci`; strokovno mnenje). Pragovi in
+  odstotki, ki jih navaja, se ujemajo s popisom (vrstici 2 in 3); njegova primerjalna tabela ni preverjena
+  vrstica za vrstico.
+- **Delodajalci in sindikati o regresnih zahtevkih** so povzeti pri regresnem zahtevku v
+  [`government-objections.md`](government-objections.md).
+- Mediji kot celota niso zajeti; izbor je namenski.

@@ -57,6 +57,20 @@ Predpostavke:
   da se lahko prelije v marže;
 - velja struktura porabe iz leta 2022.
 
+**Kaj je znano o prenosu v cene (2. 12. 2026).** Zajeta so le stališča, ne podatki o cenah:
+- predsednica Trgovinske zbornice je po pogovorih s trgovci zagotovila, da bodo znižanje »dosledno
+  prenesli« v maloprodajne cene; minister za finance je povedal, da ima vlada pripravljen osnutek uredbe, s
+  katero bi cene lahko uredila po zakonodaji o cenah, če trgovci zaveze ne bi držali
+  (`news-rtv-801338-ddv-prenos-trgovci`; osnutek uredbe ni zajet);
+- predsednica hrvaške potrošniške organizacije iz Osijeka trdi, da znižanji DDV na hrano na Hrvaškem
+  (2019, 2022) nista vodili v nižje cene, ekonomist Bogomir Kovač pa, da trgovci sprva znižajo cene in
+  jih pozneje prerazporedijo (`news-rtv-801795-ddv-hrvaska`). Podatkov o hrvaških cenah članek ne navaja;
+  register jih nima.
+
+Lasten sklep: predpostavka popolnega prenosa ostaja predpostavka; zaveza trgovcev in napovedana uredba sta
+nameri, hrvaška izkušnja je v zajetem viru trditev brez podatkov. Kdo bi to lahko ugotovil: SURS (indeksi
+cen po skupinah izdelkov po uveljavitvi) ali študija hrvaških cen.
+
 Vlada ocenjuje razbremenitev na okoli 3 EUR na potrošnika mesečno in navaja, da več pridobijo tisti z
 višjo potrošnjo (`dz-15x-59cf07104085-2`, str. 37). Ob zgornjih predpostavkah se to iz podatkov SURS
 pokaže v evrih, hkrati pa je razbremenitev glede na porabo največja pri gospodinjstvih z najnižjimi

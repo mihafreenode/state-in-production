@@ -139,6 +139,19 @@ ZRLI naložil uskladitev v enem letu (`ul-2013-47-uz90-97-99`, str. 5326, prever
 mnenje podpira ugotovitev, da je obseg vezanosti odprt, in kaže, da ga stroka ne šteje za razrešenega v
 nobeno smer.
 
+**Drugi strokovnjaki (26. 11. 2026).** MMC RTV SLO (`news-rtv-801125-referendum-davki`, zasebni korpus)
+navaja še dva pravnika:
+- Matej Avbelj meni, da se negativen izid referenduma ne more nanašati na davčne določbe zakona, ker o
+  njih ustava referendum vnaprej prepoveduje; Ustavno sodišče po njegovem posledic zavrnitve za
+  nereferendabilne določbe ni presodilo;
+- Jaka Kukavica opozarja, da bi bilo ob zavrnitvi težko ugotoviti, kakšna je bila vsebinska odločitev
+  volivcev (na primeru DDV na hrano našteje več mogočih branj).
+
+Kaučič v istem članku ponovi, da je DZ enoletni rok doslej razlagal kot absolutno prepoved spreminjanja
+zakona in da je ocena pred 13 leti nastala, ko so se zakoni večinoma sprejemali po rednem postopku.
+Lasten sklep: mnenja se razlikujejo tudi glede tega, ali zavrnitev sploh zadene davčne določbe; to krepi
+ugotovitev, da so pravne posledice zavrnitve odprte. Strokovna mnenja, ne odločitev organa.
+
 ## Ali sme izvzeti zakon čakati na neizvzetega (zakona 2a in 2b)
 
 Alternativna arhitektura ([`../report/alternative-architecture.md`](../report/alternative-architecture.md))

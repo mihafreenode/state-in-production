@@ -26,7 +26,8 @@ annual effect at EUR 647 million (0.8 % of GDP), below the Fiscal Council on eve
 table nets static costs against some second-round revenue. A ministry news item gives EUR 848 million
 as the static figure. That does not match the sum of the measures in its own table (EUR 766 million),
 and how it was computed is not explained. The same item cites an IMF figure that is not in the captured
-sources. All figures are model results of their
+sources. The minister said the budget would be revised if the act stands; no costed offsetting measures
+are in any captured document. All figures are model results of their
 authors, not facts. The table lines them up
 but does not reconcile them.
 
@@ -225,6 +226,18 @@ dinamični metodi«, statično pa 848 mio EUR. Navaja tudi, da je IMF učinek oc
 svet pa na 1,1 % BDP, in da bo proračun pokril izpad pokojninske blagajne, ocenjen na 369 mio EUR.
 Ministrstvo je 6. 11. pojasnilo, da se primanjkljaj državnega proračuna med junijem in oktobrom 2026
 nominalno ni povečal (`mf-2026-11-06-pojasnilo`); ZIURS takrat še ni veljal.
+
+Poročilo RTV z iste novinarske konference (`news-rtv-798789-mf-ocena`, zasebni korpus; navedbe, kot jih
+poroča MMC) doda: brez dodatnih ukrepov bi bil primanjkljaj v letu 2027 3,34 % BDP, za znižanje na okoli
+2,9 % bi bilo treba 300 do 350 mio EUR dodatnih ukrepov; proračunska dokumenta za 2027 in 2028 učinkov
+ZIURS ne vsebujeta; če bo zakon potrjen, bo po besedah državne sekretarke »verjetno potreben rebalans«.
+Minister je 13. 11. 2026 na vprašanje, ali bo ob sprejetju zakona rebalans, odgovoril: »Če bo razvojni
+zakon sprejet, bo seveda narejen rebalans proračuna« (`news-rtv-799990-sircelj-rebalans`). Med viri za
+prihranke sta omenjena boljše povezovanje evidenc za socialne transferje, zamik nekaterih investicij v
+zdravstvu in okoli 100 mio EUR pri bolniških odsotnostih (delovna skupina ministrstva za zdravje); za
+dolgotrajno oskrbo naj bi se pripravljali »dodatni ukrepi«, brez podrobnosti. Poročilo RTV ocene IMF ne
+omenja. Lasten sklep: kako bo zakon financiran, vlada napoveduje za rebalans po referendumu; ovrednotenih
+ukrepov ni v nobenem zajetem dokumentu.
 
 Lastni sklepi:
 - Statična ocena 848 mio EUR se ne ujema z vsoto ukrepov v objavljeni tabeli (766 mio EUR); kako je

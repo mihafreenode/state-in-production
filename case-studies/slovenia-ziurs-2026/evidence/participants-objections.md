@@ -105,6 +105,10 @@ trajnega vira zakon ne določa. Nižji prihodki iz prispevkov otežijo pogoj za 
 150. člena ZDOsk-1. To je pravna vez med ZIURS in ZDOsk-1, ne napoved: ali bo vlada lastno udeležbo
 odložila, je odvisno od njenega izračuna prihodkov in odhodkov. `Q-DOSK-KRITJE` ostaja odprt za čas po
 porabi presežka; odgovor bosta dala finančni načrt ZZZS za 2027 in sklep vlade po 150. členu ZDOsk-1.
+Ministrstvo za finance je 2. 11. 2026 povedalo, da se »dodatni ukrepi« pripravljajo tudi na področju
+dolgotrajne oskrbe, brez podrobnosti, in da bo ob potrditvi zakona narejen rebalans
+(`news-rtv-798789-mf-ocena`, `news-rtv-799990-sircelj-rebalans`; [`fiscal-estimates.md`](fiscal-estimates.md)).
+To vprašanja ne zapre.
 
 ## Predlogi ZZZS in sprejeto besedilo
 
