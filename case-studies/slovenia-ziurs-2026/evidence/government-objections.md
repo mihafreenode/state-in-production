@@ -27,7 +27,8 @@ and 32/2026 is a different act, so the error is in the Government's opinion. The
 "damage caused intentionally", which the Government called linguistically wrong, survives, in
 altered form, in the adopted text. In U-I-181/16 (2018) the Constitutional Court held unanimously that
 the previous ZZVZZ recovery rules and article 191 ZPIZ-2 were constitutional; it did not say they were
-required. ZIURS narrows only ZZVZZ (gross negligence, a cap), so after it takes effect ZPIZ could still
+required. ZIURS narrows only ZZVZZ (intent or gross negligence; for omitted safety measures a cap in cases
+of gross negligence, full recovery for intentional damage), so after it takes effect ZPIZ could still
 recover full damages for ordinary negligence and ZZZS could not. Whether the narrowing conflicts with
 point 27 of that decision, and whether the difference is justified, are open legal questions. Four open
 questions remain, each naming who could settle it.
@@ -169,9 +170,11 @@ Kaj to pomeni (lastni sklep):
 - ZIURS spremeni le ZZVZZ. Vzporedni 191. člen ZPIZ-2, ki ga je sodišče presojalo skupaj z ZZVZZ in ju
   štelo za »enaki v bistvenem« (37. točka, str. 13), ostane nespremenjen (`ul-2022-48-zpiz2-upb18`,
   str. 88; tudi v prečiščenem besedilu `pisrs-zpiz2-npb-400298307`; ZIURS in ZPIZ-2O 191. člena ne
-  omenjata). Po uveljavitvi bi za isti škodni dogodek ZPIZ od delodajalca lahko zahteval povrnitev celotne
-  škode ob navadni malomarnosti, ZZZS pa le ob hudi malomarnosti in do 20-kratnika najnižje pokojninske
-  osnove. Razloga za razliko gradivo predlagateljev ne navaja: »191. člen« ni v besedilnem sloju
+  omenjata). Po uveljavitvi bi se ureditvi razlikovali po stopnji krivde: ZPIZ bi od delodajalca lahko
+  zahteval povrnitev celotne škode tudi ob navadni malomarnosti; ZZZS po spremenjenem 86. členu ZZVZZ le ob
+  namenu ali hudi malomarnosti, po 87. členu (opustitev predpisanih ukrepov) pa ob hudi malomarnosti do
+  20-kratnika najnižje pokojninske osnove in ob namenoma povzročeni škodi v celoti (`dz-15x-2839512cd88e-1`,
+  str. 15; o besedilu »nastala namenoma« gl. `Q-NAMENOMA`). Pri navadni malomarnosti ZZZS zahtevka nima več. Razloga za razliko gradivo predlagateljev ne navaja: »191. člen« ni v besedilnem sloju
   sprejetega besedila in ne v prepoznanem besedilu predloga (`data/derived/ocr/dz-15x-232cf9f433bc-1.txt`).
 
 Stališči v kampanji (poročila RTV, zasebni korpus): Delavska svetovalnica in SKEI pravita, da zakon zviša
