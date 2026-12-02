@@ -11,7 +11,8 @@ a cap on the base for social contributions, a full pension for those who keep wo
 qualifying for retirement together with the end of employment by law at that point, lower taxes for
 lump-sum self-employed and rental income, a reduced contribution base for low-income self-employed and
 farmers, the abolition of the long-term care contribution on pensions, lower VAT on food, an option
-for the Government to lower VAT on energy temporarily, changes to the 2025 health reform, and the suspension of a new catering act.
+for the Government to lower VAT on energy temporarily, changes to the 2025 health reform, the suspension of a new catering act and a limit on ZZZS recovery
+claims against employers.
 
 What the research finds:
 - **Structure.** The articles form 11 legally linked clusters. Two reviews covered all 55 pairs of
@@ -25,10 +26,19 @@ What the research finds:
   (1.48 % of GDP), including temporary measures. Growth recovers about a quarter in the short run and
   about half over ten years in its average simulations, with wide model uncertainty. The new
   government's Ministry of Finance puts the annual effect at EUR 647 million (0.8 % of GDP), lower on
-  every measure. The European Commission put the measures adopted on 11 May at 0.5 to 1.0 % of GDP in
+  every measure. The Fiscal Council's president, as reported, said its dynamic result is close in size
+  (EUR 600 to 700 million) but is reached only after a year or two, while the ministry counts it from the
+  first year. The Government announces a budget revision if the act stands, without costed measures. The European Commission put the measures adopted on 11 May at 0.5 to 1.0 % of GDP in
   2026 (it does not name ZIURS; the link is ours) and, in
   November, at around 1.2 % of GDP in 2027, forecasting a 2027 deficit of 4.5 % of GDP with them; the
   estimates differ in method and year.
+- **Long-term care.** ZZZS, as reported by MMC on 2 December 2026, puts the shortfall at EUR 98 million a
+  year and says a surplus carried into 2027 covers it in the short term. Whether that suffices, and what
+  covers it afterwards, is open; by law the state budget covers deficits of this insurance up to EUR 190
+  million a year.
+- **Distribution.** In a scenario, the food VAT cut gives the richest fifth about twice as much in euros
+  as the poorest, and the poorest the most relative to spending. Full pass-through is an upper bound:
+  Croatian, euro-area (IMF) and German evidence shows partial or uneven pass-through.
 - **The cap.** It sits between the 90th and 99th percentile of pay for typical engineers and
   developers, and below the median for chief executives.
 - **Pace of procedure.** The procedure was closer in length to urgent-procedure bills than to regular ones
@@ -50,7 +60,11 @@ What the research finds:
   open legal question.
 - **Defects and gaps.** Several reference errors are confirmed in the texts, most of them left by
   renumbering; their legal effect is not ours to judge. Other possible defects and transitional gaps,
-  some caused by the referendum delay, are our observations, not established defects.
+  some caused by the referendum delay, are our observations, not established defects. The act narrows
+  ZZZS recovery claims against employers but leaves the parallel article 191 of ZPIZ-2 unchanged, although
+  the Constitutional Court reviewed the two together in 2018 (U-I-181/16).
+- **Campaigns.** Both sides' material was checked against the register by the same rules: on the
+  campaign pages 1 of 184 supporters' claim rows and 4 of 380 opponents' rows contradict it.
 
 The engineering lens helps on decision granularity, emergency change and monitoring. It helps less on
 testing and rollback, which have weak legal analogues. The report does not recommend a referendum
@@ -270,7 +284,8 @@ Podrobno v [`../evidence/fiscal-estimates.md`](../evidence/fiscal-estimates.md).
   ministra o statični oceni 848 mio EUR in o oceni IMF z 0,85 % BDP v objavljenih virih nima podlage, ki
   bi jo lahko preverili. Predsednik Fiskalnega sveta je povedal, da je dinamični izračun sveta po velikosti
   blizu (600 do 700 mio EUR), a ga doseže šele postopoma, po letu ali dveh; ministrstvo ga upošteva že v
-  prvem letu ([`../evidence/fiscal-estimates.md`](../evidence/fiscal-estimates.md)).
+  prvem letu ([`../evidence/fiscal-estimates.md`](../evidence/fiscal-estimates.md)). Vlada napoveduje
+  rebalans proračuna, če bo zakon potrjen; ovrednotenih nadomestnih ukrepov ni v nobenem zajetem dokumentu.
 
 Razliko pojasnjujeta predvsem polna pokojnina ob delu, ki je predlagatelji niso ocenili (257 mio EUR),
 in kapica (55,7 / 146 / 265 mio EUR pri predlagateljih, Vladi in Fiskalnem svetu).
@@ -603,8 +618,8 @@ Ostajajo omejitve:
 - vzorec za primerjavo trajanja postopka je majhen;
 - vse ugotovitve o učinkih so ocene, ne opazovanja.
 
-Opravljeni so trije krogi neodvisnega pregleda (Codex in Gemini), vsak z odzivom
-([`../../../docs/reviews/ziurs-research-v3/response.md`](../../../docs/reviews/ziurs-research-v3/response.md)),
+Opravljenih je pet krogov neodvisnega pregleda (prvi trije Codex in Gemini, četrti in peti le Codex), vsak
+z odzivom (zadnji: [`../../../docs/reviews/ziurs-research-v5/response.md`](../../../docs/reviews/ziurs-research-v5/response.md)),
 in kritični pregled ugotovitev z dne 1. 12. 2026
 ([`../evidence/reviews/2026-12-01-adversarial-review.md`](../evidence/reviews/2026-12-01-adversarial-review.md)).
 Pregleda pravnika in ekonomista še ni.

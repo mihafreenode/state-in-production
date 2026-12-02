@@ -6,11 +6,14 @@ what contradicts it, and what remains uncertain. It distinguishes empirical find
 legal findings and our own analytical judgments. On 1 December 2026 it was updated with the confirmed
 reference defects (one warned about by the Government and left uncorrected, and one created when the
 committee responded to a warning by renumbering), the ZUJF precedent, the dispute over
-the Economic and Social Council, how the long-term care shortfall is covered (for now by a ZZZS surplus
-carried into 2027, with no lasting source) and the Constitutional Court's separate opinions on the
-post-referendum bar. On 2 December 2026 it added the coalition parties' own programmes, which strengthen H5
-within its "partly supported" verdict, and a comparison with 28 intervention laws of terms VI to X for H8,
-which stays not testable. No verdict category changed.
+the Economic and Social Council and the Constitutional Court's separate opinions on the post-referendum
+bar. On 2 December 2026 it added the coalition parties' own programmes, which strengthen H5 within its
+"partly supported" verdict, and a comparison with 28 intervention laws of terms VI to X for H8, which stays
+not testable. It also added the ZZZS's account that the EUR 98 million long-term care shortfall is covered
+for now by a surplus carried into 2027, with no lasting source (H9); under H6, the divergence between ZZZS
+and ZPIZ recovery claims against employers (U-I-181/16; article 191 of ZPIZ-2 unchanged); the ESS's
+official summary of 17 April (H8); an energy VAT distribution scenario and the evidence that full VAT
+pass-through is an upper bound (H9). No verdict category changed.
 
 | | verdict |
 | --- | --- |
@@ -113,6 +116,9 @@ drugih povezav med sklopi, je preverjeno le delno. Kot politični paket je lahko
   bruto učinkov ukrepov in na 647 mio EUR (0,8 % BDP) po odštetju nekaterih povratnih učinkov; tudi
   polno pokojnino ob delu (234 mio EUR) oceni nižje kot Fiskalni svet. Metoda in delitev med statičnim
   in dinamičnim učinkom nista enaki kot pri Fiskalnem svetu ([`fiscal-estimates.md`](../evidence/fiscal-estimates.md)).
+  Po besedah predsednika Fiskalnega sveta je dinamični izračun sveta po velikosti blizu (600 do 700 mio
+  EUR), a ga doseže šele po letu ali dveh; razlika je predvsem v času. Vlada napoveduje rebalans,
+  ovrednotenih nadomestnih ukrepov ni.
 
 **Negotovost.** »Nesorazmerno« je vrednostna sodba. Dejstvo je, da noben model Fiskalnega sveta
 ne kaže samofinanciranja. Samofinanciranje pa ni merilo sorazmernosti: tudi upravičen ukrep se
@@ -316,7 +322,7 @@ sveta kažejo pozitiven, a majhen učinek na BDP.
 
 **Negotovost.** Hipoteza je konceptualna. Porazdelitev je analizirana le kot scenarija za DDV na hrano in
 na energente ([`distribution.md`](../evidence/distribution.md)); obe kažeta v evrih več za bogatejše, glede
-na porabo več za revnejše. Celovite analize po gospodinjstvih ni. Lastni sklep: dokazi ponazarjajo napetost med osebno koristjo in javnimi viri, ne
+na porabo več za revnejše. Oba predpostavljata popoln prenos v cene, ki je po tujih dokazih zgornja meja. Celovite analize po gospodinjstvih ni. Lastni sklep: dokazi ponazarjajo napetost med osebno koristjo in javnimi viri, ne
 odločijo pa o njej.
 
 ## H10: stabilnost institucij, predvidljivost in kakovost upravljanja sprememb so samostojni razvojni dejavniki

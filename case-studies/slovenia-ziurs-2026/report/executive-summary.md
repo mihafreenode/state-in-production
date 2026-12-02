@@ -1,6 +1,6 @@
 # ZIURS na kratko: kaj zakon spreminja in kaj nas uči o spreminjanju države
 
-Povzetek raziskave (rezultat B), 30. 11. 2026, dopolnjen 1. 12. 2026. Podrobnosti in viri so v
+Povzetek raziskave (rezultat B), 30. 11. 2026, dopolnjen 1. in 2. 12. 2026. Podrobnosti in viri so v
 [raziskovalnem poročilu](report.md).
 
 **English abstract.** A plain-language summary of the research for readers without a legal, economic or
@@ -9,13 +9,16 @@ technical background:
 - how fast it was adopted, and how little of the Government's and interest groups' objections reached
   the adopted text;
 - what it costs according to the available estimates;
-- whom the contribution cap reaches, who gains from the food VAT cut, and that the long-term care
-  shortfall is, by ZZZS's reported account, covered in the short term by a surplus carried into 2027,
-  while how it will be covered after that is not known;
+- whom the contribution cap reaches, and who gains from the food VAT cut assuming full pass-through,
+  which foreign evidence shows is an upper bound;
+- that the Government announces a budget revision if the act stands, without costed measures;
+- that the long-term care shortfall (EUR 98 million a year by ZZZS's estimate as reported by MMC) is, by
+  ZZZS's account, covered in the short term by a surplus carried into 2027, while whether that suffices
+  and how it will be covered afterwards is not known;
 - that only Government bills must include an impact assessment, so any majority can bypass it through a
   members' bill;
 - why the Constitutional Court allowed a referendum, and what a rejection would mean;
-- which drafting defects the adopted text contains;
+- which drafting defects, and which possible gaps, the adopted text contains;
 - what software engineering can and cannot teach about changing a state that must keep running.
 
 It does not tell readers how to vote.
@@ -84,7 +87,7 @@ sta kapica in polna pokojnina ob delu. Predlagatelji so ocenili manj kot polovic
 za drugo leto, predvsem ker polne pokojnine ob delu niso ovrednotili. Ministrstvo za finance nove vlade
 je novembra 2026 sprejeto besedilo ocenilo na 647 mio EUR letno (0,8 % BDP), po odštetju nekaterih
 povratnih učinkov na prihodke; pri vsakem ukrepu je njegova ocena nižja od ocene Fiskalnega sveta.
-Fiskalni svet podoben znesek doseže šele postopoma, po letu ali dveh.
+Po besedah predsednika Fiskalnega sveta svet podoben znesek doseže šele postopoma, po letu ali dveh.
 Evropska komisija je ukrepe za leto 2026 ocenila na 0,5–1,0 % BDP, novembra pa za leto 2027 na okoli
 1,2 % BDP; z njimi napoveduje primanjkljaj 4,5 % BDP v letu 2027, vladni načrt brez njih 2,5 %. Ocene
 so izračunane z različnimi metodami in za različna leta, zato niso neposredno primerljive.

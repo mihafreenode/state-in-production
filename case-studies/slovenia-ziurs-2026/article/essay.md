@@ -13,6 +13,10 @@ lesson holds:
 - an emergency procedure is for small, genuinely urgent changes and is followed by a proper review;
 - effects should be measured after a change.
 
+It reports the drafting defects that remained in the act (references broken by renumbering, one of which
+the Government had warned about, and dates overtaken by the referendum), and notes that it is not shown
+that size and speed caused them.
+
 It is explicit about where the comparison breaks:
 - a law cannot be tested on part of the population;
 - repeal does not undo ended jobs;
