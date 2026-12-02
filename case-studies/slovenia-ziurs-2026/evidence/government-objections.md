@@ -143,6 +143,36 @@ zapisana prej, je s tem ovržena.
 Stavek, ki ga je Vlada označila za jezikovno neustreznega, je v spremenjeni obliki ostal
 (str. 15, slika). Ali to vpliva na razlago, je pravno vprašanje (`Q-NAMENOMA`).
 
+**Ustavna presoja prejšnje ureditve (dodano 2. 12. 2026).** Na odločbo je opozoril vodja Delavske
+svetovalnice v poročilu RTV (`news-rtv-801227-regres-lukic`); zajeta je odločba sama
+(`usrs-u-i-181-16-odlocba`, preverjeno ob slikah strani). Ustavno sodišče je 15. 11. 2018 na zahtevo
+Državnega sveta soglasno odločilo, da drugi stavek prvega odstavka 86. člena in 87. člen ZZVZZ ter 191.
+člen ZPIZ-2 niso v neskladju z ustavo (izrek, str. 1; str. 15). Državni svet je izpodbijal prav to, kar
+ZIURS zdaj spremeni: odgovornost delodajalca tudi za navadno malomarnost in brez zgornje meje (5. točka).
+Sodišče je presodilo, da določbi ne posegata v svobodno gospodarsko pobudo (23. točka, str. 8) in da je
+pri lastnini varovan položaj ZZZS kot upnika, ne delodajalca kot dolžnika (26. točka, str. 9). K pravici
+do osebnega dostojanstva in varnosti je dodalo, da »se zdi bolj utemeljen sklep, da bi bila odsotnost take
+ureditve v izpodbijanih določbah v neskladju z navedeno človekovo pravico (delavcev)« (27. točka, str. 10).
+
+Kaj to pomeni (lastni sklep):
+- Odločba pove, da je bila prejšnja ureditev ustavna; ne pove, da je bila ustavno zapovedana. ZIURS
+  odgovornosti ne odpravi, temveč jo zoži (huda malomarnost, zgornja meja). Ali zožitev zadene misel iz
+  27. točke, ki je izrečena mimogrede in pogojno, je odprto pravno vprašanje (`Q-REGRES-USTAVA`).
+- ZIURS spremeni le ZZVZZ. Vzporedni 191. člen ZPIZ-2, ki ga je sodišče presojalo skupaj z ZZVZZ in ju
+  štelo za »enaki v bistvenem« (37. točka, str. 13), ostane nespremenjen (`ul-2022-48-zpiz2-upb18`,
+  str. 88; tudi v prečiščenem besedilu `pisrs-zpiz2-npb-400298307`; ZIURS in ZPIZ-2O 191. člena ne
+  omenjata). Po uveljavitvi bi za isti škodni dogodek ZPIZ od delodajalca lahko zahteval povrnitev celotne
+  škode ob navadni malomarnosti, ZZZS pa le ob hudi malomarnosti in do 20-kratnika najnižje pokojninske
+  osnove. Razloga za razliko gradivo predlagateljev ne navaja: »191. člen« ni v besedilnem sloju
+  sprejetega besedila in ne v prepoznanem besedilu predloga (`data/derived/ocr/dz-15x-232cf9f433bc-1.txt`).
+
+Stališči v kampanji (poročila RTV, zasebni korpus): Delavska svetovalnica in SKEI pravita, da zakon zviša
+prag krivde in omeji znesek (`news-rtv-801227-regres-lukic`), kar se ujema s popisom (38. vrstica). OZS
+pravi, da zakon »zgolj« spreminja razmerje med ZZZS in delodajalci in da ZZZS zahteva povračilo »tudi
+kadar so bili vsi predpisani varnostni ukrepi izvedeni« (`news-rtv-800303-regres-delodajalci`). Prejšnji
+87. člen je zahtevek vezal na neizvedene ukrepe; ali ZZZS v praksi zahteva več, register ne more preveriti
+(povedale bi sodne odločbe ali ZZZS).
+
 ## Odprta vprašanja
 
 | | vprašanje | kdo lahko odgovori |
@@ -150,6 +180,7 @@ Stavek, ki ga je Vlada označila za jezikovno neustreznega, je v spremenjeni obl
 | `Q-145A` | Kolikšna je osnova po 145.a členu ZPIZ-2 in kaj pomeni »največ«? | ZPIZ, FURS, ministrstvo za delo; sodišče |
 | `Q-119A-MOD` | Je prenehanje po samem zakonu skladno s Konvencijo MOD št. 158, MESL in Ustavo? | delovno in ustavno pravo; Ustavno sodišče |
 | `Q-NAMENOMA` | Kako razlagati »škoda nastala namenoma« v 87. členu ZZVZZ? | odškodninsko pravo; sodna praksa |
+| `Q-REGRES-USTAVA` | Ali zožitev regresne odgovornosti delodajalca (huda malomarnost, zgornja meja) zadene stališče iz 27. točke U-I-181/16 o pravici delavcev do osebnega dostojanstva in varnosti; ali je različna ureditev za ZZZS in ZPIZ (191. člen ZPIZ-2) utemeljena? | ustavno in odškodninsko pravo; Ustavno sodišče |
 
 ## Česa še ni
 
