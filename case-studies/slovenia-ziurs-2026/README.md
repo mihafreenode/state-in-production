@@ -2,7 +2,7 @@
 
 **Slovenija, ZIURS 2026.** Prva študija primera projekta [State in Production](../../README.md).
 
-> **Stanje 1. 12. 2026: delo v teku, po štirih krogih neodvisnega pregleda.** Rezultati so
+> **Stanje 2. 12. 2026: delo v teku, po štirih krogih neodvisnega pregleda; peti je pripravljen.** Rezultati so
 > šli skozi štiri kroge pregleda (prvi trije Codex in Gemini, četrti le Codex), vsakemu sledi tabela odzivov:
 > [v1](../../docs/reviews/ziurs-research-v1/response.md), [v2](../../docs/reviews/ziurs-research-v2/response.md),
 > [v3](../../docs/reviews/ziurs-research-v3/response.md), [v4](../../docs/reviews/ziurs-research-v4/response.md). Rezultati obsegajo popis sprememb, analizo
@@ -10,8 +10,11 @@
 > pravno mnenje. Pravnik ali ekonomist jih ni pregledal. Poročilo, povzetek, pregled hipotez, alternativna
 > arhitektura in esej so 1. 12. 2026 usklajeni z dokazi tistega dne, s kritičnim pregledom
 > ([odziv](evidence/reviews/2026-12-01-consolidation-review.md)); ocene hipotez se niso spremenile, tudi po
-> popravkih četrtega pregleda ne. Referendum bo 6. 12. 2026; njegov izid še ni
-> vključen.
+> popravkih četrtega pregleda ne. 2. 12. 2026 so dodani izvor ukrepov v programih strank (H5), primerjava z
+> interventnimi zakoni mandatov VI–X (H8), kritje izpada pri dolgotrajni oskrbi in scenarij za DDV na
+> energente; vsi angleški povzetki so preverjeni ob slovenskem besedilu. Peti neodvisni pregled je
+> pripravljen: [`docs/reviews/ziurs-research-v5/`](../../docs/reviews/ziurs-research-v5/README.md) (kandidat
+> `c2a880f`). Referendum bo 6. 12. 2026; njegov izid še ni vključen.
 
 ## Za kaj gre
 
