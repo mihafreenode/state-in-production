@@ -65,7 +65,7 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
 
 ## Status, 30 November 2026
 
-- 314 sources captured (2 December 2026; 285 on 30 November) (127 at the first layer; 140 public): the complete National Assembly file (EPA 15-X), Official Gazette
+- 321 sources captured (2 December 2026; 285 on 30 November) (127 at the first layer; 142 public): the complete National Assembly file (EPA 15-X), Official Gazette
   items (including the official consolidated ZPIZ-2 and ZPIZ-2O), the Constitutional Court decision, Fiscal Council analyses. `sources/README.md`
   lists what is still missing.
 - The adopted text is indexed article by article in `evidence/`. Its README lists five
@@ -211,6 +211,11 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   U-I-181/16 (2018, unanimous): the previous ZZVZZ and 191 ZPIZ-2 recovery rules are constitutional; ZIURS
   narrows ZZVZZ only, so ZZZS and ZPIZ would differ (`evidence/government-objections.md`, `Q-REGRES-USTAVA`,
   a legal question for experts). The rest repeat positions already registered from primary material.
+  Later the same day: VAT pass-through evidence (Croatian Tax Administration survey of the 2022 food cut,
+  via the Internet Archive; IMF WP 15/214, about 30 % for reduced rates; CESifo WP 12922 on Germany 2020,
+  saved through the owner's browser) makes full pass-through an upper bound (`evidence/distribution.md`);
+  the Fiscal Council president says its dynamic result is close to the ministry's 647 million but reached
+  only after a year or two; economists Damijan and Mrak added (`evidence/stakeholder-positions.md`).
 - semantic-core re-pinned to 655e82e (PR #3) on 1 December 2026. `P-PRAG-SPREMENJEN` in
   `model/participants-inquiry.json` is now an analyst conclusion (`analyses`, answer qualified
   `ANALYST_INFERENCE`), corrected to say the two thresholds govern different payments;
