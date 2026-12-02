@@ -21,6 +21,7 @@ Vse trditve poizvedbe z dokaznim statusom in izvorom dokazov. Dokazni status se 
 | `P-145A-PREDLOG` | PREDMET | Predlog je v novem 145.a členu ZPIZ-2 določal zavarovalno osnovo »v višini 45 % minimalne letne plače v Republiki Sloveniji, veljavne v tekočem davčnem letu, preračunane na mesec«. | IZKAZANO | PREDMET | PREDMET |
 | `P-145A-RAZLIKA` | PREDMET | Obrazložitev amandmaja k 21. členu izhaja iz dikcije »v višini 45 % minimalne plače« in mesečne osnove, sprejeto besedilo pa se sklicuje na minimalno letno plačo in preračuna na mesec ne vsebuje več. | IZKAZANO | PREDMET | PREDMET |
 | `P-145A-SPREJETO` | PREDMET | Sprejeti 145.a člen ZPIZ-2 določa, da se zavarovalna osnova »določi največ v višini 45 % minimalne letne plače«. | IZKAZANO | PREDMET | PREDMET |
+| `P-191-NI-SPREMENJEN` | PREDMET | Niti sprejeto besedilo ZIURS niti predlog ZIURS ne spreminjata 191. člena ZPIZ-2. | IZPELJANO | PREDMET | PREDMET |
 | `P-44F-SPREJETO` | PREDMET | Sprejeti 32. člen omejitev črta in točke preštevilči kot predlog; 88. člena ZZDej sprejeto besedilo ne spreminja. | IZKAZANO | PREDMET | PREDMET |
 | `P-53B-SPREJETO` | PREDMET | Sprejeti 33. člen, ki nadomešča 53.b člen ZZDej, se od 31. člena predloga razlikuje le v redakciji: namesto naštevanja javnih zavodov uporablja okrajšavo »javni zavod«, ki jo že določa 3. člen ZZDej; zahtevanih varovalk ne dodaja. | IZKAZANO | PREDMET | PREDMET |
 | `P-53C-LASTNI` | PREDMET | Sprejeti 53.c člen ZZDej določa, da pogoji za podjemno pogodbo z drugim zdravstvenim delavcem oziroma sodelavcem veljajo tudi za lastne zaposlene; obrazložitev amandmaja to utemeljuje z ohranjanjem varovalk. | IZKAZANO | PREDMET | PREDMET |
@@ -35,12 +36,16 @@ Vse trditve poizvedbe z dokaznim statusom in izvorom dokazov. Dokazni status se 
 | `P-NI-SKLICA` | PREDMET | Obrazložitve amandmajev PS NSi, SLS, FOKUS in njihovih sprememb z dne 7. 5. 2026 se na mnenje Vlade ne sklicujejo; kadar se sklicujejo na mnenje, je to mnenje ZPS. | IZPELJANO | PREDMET | PREDMET |
 | `P-NORMIRANCI-AMANDMA` | PREDMET | Amandma k 2. členu je novemu 48. členu ZDoh-2 dodal štirinajsti odstavek, po katerem se pet mesecev zavarovanja šteje za izpolnjenih pri najmanj 41 % minimalnega letnega sklada ur, z obrazložitvijo, ki se sklicuje na mnenje ZPS in na odločbo U-I-43/24-17. | IZKAZANO | PREDMET | PREDMET |
 | `P-NORMIRANCI-PRAGOVI-OSTALI` | PREDMET | Sprejeti 2., 3. in 5. do 13. člen imajo enake prihodkovne prage in deleže normiranih odhodkov kot predlog; edina vsebinska sprememba je štirinajsti odstavek 48. člena ZDoh-2. | IZKAZANO | PREDMET | PREDMET |
+| `P-REGRES-RAZLIKA` | PREDMET | Po uveljavitvi ZIURS bi ZPIZ od delodajalca lahko zahteval povrnitev škode tudi ob navadni malomarnosti in brez zgornje meje, ZZZS pa le ob namenu ali hudi malomarnosti in pri hudi malomarnosti do 20-kratnika najnižje pokojninske osnove. | NEPODPRTO | SKLEPANJE | nihče |
 | `P-SLADKOR-OSTAL` | PREDMET | Sprejeti 25. in 26. člen ohranjata »beli sladkor« na seznamu živil s posebno nižjo stopnjo DDV. | IZKAZANO | PREDMET | PREDMET |
 | `P-UL-32` | PREDMET | Uradni list RS z oznako »ŠT. 32/2026« z dne 6. 3. 2026 je objava Zakona o spremembah in dopolnitvah ZPZR (ZPZR-A), ne uredbe o kratkotrajnem najemu. | IZKAZANO | PREDMET | PREDMET |
 | `P-UREDBA-32` | PREDMET | Vlada v mnenju navaja Uredbo o metodologiji za določitev občin z visokim tveganjem negativnih vplivov kratkotrajnega najema za leti 2027 in 2028 kot objavljeno v »Uradni list RS, št. 32/26«. | IZKAZANO | PREDMET | PREDMET |
 | `P-UREDBA-321` | PREDMET | Sprejeti 45. člen in amandma k 42. členu navajata isto uredbo kot objavljeno v »Uradni list RS, št. 321/26«. | IZKAZANO | PREDMET | PREDMET |
 | `P-UREDBA-OBJAVA` | PREDMET | Uredba o metodologiji za določitev občin z visokim tveganjem negativnih vplivov kratkotrajnega najema za leti 2027 in 2028 je objavljena v Uradnem listu RS z oznako »ŠT. 321/2026« z dne 17. 4. 2026. | IZKAZANO | PREDMET | PREDMET |
 | `P-UREDBA-SKLIC` | PREDMET | Navedba »321/26« v sprejetem 45. členu ustreza objavi uredbe; navedba »32/26« v mnenju Vlade kaže na drugo objavo. | IZKAZANO | PREDMET | PREDMET |
+| `P-US-181-16` | PREDMET | Ustavno sodišče je 15. 11. 2018 soglasno odločilo, da drugi stavek prvega odstavka 86. člena in 87. člen ZZVZZ ter 191. člen ZPIZ-2 niso v neskladju z Ustavo. | IZKAZANO | PREDMET | PREDMET |
+| `P-US-181-16-191` | PREDMET | Ustavno sodišče je 191. člen ZPIZ-2 presojalo, kolikor je podlaga za odgovornost delodajalca navadna malomarnost, in ureditvi povračila škode ZZZS in ZPIZ štelo za enaki v bistvenem. | IZKAZANO | PREDMET | PREDMET |
+| `P-US-181-16-27` | PREDMET | V 27. točki obrazložitve je Ustavno sodišče zapisalo, da se zdi bolj utemeljen sklep, da bi bila odsotnost take ureditve v izpodbijanih določbah v neskladju s pravico delavcev do osebnega dostojanstva in varnosti. | IZKAZANO | PREDMET | PREDMET |
 | `P-VLADA-119A` | PREDMET | Vlada je ocenila, da bi prenehanje pogodbe o zaposlitvi po samem zakonu zaradi izpolnitve pogojev za starostno pokojnino nasprotovalo Konvenciji MOD št. 158, spremenjeni Evropski socialni listini in ZDR-1, in da je predlagano nadaljevanje delovnega razmerja za določen čas v neskladju s 54. in 55. členom ZDR-1. | IZKAZANO | PREDMET | PREDMET |
 | `P-VLADA-145A-KMETJE` | PREDMET | Vlada je opozorila, da bi se kmetom, ki so zavarovani za ožji obseg pravic (407. člen ZPIZ-2 in 7. člen prehodnih in končnih določb ZPIZ-2A), z osnovo v višini 45 % minimalne plače mesečni prispevki zvišali. | IZKAZANO | PREDMET | PREDMET |
 | `P-VLADA-145A-MESEC` | PREDMET | Vlada je zapisala, da je osnova, vezana na 45 % minimalne letne plače, veljavne v tekočem davčnem letu, preračunane na mesec, nejasna in neizvedljiva, ker se minimalna plača vedno določa za tekoči mesec in se za prispevke nikoli ne izračunava iz letnega zneska. | IZKAZANO | PREDMET | PREDMET |
@@ -64,8 +69,11 @@ Vse trditve poizvedbe z dokaznim statusom in izvorom dokazov. Dokazni status se 
 | `P-VLADA-ZGOS` | PREDMET | Vlada je začasni neuporabi ZGos-1 nasprotovala zaradi pravne in poslovne negotovosti, izgube pravne podlage za že sprejete občinske akte in zamude pri izvajanju Uredbe (EU) 2024/1028. | IZKAZANO | PREDMET | PREDMET |
 | `P-VLADA-ZZDEJ29` | PREDMET | Vlada je nasprotovala črtanju pogoja nezdružljivosti za direktorja in strokovnega direktorja javnega zdravstvenega zavoda in opozorila, da črtanje ni upoštevano v desetem odstavku 29. člena, četrtem odstavku 29.a člena in drugem odstavku 29.c člena ZZDej. | IZKAZANO | PREDMET | PREDMET |
 | `P-VLADA-ZZDEJ5` | PREDMET | Vlada je ocenila, da je ohranitev ureditve pogodbenega sodelovanja v 5. členu ZZDej s cenovnimi omejitvami in evidencami nujna, in na ZDIUPZ prenesla iste razloge. | IZKAZANO | PREDMET | PREDMET |
+| `P-ZPIZ191-VELJA` | PREDMET | 191. člen ZPIZ-2 določa, da ZPIZ zahteva povrnitev škode od delodajalca, če je invalidnost, potreba po tuji pomoči in postrežbi ali smrt zavarovanca posledica neizvedenih ukrepov za varnost in zdravje pri delu, in zgornje meje zneska ne določa. | IZKAZANO | PREDMET | PREDMET |
 | `P-ZZDEJ29-SPREJETO` | PREDMET | Sprejeti 30. člen pogoj nezdružljivosti črta kot predlog; dodal je le preštevilčenje točk in sklicev v tretjem in četrtem odstavku 29. člena, ne pa v 29.a in 29.c členu. | IZKAZANO | PREDMET | PREDMET |
 | `P-ZZDEJ5-SPREJETO` | PREDMET | Sprejeti 29. člen črta sedmi do enajsti odstavek 5. člena ZZDej, en odstavek več kot predlog, sprejeti 35. člen pa tretji do osmi odstavek 7. člena ZDIUPZ enako kot predlog. | IZKAZANO | PREDMET | PREDMET |
+| `P-ZZVZZ86-SPREJETO` | PREDMET | Sprejeti 37. člen v prvem odstavku 86. člena ZZVZZ pred besedo »malomarnosti« doda besedo »hude«. | IZKAZANO | PREDMET | PREDMET |
+| `P-ZZVZZ87-KAPICA` | PREDMET | Sprejeti 38. člen v 87. členu ZZVZZ zahtevek proti delodajalcu veže na opustitev ukrepov namenoma ali iz hude malomarnosti in pri hudi malomarnosti povračilo omeji na največ 20-kratnik najnižje pokojninske osnove. | IZKAZANO | PREDMET | PREDMET |
 
 Pojmi, na katere se nanašajo trditve:
 
@@ -79,6 +87,7 @@ Pojmi, na katere se nanašajo trditve:
 - Dohodnina od oddajanja premoženja v najem (Najemnine)
 - Normirani odhodki, novi 48. člen ZDoh-2 (Normiranci)
 - Matično delovno telo DZ (Odbor)
+- Odločba Ustavnega sodišča U-I-181/16 z dne 15. 11. 2018 (OdlocbaUI18116)
 - Predlog ZIURS z dne 10. 4. 2026 (Predlog)
 - Poslanska skupina NSi, SLS, FOKUS (PSNSi)
 - Sprejeto besedilo ZIURS z dne 11. 5. 2026 (SprejetoBesedilo)
@@ -89,12 +98,14 @@ Pojmi, na katere se nanašajo trditve:
 - Začasna neuporaba ZGos-1 (ZGos1)
 - Dvojni status in izplačilo 100 % pokojnine, novi 115.a člen ZPIZ-2 (ZPIZ115a)
 - Najnižja osnova za samozaposlene in kmete, novi 145.a člen ZPIZ-2 (ZPIZ145a)
+- Odgovornost delodajalca za škodo ZPIZ, 191. člen ZPIZ-2 (ZPIZ191)
 - Zakonodajno-pravna služba DZ (ZPS)
 - Nezdružljivost položaja direktorja javnega zdravstvenega zavoda, 29. člen ZZDej (ZZDej29)
 - Izvajanje koncesijskega programa z zaposlenimi pri koncesionarju, 7. točka prvega odstavka 44.f člena ZZDej (ZZDej44f)
 - Pogodbeno sodelovanje javnega zavoda z drugimi izvajalci, 5. člen ZZDej (ZZDej5)
 - Delo zaposlenih v javnem zavodu pri drugem izvajalcu, 53.b člen ZZDej (ZZDej53b)
 - Podjemne pogodbe, novi 53.c člen ZZDej (ZZDej53c)
+- Regresni zahtevek ZZZS do povzročitelja škode, 86. člen ZZVZZ (ZZVZZ86)
 - Regresni zahtevek ZZZS do delodajalca, 87. člen ZZVZZ (ZZVZZ87)
 
 Analitični sklep P-145A-KMETJE-ODZIV. Utemeljitev (zapisana, ne preverjena): Analitikova presoja: Vlada je opozorila, da bi osnova v višini 45 % minimalne plače kmetom z ožjim obsegom pravic zvišala prispevke; obrazložitev amandmaja isto težavo opiše in jo odpravi tako, da 45 % postane najvišja osnova (»največ«), kar je ohranil tudi sprejeti 145.a člen. Opis obeh kategorij kmetov je v obeh besedilih skoraj enak, zneski osnov pa so v obrazložitvi višji (461,85 in 883,54 proti 398,15 in 761,67 eura), kar ustreza usklajevanju osnov z rastjo minimalne plače, ki ga obe besedili opisujeta. Ali je obrazložitev povzeta po mnenju Vlade ali po skupnem viru (na primer podatkih ZPIZ), iz besedil ni mogoče ugotoviti; amandma Vlade ne navaja. Sklep ne trdi, da je bil amandma vložen zaradi mnenja Vlade, temveč le, da naslavlja isto težavo.
@@ -108,6 +119,20 @@ Premisa P-VLADA-145A-ZNESKI: Vlada v mnenju navaja, da kmetje, zavarovani za ož
 Premisa P-145A-AMANDMA-NAMEN: Obrazložitev amandmaja k 21. členu navaja, da kmetje, zavarovani za ožji obseg pravic po 407. členu ZPIZ-2 in 7. členu prehodnih in končnih določb ZPIZ-2A, plačujejo prispevke od osnove 461,85 oziroma 883,54 eura, da bi se prvim z osnovo v višini 45 % minimalne plače (666,85 eura) prispevki zvišali, in da se zato določa le najvišja osnova, »da se tako prepreči morebitno poslabšanje položaja za tiste, ki imajo sicer nižjo osnovo«; Vlade ne navaja.; IZKAZANO; dokazi predmeta obravnave
 
 Premisa P-145A-SPREJETO: Sprejeti 145.a člen ZPIZ-2 določa, da se zavarovalna osnova »določi največ v višini 45 % minimalne letne plače«.; IZKAZANO; dokazi predmeta obravnave
+
+Analitični sklep P-REGRES-RAZLIKA. Utemeljitev (zapisana, ne preverjena): Analitikova presoja: ZIURS za ZZZS regresni zahtevek proti delodajalcu veže na namen ali hudo malomarnost in ga pri hudi malomarnosti omeji, 191. člena ZPIZ-2 pa ne spremeni; ta je po presoji Ustavnega sodišča zajemal tudi navadno malomarnost in zneska ne omejuje. Ureditvi, ki ju je sodišče štelo za enaki v bistvenem, bi se tako razlikovali po stopnji krivde in zgornji meji. Sklep ne presoja, ali je razlika ustavno dopustna ali utemeljena (Q-REGRES-USTAVA), in ne trdi, kako bi ju uporabljala ZPIZ in sodišča.
+
+Zapisane premise imajo dokazno podporo; sklepanje ni strojno preverjeno.
+
+Premisa P-ZZVZZ86-SPREJETO: Sprejeti 37. člen v prvem odstavku 86. člena ZZVZZ pred besedo »malomarnosti« doda besedo »hude«.; IZKAZANO; dokazi predmeta obravnave
+
+Premisa P-ZZVZZ87-KAPICA: Sprejeti 38. člen v 87. členu ZZVZZ zahtevek proti delodajalcu veže na opustitev ukrepov namenoma ali iz hude malomarnosti in pri hudi malomarnosti povračilo omeji na največ 20-kratnik najnižje pokojninske osnove.; IZKAZANO; dokazi predmeta obravnave
+
+Premisa P-ZPIZ191-VELJA: 191. člen ZPIZ-2 določa, da ZPIZ zahteva povrnitev škode od delodajalca, če je invalidnost, potreba po tuji pomoči in postrežbi ali smrt zavarovanca posledica neizvedenih ukrepov za varnost in zdravje pri delu, in zgornje meje zneska ne določa.; IZKAZANO; dokazi predmeta obravnave
+
+Premisa P-191-NI-SPREMENJEN: Niti sprejeto besedilo ZIURS niti predlog ZIURS ne spreminjata 191. člena ZPIZ-2.; IZPELJANO; dokazi predmeta obravnave
+
+Premisa P-US-181-16-191: Ustavno sodišče je 191. člen ZPIZ-2 presojalo, kolikor je podlaga za odgovornost delodajalca navadna malomarnost, in ureditvi povračila škode ZZZS in ZPIZ štelo za enaki v bistvenem.; IZKAZANO; dokazi predmeta obravnave
 
 ## Kaj ostaja negotovo
 
@@ -123,6 +148,10 @@ Premisa P-145A-SPREJETO: Sprejeti 145.a člen ZPIZ-2 določa, da se zavarovalna 
   - o: ZZVZZ87, P-NAMENOMA-SPREJETO
   - kdo ali kaj lahko razreši vprašanje: strokovnjak za odškodninsko pravo; sodna praksa
   - razkrito z: E-VLADA, E-SPREJETO
+- `Q-REGRES-USTAVA` Ali zožitev regresne odgovornosti delodajalca do ZZZS (namen ali huda malomarnost, zgornja meja) zadene stališče iz 27. točke odločbe U-I-181/16 o pravici delavcev do osebnega dostojanstva in varnosti, in ali je različna ureditev za ZZZS in ZPIZ (191. člen ZPIZ-2) utemeljena?
+  - o: ZZVZZ87, ZPIZ191, P-REGRES-RAZLIKA, P-US-181-16-27
+  - kdo ali kaj lahko razreši vprašanje: strokovnjak za ustavno in odškodninsko pravo; dokončno Ustavno sodišče
+  - razkrito z: E-US-181-16, E-SPREJETO, E-ZPIZ2-UPB18
 
 Odgovorjena vprašanja s trditvijo, katere dokazi dajejo odgovor:
 
@@ -139,6 +168,9 @@ Vsak postopek (iskanje ali preverjanje) ima namen in navedbo, čemu služi. Post
 | `V-ISKANJE` | PRIDOBI DOKAZE | trditev P-NI-SKLICA | Preišči prepoznano besedilo vseh amandmajev PS NSi, SLS, FOKUS in njihovih sprememb za »vlad« in »mnenj«. | E-ISKANJE-VLADA | aktualno |
 | `V-UREDBA` | RAZREŠI | vprašanje Q-UREDBA | Zajemi objavo uredbe v Uradnem listu RS in pravila objavljanja ter primerjaj številko z navedbo v 45. členu. | E-UL-321, E-UL-32 | ni več aktualno: vprašanje Q-UREDBA je odgovorjeno s trditvijo P-UREDBA-SKLIC |
 | `V-145A` | RAZREŠI | vprašanje Q-145A | Zajemi navodila ZPIZ ali FURS za izvajanje 145.a člena ZPIZ-2 od 1. 7. 2026 ali vprašaj ZPIZ, kako osnovo določa. | nič zabeleženega | aktualno |
+| `V-REGRES` | PRIDOBI DOKAZE | trditev P-US-181-16 | Zajemi odločbo U-I-181/16 in obe ločeni mnenji s strani Ustavnega sodišča; izrek, 23., 26., 27., 35. in 37. točko ter glasovanje preveri ob slikah strani. | E-US-181-16 | aktualno |
+| `V-ISKANJE-191` | PRIDOBI DOKAZE | trditev P-191-NI-SPREMENJEN | Preišči besedilno plast sprejetega besedila in ZPIZ-2O ter prepoznano besedilo predloga za »191. čl«; 191. člen preberi v ZPIZ-2-UPB18 in v prečiščenem besedilu iz PISRS. | E-ISKANJE-191, E-ZPIZ2-UPB18 | aktualno |
+| `V-REGRES-USTAVA` | RAZREŠI | vprašanje Q-REGRES-USTAVA | Vprašaj strokovnjaka za ustavno in odškodninsko pravo ali spremljaj morebitno zahtevo za presojo ustavnosti po uveljavitvi zakona. | nič zabeleženega | aktualno |
 
 ## Kaj je bilo ugotovljeno
 
@@ -158,7 +190,7 @@ Nobena sistemska vloga ni pripisana: ZNANJE.
 
 ### Izvor: PREDMET
 
-Vloge: dz, ul.
+Vloge: dz, ul, us.
 
 - `E-AMANDMA-19` OPAZOVANJE dz/Amendment/dz-15x-37343fba1187-1-k19 @ dz-15x-37343fba1187-1 -- Str. 5, preverjeno ob sliki strani: novi deveti odstavek 115.a člena; obrazložitev: »Poleg tega se ureja tudi vprašanje ugodnejšega vrednotenja pokojninske dobe v primeru nadaljevanja z delom po izpolnitvi pogojev za starostno pokojnino, in sicer se takšna pokojninska doba ne vrednoti ugodneje, temveč se upošteva splošna odmera.« Obrazložitev Vlade ne omenja.
   - izvor: dz/Document/dz-15x-37343fba1187-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:08.000Z
@@ -166,6 +198,8 @@ Vloge: dz, ul.
   - izvor: dz/Document/dz-15x-37343fba1187-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:08.000Z
 - `E-AMANDMAJI` OPAZOVANJE dz/Amendment/dz-15x-37343fba1187-1 @ dz-15x-37343fba1187-1 -- Amandmaji PS NSi, SLS, FOKUS z obrazložitvami, prepoznano besedilo: k 2. členu nov štirinajsti odstavek, »sledi mnenju ZPS k 8. členu ter odločitvi Ustavnega sodišča RS, št. U-I-43/24-17«; k 22. členu »da se ta prispevek ne plačuje iz sredstev ZPIZ«; k 32. členu pogoji za lastne zaposlene, »S tem se ohranjajo varovalke«; k 37. členu pooblastilo Vladi zaradi nepredvidljivosti trga in cen energentov; k 42. členu »(Uradni list RS, št. 321/26)«.
   - izvor: dz/Document/dz-15x-37343fba1187-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:08.000Z
+- `E-ISKANJE-191` ISKANJE dz/Search/zpiz2-191-in-ziurs @ dz-15x-2839512cd88e-1 [pregledano: besedilna plast sprejetega besedila ZIURS (dz-15x-2839512cd88e-1) in ZPIZ-2O (ul-2025-90-zpiz2o); prepoznano besedilo predloga ZIURS (dz-15x-232cf9f433bc-1), po načinu BESEDILO] -- Iskanje »191. čl« v besedilni plasti sprejetega besedila in v ZPIZ-2O ter v prepoznanem besedilu predloga (data/derived/ocr/dz-15x-232cf9f433bc-1.txt), 2. 12. 2026: brez zadetka; predlog regresne zahtevke obravnava le za ZZZS (prepoznano besedilo, str. 18–19).
+  - izvor: dz/Document/dz-15x-2839512cd88e-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:49.000Z
 - `E-ISKANJE-VLADA` ISKANJE dz/Search/amendment-rationales-government @ dz-15x-37343fba1187-1 [pregledano: prepoznano besedilo amandmajev PS NSi, SLS, FOKUS z obrazložitvami (dz-15x-37343fba1187-1) in sprememb amandmajev z dne 7. 5. 2026 (dz-15x-006b1ead298d-1, dz-15x-06a84c61aae7-1, dz-15x-94f47eb7c618-1), po načinu BESEDILO] -- Iskanje »vlad« in »mnenj« v prepoznanem besedilu: vse omembe mnenja se nanašajo na mnenje ZPS; Vlada se pojavi le kot nosilka pooblastila pri energentih, kot zgled pooblastila pri RTV prispevku in kot izdajateljica uredbe pri ZGos-1.
   - izvor: dz/Document/dz-15x-37343fba1187-1; način IZLUŠČENO; zajeto 2026-11-30T09:00:08.000Z
 - `E-POROCILO` OPAZOVANJE dz/Report/dz-15x-e49ceb539fc7-1-p3 @ dz-15x-e49ceb539fc7-1 -- Poročilo odbora, prepoznano besedilo: »Pisno mnenje Vlade, ki opravlja tekoče posle, so dodatno predstavili prisotna minister za finance in ministrica za kmetijstvo, gozdarstvo in prehrano ter državni sekretarji in državna sekretarka.«
@@ -180,8 +214,12 @@ Vloge: dz, ul.
   - izvor: ul/Document/ul-2026-32-zpzr-a; način IZLUŠČENO; zajeto 2026-11-30T13:43:10.000Z
 - `E-UL-321` OPAZOVANJE ul/Gazette/ul-2026-321-uredba-kratkotrajni-najem @ ul-2026-321-uredba-kratkotrajni-najem -- Str. 1, glava preverjena ob sliki strani: »URADNI LIST REPUBLIKE SLOVENIJE«, »ŠT. 321/2026«, »Z DNE 17. 4. 2026«, »2026-01-0981«; naslov: »Uredbo o metodologiji za določitev občin z visokim tveganjem negativnih vplivov kratkotrajnega najema za leti 2027 in 2028«.
   - izvor: ul/Document/ul-2026-321-uredba-kratkotrajni-najem; način IZLUŠČENO; zajeto 2026-11-30T13:43:10.000Z
+- `E-US-181-16` OPAZOVANJE us/Decision/usrs-u-i-181-16-odlocba @ usrs-u-i-181-16-odlocba -- Odločba U-I-181/16, 15 strani, besedilna plast dokumenta iz urejevalnika besedil: str. 1 izrek (drugi stavek prvega odstavka 86. člena in 87. člen ZZVZZ ter 191. člen ZPIZ-2 »niso v neskladju z Ustavo«); str. 8, 23. točka; str. 9, 26. točka; str. 10, 27. točka, preverjeno ob sliki: »se zdi bolj utemeljen sklep, da bi bila odsotnost take ureditve v izpodbijanih določbah v neskladju z navedeno človekovo pravico (delavcev)«; str. 11–12, 35. točka (presoja 191. člena ZPIZ-2, kolikor je podlaga navadna malomarnost); str. 13, 37. točka (ureditvi »sta enaki v bistvenem«); str. 15, preverjeno ob sliki: »Odločbo je sprejelo soglasno.«
+  - izvor: us/Document/usrs-u-i-181-16-odlocba; način IZLUŠČENO; zajeto 2026-12-02T11:37:37.000Z
 - `E-VLADA` OPAZOVANJE dz/Opinion/dz-15x-59cf07104085-2 @ dz-15x-59cf07104085-2 -- Mnenje Vlade, 7. 5. 2026, 51 strani, besedilna plast dokumenta iz urejevalnika besedil: str. 11 (U-I-43/24-17), 12–14 (najemnine; str. 14, preverjena ob sliki: »Vlada oba ukrepa ocenjuje za neprimerna, neučinkovita in ustavnopravno sporna«), 15–18 (kapica), 18–22 in 30–34 (dvojni status, 119.a ZDR-1, Konvencija MOD št. 158, MESL, 54. in 55. člen ZDR-1), 22–29 (145.a ZPIZ-2; str. 27 in 28 preverjeni ob sliki), 29–30 (ZDOsk-1), 34–37 (DDV na živila, sladkor), 37–39 (DDV za energente), 39–44 (ZZDej, str. 43 lastni zaposleni), 44–46 (ZZVZZ; str. 46, preverjena ob sliki: »Dikcija »če povzročena škoda ni nastala namenoma« je neustrezna«), 47–51 (ZGos-1; str. 48 preverjena ob sliki: »Uradni list RS, št. 32/26«); str. 51, preverjena ob sliki: predloga »ne podpira in meni, da ni primeren za nadaljnjo obravnavo«.
   - izvor: dz/Document/dz-15x-59cf07104085-2; način IZLUŠČENO; zajeto 2026-11-30T09:00:16.000Z
+- `E-ZPIZ2-UPB18` OPAZOVANJE ul/Gazette/ul-2022-48-zpiz2-upb18-p88 @ ul-2022-48-zpiz2-upb18 -- ZPIZ-2-UPB18, str. 88: 191. člen (odgovornost delodajalca za škodo zavodu), prvi odstavek: »Zavod zahteva povrnitev povzročene škode od delodajalca, če je zavarovančeva invalidnost, potreba po tuji pomoči in postrežbi ali smrt posledica tega, ker niso bili izvedeni ukrepi za varnost in zdravje pri delu …«; člen ne določa zgornje meje zneska.
+  - izvor: ul/Document/ul-2022-48-zpiz2-upb18; način IZLUŠČENO; zajeto 2026-11-30T14:24:50.000Z
 
 ## Kje si dokazi nasprotujejo
 
@@ -406,12 +444,53 @@ Odgovori ponovijo kanonične trditve, njihove izpeljane opredelitve pa so prikaz
   - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
   - izkazuje: E-SPREJETO, E-UL-32, E-UL-321, E-VLADA
   - prebrano pri dz, ul
+- `P-ZZVZZ86-SPREJETO` Kanonična trditev: Sprejeti 37. člen v prvem odstavku 86. člena ZZVZZ pred besedo »malomarnosti« doda besedo »hude«.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-SPREJETO
+  - prebrano pri dz
+- `P-ZZVZZ87-KAPICA` Kanonična trditev: Sprejeti 38. člen v 87. členu ZZVZZ zahtevek proti delodajalcu veže na opustitev ukrepov namenoma ali iz hude malomarnosti in pri hudi malomarnosti povračilo omeji na največ 20-kratnik najnižje pokojninske osnove.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-SPREJETO
+  - prebrano pri dz
+- `P-US-181-16` Kanonična trditev: Ustavno sodišče je 15. 11. 2018 soglasno odločilo, da drugi stavek prvega odstavka 86. člena in 87. člen ZZVZZ ter 191. člen ZPIZ-2 niso v neskladju z Ustavo.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-US-181-16
+  - prebrano pri us
+- `P-US-181-16-27` Kanonična trditev: V 27. točki obrazložitve je Ustavno sodišče zapisalo, da se zdi bolj utemeljen sklep, da bi bila odsotnost take ureditve v izpodbijanih določbah v neskladju s pravico delavcev do osebnega dostojanstva in varnosti.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-US-181-16
+  - prebrano pri us
+- `P-US-181-16-191` Kanonična trditev: Ustavno sodišče je 191. člen ZPIZ-2 presojalo, kolikor je podlaga za odgovornost delodajalca navadna malomarnost, in ureditvi povračila škode ZZZS in ZPIZ štelo za enaki v bistvenem.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-US-181-16
+  - prebrano pri us
+- `P-ZPIZ191-VELJA` Kanonična trditev: 191. člen ZPIZ-2 določa, da ZPIZ zahteva povrnitev škode od delodajalca, če je invalidnost, potreba po tuji pomoči in postrežbi ali smrt zavarovanca posledica neizvedenih ukrepov za varnost in zdravje pri delu, in zgornje meje zneska ne določa.
+  - IZKAZANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - izkazuje: E-ZPIZ2-UPB18
+  - prebrano pri ul
+- `P-191-NI-SPREMENJEN` Kanonična trditev: Niti sprejeto besedilo ZIURS niti predlog ZIURS ne spreminjata 191. člena ZPIZ-2.
+  - Opredelitev: Izpeljano iz omejenega pregleda, ne neodvisno preverjeno.
+  - IZPELJANO; podlaga PREDMET: dokazi predmeta obravnave.
+  - pregledano: E-ISKANJE-191
+  - prebrano pri dz
+- `P-REGRES-RAZLIKA` Kanonična trditev: Po uveljavitvi ZIURS bi ZPIZ od delodajalca lahko zahteval povrnitev škode tudi ob navadni malomarnosti in brez zgornje meje, ZZZS pa le ob namenu ali hudi malomarnosti in pri hudi malomarnosti do 20-kratnika najnižje pokojninske osnove.
+  - Opredelitev: Analitični sklep iz zabeleženih premis; sklepanje ni strojno preverjeno.
+  - NEPODPRTO; podlaga SKLEPANJE: analitični sklep; premisam je mogoče slediti ločeno in ne prenašajo dokaznega statusa.
+  - brez dokazne povezave
+  - Analitični sklep P-REGRES-RAZLIKA. Utemeljitev (zapisana, ne preverjena): Analitikova presoja: ZIURS za ZZZS regresni zahtevek proti delodajalcu veže na namen ali hudo malomarnost in ga pri hudi malomarnosti omeji, 191. člena ZPIZ-2 pa ne spremeni; ta je po presoji Ustavnega sodišča zajemal tudi navadno malomarnost in zneska ne omejuje. Ureditvi, ki ju je sodišče štelo za enaki v bistvenem, bi se tako razlikovali po stopnji krivde in zgornji meji. Sklep ne presoja, ali je razlika ustavno dopustna ali utemeljena (Q-REGRES-USTAVA), in ne trdi, kako bi ju uporabljala ZPIZ in sodišča.
+  - Zapisane premise imajo dokazno podporo; sklepanje ni strojno preverjeno.
+  - Premisa P-ZZVZZ86-SPREJETO: Sprejeti 37. člen v prvem odstavku 86. člena ZZVZZ pred besedo »malomarnosti« doda besedo »hude«.; IZKAZANO; dokazi predmeta obravnave
+  - Premisa P-ZZVZZ87-KAPICA: Sprejeti 38. člen v 87. členu ZZVZZ zahtevek proti delodajalcu veže na opustitev ukrepov namenoma ali iz hude malomarnosti in pri hudi malomarnosti povračilo omeji na največ 20-kratnik najnižje pokojninske osnove.; IZKAZANO; dokazi predmeta obravnave
+  - Premisa P-ZPIZ191-VELJA: 191. člen ZPIZ-2 določa, da ZPIZ zahteva povrnitev škode od delodajalca, če je invalidnost, potreba po tuji pomoči in postrežbi ali smrt zavarovanca posledica neizvedenih ukrepov za varnost in zdravje pri delu, in zgornje meje zneska ne določa.; IZKAZANO; dokazi predmeta obravnave
+  - Premisa P-191-NI-SPREMENJEN: Niti sprejeto besedilo ZIURS niti predlog ZIURS ne spreminjata 191. člena ZPIZ-2.; IZPELJANO; dokazi predmeta obravnave
+  - Premisa P-US-181-16-191: Ustavno sodišče je 191. člen ZPIZ-2 presojalo, kolikor je podlaga za odgovornost delodajalca navadna malomarnost, in ureditvi povračila škode ZZZS in ZPIZ štelo za enaki v bistvenem.; IZKAZANO; dokazi predmeta obravnave
 
 Ni ugotovljeno in je tako tudi navedeno:
 
 - Kolikšna je zavarovalna osnova po sprejetem 145.a členu ZPIZ-2: 45 % mesečne minimalne plače, kot izhaja iz obrazložitve amandmaja, ali največ 45 % minimalne letne plače, kot se glasi besedilo, in kaj pomeni beseda »največ« pri osnovi, ki je sicer odvisna od dobička? (ZPIZ in FURS (način izvajanja), ministrstvo, pristojno za delo; dokončno sodišče)
 - Ali je prenehanje pogodbe o zaposlitvi po samem zakonu ob izpolnitvi pogojev za starostno pokojnino po sprejetem 119.a členu ZDR-1 skladno s 4. členom Konvencije MOD št. 158, 24. členom spremenjene Evropske socialne listine ter z Ustavo? (strokovnjak za delovno in ustavno pravo; dokončno Ustavno sodišče)
 - Ali stavek »Če je povzročena škoda nastala namenoma« v 87. členu ZZVZZ pomeni isto kot namerna opustitev iz prvega odstavka, ali odpira drugačno razlago? (strokovnjak za odškodninsko pravo; sodna praksa)
+- Ali zožitev regresne odgovornosti delodajalca do ZZZS (namen ali huda malomarnost, zgornja meja) zadene stališče iz 27. točke odločbe U-I-181/16 o pravici delavcev do osebnega dostojanstva in varnosti, in ali je različna ureditev za ZZZS in ZPIZ (191. člen ZPIZ-2) utemeljena? (strokovnjak za ustavno in odškodninsko pravo; dokončno Ustavno sodišče)
 
 ## Sledljivost
 
@@ -482,6 +561,14 @@ Izjava v odgovoru, trditev, ki jo izraža, njena podlaga, pripadajoči dokazi z 
 | Kanonična trditev: Navedba »321/26« v sprejetem 45. členu ustreza objavi uredbe; navedba »32/26« v mnenju Vlade kaže na drugo objavo. |  | `P-UREDBA-SKLIC` | PREDMET | E-UL-32 (PREDMET, OPAZOVANJE, izkazuje) | V-UREDBA RAZREŠI | Q-UREDBA |
 | Kanonična trditev: Navedba »321/26« v sprejetem 45. členu ustreza objavi uredbe; navedba »32/26« v mnenju Vlade kaže na drugo objavo. |  | `P-UREDBA-SKLIC` | PREDMET | E-SPREJETO (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE | Q-UREDBA |
 | Kanonična trditev: Navedba »321/26« v sprejetem 45. členu ustreza objavi uredbe; navedba »32/26« v mnenju Vlade kaže na drugo objavo. |  | `P-UREDBA-SKLIC` | PREDMET | E-VLADA (PREDMET, OPAZOVANJE, izkazuje) | V-MNENJE PRIDOBI DOKAZE | Q-UREDBA |
+| Kanonična trditev: Sprejeti 37. člen v prvem odstavku 86. člena ZZVZZ pred besedo »malomarnosti« doda besedo »hude«. |  | `P-ZZVZZ86-SPREJETO` | PREDMET | E-SPREJETO (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Sprejeti 38. člen v 87. členu ZZVZZ zahtevek proti delodajalcu veže na opustitev ukrepov namenoma ali iz hude malomarnosti in pri hudi malomarnosti povračilo omeji na največ 20-kratnik najnižje pokojninske osnove. |  | `P-ZZVZZ87-KAPICA` | PREDMET | E-SPREJETO (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE |  |
+| Kanonična trditev: Ustavno sodišče je 15. 11. 2018 soglasno odločilo, da drugi stavek prvega odstavka 86. člena in 87. člen ZZVZZ ter 191. člen ZPIZ-2 niso v neskladju z Ustavo. |  | `P-US-181-16` | PREDMET | E-US-181-16 (PREDMET, OPAZOVANJE, izkazuje) | V-REGRES PRIDOBI DOKAZE |  |
+| Kanonična trditev: V 27. točki obrazložitve je Ustavno sodišče zapisalo, da se zdi bolj utemeljen sklep, da bi bila odsotnost take ureditve v izpodbijanih določbah v neskladju s pravico delavcev do osebnega dostojanstva in varnosti. |  | `P-US-181-16-27` | PREDMET | E-US-181-16 (PREDMET, OPAZOVANJE, izkazuje) | V-REGRES PRIDOBI DOKAZE |  |
+| Kanonična trditev: Ustavno sodišče je 191. člen ZPIZ-2 presojalo, kolikor je podlaga za odgovornost delodajalca navadna malomarnost, in ureditvi povračila škode ZZZS in ZPIZ štelo za enaki v bistvenem. |  | `P-US-181-16-191` | PREDMET | E-US-181-16 (PREDMET, OPAZOVANJE, izkazuje) | V-REGRES PRIDOBI DOKAZE |  |
+| Kanonična trditev: 191. člen ZPIZ-2 določa, da ZPIZ zahteva povrnitev škode od delodajalca, če je invalidnost, potreba po tuji pomoči in postrežbi ali smrt zavarovanca posledica neizvedenih ukrepov za varnost in zdravje pri delu, in zgornje meje zneska ne določa. |  | `P-ZPIZ191-VELJA` | PREDMET | E-ZPIZ2-UPB18 (PREDMET, OPAZOVANJE, izkazuje) | V-ISKANJE-191 PRIDOBI DOKAZE |  |
+| Kanonična trditev: Niti sprejeto besedilo ZIURS niti predlog ZIURS ne spreminjata 191. člena ZPIZ-2. | Izpeljano iz omejenega pregleda, ne neodvisno preverjeno. | `P-191-NI-SPREMENJEN` | PREDMET | E-ISKANJE-191 (PREDMET, ISKANJE, pregledano) | V-ISKANJE-191 PRIDOBI DOKAZE |  |
+| Kanonična trditev: Po uveljavitvi ZIURS bi ZPIZ od delodajalca lahko zahteval povrnitev škode tudi ob navadni malomarnosti in brez zgornje meje, ZZZS pa le ob namenu ali hudi malomarnosti in pri hudi malomarnosti do 20-kratnika najnižje pokojninske osnove. | Analitični sklep iz zabeleženih premis; sklepanje ni strojno preverjeno. | `P-REGRES-RAZLIKA` | SKLEPANJE | brez dokazne povezave |  |  |
 
 Analitični sklep P-145A-KMETJE-ODZIV. Utemeljitev (zapisana, ne preverjena): Analitikova presoja: Vlada je opozorila, da bi osnova v višini 45 % minimalne plače kmetom z ožjim obsegom pravic zvišala prispevke; obrazložitev amandmaja isto težavo opiše in jo odpravi tako, da 45 % postane najvišja osnova (»največ«), kar je ohranil tudi sprejeti 145.a člen. Opis obeh kategorij kmetov je v obeh besedilih skoraj enak, zneski osnov pa so v obrazložitvi višji (461,85 in 883,54 proti 398,15 in 761,67 eura), kar ustreza usklajevanju osnov z rastjo minimalne plače, ki ga obe besedili opisujeta. Ali je obrazložitev povzeta po mnenju Vlade ali po skupnem viru (na primer podatkih ZPIZ), iz besedil ni mogoče ugotoviti; amandma Vlade ne navaja. Sklep ne trdi, da je bil amandma vložen zaradi mnenja Vlade, temveč le, da naslavlja isto težavo.
 
@@ -506,8 +593,34 @@ P-145A-KMETJE-ODZIV: NEPODPRTO; podlaga SKLEPANJE: analitični sklep; premisam j
 | P-145A-AMANDMA-NAMEN | Obrazložitev amandmaja k 21. členu navaja, da kmetje, zavarovani za ožji obseg pravic po 407. členu ZPIZ-2 in 7. členu prehodnih in končnih določb ZPIZ-2A, plačujejo prispevke od osnove 461,85 oziroma 883,54 eura, da bi se prvim z osnovo v višini 45 % minimalne plače (666,85 eura) prispevki zvišali, in da se zato določa le najvišja osnova, »da se tako prepreči morebitno poslabšanje položaja za tiste, ki imajo sicer nižjo osnovo«; Vlade ne navaja. | IZKAZANO | PREDMET | E-AMANDMA-21 (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE |  |
 | P-145A-SPREJETO | Sprejeti 145.a člen ZPIZ-2 določa, da se zavarovalna osnova »določi največ v višini 45 % minimalne letne plače«. | IZKAZANO | PREDMET | E-SPREJETO (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE |  |
 
+Analitični sklep P-REGRES-RAZLIKA. Utemeljitev (zapisana, ne preverjena): Analitikova presoja: ZIURS za ZZZS regresni zahtevek proti delodajalcu veže na namen ali hudo malomarnost in ga pri hudi malomarnosti omeji, 191. člena ZPIZ-2 pa ne spremeni; ta je po presoji Ustavnega sodišča zajemal tudi navadno malomarnost in zneska ne omejuje. Ureditvi, ki ju je sodišče štelo za enaki v bistvenem, bi se tako razlikovali po stopnji krivde in zgornji meji. Sklep ne presoja, ali je razlika ustavno dopustna ali utemeljena (Q-REGRES-USTAVA), in ne trdi, kako bi ju uporabljala ZPIZ in sodišča.
+
+Zapisane premise imajo dokazno podporo; sklepanje ni strojno preverjeno.
+
+Premisa P-ZZVZZ86-SPREJETO: Sprejeti 37. člen v prvem odstavku 86. člena ZZVZZ pred besedo »malomarnosti« doda besedo »hude«.; IZKAZANO; dokazi predmeta obravnave
+
+Premisa P-ZZVZZ87-KAPICA: Sprejeti 38. člen v 87. členu ZZVZZ zahtevek proti delodajalcu veže na opustitev ukrepov namenoma ali iz hude malomarnosti in pri hudi malomarnosti povračilo omeji na največ 20-kratnik najnižje pokojninske osnove.; IZKAZANO; dokazi predmeta obravnave
+
+Premisa P-ZPIZ191-VELJA: 191. člen ZPIZ-2 določa, da ZPIZ zahteva povrnitev škode od delodajalca, če je invalidnost, potreba po tuji pomoči in postrežbi ali smrt zavarovanca posledica neizvedenih ukrepov za varnost in zdravje pri delu, in zgornje meje zneska ne določa.; IZKAZANO; dokazi predmeta obravnave
+
+Premisa P-191-NI-SPREMENJEN: Niti sprejeto besedilo ZIURS niti predlog ZIURS ne spreminjata 191. člena ZPIZ-2.; IZPELJANO; dokazi predmeta obravnave
+
+Premisa P-US-181-16-191: Ustavno sodišče je 191. člen ZPIZ-2 presojalo, kolikor je podlaga za odgovornost delodajalca navadna malomarnost, in ureditvi povračila škode ZZZS in ZPIZ štelo za enaki v bistvenem.; IZKAZANO; dokazi predmeta obravnave
+
+Premise analize niso neposredni dokazi za sklep.
+
+P-REGRES-RAZLIKA: NEPODPRTO; podlaga SKLEPANJE: analitični sklep; premisam je mogoče slediti ločeno in ne prenašajo dokaznega statusa.
+
+| oznaka | trditev | dokazni status | podlaga | dokazi | prek | za vprašanje |
+| --- | --- | --- | --- | --- | --- | --- |
+| P-ZZVZZ86-SPREJETO | Sprejeti 37. člen v prvem odstavku 86. člena ZZVZZ pred besedo »malomarnosti« doda besedo »hude«. | IZKAZANO | PREDMET | E-SPREJETO (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE |  |
+| P-ZZVZZ87-KAPICA | Sprejeti 38. člen v 87. členu ZZVZZ zahtevek proti delodajalcu veže na opustitev ukrepov namenoma ali iz hude malomarnosti in pri hudi malomarnosti povračilo omeji na največ 20-kratnik najnižje pokojninske osnove. | IZKAZANO | PREDMET | E-SPREJETO (PREDMET, OPAZOVANJE, izkazuje) | V-SLEDENJE PRIDOBI DOKAZE |  |
+| P-ZPIZ191-VELJA | 191. člen ZPIZ-2 določa, da ZPIZ zahteva povrnitev škode od delodajalca, če je invalidnost, potreba po tuji pomoči in postrežbi ali smrt zavarovanca posledica neizvedenih ukrepov za varnost in zdravje pri delu, in zgornje meje zneska ne določa. | IZKAZANO | PREDMET | E-ZPIZ2-UPB18 (PREDMET, OPAZOVANJE, izkazuje) | V-ISKANJE-191 PRIDOBI DOKAZE |  |
+| P-191-NI-SPREMENJEN | Niti sprejeto besedilo ZIURS niti predlog ZIURS ne spreminjata 191. člena ZPIZ-2. | IZPELJANO | PREDMET | E-ISKANJE-191 (PREDMET, ISKANJE, pregledano) | V-ISKANJE-191 PRIDOBI DOKAZE |  |
+| P-US-181-16-191 | Ustavno sodišče je 191. člen ZPIZ-2 presojalo, kolikor je podlaga za odgovornost delodajalca navadna malomarnost, in ureditvi povračila škode ZZZS in ZPIZ štelo za enaki v bistvenem. | IZKAZANO | PREDMET | E-US-181-16 (PREDMET, OPAZOVANJE, izkazuje) | V-REGRES PRIDOBI DOKAZE |  |
+
 ---
 
 Ustvarjeno iz zapisa poizvedbe z orodjem semantic-core. Če se ta stran in zapis razlikujeta, velja zapis; stran je treba znova ustvariti.
 
-Ustvarjeno iz modela `sha256:b18fabb06419d0a67146235c6a2e143f592708426e5d7b2cc2e0d4912f189741` z orodjem nepripeto drevo semantic-core.
+Ustvarjeno iz modela `sha256:1a132bbcdac7a15e735eb03b2531114026f4f4de42d36c05059b38d40b1e3332` z orodjem nepripeto drevo semantic-core.

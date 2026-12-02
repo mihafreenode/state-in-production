@@ -4,7 +4,7 @@
   "parties": {
     "ASKER": ["owner"],
     "KNOWLEDGE": [],
-    "TARGET": ["dz", "ul"]
+    "TARGET": ["dz", "ul", "us"]
   },
   "model": {
     "concepts": [
@@ -34,7 +34,10 @@
       { "id": "ZZDej53c", "name": "Podjemne pogodbe, novi 53.c člen ZZDej", "kind": "RULE" },
       { "id": "ZZVZZ87", "name": "Regresni zahtevek ZZZS do delodajalca, 87. člen ZZVZZ", "kind": "RULE" },
       { "id": "ZGos1", "name": "Začasna neuporaba ZGos-1", "kind": "RULE" },
-      { "id": "UredbaSTR", "name": "Uredba o metodologiji za določitev občin z visokim tveganjem negativnih vplivov kratkotrajnega najema za leti 2027 in 2028", "kind": "RULE" }
+      { "id": "UredbaSTR", "name": "Uredba o metodologiji za določitev občin z visokim tveganjem negativnih vplivov kratkotrajnega najema za leti 2027 in 2028", "kind": "RULE" },
+      { "id": "ZZVZZ86", "name": "Regresni zahtevek ZZZS do povzročitelja škode, 86. člen ZZVZZ", "kind": "RULE" },
+      { "id": "ZPIZ191", "name": "Odgovornost delodajalca za škodo ZPIZ, 191. člen ZPIZ-2", "kind": "RULE" },
+      { "id": "OdlocbaUI18116", "name": "Odločba Ustavnega sodišča U-I-181/16 z dne 15. 11. 2018", "kind": "RECORD" }
     ],
     "propositions": [
       { "id": "P-VLADA-NE-PODPIRA", "kind": "STATEMENT", "statement": "Vlada je v mnenju z dne 7. 5. 2026 zapisala, da predloga ZIURS ne podpira in da ni primeren za nadaljnjo obravnavo.", "about": ["Vlada", "MnenjeVlade", "Predlog"] },
@@ -88,7 +91,15 @@
       { "id": "P-UREDBA-321", "kind": "STATEMENT", "statement": "Sprejeti 45. člen in amandma k 42. členu navajata isto uredbo kot objavljeno v »Uradni list RS, št. 321/26«.", "about": ["UredbaSTR", "SprejetoBesedilo", "Amandma"] },
       { "id": "P-UREDBA-OBJAVA", "kind": "STATEMENT", "statement": "Uredba o metodologiji za določitev občin z visokim tveganjem negativnih vplivov kratkotrajnega najema za leti 2027 in 2028 je objavljena v Uradnem listu RS z oznako »ŠT. 321/2026« z dne 17. 4. 2026.", "about": ["UredbaSTR"] },
       { "id": "P-UL-32", "kind": "STATEMENT", "statement": "Uradni list RS z oznako »ŠT. 32/2026« z dne 6. 3. 2026 je objava Zakona o spremembah in dopolnitvah ZPZR (ZPZR-A), ne uredbe o kratkotrajnem najemu.", "about": ["UredbaSTR"] },
-      { "id": "P-UREDBA-SKLIC", "kind": "STATEMENT", "statement": "Navedba »321/26« v sprejetem 45. členu ustreza objavi uredbe; navedba »32/26« v mnenju Vlade kaže na drugo objavo.", "about": ["UredbaSTR", "SprejetoBesedilo", "MnenjeVlade"] }
+      { "id": "P-UREDBA-SKLIC", "kind": "STATEMENT", "statement": "Navedba »321/26« v sprejetem 45. členu ustreza objavi uredbe; navedba »32/26« v mnenju Vlade kaže na drugo objavo.", "about": ["UredbaSTR", "SprejetoBesedilo", "MnenjeVlade"] },
+      { "id": "P-US-181-16", "kind": "STATEMENT", "statement": "Ustavno sodišče je 15. 11. 2018 soglasno odločilo, da drugi stavek prvega odstavka 86. člena in 87. člen ZZVZZ ter 191. člen ZPIZ-2 niso v neskladju z Ustavo.", "about": ["OdlocbaUI18116", "ZZVZZ86", "ZZVZZ87", "ZPIZ191"] },
+      { "id": "P-US-181-16-27", "kind": "STATEMENT", "statement": "V 27. točki obrazložitve je Ustavno sodišče zapisalo, da se zdi bolj utemeljen sklep, da bi bila odsotnost take ureditve v izpodbijanih določbah v neskladju s pravico delavcev do osebnega dostojanstva in varnosti.", "about": ["OdlocbaUI18116", "ZZVZZ87"] },
+      { "id": "P-US-181-16-191", "kind": "STATEMENT", "statement": "Ustavno sodišče je 191. člen ZPIZ-2 presojalo, kolikor je podlaga za odgovornost delodajalca navadna malomarnost, in ureditvi povračila škode ZZZS in ZPIZ štelo za enaki v bistvenem.", "about": ["OdlocbaUI18116", "ZPIZ191", "ZZVZZ87"] },
+      { "id": "P-ZZVZZ86-SPREJETO", "kind": "STATEMENT", "statement": "Sprejeti 37. člen v prvem odstavku 86. člena ZZVZZ pred besedo »malomarnosti« doda besedo »hude«.", "about": ["ZZVZZ86", "SprejetoBesedilo"] },
+      { "id": "P-ZZVZZ87-KAPICA", "kind": "STATEMENT", "statement": "Sprejeti 38. člen v 87. členu ZZVZZ zahtevek proti delodajalcu veže na opustitev ukrepov namenoma ali iz hude malomarnosti in pri hudi malomarnosti povračilo omeji na največ 20-kratnik najnižje pokojninske osnove.", "about": ["ZZVZZ87", "SprejetoBesedilo"] },
+      { "id": "P-ZPIZ191-VELJA", "kind": "STATEMENT", "statement": "191. člen ZPIZ-2 določa, da ZPIZ zahteva povrnitev škode od delodajalca, če je invalidnost, potreba po tuji pomoči in postrežbi ali smrt zavarovanca posledica neizvedenih ukrepov za varnost in zdravje pri delu, in zgornje meje zneska ne določa.", "about": ["ZPIZ191"] },
+      { "id": "P-191-NI-SPREMENJEN", "kind": "STATEMENT", "statement": "Niti sprejeto besedilo ZIURS niti predlog ZIURS ne spreminjata 191. člena ZPIZ-2.", "about": ["ZPIZ191", "SprejetoBesedilo", "Predlog"] },
+      { "id": "P-REGRES-RAZLIKA", "kind": "STATEMENT", "statement": "Po uveljavitvi ZIURS bi ZPIZ od delodajalca lahko zahteval povrnitev škode tudi ob navadni malomarnosti in brez zgornje meje, ZZZS pa le ob namenu ali hudi malomarnosti in pri hudi malomarnosti do 20-kratnika najnižje pokojninske osnove.", "about": ["ZZVZZ86", "ZZVZZ87", "ZPIZ191"] }
     ],
     "evidence": [
       { "id": "E-VLADA", "kind": "OBSERVATION", "anchor": "dz/Opinion/dz-15x-59cf07104085-2", "revision": "dz-15x-59cf07104085-2", "provenance": { "source": "dz/Document/dz-15x-59cf07104085-2", "method": "EXTRACTED", "capturedAt": "2026-11-30T09:00:16Z" }, "excerpt": "Mnenje Vlade, 7. 5. 2026, 51 strani, besedilna plast dokumenta iz urejevalnika besedil: str. 11 (U-I-43/24-17), 12–14 (najemnine; str. 14, preverjena ob sliki: »Vlada oba ukrepa ocenjuje za neprimerna, neučinkovita in ustavnopravno sporna«), 15–18 (kapica), 18–22 in 30–34 (dvojni status, 119.a ZDR-1, Konvencija MOD št. 158, MESL, 54. in 55. člen ZDR-1), 22–29 (145.a ZPIZ-2; str. 27 in 28 preverjeni ob sliki), 29–30 (ZDOsk-1), 34–37 (DDV na živila, sladkor), 37–39 (DDV za energente), 39–44 (ZZDej, str. 43 lastni zaposleni), 44–46 (ZZVZZ; str. 46, preverjena ob sliki: »Dikcija »če povzročena škoda ni nastala namenoma« je neustrezna«), 47–51 (ZGos-1; str. 48 preverjena ob sliki: »Uradni list RS, št. 32/26«); str. 51, preverjena ob sliki: predloga »ne podpira in meni, da ni primeren za nadaljnjo obravnavo«." },
@@ -101,7 +112,10 @@
       { "id": "E-PRIMERJAVA", "kind": "OBSERVATION", "anchor": "dz/Comparison/bill-adopted", "revision": "dz-15x-2839512cd88e-1", "provenance": { "source": "dz/Document/dz-15x-2839512cd88e-1", "method": "EXTRACTED", "capturedAt": "2026-11-30T09:00:49Z" }, "excerpt": "Primerjava predloga in sprejetega besedila po členih (evidence/ziurs-changes-in-procedure.csv, tools/compare-bill.mjs): 14. člen (kapica) brez razlik; pri 4. členu je spremenjen le pogoj glede stanovanjske hiše, stopnji nespremenjeni; pri 24. členu črtano nadaljevanje »za določen ali nedoločen čas« (slika str. 40 predloga)." },
       { "id": "E-UL-321", "kind": "OBSERVATION", "anchor": "ul/Gazette/ul-2026-321-uredba-kratkotrajni-najem", "revision": "ul-2026-321-uredba-kratkotrajni-najem", "provenance": { "source": "ul/Document/ul-2026-321-uredba-kratkotrajni-najem", "method": "EXTRACTED", "capturedAt": "2026-11-30T13:43:10Z" }, "excerpt": "Str. 1, glava preverjena ob sliki strani: »URADNI LIST REPUBLIKE SLOVENIJE«, »ŠT. 321/2026«, »Z DNE 17. 4. 2026«, »2026-01-0981«; naslov: »Uredbo o metodologiji za določitev občin z visokim tveganjem negativnih vplivov kratkotrajnega najema za leti 2027 in 2028«." },
       { "id": "E-UL-32", "kind": "OBSERVATION", "anchor": "ul/Gazette/ul-2026-32-zpzr-a", "revision": "ul-2026-32-zpzr-a", "provenance": { "source": "ul/Document/ul-2026-32-zpzr-a", "method": "EXTRACTED", "capturedAt": "2026-11-30T13:43:10Z" }, "excerpt": "Str. 1, glava preverjena ob sliki strani: »ŠT. 32/2026«, »Z DNE 6. 3. 2026«, »2026-01-0692«; naslov: Zakon o spremembah in dopolnitvah Zakona o pravici do zimskega regresa ter prenovi ugotavljanja davčne osnove z upoštevanjem normiranih odhodkov (ZPZR-A)." },
-      { "id": "E-ISKANJE-VLADA", "kind": "SEARCH", "anchor": "dz/Search/amendment-rationales-government", "revision": "dz-15x-37343fba1187-1", "provenance": { "source": "dz/Document/dz-15x-37343fba1187-1", "method": "EXTRACTED", "capturedAt": "2026-11-30T09:00:08Z" }, "excerpt": "Iskanje »vlad« in »mnenj« v prepoznanem besedilu: vse omembe mnenja se nanašajo na mnenje ZPS; Vlada se pojavi le kot nosilka pooblastila pri energentih, kot zgled pooblastila pri RTV prispevku in kot izdajateljica uredbe pri ZGos-1.", "enumeration": { "set": "prepoznano besedilo amandmajev PS NSi, SLS, FOKUS z obrazložitvami (dz-15x-37343fba1187-1) in sprememb amandmajev z dne 7. 5. 2026 (dz-15x-006b1ead298d-1, dz-15x-06a84c61aae7-1, dz-15x-94f47eb7c618-1)", "by": "TEXT" } }
+      { "id": "E-ISKANJE-VLADA", "kind": "SEARCH", "anchor": "dz/Search/amendment-rationales-government", "revision": "dz-15x-37343fba1187-1", "provenance": { "source": "dz/Document/dz-15x-37343fba1187-1", "method": "EXTRACTED", "capturedAt": "2026-11-30T09:00:08Z" }, "excerpt": "Iskanje »vlad« in »mnenj« v prepoznanem besedilu: vse omembe mnenja se nanašajo na mnenje ZPS; Vlada se pojavi le kot nosilka pooblastila pri energentih, kot zgled pooblastila pri RTV prispevku in kot izdajateljica uredbe pri ZGos-1.", "enumeration": { "set": "prepoznano besedilo amandmajev PS NSi, SLS, FOKUS z obrazložitvami (dz-15x-37343fba1187-1) in sprememb amandmajev z dne 7. 5. 2026 (dz-15x-006b1ead298d-1, dz-15x-06a84c61aae7-1, dz-15x-94f47eb7c618-1)", "by": "TEXT" } },
+      { "id": "E-US-181-16", "kind": "OBSERVATION", "anchor": "us/Decision/usrs-u-i-181-16-odlocba", "revision": "usrs-u-i-181-16-odlocba", "provenance": { "source": "us/Document/usrs-u-i-181-16-odlocba", "method": "EXTRACTED", "capturedAt": "2026-12-02T11:37:37Z" }, "excerpt": "Odločba U-I-181/16, 15 strani, besedilna plast dokumenta iz urejevalnika besedil: str. 1 izrek (drugi stavek prvega odstavka 86. člena in 87. člen ZZVZZ ter 191. člen ZPIZ-2 »niso v neskladju z Ustavo«); str. 8, 23. točka; str. 9, 26. točka; str. 10, 27. točka, preverjeno ob sliki: »se zdi bolj utemeljen sklep, da bi bila odsotnost take ureditve v izpodbijanih določbah v neskladju z navedeno človekovo pravico (delavcev)«; str. 11–12, 35. točka (presoja 191. člena ZPIZ-2, kolikor je podlaga navadna malomarnost); str. 13, 37. točka (ureditvi »sta enaki v bistvenem«); str. 15, preverjeno ob sliki: »Odločbo je sprejelo soglasno.«" },
+      { "id": "E-ZPIZ2-UPB18", "kind": "OBSERVATION", "anchor": "ul/Gazette/ul-2022-48-zpiz2-upb18-p88", "revision": "ul-2022-48-zpiz2-upb18", "provenance": { "source": "ul/Document/ul-2022-48-zpiz2-upb18", "method": "EXTRACTED", "capturedAt": "2026-11-30T14:24:50Z" }, "excerpt": "ZPIZ-2-UPB18, str. 88: 191. člen (odgovornost delodajalca za škodo zavodu), prvi odstavek: »Zavod zahteva povrnitev povzročene škode od delodajalca, če je zavarovančeva invalidnost, potreba po tuji pomoči in postrežbi ali smrt posledica tega, ker niso bili izvedeni ukrepi za varnost in zdravje pri delu …«; člen ne določa zgornje meje zneska." },
+      { "id": "E-ISKANJE-191", "kind": "SEARCH", "anchor": "dz/Search/zpiz2-191-in-ziurs", "revision": "dz-15x-2839512cd88e-1", "provenance": { "source": "dz/Document/dz-15x-2839512cd88e-1", "method": "EXTRACTED", "capturedAt": "2026-11-30T09:00:49Z" }, "excerpt": "Iskanje »191. čl« v besedilni plasti sprejetega besedila in v ZPIZ-2O ter v prepoznanem besedilu predloga (data/derived/ocr/dz-15x-232cf9f433bc-1.txt), 2. 12. 2026: brez zadetka; predlog regresne zahtevke obravnava le za ZZZS (prepoznano besedilo, str. 18–19).", "enumeration": { "set": "besedilna plast sprejetega besedila ZIURS (dz-15x-2839512cd88e-1) in ZPIZ-2O (ul-2025-90-zpiz2o); prepoznano besedilo predloga ZIURS (dz-15x-232cf9f433bc-1)", "by": "TEXT" } }
     ],
     "bearings": [
       { "evidence": "E-VLADA", "proposition": "P-VLADA-NE-PODPIRA", "stance": "SUPPORTS", "note": "Sklepni odstavek mnenja, str. 51, preverjen ob sliki." },
@@ -165,7 +179,14 @@
       { "evidence": "E-UL-321", "proposition": "P-UREDBA-SKLIC", "stance": "SUPPORTS", "note": "Oznaka objave uredbe je 321/2026." },
       { "evidence": "E-UL-32", "proposition": "P-UREDBA-SKLIC", "stance": "SUPPORTS", "note": "Oznaka 32/2026 pripada ZPZR-A." },
       { "evidence": "E-SPREJETO", "proposition": "P-UREDBA-SKLIC", "stance": "SUPPORTS", "note": "45. člen, str. 18, slika." },
-      { "evidence": "E-VLADA", "proposition": "P-UREDBA-SKLIC", "stance": "SUPPORTS", "note": "Mnenje, str. 48, slika." }
+      { "evidence": "E-VLADA", "proposition": "P-UREDBA-SKLIC", "stance": "SUPPORTS", "note": "Mnenje, str. 48, slika." },
+      { "evidence": "E-US-181-16", "proposition": "P-US-181-16", "stance": "SUPPORTS", "note": "Str. 1 (izrek) in str. 15 (soglasno), slika." },
+      { "evidence": "E-US-181-16", "proposition": "P-US-181-16-27", "stance": "SUPPORTS", "note": "Str. 10, 27. točka, slika." },
+      { "evidence": "E-US-181-16", "proposition": "P-US-181-16-191", "stance": "SUPPORTS", "note": "Str. 11–13, 35. in 37. točka." },
+      { "evidence": "E-SPREJETO", "proposition": "P-ZZVZZ86-SPREJETO", "stance": "SUPPORTS", "note": "Str. 15, 37. člen; popis sprememb, vrstica 37, preverjeno ob sliki." },
+      { "evidence": "E-SPREJETO", "proposition": "P-ZZVZZ87-KAPICA", "stance": "SUPPORTS", "note": "Str. 15, 38. člen; popis sprememb, vrstica 38, preverjeno ob sliki." },
+      { "evidence": "E-ZPIZ2-UPB18", "proposition": "P-ZPIZ191-VELJA", "stance": "SUPPORTS", "note": "Str. 88; enako besedilo v neuradnem prečiščenem besedilu pisrs-zpiz2-npb-400298307." },
+      { "evidence": "E-ISKANJE-191", "proposition": "P-191-NI-SPREMENJEN", "stance": "SUPPORTS", "note": "Iskanje po besedilni plasti in prepoznanem besedilu; napaka prepoznave bi lahko skrila omembo v predlogu." }
     ]
   },
   "scopes": {
@@ -185,20 +206,25 @@
     "P-VLADA-44F": "TARGET", "P-44F-SPREJETO": "TARGET", "P-VLADA-53B": "TARGET", "P-53B-SPREJETO": "TARGET",
     "P-VLADA-NAMENOMA": "TARGET", "P-NAMENOMA-SPREJETO": "TARGET",
     "P-VLADA-ZGOS": "TARGET", "P-UREDBA-32": "TARGET", "P-UREDBA-321": "TARGET",
-    "P-UREDBA-OBJAVA": "TARGET", "P-UL-32": "TARGET", "P-UREDBA-SKLIC": "TARGET"
+    "P-UREDBA-OBJAVA": "TARGET", "P-UL-32": "TARGET", "P-UREDBA-SKLIC": "TARGET",
+    "P-US-181-16": "TARGET", "P-US-181-16-27": "TARGET", "P-US-181-16-191": "TARGET", "P-ZZVZZ86-SPREJETO": "TARGET", "P-ZZVZZ87-KAPICA": "TARGET", "P-ZPIZ191-VELJA": "TARGET", "P-191-NI-SPREMENJEN": "TARGET", "P-REGRES-RAZLIKA": "TARGET"
   },
   "questions": [
     { "id": "Q-145A", "text": "Kolikšna je zavarovalna osnova po sprejetem 145.a členu ZPIZ-2: 45 % mesečne minimalne plače, kot izhaja iz obrazložitve amandmaja, ali največ 45 % minimalne letne plače, kot se glasi besedilo, in kaj pomeni beseda »največ« pri osnovi, ki je sicer odvisna od dobička?", "about": ["ZPIZ145a", "P-145A-RAZLIKA"], "settledBy": "ZPIZ in FURS (način izvajanja), ministrstvo, pristojno za delo; dokončno sodišče", "exposedBy": ["E-AMANDMA-21", "E-SPREJETO", "E-VLADA"] },
     { "id": "Q-UREDBA", "text": "V kateri številki Uradnega lista RS je objavljena Uredba o metodologiji za določitev občin z visokim tveganjem negativnih vplivov kratkotrajnega najema za leti 2027 in 2028: 32/26, kot navaja Vlada, ali 321/26, kot navaja sprejeti 45. člen?", "about": ["UredbaSTR", "P-UREDBA-32", "P-UREDBA-321"], "settledBy": "Uradni list RS (zajem objave uredbe)", "exposedBy": ["E-VLADA", "E-SPREJETO"], "answeredBy": "P-UREDBA-SKLIC" },
     { "id": "Q-119A-MOD", "text": "Ali je prenehanje pogodbe o zaposlitvi po samem zakonu ob izpolnitvi pogojev za starostno pokojnino po sprejetem 119.a členu ZDR-1 skladno s 4. členom Konvencije MOD št. 158, 24. členom spremenjene Evropske socialne listine ter z Ustavo?", "about": ["ZDR119a", "P-VLADA-119A", "P-119A-SPREJETO"], "settledBy": "strokovnjak za delovno in ustavno pravo; dokončno Ustavno sodišče", "exposedBy": ["E-VLADA", "E-SPREJETO"] },
-    { "id": "Q-NAMENOMA", "text": "Ali stavek »Če je povzročena škoda nastala namenoma« v 87. členu ZZVZZ pomeni isto kot namerna opustitev iz prvega odstavka, ali odpira drugačno razlago?", "about": ["ZZVZZ87", "P-NAMENOMA-SPREJETO"], "settledBy": "strokovnjak za odškodninsko pravo; sodna praksa", "exposedBy": ["E-VLADA", "E-SPREJETO"] }
+    { "id": "Q-NAMENOMA", "text": "Ali stavek »Če je povzročena škoda nastala namenoma« v 87. členu ZZVZZ pomeni isto kot namerna opustitev iz prvega odstavka, ali odpira drugačno razlago?", "about": ["ZZVZZ87", "P-NAMENOMA-SPREJETO"], "settledBy": "strokovnjak za odškodninsko pravo; sodna praksa", "exposedBy": ["E-VLADA", "E-SPREJETO"] },
+    { "id": "Q-REGRES-USTAVA", "text": "Ali zožitev regresne odgovornosti delodajalca do ZZZS (namen ali huda malomarnost, zgornja meja) zadene stališče iz 27. točke odločbe U-I-181/16 o pravici delavcev do osebnega dostojanstva in varnosti, in ali je različna ureditev za ZZZS in ZPIZ (191. člen ZPIZ-2) utemeljena?", "about": ["ZZVZZ87", "ZPIZ191", "P-REGRES-RAZLIKA", "P-US-181-16-27"], "settledBy": "strokovnjak za ustavno in odškodninsko pravo; dokončno Ustavno sodišče", "exposedBy": ["E-US-181-16", "E-SPREJETO", "E-ZPIZ2-UPB18"] }
   ],
   "procedures": [
     { "id": "V-MNENJE", "purpose": "EVIDENCE", "for": "P-VLADA-NE-PODPIRA", "text": "Preberi celotno mnenje Vlade (51 strani, besedilna plast UTF-8), izpiši ugovore po zakonih s stranmi in navedbe, ki se citirajo, preveri ob slikah strani." },
     { "id": "V-SLEDENJE", "purpose": "EVIDENCE", "for": "P-145A-RAZLIKA", "text": "Za vsak ugovor primerjaj besedilo predloga, amandmaja z obrazložitvijo in sprejetega besedila (evidence/ziurs-changes-in-procedure.csv); navedbe preveri ob slikah strani." },
     { "id": "V-ISKANJE", "purpose": "EVIDENCE", "for": "P-NI-SKLICA", "text": "Preišči prepoznano besedilo vseh amandmajev PS NSi, SLS, FOKUS in njihovih sprememb za »vlad« in »mnenj«." },
     { "id": "V-UREDBA", "purpose": "SETTLE", "for": "Q-UREDBA", "text": "Zajemi objavo uredbe v Uradnem listu RS in pravila objavljanja ter primerjaj številko z navedbo v 45. členu." },
-    { "id": "V-145A", "purpose": "SETTLE", "for": "Q-145A", "text": "Zajemi navodila ZPIZ ali FURS za izvajanje 145.a člena ZPIZ-2 od 1. 7. 2026 ali vprašaj ZPIZ, kako osnovo določa." }
+    { "id": "V-145A", "purpose": "SETTLE", "for": "Q-145A", "text": "Zajemi navodila ZPIZ ali FURS za izvajanje 145.a člena ZPIZ-2 od 1. 7. 2026 ali vprašaj ZPIZ, kako osnovo določa." },
+    { "id": "V-REGRES", "purpose": "EVIDENCE", "for": "P-US-181-16", "text": "Zajemi odločbo U-I-181/16 in obe ločeni mnenji s strani Ustavnega sodišča; izrek, 23., 26., 27., 35. in 37. točko ter glasovanje preveri ob slikah strani." },
+    { "id": "V-ISKANJE-191", "purpose": "EVIDENCE", "for": "P-191-NI-SPREMENJEN", "text": "Preišči besedilno plast sprejetega besedila in ZPIZ-2O ter prepoznano besedilo predloga za »191. čl«; 191. člen preberi v ZPIZ-2-UPB18 in v prečiščenem besedilu iz PISRS." },
+    { "id": "V-REGRES-USTAVA", "purpose": "SETTLE", "for": "Q-REGRES-USTAVA", "text": "Vprašaj strokovnjaka za ustavno in odškodninsko pravo ali spremljaj morebitno zahtevo za presojo ustavnosti po uveljavitvi zakona." }
   ],
   "yields": [
     { "procedure": "V-MNENJE", "evidence": "E-VLADA" },
@@ -206,10 +232,14 @@
     { "procedure": "V-SLEDENJE", "evidence": "E-SPREJETO" },
     { "procedure": "V-ISKANJE", "evidence": "E-ISKANJE-VLADA" },
     { "procedure": "V-UREDBA", "evidence": "E-UL-321" },
-    { "procedure": "V-UREDBA", "evidence": "E-UL-32" }
+    { "procedure": "V-UREDBA", "evidence": "E-UL-32" },
+    { "procedure": "V-REGRES", "evidence": "E-US-181-16" },
+    { "procedure": "V-ISKANJE-191", "evidence": "E-ISKANJE-191" },
+    { "procedure": "V-ISKANJE-191", "evidence": "E-ZPIZ2-UPB18" }
   ],
   "analyses": [
-    { "proposition": "P-145A-KMETJE-ODZIV", "premises": ["P-VLADA-145A-KMETJE", "P-VLADA-145A-ZNESKI", "P-145A-AMANDMA-NAMEN", "P-145A-SPREJETO"], "rationale": "Analitikova presoja: Vlada je opozorila, da bi osnova v višini 45 % minimalne plače kmetom z ožjim obsegom pravic zvišala prispevke; obrazložitev amandmaja isto težavo opiše in jo odpravi tako, da 45 % postane najvišja osnova (»največ«), kar je ohranil tudi sprejeti 145.a člen. Opis obeh kategorij kmetov je v obeh besedilih skoraj enak, zneski osnov pa so v obrazložitvi višji (461,85 in 883,54 proti 398,15 in 761,67 eura), kar ustreza usklajevanju osnov z rastjo minimalne plače, ki ga obe besedili opisujeta. Ali je obrazložitev povzeta po mnenju Vlade ali po skupnem viru (na primer podatkih ZPIZ), iz besedil ni mogoče ugotoviti; amandma Vlade ne navaja. Sklep ne trdi, da je bil amandma vložen zaradi mnenja Vlade, temveč le, da naslavlja isto težavo." }
+    { "proposition": "P-145A-KMETJE-ODZIV", "premises": ["P-VLADA-145A-KMETJE", "P-VLADA-145A-ZNESKI", "P-145A-AMANDMA-NAMEN", "P-145A-SPREJETO"], "rationale": "Analitikova presoja: Vlada je opozorila, da bi osnova v višini 45 % minimalne plače kmetom z ožjim obsegom pravic zvišala prispevke; obrazložitev amandmaja isto težavo opiše in jo odpravi tako, da 45 % postane najvišja osnova (»največ«), kar je ohranil tudi sprejeti 145.a člen. Opis obeh kategorij kmetov je v obeh besedilih skoraj enak, zneski osnov pa so v obrazložitvi višji (461,85 in 883,54 proti 398,15 in 761,67 eura), kar ustreza usklajevanju osnov z rastjo minimalne plače, ki ga obe besedili opisujeta. Ali je obrazložitev povzeta po mnenju Vlade ali po skupnem viru (na primer podatkih ZPIZ), iz besedil ni mogoče ugotoviti; amandma Vlade ne navaja. Sklep ne trdi, da je bil amandma vložen zaradi mnenja Vlade, temveč le, da naslavlja isto težavo." },
+    { "proposition": "P-REGRES-RAZLIKA", "premises": ["P-ZZVZZ86-SPREJETO", "P-ZZVZZ87-KAPICA", "P-ZPIZ191-VELJA", "P-191-NI-SPREMENJEN", "P-US-181-16-191"], "rationale": "Analitikova presoja: ZIURS za ZZZS regresni zahtevek proti delodajalcu veže na namen ali hudo malomarnost in ga pri hudi malomarnosti omeji, 191. člena ZPIZ-2 pa ne spremeni; ta je po presoji Ustavnega sodišča zajemal tudi navadno malomarnost in zneska ne omejuje. Ureditvi, ki ju je sodišče štelo za enaki v bistvenem, bi se tako razlikovali po stopnji krivde in zgornji meji. Sklep ne presoja, ali je razlika ustavno dopustna ali utemeljena (Q-REGRES-USTAVA), in ne trdi, kako bi ju uporabljala ZPIZ in sodišča." }
   ],
   "answer": [
     { "proposition": "P-VLADA-NE-PODPIRA" },
@@ -263,6 +293,14 @@
     { "proposition": "P-UREDBA-321" },
     { "proposition": "P-UREDBA-OBJAVA" },
     { "proposition": "P-UL-32" },
-    { "proposition": "P-UREDBA-SKLIC" }
+    { "proposition": "P-UREDBA-SKLIC" },
+    { "proposition": "P-ZZVZZ86-SPREJETO" },
+    { "proposition": "P-ZZVZZ87-KAPICA" },
+    { "proposition": "P-US-181-16" },
+    { "proposition": "P-US-181-16-27" },
+    { "proposition": "P-US-181-16-191" },
+    { "proposition": "P-ZPIZ191-VELJA" },
+    { "proposition": "P-191-NI-SPREMENJEN", "qualification": "INFERRED_FROM_SEARCH" },
+    { "proposition": "P-REGRES-RAZLIKA", "qualification": "ANALYST_INFERENCE" }
   ]
 }

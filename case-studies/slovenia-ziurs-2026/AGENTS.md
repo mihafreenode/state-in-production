@@ -223,7 +223,8 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   only on 2 December 2026; it writes only to `docs/reviews/ziurs-research-v6/codex/`). Codex reviewed v6
   (no P1, 3 P2 and 4 P3 findings, all held; the v5 corrections held), corrected in commits fc150c8 to
   f2ce8fb with a response table in `docs/reviews/ziurs-research-v6/response.md`; no hypothesis verdict
-  changed.
+  changed. U-I-181/16 and the ZZZS/ZPIZ comparison were then added to `model/government-inquiry.json`
+  (60 answer claims, `P-REGRES-RAZLIKA` as an analyst inference, `Q-REGRES-USTAVA` open).
 - semantic-core re-pinned to 655e82e (PR #3) on 1 December 2026. `P-PRAG-SPREMENJEN` in
   `model/participants-inquiry.json` is now an analyst conclusion (`analyses`, answer qualified
   `ANALYST_INFERENCE`), corrected to say the two thresholds govern different payments;

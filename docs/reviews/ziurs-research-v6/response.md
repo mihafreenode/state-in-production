@@ -35,8 +35,9 @@ No hypothesis verdict changed. The most consequential corrections:
 
 ## Česa ta odziv ne naredi
 
-- Model `government-inquiry.json` ni razširjen z odločbo U-I-181/16; dopolnitev ostaja v besedilnem
-  registru.
+- Model `government-inquiry.json` ob odzivu ni bil razširjen z odločbo U-I-181/16. Dopolnjeno pozneje
+  istega dne: dokazi, trditve, analitični sklep `P-REGRES-RAZLIKA` in vprašanje `Q-REGRES-USTAVA` so v
+  modelu, izris je obnovljen.
 - Razlika med ocenama Fiskalnega sveta in ministrstva ni razstavljena; za to bi bila potrebna primerjava
   modelov ali odgovor obeh ustanov.
 - Nujnost začasnih ukrepov ni presojena; za to bi bila potrebna ocena škode ob odlogu.
