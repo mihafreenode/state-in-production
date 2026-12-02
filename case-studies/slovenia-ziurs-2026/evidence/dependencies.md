@@ -26,7 +26,12 @@ shared stated goal. On this reading the clusters are separable from each other a
 separate acts, possibly entering into force on the same day. This agrees with the Constitutional
 Court's remark that separating the content would have been a relatively simple drafting task. A link between
 the cap and the long-term care contribution was rejected on the reading of the Legislative Service
-and the Government; ZZZS, which collects the contribution, reads it otherwise.
+and the Government; ZZZS, which collects the contribution, reads it otherwise. The analysis also found
+possible gaps, our own judgment to be verified: no transitional rule for workers who already meet the
+conditions of article 27(3) ZPIZ-2; for current partial-pension recipients (article 53) the text does not
+say whether their contracts end under article 56; self-employed people on the reduced base might not pay
+the long-term care contribution on other income; and application dates (1 July 2026) before entry into
+force.
 
 Separable is not self-contained. Several clusters, the cap above all, depend on statutes the act did
 not amend: the Legislative Service and the Government say the cap needs matching changes in the

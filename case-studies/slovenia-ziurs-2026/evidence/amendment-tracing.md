@@ -6,7 +6,8 @@
 and the adopted act came through amendments: 17 filed by the PS NSi, SLS, FOKUS parliamentary group and
 adopted by the committee on 7 May 2026, one committee amendment and one reconciling
 amendment adopted in plenary. The committee adopted none of the opposition's amendments,
-and voted 9 to 0 after the opposition groups announced an obstruction. Some objections of
+and voted 9 to 0 after the opposition groups announced an obstruction. In plenary only the reconciling
+amendment was adopted (47 to 35); all other amendments put to the vote were rejected. Some objections of
 the National Assembly's Legislative Service were met (the rental-income restriction, the
 VAT food list, a severance rule it called contrary to labour law). Others remain in the
 adopted text: the suspension of the hospitality act stays, though it was extended to
