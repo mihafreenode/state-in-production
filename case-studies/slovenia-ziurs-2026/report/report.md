@@ -405,7 +405,10 @@ Porazdelitev ([`../evidence/distribution.md`](../evidence/distribution.md)): po 
 (2022) bi nižji DDV na hrano najvišjemu dohodkovnemu kvintilu v evrih prinesel okoli dvakrat več kot
 najnižjemu, glede na porabo pa največ najnižjemu. Scenarij predpostavlja, da je delež živil iz ZIURS v
 izdatkih za hrano enak v vseh kvintilih in da se znižanje v celoti prenese v cene; podatki tega ne
-preverijo. Za druge ukrepe vemo, kdo je upravičen, ne pa porazdelitve po gospodinjstvih. Kdo bo
+preverijo. Popoln prenos je zgornja meja: na Hrvaškem je po znižanju DDV na hrano leta 2022 le tretjina
+trgovcev navedla, da je cene znižala za ves znesek, in cene so se v mesecu spet zvišale; delovni dokument
+IMF ocenjuje povprečni prenos znižanih stopenj v evrskem območju na okoli 30 %, nemški začasni ukrep iz
+leta 2020 pa je imel pri znižani stopnji povprečno poln prenos z velikimi razlikami med izdelki. Za druge ukrepe vemo, kdo je upravičen, ne pa porazdelitve po gospodinjstvih. Kdo bo
 plačal strošek, zakon ne določa.
 
 ## 9. Odvisnosti in alternativna arhitektura

@@ -20,6 +20,13 @@ covered fuels are the same share of energy spending in every quintile; this is w
 because households heat in different ways. The data do not test the assumptions; the indices are a
 scenario, not measured incidence.
 
+Full pass-through is an upper bound. In Croatia, after the 2022 cut on food, only a third of traders
+reported passing the cut on in full, and prices rose again within a month (Tax Administration survey). An
+IMF working paper puts the average pass-through of reduced-rate changes in the euro area at about 30 %;
+a CESifo paper finds more than full average pass-through on reduced-rate goods in Germany's temporary
+2020 cut, with wide variation across products. The relative indices do not depend on a uniform pass-through
+rate; the euro amounts would shrink in proportion.
+
 For the other measures we can say who is eligible, not how much each household gains:
 - the cap reaches the top 1.34–1.37 % of employees by pay, and other contribution payers above it;
   it may also lower their pension base, depending on insurance history;
@@ -67,9 +74,33 @@ Predpostavke:
   jih pozneje prerazporedijo (`news-rtv-801795-ddv-hrvaska`). Podatkov o hrvaških cenah članek ne navaja;
   register jih nima.
 
-Lasten sklep: predpostavka popolnega prenosa ostaja predpostavka; zaveza trgovcev in napovedana uredba sta
-nameri, hrvaška izkušnja je v zajetem viru trditev brez podatkov. Kdo bi to lahko ugotovil: SURS (indeksi
-cen po skupinah izdelkov po uveljavitvi) ali študija hrvaških cen.
+**Empirični viri o prenosu (2. 12. 2026; zasebni korpus).**
+- **Hrvaška, 2022.** Porezna uprava je po razširitvi 5-odstotne stopnje na meso, ribe, sadje, zelenjavo,
+  jajca, olja in druga živila (1. 4. 2022) zbrala podatke 29.940 od 33.939 pozvanih trgovcev
+  (`hr-porezna-2023-analiza-cijena-pdv`, str. 1–2, preverjeno ob slikah). Od tistih, ki taka živila
+  prodajajo, jih je 33,21 % navedlo, da so cene znižali za znesek nižjega DDV, 34,04 %, da so cene
+  zadržali, in 32,75 %, da je bilo odvisno od izdelka. Tudi v prvi skupini cene niso padle za okoli 7 %,
+  kolikor bi ob prehodu s 13 na 5 % morale (npr. kobasice v povprečju za 2,49 %, svinjina za 4,11 %), do
+  30. 4. 2022 pa so se pri večini skupin spet zvišale. Uprava sklene, da so trgovci nižjo stopnjo
+  porabili za večjo maržo ali stroške. Omejitve: podatki so prijave trgovcev za izbrane dneve, primerjava
+  je pred in po brez kontrolne skupine, v času hitre rasti cen hrane in energije.
+- **Evrsko območje, 1999–2013.** Delovni dokument IMF (Benedek, De Mooij, Keen, Wingender, WP/15/214,
+  str. 2, preverjeno ob sliki) na mesečnih cenah 17 držav ocenjuje končni prenos spremembe znižane stopnje na
+  »around 30 percent«, spremembe splošne stopnje na okoli 100 % in prerazvrstitve izdelka med stopnjami na
+  praktično nič; razlike med zvišanji in znižanji ne najde. Delovni dokument, mnenje avtorjev, ne IMF.
+- **Nemčija, 2020.** Delovni dokument CESifo (Barczay, Hebous, Zimmermann, avgust 2026, str. 2 dokumenta,
+  PDF str. 4, preverjeno ob sliki) za začasno znižanje s 7 na 5 % in z 19 na 16 % ocenjuje povprečni
+  prenos 126 % pri izdelkih z znižano stopnjo in 54 % pri splošni, z veliko razpršenostjo: pri znižani
+  stopnji se je cena pri okoli četrtini opazovanj ni spremenila, popoln prenos je bil pri 16 %. Gospodinjstva
+  z nižjimi dohodki so imela nekoliko večja relativna znižanja cen, v evrih pa so pridobila bogatejša.
+
+Lasten sklep: dokazi so neenotni. Hrvaški primer, najbližji ZIURS (sosednja država, hrana, znižana
+stopnja), in povprečje IMF za znižane stopnje kažejo na nepopoln prenos; nemški začasni ukrep kaže
+povprečno poln ali večji prenos pri znižani stopnji, a z velikimi razlikami med izdelki. Popoln prenos v
+scenariju je zato zgornja meja, ne pričakovana vrednost. Ker so indeksi v tabeli relativni, enak delež
+prenosa v vseh kvintilih njihovega razmerja ne spremeni; zneski v evrih (in vladna ocena okoli 3 EUR na
+potrošnika mesečno) bi se zmanjšali sorazmerno. Ali bi se prenos med kvintili razlikoval, za Slovenijo ni
+znano. Kdo bi to ugotovil: SURS z indeksi cen po skupinah izdelkov po uveljavitvi.
 
 Vlada ocenjuje razbremenitev na okoli 3 EUR na potrošnika mesečno in navaja, da več pridobijo tisti z
 višjo potrošnjo (`dz-15x-59cf07104085-2`, str. 37). Ob zgornjih predpostavkah se to iz podatkov SURS
@@ -137,4 +168,4 @@ bo ostalo, ko bo strošek pokrit.
   osnova). Potrebni bi bili mikropodatki in mikrosimulacijski model. Za DDV na hrano in energente sta
   narejena scenarija; za prispevek za DO od pokojnin velja sorazmernost iz zakona.
 - Medgeneracijske porazdelitve dolga.
-- Kolikšen delež znižanja DDV se res prenese v cene.
+- Kolikšen delež znižanja DDV se v Sloveniji res prenese v cene; tuji dokazi so neenotni (zgoraj).
