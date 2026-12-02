@@ -3,7 +3,7 @@ import { mkdtempSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { test } from "node:test";
-import { poppler, requirePoppler } from "./lib-env.mjs";
+import { inHexId, poppler, requirePoppler } from "./lib-env.mjs";
 
 test("without Poppler on PATH, poppler() is null and requirePoppler() says what is missing", () => {
   const saved = process.env.PATH;
@@ -15,3 +15,15 @@ test("without Poppler on PATH, poppler() is null and requirePoppler() says what 
     process.env.PATH = saved;
   }
 });
+
+test("inHexId separates digits inside record IDs and hashes from a written phone number", () => {
+  const id = "<UNID>PZ9|C1257A70003EE6A1C1258A040034011B</UNID>";
+  assert.equal(inHexId(id, id.indexOf("040034011"), 9), true);
+  const hash = "DZ-MSS-01/438ccc5ca41ad000c91a5bdcce2057117b7673d041305427e5dcb0bf41eb87c2";
+  assert.equal(inHexId(hash, hash.indexOf("041305427"), 9), true);
+  const phone = "Kontakt: tel. 041305427, e-pošta";
+  assert.equal(inHexId(phone, phone.indexOf("041305427"), 9), false);
+  const digitsOnly = "številka 12345678041305427123"; // a long digit run without letters is not an ID
+  assert.equal(inHexId(digitsOnly, digitsOnly.indexOf("041305427"), 9), false);
+});
+

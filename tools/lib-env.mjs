@@ -88,3 +88,14 @@ export function privateIds() {
   if (!existsSync("sources/rights.csv")) return new Set();
   return new Set(parseCsv(readFileSync("sources/rights.csv", "utf8")).filter((r) => r.public === "no").map((r) => r.id));
 }
+
+// True when text[index, index + length) lies inside a run of at least 16 hexadecimal characters that
+// contains a letter: a record ID or a hash, as in the National Assembly's open data, not a number a
+// person would write. Used by personal-data-scan.mjs to drop phone-number matches inside such IDs.
+export function inHexId(text, index, length) {
+  const hex = /[0-9A-Fa-f]/;
+  let a = index, b = index + length;
+  while (a > 0 && hex.test(text[a - 1])) a--;
+  while (b < text.length && hex.test(text[b])) b++;
+  return b - a >= 16 && /[A-Fa-f]/.test(text.slice(a, b));
+}

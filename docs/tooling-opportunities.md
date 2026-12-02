@@ -188,6 +188,17 @@ reading), **C** reusable reasoning procedure, **D** human expert judgment.
 - **Beyond ZIURS.** The reader is shared; the checker would need its instruction patterns widened for
   another amending act.
 
+## 12. Phone numbers inside record IDs — fixed, shared
+
+- **Problem.** On 2 December 2026 the National Assembly's open data for terms VI to IX were captured
+  into the public tree. `personal-data-scan.mjs` reported 129 "mobile numbers" in them; all were runs
+  of digits inside hexadecimal record IDs (`UNID`) and file hashes. The 6 hits reported for the term X
+  export since 30 November were the same false positive and had been reported without being judged.
+- **What exists.** `lib-env.mjs` `inHexId()`: a phone-number match inside a run of at least 16
+  hexadecimal characters that contains a letter is dropped. Tested in `tools/lib-env.test.mjs`.
+- **Limits.** A real number written directly against a long hexadecimal string would be missed; a
+  number inside a long run of digits alone is still reported.
+
 ## What is not here
 
 Regression scenarios and fiscal consistency checks have not come up in the research yet.
