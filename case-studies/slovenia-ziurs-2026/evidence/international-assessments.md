@@ -14,7 +14,9 @@ Four of them address the act after its adoption:
   forecast at around 1.2 % of GDP: a 2027 deficit of 4.5 % of GDP instead of the plan's 2.5 %, and a
   risk of material non-compliance with the recommended net expenditure path.
 
-The IMF report predates the act; its advice is a baseline.
+The IMF report predates the act; its advice is a baseline. No later IMF assessment exists yet: an IMF
+staff visit took place from 23 to 29 September 2026, and the next concluding statement is due after the
+regular mission in January 2027 (Bank of Slovenia press release, checked 2 December 2026).
 
 The OECD, the Commission and Council, and the IMF share one line of advice: reduce the high tax on
 labour and finance it from other sources. The details differ by body:
@@ -49,6 +51,7 @@ ne zajeti, ker spletno mesto ne dovoli prenosa iz strani.
 | Banka Slovenije | Pregled makroekonomskih gibanj, september 2026 (`bs-2026-09-pregled`, str. 5 in 56) | uveljavitev ZIURS ostaja negotova in bi po Fiskalnem svetu poslabšala saldo; opis ukrepov in postopka referenduma | strokovna ocena |
 | Ministrstvo za finance (nova vlada) | osnutek proračunskega načrta 2027, oktober 2026 (`mf-draft-budgetary-plan-2027`, str. 15 PDF) | ZIURS ne omenja; med diskrecijskimi ukrepi ga ni | dejstvo o dokumentu ([`fiscal-estimates.md`](fiscal-estimates.md)) |
 | IMF | 2025 Article IV, Country Report 26/15, januar 2026 (`imf-cr-26-15-slovenia-article-iv-2025`) | ZIURS ne obravnava (pred predlogom) | – |
+| IMF (prek Banke Slovenije) | sporočilo za javnost, 23. 9. 2026 (`bs-2026-09-23-imf-obisk`) | vmesni obisk osebja IMF od 23. do 29. 9. 2026 (med drugim o fiskalni vzdržnosti); obisk je priprava na redno misijo januarja 2027, po kateri bo IMF objavil sklepno izjavo | dejstvo o dokumentu; javne ocene IMF po ZIURS do 2. 12. 2026 ni (iskanje po imf.org in bsi.si) |
 
 Banka Slovenije je izdala dve datoteki junijskega pregleda (16. in 19. 6. 2026); obe sta zajeti, navedki
 so iz poznejše. Primerjava 1. 12. 2026: na navedenih straneh (29, 45, 46) je besedilo o ZIURS v obeh enako.
