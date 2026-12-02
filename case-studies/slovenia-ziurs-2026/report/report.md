@@ -37,8 +37,9 @@ What the research finds:
   covers it afterwards, is open; by law the state budget covers deficits of this insurance up to EUR 190
   million a year.
 - **Distribution.** In a scenario, the food VAT cut gives the richest fifth about twice as much in euros
-  as the poorest, and the poorest the most relative to spending. Full pass-through is an upper bound:
-  Croatian, euro-area (IMF) and German evidence shows partial or uneven pass-through.
+  as the poorest, and the poorest the most relative to spending. Full pass-through is the reference
+  assumption: Croatian and euro-area (IMF) evidence points to partial pass-through, German evidence to an
+  average above full, with wide variation.
 - **The cap.** It sits between the 90th and 99th percentile of pay for typical engineers and
   developers, and below the median for chief executives.
 - **Pace of procedure.** The procedure was closer in length to urgent-procedure bills than to regular ones
@@ -422,10 +423,12 @@ Porazdelitev ([`../evidence/distribution.md`](../evidence/distribution.md)): po 
 (2022) bi nižji DDV na hrano najvišjemu dohodkovnemu kvintilu v evrih prinesel okoli dvakrat več kot
 najnižjemu, glede na porabo pa največ najnižjemu. Scenarij predpostavlja, da je delež živil iz ZIURS v
 izdatkih za hrano enak v vseh kvintilih in da se znižanje v celoti prenese v cene; podatki tega ne
-preverijo. Popoln prenos je zgornja meja: na Hrvaškem je po znižanju DDV na hrano leta 2022 le tretjina
-trgovcev navedla, da je cene znižala za ves znesek, in cene so se v mesecu spet zvišale; delovni dokument
-IMF ocenjuje povprečni prenos znižanih stopenj v evrskem območju na okoli 30 %, nemški začasni ukrep iz
-leta 2020 pa je imel pri znižani stopnji povprečno poln prenos z velikimi razlikami med izdelki. Za druge ukrepe vemo, kdo je upravičen, ne pa porazdelitve po gospodinjstvih. Kdo bo
+preverijo. Popoln prenos je referenčna predpostavka, ne dokazana meja: na Hrvaškem je po znižanju DDV na
+hrano leta 2022 tretjina trgovcev s temi izdelki navedla, da je cene znižala za ves znesek, znižanja po
+skupinah izdelkov so bila manjša ali večja od dolgovanih, do konca aprila pa so se cene spet zvišale;
+delovni dokument IMF ocenjuje povprečni prenos znižanih stopenj v evrskem območju na okoli 30 %, delovni
+dokument CESifo za nemški začasni ukrep iz leta 2020 pa povprečno 126 % pri znižani stopnji, z velikimi
+razlikami med izdelki. Za druge ukrepe vemo, kdo je upravičen, ne pa porazdelitve po gospodinjstvih. Kdo bo
 plačal strošek, zakon ne določa.
 
 ## 9. Odvisnosti in alternativna arhitektura

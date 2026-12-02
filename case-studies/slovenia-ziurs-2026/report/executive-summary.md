@@ -10,7 +10,7 @@ technical background:
   the adopted text;
 - what it costs according to the available estimates;
 - whom the contribution cap reaches, and who gains from the food VAT cut assuming full pass-through,
-  which foreign evidence shows is an upper bound;
+  a reference assumption on which the foreign evidence is mixed;
 - that the Government announces a budget revision if the act stands, without costed measures;
 - that the long-term care shortfall (EUR 98 million a year by ZZZS's estimate as reported by MMC) is, by
   ZZZS's account, covered in the short term by a surplus carried into 2027, while whether that suffices
@@ -120,8 +120,9 @@ Proti govori, da je odziv domačih strokovnjakov majhen in da kapica ni omejena 
 Če se nižji DDV na hrano v celoti prenese v cene in so živila iz zakona enak delež porabe hrane v vseh
 skupinah, bi gospodinjstva z najvišjimi dohodki v evrih pridobila okoli dvakrat več kot tista z
 najnižjimi, ker porabijo več; glede na celotno porabo pa največ gospodinjstva z najnižjimi dohodki.
-Podatki teh predpostavk ne preverijo; tuji dokazi kažejo, da je popoln prenos zgornja meja (na Hrvaškem
-leta 2022 ga je navedla le tretjina trgovcev). Kapica zadeva zavezance za prispevke z osnovo nad 7.500 EUR; med zaposlenimi so to tisti z najvišjimi plačami. Kdo bo plačal strošek, ki ga rast ne povrne,
+Podatki teh predpostavk ne preverijo; tuji dokazi o prenosu so neenotni (na Hrvaškem leta 2022 ga je v
+celoti navedla tretjina trgovcev s temi izdelki, v Nemčiji 2020 je bil pri znižani stopnji v povprečju
+večji od polnega). Kapica zadeva zavezance za prispevke z osnovo nad 7.500 EUR; med zaposlenimi so to tisti z najvišjimi plačami. Kdo bo plačal strošek, ki ga rast ne povrne,
 zakon ne določa; vlada napoveduje rebalans proračuna po potrditvi, ovrednotenih ukrepov pa ni objavila. Izpad v blagajni za dolgotrajno oskrbo (po oceni ZZZS, kot jo poroča MMC, 98 mio EUR letno)
 bo po navedbah ZZZS kratkoročno pokril presežek, prenesen v leto 2027; ali zadošča in s čim bo izpad pokrit
 po njegovi porabi, ni znano. Opozicija je nanj

@@ -20,14 +20,15 @@ covered fuels are the same share of energy spending in every quintile; this is w
 because households heat in different ways. The data do not test the assumptions; the indices are a
 scenario, not measured incidence.
 
-Our own conclusion, from mixed evidence: full pass-through is an upper bound, not an expected value. In
-Croatia, after the 2022 cut on food, only a third of traders reported passing the cut on in full, and by
-30 April 2022 prices had risen again for most product groups (Tax Administration survey of traders' own
-reports, with no control group). An
-IMF working paper puts the average pass-through of reduced-rate changes in the euro area at about 30 %;
-a CESifo paper finds more than full average pass-through on reduced-rate goods in Germany's temporary
-2020 cut, with wide variation across products. The relative indices do not depend on a uniform pass-through
-rate; the euro amounts would shrink in proportion.
+Full pass-through is the reference scenario, not an established bound. The foreign evidence is mixed. In
+Croatia, after the 2022 cut on food, a third of the traders selling the affected products reported
+cutting prices by the full amount; among them, average cuts by product group ranged from small cuts (sausages 2.49 %) to
+cuts above the 7 % due (oils 9.16 %), and by 30 April 2022 prices had risen again for most product groups
+(Tax Administration survey of traders' own reports, with no control group). An IMF working paper puts the
+average pass-through of reduced-rate changes in the euro area at about 30 %; a CESifo paper estimates an
+average of 126 % on reduced-rate goods in Germany's temporary 2020 cut, with wide variation across
+products. The relative indices do not depend on a uniform pass-through rate; the euro amounts would change
+in proportion, down or up.
 
 For the other measures we can say who is eligible, not how much each household gains:
 - the cap reaches the top 1.34–1.37 % of employees by pay, and other contribution payers above it;
@@ -81,9 +82,10 @@ Predpostavke:
   jajca, olja in druga živila (1. 4. 2022) zbrala podatke 29.940 od 33.939 pozvanih trgovcev
   (`hr-porezna-2023-analiza-cijena-pdv`, str. 1–2, preverjeno ob slikah). Od tistih, ki taka živila
   prodajajo, jih je 33,21 % navedlo, da so cene znižali za znesek nižjega DDV, 34,04 %, da so cene
-  zadržali, in 32,75 %, da je bilo odvisno od izdelka. Tudi v prvi skupini cene niso padle za okoli 7 %,
-  kolikor bi ob prehodu s 13 na 5 % morale (npr. kobasice v povprečju za 2,49 %, svinjina za 4,11 %), do
-  30. 4. 2022 pa so se pri večini skupin spet zvišale. Uprava sklene, da so trgovci nižjo stopnjo
+  zadržali, in 32,75 %, da je bilo odvisno od izdelka. V prvi skupini so bila znižanja cen po skupinah
+  izdelkov različna glede na okoli 7 %, ki bi jih prinesel prehod s 13 na 5 %: manjša npr. pri kobasicah
+  (2,49 %) in svinjini (4,11 %), enaka ali večja pri sadju (7,00 %), otroški hrani (7,05 %) in oljih
+  (9,16 %); do 30. 4. 2022 so se cene pri večini skupin spet zvišale. Uprava sklene, da so trgovci nižjo stopnjo
   porabili za večjo maržo ali stroške. Omejitve: podatki so prijave trgovcev za izbrane dneve, primerjava
   je pred in po brez kontrolne skupine, v času hitre rasti cen hrane in energije.
 - **Evrsko območje, 1999–2013.** Delovni dokument IMF (Benedek, De Mooij, Keen, Wingender, WP/15/214,
@@ -98,10 +100,12 @@ Predpostavke:
 
 Lasten sklep: dokazi so neenotni. Hrvaški primer, najbližji ZIURS (sosednja država, hrana, znižana
 stopnja), in povprečje IMF za znižane stopnje kažejo na nepopoln prenos; nemški začasni ukrep kaže
-povprečno poln ali večji prenos pri znižani stopnji, a z velikimi razlikami med izdelki. Popoln prenos v
-scenariju je zato zgornja meja, ne pričakovana vrednost. Ker so indeksi v tabeli relativni, enak delež
-prenosa v vseh kvintilih njihovega razmerja ne spremeni; zneski v evrih (in vladna ocena okoli 3 EUR na
-potrošnika mesečno) bi se zmanjšali sorazmerno. Ali bi se prenos med kvintili razlikoval, za Slovenijo ni
+povprečni prenos 126 % pri znižani stopnji, z velikimi razlikami med izdelki. Popoln prenos v scenariju
+je zato referenčna predpostavka, ne dokazana zgornja meja in ne pričakovana vrednost; za Slovenijo dejanski
+prenos ni znan in je lahko manjši ali večji. Ker so indeksi v tabeli relativni, enak delež prenosa v vseh
+kvintilih njihovega razmerja ne spremeni; zneski v evrih (in vladna ocena okoli 3 EUR na potrošnika
+mesečno) bi se sorazmerno zmanjšali ali povečali. (Prva zapisa 2. 12. 2026 je popoln prenos imenoval
+zgornjo mejo; popravljeno po neodvisnem pregledu v6, Codex N1.) Ali bi se prenos med kvintili razlikoval, za Slovenijo ni
 znano. Kdo bi to ugotovil: SURS z indeksi cen po skupinah izdelkov po uveljavitvi.
 
 Vlada ocenjuje razbremenitev na okoli 3 EUR na potrošnika mesečno in navaja, da več pridobijo tisti z
