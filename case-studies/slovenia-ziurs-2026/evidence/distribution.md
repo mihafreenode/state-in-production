@@ -125,8 +125,10 @@ večja kot pri hrani. Indeksi so scenarij, ne izmerjena incidenca.
 
 Fiskalni svet ocenjuje, da se ukrepi ne financirajo sami. Brez kompenzacijskih ukrepov se poveča
 primanjkljaj in dolg ([`fiscal-estimates.md`](fiscal-estimates.md)). Kdo bo razliko plačal, z višjimi
-davki, nižjimi izdatki ali prihodnjimi generacijami prek dolga, zakon ne določa. Zato končne
-porazdelitve ni mogoče oceniti. To je jedro hipoteze H9: neposredna korist posameznika ne pove, kaj
+davki, nižjimi izdatki ali prihodnjimi generacijami prek dolga, zakon ne določa. Vlada je napovedala
+rebalans proračuna, če bo zakon potrjen, in kot vire prihrankov omenila nadzor nad socialnimi transferji,
+zamik investicij v zdravstvu in bolniške odsotnosti, brez ovrednotenja po ukrepih
+([`fiscal-estimates.md`](fiscal-estimates.md)). Zato končne porazdelitve ni mogoče oceniti. To je jedro hipoteze H9: neposredna korist posameznika ne pove, kaj
 bo ostalo, ko bo strošek pokrit.
 
 ## Česa ne vemo
