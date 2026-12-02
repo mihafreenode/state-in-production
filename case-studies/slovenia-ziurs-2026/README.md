@@ -13,7 +13,9 @@
 > popravkih četrtega pregleda ne. 2. 12. 2026 so dodani izvor ukrepov v programih strank (H5), primerjava z
 > interventnimi zakoni mandatov VI–X (H8), kritje izpada pri dolgotrajni oskrbi in scenarij za DDV na
 > energente; vsi angleški povzetki so preverjeni ob slovenskem besedilu. Peti pregled (kandidat `c2a880f`)
-> je našel devet novih napak brez P1; vse so popravljene, ocene hipotez se niso spremenile. Referendum bo 6. 12. 2026; njegov izid še ni vključen.
+> je našel devet novih napak brez P1; vse so popravljene, ocene hipotez se niso spremenile. Iz arhiva RTV o
+> referendumu so dodani napovedani rebalans, stališča o prenosu DDV v cene in odločba U-I-181/16, ki pokaže,
+> da ZIURS regresne zahtevke omeji za ZZZS, za ZPIZ pa ne. Referendum bo 6. 12. 2026; njegov izid še ni vključen.
 
 ## Za kaj gre
 
@@ -77,7 +79,7 @@ politične odločitve. Celotna naloga je shranjena dobesedno:
 | [Domači precedens za 119.a člen ZDR-1](evidence/zujf-precedent.md) | ZUJF (2012) in ZUPPJS17 (2016) sta pogodbo ob izpolnitvi pogojev za pokojnino prav tako končala po zakonu, a z izrecno odpravnino; odločba U-I-146/12 (6 : 3) in ločena mnenja |
 | [Mednarodne ocene](evidence/international-assessments.md) | OECD, Evropska komisija, IMF, Banka Slovenije in ministrstvo za finance o fiskalnih tveganjih |
 | Gradivo kampanj: [zagovorniki](evidence/supporters-material.md), [nasprotniki](evidence/opponents-material.md), [referendumski klepeti](evidence/campaign-chats.md), [primerjava](evidence/campaign-claims.md) | trditve obeh strani, preverjene po istih pravilih: 184 vrstic zagovornikov, 380 nasprotnikov, 880 iz klepetov |
-| [Zbrani viri](sources/README.md) | 304 virov (139 javnih), med njimi celoten zakonodajni spis Državnega zbora, sejna zapisa odbora in seje DZ ter zakoni, ki jih ZIURS spreminja |
+| [Zbrani viri](sources/README.md) | 314 virov (140 javnih), med njimi celoten zakonodajni spis Državnega zbora, sejna zapisa odbora in seje DZ ter zakoni, ki jih ZIURS spreminja |
 
 Popis pove, kaj v zakonu piše. Učinke ocenjujejo ločeni dokumenti; vsak navede, na čem temelji in česa ne ve.
 
@@ -105,6 +107,6 @@ voters and for future governments. Ten starting hypotheses are tested, not assum
 (the first three by Codex and Gemini, the fourth and fifth by Codex only, each with a response table). A report, an executive summary, an essay, a
 change manifest of all 63 articles, a dependency analysis, fiscal estimates, a study of the
 contribution cap, a hypothesis review and claim-by-claim checks of both referendum campaigns
-are published; 304 sources are captured. None of it is legal advice, and no lawyer or
+are published; 314 sources are captured. None of it is legal advice, and no lawyer or
 economist has reviewed it. The referendum is on 6 December 2026; its result is not yet
 included.

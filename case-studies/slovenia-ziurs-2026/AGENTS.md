@@ -65,7 +65,7 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
 
 ## Status, 30 November 2026
 
-- 304 sources captured (2 December 2026; 285 on 30 November) (127 at the first layer; 132 public): the complete National Assembly file (EPA 15-X), Official Gazette
+- 314 sources captured (2 December 2026; 285 on 30 November) (127 at the first layer; 140 public): the complete National Assembly file (EPA 15-X), Official Gazette
   items (including the official consolidated ZPIZ-2 and ZPIZ-2O), the Constitutional Court decision, Fiscal Council analyses. `sources/README.md`
   lists what is still missing.
 - The adopted text is indexed article by article in `evidence/`. Its README lists five
@@ -204,6 +204,13 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   PISRS derivations would have to stay private and uradni-list.si fails TLS here; microdata for the other
   measures. What remains depends on outside events: the referendum (6 December), the ZZZS 2027 financial
   plan and the Government decision under 150 ZDOsk-1, the IMF mission (January 2027).
+- RTV referendum archive reviewed on 2 December 2026 (73 articles besides the chats): nine captured (budget
+  revision announced if the act stands; retailers' pass-through pledge, a draft price decree and the Croatian
+  consumer centre's contrary view; Avbelj and Kukavica on what rejection means for tax provisions; doctors'
+  organisations; a tax adviser on lump-sum filers; both sides on recovery claims). One article led to
+  U-I-181/16 (2018, unanimous): the previous ZZVZZ and 191 ZPIZ-2 recovery rules are constitutional; ZIURS
+  narrows ZZVZZ only, so ZZZS and ZPIZ would differ (`evidence/government-objections.md`, `Q-REGRES-USTAVA`,
+  a legal question for experts). The rest repeat positions already registered from primary material.
 - semantic-core re-pinned to 655e82e (PR #3) on 1 December 2026. `P-PRAG-SPREMENJEN` in
   `model/participants-inquiry.json` is now an analyst conclusion (`analyses`, answer qualified
   `ANALYST_INFERENCE`), corrected to say the two thresholds govern different payments;
