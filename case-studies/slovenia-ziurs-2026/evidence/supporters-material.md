@@ -7,11 +7,13 @@ the research had lacked. Captured:
 - the NSi FAQ, which repeats the site's questions;
 - the SDS call to vote for;
 - the joint statement of five employer organisations and a ZDS letter;
+- three GZS pages: its referendum position and two positions of the Gospodarski krog, a group of 17
+  business organisations, on the cap and on article 119.a (added 2 December 2026);
 - the new government's and the Ministry of Finance's pages, with its fiscal estimate;
 - the SDS campaign site 4za.si (home page and advertising notice), which first could not be reached from
   this network and was captured on 1 December 2026.
 
-Every factual claim in the campaign pages was checked against the evidence register: 163 claim rows.
+Every factual claim in the campaign pages was checked against the evidence register: 184 claim rows (21 of them from GZS and the Gospodarski krog, added on 2 December 2026).
 
 Descriptions of what the act does are mostly accurate. Most qualifications are lost in headline tables
 and household calculators:
@@ -44,6 +46,7 @@ naštete spodaj. Presoje so lastne analitične presoje, ne ugotovitve sodišča 
 | `camp-ozs-skupna-izjava` | OZS v imenu OZS, GZS, TZS, ZDS, ZDOPS | 24. 11. 2026 | zavrnitev diskreditacije gospodarstva; vključitev v kampanjo za zakon; poziv vladi k načrtu financiranja |
 | `camp-4za-domov`, `camp-4za-preglednost` | 4za.si; naročnik po obvestilu SDS | spremenjeni 22. 10. in 12. 10. 2026 (WordPress) | stran »4x ZA« za zakonodajni in tri posvetovalne referendume; obvestilo o političnem oglaševanju |
 | `camp-zds-prvi-korak` | ZDS | 30. 11. 2026 | pismo članom: zakon je prvi korak; odločitev na referendumu je osebna |
+| `camp-gzs-referendum-stalisce`, `camp-gzs-krog-kapica`, `camp-gzs-krog-119a` | GZS; Gospodarski krog (17 organizacij, objava GZS) | 5. 10., 19. 8. in 12. 8. 2026 | stališče za referendum; kapica kot prvi korak; 119.a kot predvidljiv prehod (dodano 2. 12. 2026) |
 | `mf-vlada-2026-10-14-novica`, `mf-2026-11-02-novica-sircelj`, `mf-2026-11-06-pojasnilo`, `mf-2026-11-ocena-ucinkov-ziurs` | Vlada, Ministrstvo za finance | 14. 10.–6. 11. 2026 | podpora zakonu; ocena učinkov ([`fiscal-estimates.md`](fiscal-estimates.md)) |
 
 Seznam prijavljenih organizatorjev kampanje pri DVK (58 organizatorjev, 12. 11. 2026) ni zajet: vsebuje

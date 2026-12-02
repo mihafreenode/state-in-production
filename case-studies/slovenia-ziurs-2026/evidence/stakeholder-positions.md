@@ -14,7 +14,7 @@ alternative put forward by a party to the dispute.
 Among the documents filed in EPA 15-X and on the National Council's pages, support is mostly
 measure-specific. That reflects who filed documents, not the distribution of support: the main
 employer organisations (GZS, ZDS, OZS) and the proposers' referendum material are not in the
-register. The exception is the National Council's employers' group, which supports the act as a
+register (their own campaign material and one economist's interview are summarised at the end). The exception is the National Council's employers' group, which supports the act as a
 whole. Of the specific changes the groups asked for before adoption, only the doctors' organisations'
 request to extend the 2025 health reform's deadlines reached the act, through the proposers' own
 amendments, which do not cite them (traced 1 December 2026).
@@ -146,3 +146,33 @@ pomanjkljivosti postopka in predlagajo spremljanje učinkov in popravke po uvelj
 predlagatelji so postopek v odboru branili s splošno razpravo v DZ in z očitkom, da so obravnavo na ESS
 onemogočili sindikati (`dz-15x-e49ceb539fc7-1`, str. 4, preverjeno ob sliki strani). Prva različica je
 stališče organizacij posplošila na vse zagovornike (neodvisna pregleda Codex R7, Gemini P2-5).
+
+## Lastna gradiva GZS in Gospodarskega kroga; ekonomist (dopolnitev 2. 12. 2026)
+
+Zajeta so tri lastna gradiva (zasebni korpus; trditve so preverjene v
+[`supporters-claims.csv`](supporters-claims.csv), pregled v [`supporters-material.md`](supporters-material.md)):
+- stališče GZS z dne 5. 10. 2026 (`camp-gzs-referendum-stalisce`): GZS bo zakon v kampanji aktivno podprla,
+  mandat je dal upravni odbor; podpora »ni bianko menica«. Predlaga znižanje praga kapice do leta 2030 na
+  6.000 EUR in od vlade pričakuje »pregleden in verodostojen načrt financiranja«, spremljanje učinkov in
+  izboljšave. Izpad vidi pokrit z rastjo in boljšo strukturo izdatkov;
+- stališče Gospodarskega kroga (17 gospodarskih in kmetijskih organizacij) z dne 19. 8. 2026
+  (`camp-gzs-krog-kapica`): kapica je »prvi korak«, smiselno bi jo bilo postaviti nižje, na primer pri
+  dvakratniku povprečne plače;
+- novica Gospodarskega kroga z dne 12. 8. 2026 (`camp-gzs-krog-119a`): podpora 119.a ZDR-1 kot
+  »predvidljivemu prehodu« v upokojitev, s poudarkom na pravici delavca predlagati nadaljevanje in na
+  sodnem varstvu.
+
+Ekonomist Igor Masten (profesor na Ekonomski fakulteti UL po navedbi strani) v intervjuju za Siol.net
+z dne 29. 11. 2026 (`news-siol-707296-masten`, zasebni korpus; strokovno mnenje):
+- zakon je »korak v pravo smer«; prag kapice bi znižal na 5.500 EUR;
+- DDV bi »pustil pri miru«: znižanje na hrani je po njegovem politična odločitev, ki je s strokovnega
+  vidika in z vidika uravnoteženja proračuna ne bi sprejel, oziroma bi jo izravnal z višjo stopnjo za druge
+  dobrine;
+- spremembe pri normirancih in mikro s.p. ocenjuje »previdno in skeptično«.
+
+Kaj to pomeni (lastni sklep): zagovorniki iz gospodarstva in ekonomist, naklonjen razbremenitvi, zakon
+podpirajo kot smer, ne kot dokončno rešitev; kapico bi vsi trije postavili nižje (6.000 EUR, dvakratnik
+povprečne plače, 5.500 EUR), torej širše in dražje. Nobeden ne navaja vira za nadomestitev izpada; GZS ga
+zahteva od vlade. Ekonomistova zadržanost do znižanja DDV na hrani se ujema s priporočili OECD in IMF
+([`international-assessments.md`](international-assessments.md)). Zajeta je le ena izjava ekonomista;
+to ni pregled stroke.

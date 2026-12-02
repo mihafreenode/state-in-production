@@ -357,7 +357,7 @@ socialni dialog po referendumu. V skupnem sporočilu z dne 24. 11. 2026 od vlade
 financiranja.
 
 Gradivo zagovornikov v kampanji ([`../evidence/supporters-material.md`](../evidence/supporters-material.md)): skupna stran šestih koalicijskih strank, vprašanja in odgovori
-NSi, poziv SDS, stran 4za.si (naročnik SDS),
+NSi, poziv SDS, stran 4za.si (naročnik SDS), stališča GZS in Gospodarskega kroga,
 sporočila gospodarskih organizacij in strani vlade. Opisi ukrepov so večinoma pravilni,
 pridržki pa se izgubijo v naslovnih tabelah in izračunih za gospodinjstva (začasnost DDV na energente,
 pogoji pri najemu in znižani osnovi, popoln prenos DDV v cene). Navedba, da kapica stane 50 do 60 mio
@@ -367,7 +367,7 @@ je preverjeno po istem postopku: opisi ukrepov so večinoma pravilni, pridržki 
 milijarde vsako leto« (ocena Fiskalnega sveta velja za 2027 in vključuje začasne ukrepe) in pri tem,
 kdo pridobi. Obe strani se oprata na oceno, ki jima ustreza; primerjava je v
 [`../evidence/campaign-claims.md`](../evidence/campaign-claims.md). Na straneh kampanje je pri
-zagovornikih 163 vrstic trditev (skupaj s tistimi, ki jih register ne obravnava), nobena v nasprotju z registrom, pri nasprotnikih 380, od tega štiri
+zagovornikih 184 vrstic trditev (skupaj s tistimi, ki jih register ne obravnava), nobena v nasprotju z registrom, pri nasprotnikih 380, od tega štiri
 v nasprotju; števila ne merijo poštenosti, ker sta strani objavili različno gradivo
 ([`../data/derived/campaign-claims-summary.csv`](../data/derived/campaign-claims-summary.csv)). Enak vzorec kažejo odgovori 33 organizatorjev obeh strani na ista
 vprašanja v referendumskih klepetih RTV (880 vrstic trditev; [`../evidence/campaign-chats.md`](../evidence/campaign-chats.md)).
