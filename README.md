@@ -28,9 +28,12 @@ pensions to health care and VAT. The case study reads it the way an engineer rev
 very large change: what exactly does it alter, which parts depend on each other, what was
 urgent, and what does the way it was adopted mean for the future?
 
-**Status: work in progress.** The sources are collected and the adopted text is indexed
-article by article. There are no findings yet, and no report or article has been
-published. The case study's page says what exists today.
+**Status: work in progress.** Over 300 sources are captured, the adopted text is indexed
+article by article, and a report, an executive summary, a hypothesis review and an essay
+(in Slovenian, with English abstracts) have been through five rounds of independent review
+by AI agents. No lawyer or economist has reviewed them, they are not legal advice, and the
+referendum on the act (6 December 2026) is not yet included. The case study's page says
+what exists today.
 
 ## Check it yourself
 

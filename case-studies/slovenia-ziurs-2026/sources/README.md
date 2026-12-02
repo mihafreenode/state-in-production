@@ -15,10 +15,11 @@ pregledu Gemini, P2-6.)
 ## Javni in zasebni korpus
 
 V repozitoriju (`files/`) so samo viri, za katere je pravica do nadaljnje objave
-ugotovljena z razumno gotovostjo: 132 od 285. Preostalih 153 (med njimi stališča tretjih oseb v
-spisu DZ, gradiva in strani Državnega sveta, druge spletne strani, neuradna prečiščena besedila iz PISRS,
-Nomotehnične smernice, koalicijska pogodba, novinarsko poročilo, gradiva Ministrstva za finance in Banke
-Slovenije, poročilo IMF in gradiva referendumske kampanje) je v zasebni lokalni mapi `local/`,
+ugotovljena z razumno gotovostjo: 142 od 321 (2. 12. 2026). Preostalih 179 (med njimi stališča tretjih
+oseb v spisu DZ, gradiva in strani Državnega sveta, druge spletne strani, neuradna prečiščena besedila iz
+PISRS, Nomotehnične smernice, koalicijska pogodba, novinarska poročila, gradiva Ministrstva za finance in
+Banke Slovenije, dokumenti IMF, delovni dokument CESifo, analiza hrvaške Porezne uprave, gradiva strank in
+referendumske kampanje) je v zasebni lokalni mapi `local/`,
 ki je git ne sledi.
 Zanje repozitorij hrani vrstico manifesta in vrstico v [`rights.csv`](rights.csv).
 Manifest v stolpcu `path` navaja pot ob zajemu; ali je vir javen, pove `rights.csv`.
@@ -139,20 +140,20 @@ Glede na seznam v raziskovalni nalogi, 3. poglavje. Nič od tega še ni bilo isk
 
 | zahtevano | stanje |
 | --- | --- |
-| objava zakona v Uradnem listu | ni ugotovljeno, ali je bil zakon objavljen; odprti podatki DZ objave ne navajajo |
+| objava zakona v Uradnem listu | zakon do konca referendumskega postopka ni razglašen (ZRLI, 9. in 24.a člen); objave zato še ni |
 | zapis predpisa v PISRS (ZAKO9444) | ni zajeto, stran se naloži s skriptom |
-| gradiva Državnega sveta: vabilo in odpoved skupne seje komisij 7. 5. 2026 | ni zajeto |
+| gradiva Državnega sveta: vabilo in odpoved skupne seje komisij 7. 5. 2026 | zajeto (sklic, odpoved in stran odpovedane seje) |
 | Poslovnik DZ (roki rednega postopka) | zajeto neuradno prečiščeno besedilo (`pisrs-podz1-npb-67965328`, zasebni korpus); uradne objave niso primerjane |
-| zapisniki Ekonomsko-socialnega sveta, april–maj 2026 | ni zajeto |
-| magnetogrami sej Skupnega odbora in DZ | ni zajeto |
+| zapisniki Ekonomsko-socialnega sveta, april–maj 2026 | zapisnik ni objavljen; zajeta sta uradni povzetek seje 17. 4. 2026 na strani ESS in poročilo STA |
+| magnetogrami sej Skupnega odbora in DZ | zajeta dobesedni zapis 3. nujne seje Skupnega odbora (7. 5. 2026) in sejni zapis 6. izredne seje DZ (11. 5. 2026) |
 | spis odloka o razpisu referenduma (EPA 341-X) | delno: mnenje nove vlade k predlogu odloka (`dz-15x-72e107f18b4b-1`, `-2`) in odlok (`ul-2026-1692-odlok-referendum`) |
 | mnenja posameznih ministrstev | v spisu je samo mnenje Vlade |
 | ocene Ministrstva za finance kot samostojni dokumenti | zajeto: ocena učinkov sprejetega besedila (`mf-2026-11-ocena-ucinkov-ziurs`) in osnutek proračunskega načrta 2027 (`mf-draft-budgetary-plan-2027`), zasebni korpus |
 | koalicijska pogodba | zajeto (`kp26-koalicijska-pogodba`, kopija na gov.si, zasebni korpus) |
 | referendumska gradiva kampanje | obe strani zajeti (`camp-*`, zasebni korpus); kalkulator ZSSS in zakonzabogate.si zajeta kot HTML z vgrajenimi skriptami; seznam organizatorjev DVK ne (osebni podatki) |
-| analize neodvisnih ekonomistov in pravnikov | ni zajeto |
+| analize neodvisnih ekonomistov in pravnikov | delno, večinoma prek medijev: ekonomisti Masten, Damijan in Mrak, predsednik Fiskalnega sveta, pravniki Kaučič, Avbelj in Kukavica; delovna dokumenta IMF in CESifo o prenosu DDV v cene; sistematičnega pregleda stroke ni |
 | UMAR, OECD, Evropska komisija, Eurostat, SURS, Banka Slovenije, IMF | vsi zajeti; OECD, IMF in pogoji Sveta EU prek brskalnika (`--from-file`); jesensko mnenje Komisije o osnutku proračunskega načrta 2027 zajeto (`eu-com-2026-9515-slovenia-dbp-opinion`) |
 | podatki o porazdelitvi plač (SURS, FURS) | SURS zajet (`surs-0782584s`, `surs-0711359s`); FURS ne |
-| sodna praksa US o omnibusnih in interventnih zakonih | zajeta odločba U-I-106/26 z ločenimi mnenji; prejšnje odločbe, ki jih navaja, ne |
+| sodna praksa US o omnibusnih in interventnih zakonih | zajeta odločba U-I-106/26 z ločenimi mnenji; prejšnje odločbe, ki jih navaja, ne; zajeti še U-I-146/12 (ZUJF) in U-I-181/16 (regresni zahtevki) z ločenimi mnenji |
 | inženirska literatura | delno: Google (pregled kode, SRE), DORA, Herzig in Zeller 2013; Sadowski in sod. 2018 ni zajet (ni neposredne povezave na PDF) |
 | primerjalnopravna literatura o kakovosti zakonodaje | delno: ReNDej, sporočilo Komisije COM(2021) 219. Beneška komisija (Rule of Law Checklist), OECD (Priporočilo 2012) in EUR-Lex so 30. 11. 2026 avtomatiziran prenos zavrnili (zaščita pred roboti); zajem je mogoč ročno ali prek brskalnika |
