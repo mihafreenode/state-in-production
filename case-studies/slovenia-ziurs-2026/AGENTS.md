@@ -65,7 +65,7 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
 
 ## Status, 30 November 2026
 
-- 285 sources captured (127 at the first layer; 132 public): the complete National Assembly file (EPA 15-X), Official Gazette
+- 294 sources captured (2 December 2026; 285 on 30 November) (127 at the first layer; 132 public): the complete National Assembly file (EPA 15-X), Official Gazette
   items (including the official consolidated ZPIZ-2 and ZPIZ-2O), the Constitutional Court decision, Fiscal Council analyses. `sources/README.md`
   lists what is still missing.
 - The adopted text is indexed article by article in `evidence/`. Its README lists five
@@ -180,6 +180,16 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   `docs/reviews/ziurs-research-v4/response.md`. A fifth review is the owner's decision. Next: the referendum result (6 December). 4za.si became reachable later on 1 December 2026 and was
   captured (SDS named as sponsor; 12 claim rows from its section on the act, none contradicted; two rows
   from its consultative-referendum section were removed after review v4: `evidence/supporters-material.md`).
+- Gaps from `report/hypothesis-review.md` ("Kaj manjka") worked on 2 December 2026: the ESS's own summary
+  of 17 April (members agreed to withdraw the item; rules did not cover a members' bill filed before a new
+  government); no IMF assessment after ZIURS yet (next mission January 2027); long-term care shortfall
+  covered for now by a ZZZS surplus carried into 2027, no lasting source, a legal link to the 2028
+  co-payment (150 ZDOsk-1); ZZZS reads the cap as reaching the DO contribution (13.2 million), against
+  ZPS and the Government; GZS and Gospodarski krog material (21 claim rows, none contradicted) and one
+  economist (Masten); the coalition agreement read in full (13 measure groups: 4 named, 4 as direction,
+  5 absent); an energy VAT distribution scenario from Eurostat HBS 2020. Not done: comparison with other
+  omnibus laws (needs DZ open data for terms VI-IX, about 78 MB, in the public tree: owner's decision on
+  repository size), electoral programmes, microdata for the other measures.
 - semantic-core re-pinned to 655e82e (PR #3) on 1 December 2026. `P-PRAG-SPREMENJEN` in
   `model/participants-inquiry.json` is now an analyst conclusion (`analyses`, answer qualified
   `ANALYST_INFERENCE`), corrected to say the two thresholds govern different payments;
