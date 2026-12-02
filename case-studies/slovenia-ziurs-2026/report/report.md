@@ -26,9 +26,9 @@ What the research finds:
   (1.48 % of GDP), including temporary measures. Growth recovers about a quarter in the short run and
   about half over ten years in its average simulations, with wide model uncertainty. The new
   government's Ministry of Finance puts the annual effect at EUR 647 million (0.8 % of GDP), lower on
-  every measure. The Fiscal Council's president, as reported, said its dynamic result is close in size
-  (EUR 600 to 700 million) but is reached only after a year or two, while the ministry counts it from the
-  first year. The Government announces a budget revision if the act stands, without costed measures. The European Commission put the measures adopted on 11 May at 0.5 to 1.0 % of GDP in
+  every measure. The Fiscal Council's president, as reported, said its dynamic result is close (EUR 600
+  to 700 million) but reached only gradually; the first-year ranges overlap, and the sources of the gap are
+  not decomposed. The Government announces a budget revision if the act stands, without costed measures. The European Commission put the measures adopted on 11 May at 0.5 to 1.0 % of GDP in
   2026 (it does not name ZIURS; the link is ours) and, in
   November, at around 1.2 % of GDP in 2027, forecasting a 2027 deficit of 4.5 % of GDP with them; the
   estimates differ in method and year.
@@ -283,9 +283,9 @@ Podrobno v [`../evidence/fiscal-estimates.md`](../evidence/fiscal-estimates.md).
 - Ministrstvo za finance nove vlade (november 2026): 647 mio EUR letno (0,8 % BDP); vsota bruto učinkov
   ukrepov v njegovi tabeli je 766 mio EUR, pri vsakem ukrepu manj kot pri Fiskalnem svetu. Navedba
   ministra o statični oceni 848 mio EUR in o oceni IMF z 0,85 % BDP v objavljenih virih nima podlage, ki
-  bi jo lahko preverili. Predsednik Fiskalnega sveta je povedal, da je dinamični izračun sveta po velikosti
-  blizu (600 do 700 mio EUR), a ga doseže šele postopoma, po letu ali dveh; ministrstvo ga upošteva že v
-  prvem letu ([`../evidence/fiscal-estimates.md`](../evidence/fiscal-estimates.md)). Vlada napoveduje
+  bi jo lahko preverili. Predsednik Fiskalnega sveta je po poročanju RTV povedal, da je dinamični izračun
+  sveta blizu (600 do 700 mio EUR), a da se izpad tej vrednosti približa šele postopoma; razpona za prvo
+  leto se prekrivata, vzroki razlike pa niso razstavljeni ([`../evidence/fiscal-estimates.md`](../evidence/fiscal-estimates.md)). Vlada napoveduje
   rebalans proračuna, če bo zakon potrjen; ovrednotenih nadomestnih ukrepov ni v nobenem zajetem dokumentu.
 
 Razliko pojasnjujeta predvsem polna pokojnina ob delu, ki je predlagatelji niso ocenili (257 mio EUR),

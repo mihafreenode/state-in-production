@@ -116,8 +116,8 @@ drugih povezav med sklopi, je preverjeno le delno. Kot politični paket je lahko
   bruto učinkov ukrepov in na 647 mio EUR (0,8 % BDP) po odštetju nekaterih povratnih učinkov; tudi
   polno pokojnino ob delu (234 mio EUR) oceni nižje kot Fiskalni svet. Metoda in delitev med statičnim
   in dinamičnim učinkom nista enaki kot pri Fiskalnem svetu ([`fiscal-estimates.md`](../evidence/fiscal-estimates.md)).
-  Po besedah predsednika Fiskalnega sveta je dinamični izračun sveta po velikosti blizu (600 do 700 mio
-  EUR), a ga doseže šele po letu ali dveh; razlika je predvsem v času. Vlada napoveduje rebalans,
+  Po besedah predsednika Fiskalnega sveta je dinamični izračun sveta blizu (600 do 700 mio EUR), a se mu
+  izpad približa postopoma; razpona za prvo leto se prekrivata, vzroki razlike niso razstavljeni. Vlada napoveduje rebalans,
   ovrednotenih nadomestnih ukrepov ni.
 
 **Negotovost.** »Nesorazmerno« je vrednostna sodba. Dejstvo je, da noben model Fiskalnega sveta

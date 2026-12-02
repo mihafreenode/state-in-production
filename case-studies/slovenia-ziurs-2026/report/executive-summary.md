@@ -87,7 +87,8 @@ sta kapica in polna pokojnina ob delu. Predlagatelji so ocenili manj kot polovic
 za drugo leto, predvsem ker polne pokojnine ob delu niso ovrednotili. Ministrstvo za finance nove vlade
 je novembra 2026 sprejeto besedilo ocenilo na 647 mio EUR letno (0,8 % BDP), po odštetju nekaterih
 povratnih učinkov na prihodke; pri vsakem ukrepu je njegova ocena nižja od ocene Fiskalnega sveta.
-Po besedah predsednika Fiskalnega sveta svet podoben znesek doseže šele postopoma, po letu ali dveh.
+Po besedah predsednika Fiskalnega sveta se izpad v izračunu sveta podobnemu znesku približa postopoma;
+razpona obeh ocen za prvo leto se prekrivata.
 Evropska komisija je ukrepe za leto 2026 ocenila na 0,5–1,0 % BDP, novembra pa za leto 2027 na okoli
 1,2 % BDP; z njimi napoveduje primanjkljaj 4,5 % BDP v letu 2027, vladni načrt brez njih 2,5 %. Ocene
 so izračunane z različnimi metodami in za različna leta, zato niso neposredno primerljive.

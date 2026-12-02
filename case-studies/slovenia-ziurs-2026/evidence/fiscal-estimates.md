@@ -29,8 +29,9 @@ and how it was computed is not explained. The same item cites an IMF figure that
 sources. The minister said the budget would be revised if the act stands; no costed offsetting measures
 are in any captured document. As reported by RTV, the Fiscal Council's president said its dynamic result is "fairly close" to the
 ministry's, but that the deficit would fall to about EUR 600–700 million only gradually, after a year or
-two. Our own conclusion: the two figures are close in size, not in timing, because the ministry applies the
-dynamic effect from the first year. All figures are model results of their
+two. The first-year ranges overlap (Fiscal Council 0.7–1.4 % of GDP, ministry 0.78–0.88 %), and the static
+costs per measure already differ; how much of the gap is timing, how much the static estimates and how much
+other model assumptions has not been decomposed. All figures are model results of their
 authors, not facts. The table lines them up
 but does not reconcile them.
 
@@ -248,10 +249,13 @@ EUR statični izračun za leto 2027, da je dinamični izračun Fiskalnega sveta 
 bi se primanjkljaj z dinamičnimi učinki »postopoma« znižal do približno polovice, na 600 do 700 mio EUR,
 šele po spremembi vedenja, ki »lahko traja tudi leto ali dve«; na začetku pričakuje šok. Skupaj s proračuni
 je po njegovem treba pokriti okoli dve milijardi EUR, v letu 2027 pa računa na okoli pet milijard EUR nove
-zadolžitve (z zapadlimi obveznicami). Lasten sklep: številki sta si blizu po velikosti, ne po času.
-Ministrstvo 647 mio EUR navaja kot letni učinek z dinamiko že v prvem letu (0,78 do 0,88 % BDP), Fiskalni
-svet pa podoben znesek doseže šele postopoma; v njegovih simulacijah je primanjkljaj v prvem letu višji za
-0,7 do 1,4 % BDP (zgoraj). Razlika je torej predvsem v tem, kako hitro naj bi se izpad zmanjšal.
+zadolžitve (z zapadlimi obveznicami). Lasten sklep: javni predstavitvi poudarjata različen čas.
+Ministrstvo 647 mio EUR navaja kot letni učinek z dinamiko že v prvem letu (0,78 do 0,88 % BDP); po
+Kračunovih besedah se izpad pri Fiskalnem svetu tej vrednosti približa postopoma. Razpona za prvo leto pa
+se prekrivata (Fiskalni svet 0,7 do 1,4 % BDP, z modeloma SVAR in QUEST 0,8 do 1,2 %; zgoraj), statični
+stroški po ukrepih pa se razlikujejo že na začetku (tabela zgoraj). Koliko razlike izvira iz časa, koliko iz
+statičnih ocen in koliko iz drugih predpostavk modelov, ni razstavljeno; ocen ne usklajujemo. (Prvi zapis
+je razliko pripisal predvsem času; popravljeno po neodvisnem pregledu v6, Codex N2.)
 
 Lastni sklepi:
 - Statična ocena 848 mio EUR se ne ujema z vsoto ukrepov v objavljeni tabeli (766 mio EUR); kako je
