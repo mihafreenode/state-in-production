@@ -132,6 +132,8 @@ Vrstice manifesta se ne spreminjajo. Napake v naslovih zato popravljamo tukaj:
 | --- | --- | --- |
 | `usrs-u-i-106-26-odklonilno-starman` | naslov pravi »sodnice mag. Starman« | odklonilno ločeno mnenje sodnika mag. Marka Starmana (odločba, str. 23) |
 | `ul-2026-1093-povprecna-stopnja` | naslov pravi »povprečna letna stopnja davka in prispevkov … predvidoma« | objava 1093/2026 so valorizacijski količniki za preračun osnov iz prejšnjih let na raven povprečne plače za leto 2025 (35. člen ZPIZ-2), z dne 30. 6. 2026 |
+| `usrs-u-i-181-16-pritrdilno-jadek-pensa` | `document_date` 2018-11-15 je datum odločbe | mnenje nosi datum 17. 12. 2018 (glava str. 1, preverjeno ob sliki; neodvisni pregled v6, Codex N6) |
+| `usrs-u-i-181-16-pritrdilno-pavcnik` | `document_date` 2018-11-15 je datum odločbe | mnenje nosi datum 30. 11. 2018 (glava str. 1, preverjeno ob sliki; neodvisni pregled v6, Codex N6) |
 
 ## Česa še ni
 
