@@ -27,7 +27,9 @@ table nets static costs against some second-round revenue. A ministry news item 
 as the static figure. That does not match the sum of the measures in its own table (EUR 766 million),
 and how it was computed is not explained. The same item cites an IMF figure that is not in the captured
 sources. The minister said the budget would be revised if the act stands; no costed offsetting measures
-are in any captured document. All figures are model results of their
+are in any captured document. The Fiscal Council's president said its dynamic result is close to the ministry's in size
+(EUR 600–700 million) but is reached only gradually, after a year or two; the ministry applies it from the
+first year. All figures are model results of their
 authors, not facts. The table lines them up
 but does not reconcile them.
 
@@ -238,6 +240,17 @@ zdravstvu in okoli 100 mio EUR pri bolniških odsotnostih (delovna skupina minis
 dolgotrajno oskrbo naj bi se pripravljali »dodatni ukrepi«, brez podrobnosti. Poročilo RTV ocene IMF ne
 omenja. Lasten sklep: kako bo zakon financiran, vlada napoveduje za rebalans po referendumu; ovrednotenih
 ukrepov ni v nobenem zajetem dokumentu.
+
+**Fiskalni svet o razliki do ocene ministrstva (2. 11. 2026).** Predsednik Fiskalnega sveta Davorin Kračun je
+v Odmevih (`news-rtv-798831-kracun-mrak`, zasebni korpus; kot ga povzema MMC) povedal, da je 1,2 milijarde
+EUR statični izračun za leto 2027, da je dinamični izračun Fiskalnega sveta »dokaj blizu« ministrstvu in da
+bi se primanjkljaj z dinamičnimi učinki »postopoma« znižal do približno polovice, na 600 do 700 mio EUR,
+šele po spremembi vedenja, ki »lahko traja tudi leto ali dve«; na začetku pričakuje šok. Skupaj s proračuni
+je po njegovem treba pokriti okoli dve milijardi EUR, v letu 2027 pa računa na okoli pet milijard EUR nove
+zadolžitve (z zapadlimi obveznicami). Lasten sklep: številki sta si blizu po velikosti, ne po času.
+Ministrstvo 647 mio EUR navaja kot letni učinek z dinamiko že v prvem letu (0,78 do 0,88 % BDP), Fiskalni
+svet pa podoben znesek doseže šele postopoma; v njegovih simulacijah je primanjkljaj v prvem letu višji za
+0,7 do 1,4 % BDP (zgoraj). Razlika je torej predvsem v tem, kako hitro naj bi se izpad zmanjšal.
 
 Lastni sklepi:
 - Statična ocena 848 mio EUR se ne ujema z vsoto ukrepov v objavljeni tabeli (766 mio EUR); kako je

@@ -268,7 +268,9 @@ Podrobno v [`../evidence/fiscal-estimates.md`](../evidence/fiscal-estimates.md).
 - Ministrstvo za finance nove vlade (november 2026): 647 mio EUR letno (0,8 % BDP); vsota bruto učinkov
   ukrepov v njegovi tabeli je 766 mio EUR, pri vsakem ukrepu manj kot pri Fiskalnem svetu. Navedba
   ministra o statični oceni 848 mio EUR in o oceni IMF z 0,85 % BDP v objavljenih virih nima podlage, ki
-  bi jo lahko preverili.
+  bi jo lahko preverili. Predsednik Fiskalnega sveta je povedal, da je dinamični izračun sveta po velikosti
+  blizu (600 do 700 mio EUR), a ga doseže šele postopoma, po letu ali dveh; ministrstvo ga upošteva že v
+  prvem letu ([`../evidence/fiscal-estimates.md`](../evidence/fiscal-estimates.md)).
 
 Razliko pojasnjujeta predvsem polna pokojnina ob delu, ki je predlagatelji niso ocenili (257 mio EUR),
 in kapica (55,7 / 146 / 265 mio EUR pri predlagateljih, Vladi in Fiskalnem svetu).

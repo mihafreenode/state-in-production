@@ -205,6 +205,17 @@ Zajetih je devet člankov (zasebni korpus); vneseni so v [`fiscal-estimates.md`]
 razkril eden od člankov) in tukaj. Večina drugih člankov poroča o stališčih strank, sindikatov in
 organizatorjev, ki so v registru že iz njihovih lastnih gradiv, ali o volilnih opravilih.
 
+- **Ekonomisti.** Jože P. Damijan (Ekonomska fakulteta UL) je na razpravi GZS 23. 11. 2026 zakon označil
+  za mogoč »prvi korak« nove razvojne strategije, a »javnofinančno izjemno obremenjujoč«; nižjega DDV na
+  živila in energente po njegovem ne potrebujemo, kapico in polno pokojnino ob delu bi uvajal postopoma v
+  štirih letih, kapico le na prispevke delodajalcev in pri 6.000 EUR (`news-rtv-801025-damijan-mrak`).
+  Mojmir Mrak (Ekonomska fakulteta UL) meni, da je obdavčitev dela, zlasti v vrhu, previsoka, in podpira
+  neko obliko kapice (omenja španski model), ne pa predlagane; zakona po njegovem v sprejeti obliki
+  javnofinančno ne bo mogoče izvesti, rebalans ocenjuje na okoli 700 mio EUR in ga ne vidi izvedljivega
+  zgolj z optimizacijo (`news-rtv-798831-kracun-mrak`, `news-rtv-801025-damijan-mrak`). Strokovna mnenja,
+  kot jih poroča MMC. Skupaj z Mastnom (zgoraj) se trije ekonomisti strinjajo, da je obremenitev dela
+  previsoka, in nobeden ne podpira zakona v sprejeti obliki brez pridržka: dva bi spremenila kapico (nižji
+  prag), dva odsvetujeta nižji DDV na hrano. To ni pregled stroke.
 - **Davčni svetovalec o normirancih.** Ivan Kranjec (CMS Slovenija) ocenjuje ureditev za normirance kot
   »objektivno ugodnejšo« od veljavne; takojšen prihranek naj bi imeli polni normiranci nad 60.000 EUR in
   popoldanski nad 12.500 EUR prihodkov (`news-rtv-801019-normiranci`; strokovno mnenje). Pragovi in
