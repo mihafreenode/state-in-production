@@ -505,7 +505,7 @@ Pregled je v [`hypothesis-review.md`](hypothesis-review.md) (rezultat E). Na kra
 | H1, H3 | neodločeni: modelirani učinki na BDP so majhni in negotovi, samofinanciranja ni v nobeni simulaciji; merila za »preboj« in primerjave z alternativami ni |
 | H10 | podprta kot strokovna ocena |
 | H5 | deloma podprta: od 13 skupin ukrepov so štiri v koalicijski pogodbi izrecno (z drugimi parametri), štiri kot smer, pet jih ni; kapica je izrecno, pokojnina ob delu kot smer |
-| H8 | še ni preizkusljiva |
+| H8 | še ni preizkusljiva; med 28 interventnimi zakoni mandatov VI–X je ZIURS edini sprejeti poslanski predlog, edini po rednem postopku in edini z referendumom, torej nova oblika, še ne precedens |
 | H9 | konceptualna |
 
 ## 14. Okvir za upravljanje zakonodajnih sprememb

@@ -217,6 +217,43 @@ Meje primerjave:
 - trajanje ni edino merilo. Za presojo časa za strokovno presojo je pomembnejše, da je bilo med
   zadnjimi spremembami amandmajev in glasovanjem odbora le nekaj ur (7. 5.).
 
+## Primerjava z drugimi interventnimi zakoni, mandati VI–X (2. 12. 2026)
+
+Izračun iz odprtih podatkov DZ za mandate VI–IX (`dz-opendata-pz6-20261202` do `dz-opendata-pz9-20261202`)
+in X (`dz-opendata-pz-20261130`): [`analysis/intervention-laws.mjs`](../analysis/intervention-laws.mjs) →
+[`data/derived/intervention-laws.csv`](../data/derived/intervention-laws.csv).
+
+Izbor je mehaničen, po naslovu predloga: novi zakoni, katerih naslov se začne z »Zakon o (dodatnih)
+interventnih ukrepih« ali »Interventni zakon«, in ZUJF (2012), ki ga raziskava uporablja kot precedens.
+Spremembe in dopolnitve teh zakonov niso štete, prav tako ne zakoni z enim ukrepom (»o interventnem
+ukrepu ...«). Izbranih je 28 predlogov, sprejetih 23.
+
+| | predlogov | sprejetih | mediana dni od vložitve do sprejetja | razpon |
+| --- | ---: | ---: | ---: | --- |
+| nujni postopek (vsi vladni) | 22 | 22 | 11,5 | 2–24 |
+| redni postopek | 6 | 1 (ZIURS) | 31 | – |
+
+- **ZIURS je edini v izboru, ki je bil sprejet po rednem postopku**, in edini sprejeti, ki so ga
+  predlagali poslanci. Drugih pet predlogov po rednem postopku (trije poslanski, eden vladni, eden
+  Državnega sveta) ni bilo sprejetih.
+- **ZIURS je edini v izboru, pri katerem je v odprtih podatkih zabeležena faza zakonodajnega
+  referenduma.** Odprti podatki starejših mandatov referendumske faze beležijo (v mandatu VI štiri, v IX
+  pet zakonov), zato to ni posledica manjkajočih zapisov; pobude, ki niso prišle do faze, niso vidne.
+- Vladni interventni zakoni po nujnem postopku so bili sprejeti v 2 do 24 dneh (ZUJF 24, prvi
+  protikoronski zakon ZIUZEOP 4). ZIURS je po rednem postopku potreboval 31 dni.
+
+Meje primerjave:
+- naslov je približek. »Interventni« pove, kako je predlagatelj zakon poimenoval, ne koliko zakonov
+  spreminja; odprti podatki tega ne beležijo, zato širina (omnibus) ni primerjana;
+- vsebina, nujnost in okoliščine (epidemija, poplave, finančna kriza) se razlikujejo; primerjava kaže
+  postopek, ne upravičenosti;
+- referendum o davčnih in proračunskih zakonih je po spremembi 90. člena ustave leta 2013 izključen; ZUJF
+  je bil sprejet pred spremembo.
+
+Lasten sklep: po postopku ZIURS ni nadaljevanje vzorca vladnih interventnih zakonov, temveč izjema v treh
+točkah hkrati: poslanski predlog, redni postopek in referendum. Za H8 to pomeni, da ZIURS v teh podatkih
+precedensa za poslanske interventne omnibuse še ni imel.
+
 ## Seja odbora in politični okvir
 
 - Po slabih petih urah razprave na seji odbora so PS Svoboda, SD in Levica Vesna napovedale

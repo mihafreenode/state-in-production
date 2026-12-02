@@ -19,7 +19,7 @@ Constitutional Court's separate opinions on the post-referendum bar; no verdict 
 | **H7** (small-change principles partly transferable) | supported with explicit limits |
 | **H10** (stability and predictability as development factors) | supported by expert assessment, not by causal evidence |
 | **H5** (resembles a political programme) | partly supported: of 13 groups of measures, four are named in the coalition agreement (with other parameters), four appear only as a direction and five are absent |
-| **H8** (precedent) | not testable yet |
+| **H8** (precedent) | not testable yet; among 28 intervention laws of terms VI to X, ZIURS is the only members' bill adopted, the only one under the regular procedure and the only one with a referendum |
 | **H9** (personal gain is a poor welfare measure) | a conceptual claim that the evidence can illustrate but not settle |
 
 Several findings favour the proposers:
@@ -264,6 +264,13 @@ Pri ZIURS:
 - UMAR navaja, da se je delež zakonov po nujnem postopku v zadnjih dveh letih zmanjšal (str. 191,
   205), torej trend pred ZIURS ni bil v smeri vse več izrednih postopkov.
 
+**Primerjava z drugimi interventnimi zakoni** (mandati VI–X, 28 predlogov, izbranih mehanično po naslovu;
+[`timeline.md`](../evidence/timeline.md)): vseh 22 drugih sprejetih je predlagala vlada po nujnem postopku
+(mediana 11,5 dneva). ZIURS je edini sprejeti poslanski predlog, edini sprejet po rednem postopku in edini
+z zabeleženo fazo referenduma. Lastni sklep: ZIURS ni nadaljevanje vzorca, temveč nova oblika; ali bo
+postal precedens, je odvisno od prihodnjih zakonodajalcev. Naslov ne pove, koliko zakonov zakon spreminja,
+zato primerjava ne meri širine.
+
 **Negotovost.** Ravnanje prihodnjih vlad še ni opazljivo. Hipoteze zdaj ni mogoče preizkusiti.
 
 ## H9: neposredna osebna finančna korist ni ustrezno merilo celotne dolgoročne blaginje
@@ -314,7 +321,8 @@ ki jih predlaga izvršilna oblast ([`international-assessments.md`](../evidence/
   delodajalskih organizacij je zajeto (skupna izjava, pismo ZDS, stališča GZS in Gospodarskega kroga).
 - Celovita analiza porazdelitve učinkov po gospodinjstvih; narejena sta scenarija za DDV na hrano in na energente, za
   druge ukrepe so potrebni mikropodatki (H9).
-- Primerjava z drugimi omnibus zakoni (H6, H8).
+- Primerjava z drugimi omnibus zakoni po širini (H6, H8): po postopku je ZIURS primerjan z 28 interventnimi
+  zakoni mandatov VI–X; koliko zakonov je vsak spreminjal, odprti podatki ne povedo.
 - Pravna presoja učinka napak v sklicih (H6) in prenosljivosti odločbe U-I-146/12 na 119.a ZDR-1.
 - Zapisnik ESS z 17. 4. 2026 (H8); objavljen je le uradni povzetek seje.
 - Kako bo izpad pri dolgotrajni oskrbi pokrit po porabi presežka in ali bo vlada odložila lastno udeležbo
