@@ -104,6 +104,8 @@ function classify(s) {
   if (id.startsWith("gov-")) return { status: 3, category: "government document", basis: "Published on gov.si; the gov.si 'about the website' page (read 30 November 2026) states no reuse terms, and the document carries none.", conditions: "" };
   if (id.startsWith("party-")) return { status: 3, category: "party document", basis: "A political party's document on its own website; reuse terms not reviewed. Kept private; quoted briefly with attribution.", conditions: "" };
   if (id.startsWith("mf-")) return { status: 3, category: "government document", basis: "The gov.si 'about the website' page (read 30 November 2026) states no reuse terms, and the document carries none.", conditions: "" };
+  if (id.startsWith("cesifo-")) return { status: 3, category: "working paper", basis: "A CESifo working paper; the authors hold copyright and CESifo's reuse terms were not reviewed. Saved through a browser because the site refused automated download. Kept private; quoted briefly with citation.", conditions: "" };
+  if (id.startsWith("hr-porezna-")) return { status: 3, category: "government document", basis: "A document of the Croatian Tax Administration, retrieved from an Internet Archive snapshot because the original URL no longer serves it; reuse terms of porezna-uprava.gov.hr were not reviewed. Kept private; quoted briefly with attribution.", conditions: "" };
   return { status: 3, category: "not reviewed", basis: "No rule covers this source. Not reviewed.", conditions: "" };
 }
 
