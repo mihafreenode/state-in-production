@@ -30,7 +30,7 @@ urgent, and what does the way it was adopted mean for the future?
 
 **Status: work in progress.** Over 300 sources are captured, the adopted text is indexed
 article by article, and a report, an executive summary, a hypothesis review and an essay
-(in Slovenian, with English abstracts) have been through five rounds of independent review
+(in Slovenian, with English abstracts) have been through six rounds of independent review
 by AI agents. No lawyer or economist has reviewed them, they are not legal advice, and the
 referendum on the act (6 December 2026) is not yet included. The case study's page says
 what exists today.

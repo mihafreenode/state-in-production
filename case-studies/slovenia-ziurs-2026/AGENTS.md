@@ -65,7 +65,7 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
 
 ## Status, 30 November 2026
 
-- 321 sources captured (2 December 2026; 285 on 30 November) (127 at the first layer; 142 public): the complete National Assembly file (EPA 15-X), Official Gazette
+- 327 sources captured (2 December 2026; 285 on 30 November) (127 at the first layer; 142 public): the complete National Assembly file (EPA 15-X), Official Gazette
   items (including the official consolidated ZPIZ-2 and ZPIZ-2O), the Constitutional Court decision, Fiscal Council analyses. `sources/README.md`
   lists what is still missing.
 - The adopted text is indexed article by article in `evidence/`. Its README lists five
@@ -213,13 +213,17 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   a legal question for experts). The rest repeat positions already registered from primary material.
   Later the same day: VAT pass-through evidence (Croatian Tax Administration survey of the 2022 food cut,
   via the Internet Archive; IMF WP 15/214, about 30 % for reduced rates; CESifo WP 12922 on Germany 2020,
-  saved through the owner's browser) makes full pass-through an upper bound (`evidence/distribution.md`);
+  saved through the owner's browser) leaves full pass-through as the reference assumption, on mixed
+  evidence (`evidence/distribution.md`; first written as an upper bound, corrected after review v6);
   the Fiscal Council president says its dynamic result is close to the ministry's 647 million but reached
   only after a year or two; economists Damijan and Mrak added (`evidence/stakeholder-positions.md`).
   Then all READMEs and English abstracts were checked again (three fresh-context agents; 37 abstract
   discrepancies corrected) and the independent review of version 6 (candidate b386bb4) was prepared in
   `docs/reviews/ziurs-research-v6/` (brief and identical prompt for any reviewer; the owner chose Codex
-  only on 2 December 2026; it writes only to `docs/reviews/ziurs-research-v6/codex/`).
+  only on 2 December 2026; it writes only to `docs/reviews/ziurs-research-v6/codex/`). Codex reviewed v6
+  (no P1, 3 P2 and 4 P3 findings, all held; the v5 corrections held), corrected in commits fc150c8 to
+  f2ce8fb with a response table in `docs/reviews/ziurs-research-v6/response.md`; no hypothesis verdict
+  changed.
 - semantic-core re-pinned to 655e82e (PR #3) on 1 December 2026. `P-PRAG-SPREMENJEN` in
   `model/participants-inquiry.json` is now an analyst conclusion (`analyses`, answer qualified
   `ANALYST_INFERENCE`), corrected to say the two thresholds govern different payments;

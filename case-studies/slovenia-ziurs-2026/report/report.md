@@ -621,8 +621,8 @@ Ostajajo omejitve:
 - vzorec za primerjavo trajanja postopka je majhen;
 - vse ugotovitve o učinkih so ocene, ne opazovanja.
 
-Opravljenih je pet krogov neodvisnega pregleda (prvi trije Codex in Gemini, četrti in peti le Codex), vsak
-z odzivom (zadnji: [`../../../docs/reviews/ziurs-research-v5/response.md`](../../../docs/reviews/ziurs-research-v5/response.md)),
+Opravljenih je šest krogov neodvisnega pregleda (prvi trije Codex in Gemini, četrti do šesti le Codex), vsak
+z odzivom (zadnji: [`../../../docs/reviews/ziurs-research-v6/response.md`](../../../docs/reviews/ziurs-research-v6/response.md)),
 in kritični pregled ugotovitev z dne 1. 12. 2026
 ([`../evidence/reviews/2026-12-01-adversarial-review.md`](../evidence/reviews/2026-12-01-adversarial-review.md)).
 Pregleda pravnika in ekonomista še ni.

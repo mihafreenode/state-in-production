@@ -2,10 +2,10 @@
 
 **Slovenija, ZIURS 2026.** Prva študija primera projekta [State in Production](../../README.md).
 
-> **Stanje 2. 12. 2026: delo v teku, po petih krogih neodvisnega pregleda.** Rezultati so
-> šli skozi pet krogov pregleda (prvi trije Codex in Gemini, četrti in peti le Codex), vsakemu sledi tabela odzivov:
+> **Stanje 2. 12. 2026: delo v teku, po šestih krogih neodvisnega pregleda.** Rezultati so
+> šli skozi šest krogov pregleda (prvi trije Codex in Gemini, četrti do šesti le Codex), vsakemu sledi tabela odzivov:
 > [v1](../../docs/reviews/ziurs-research-v1/response.md), [v2](../../docs/reviews/ziurs-research-v2/response.md),
-> [v3](../../docs/reviews/ziurs-research-v3/response.md), [v4](../../docs/reviews/ziurs-research-v4/response.md), [v5](../../docs/reviews/ziurs-research-v5/response.md). Rezultati obsegajo popis sprememb, analizo
+> [v3](../../docs/reviews/ziurs-research-v3/response.md), [v4](../../docs/reviews/ziurs-research-v4/response.md), [v5](../../docs/reviews/ziurs-research-v5/response.md), [v6](../../docs/reviews/ziurs-research-v6/response.md). Rezultati obsegajo popis sprememb, analizo
 > odvisnosti, javnofinančne ocene, študijo kapice, pregled hipotez, poročilo, povzetek in esej. Niso
 > pravno mnenje. Pravnik ali ekonomist jih ni pregledal. Poročilo, povzetek, pregled hipotez, alternativna
 > arhitektura in esej so 1. 12. 2026 usklajeni z dokazi tistega dne, s kritičnim pregledom
@@ -15,9 +15,9 @@
 > energente; vsi angleški povzetki so preverjeni ob slovenskem besedilu. Peti pregled (kandidat `c2a880f`)
 > je našel devet novih napak brez P1; vse so popravljene, ocene hipotez se niso spremenile. Iz arhiva RTV o
 > referendumu so dodani napovedani rebalans, stališča o prenosu DDV v cene in odločba U-I-181/16, ki pokaže,
-> da ZIURS regresne zahtevke omeji za ZZZS, za ZPIZ pa ne, ter dokazi o prenosu DDV v cene. Šesti
-> neodvisni pregled je pripravljen: [`docs/reviews/ziurs-research-v6/`](../../docs/reviews/ziurs-research-v6/README.md)
-> (kandidat `b386bb4`). Referendum bo 6. 12. 2026; njegov izid še ni vključen.
+> da ZIURS regresne zahtevke omeji za ZZZS, za ZPIZ pa ne, ter neenotni tuji dokazi o prenosu DDV v cene.
+> Šesti pregled (kandidat `b386bb4`) je našel sedem novih napak brez P1; vse so popravljene, ocene hipotez
+> se niso spremenile. Referendum bo 6. 12. 2026; njegov izid še ni vključen.
 
 ## Za kaj gre
 
@@ -81,7 +81,7 @@ politične odločitve. Celotna naloga je shranjena dobesedno:
 | [Domači precedens za 119.a člen ZDR-1](evidence/zujf-precedent.md) | ZUJF (2012) in ZUPPJS17 (2016) sta pogodbo ob izpolnitvi pogojev za pokojnino prav tako končala po zakonu, a z izrecno odpravnino; odločba U-I-146/12 (6 : 3) in ločena mnenja |
 | [Mednarodne ocene](evidence/international-assessments.md) | OECD, Evropska komisija, IMF, Banka Slovenije in ministrstvo za finance o fiskalnih tveganjih; Komisija ZIURS ocenjuje na okoli 1,2 % BDP; javne ocene IMF po ZIURS iskanje ni našlo |
 | Gradivo kampanj: [zagovorniki](evidence/supporters-material.md), [nasprotniki](evidence/opponents-material.md), [referendumski klepeti](evidence/campaign-chats.md), [primerjava](evidence/campaign-claims.md) | trditve obeh strani, preverjene po istih pravilih: 184 vrstic zagovornikov, 380 nasprotnikov, 880 iz klepetov |
-| [Zbrani viri](sources/README.md) | 321 virov (142 javnih), med njimi celoten zakonodajni spis Državnega zbora, sejna zapisa odbora in seje DZ ter zakoni, ki jih ZIURS spreminja |
+| [Zbrani viri](sources/README.md) | 327 virov (142 javnih), med njimi celoten zakonodajni spis Državnega zbora, sejna zapisa odbora in seje DZ ter zakoni, ki jih ZIURS spreminja |
 
 Popis pove, kaj v zakonu piše. Učinke ocenjujejo ločeni dokumenti; vsak navede, na čem temelji in česa ne ve.
 
@@ -105,11 +105,10 @@ that must keep running: what the act really changes, whether its parts belong to
 what was genuinely urgent, and what the manner of its adoption means for scrutiny, for
 voters and for future governments. Ten starting hypotheses are tested, not assumed.
 
-**Status, 2 December 2026: work in progress after five rounds of independent review**
-(the first three by Codex and Gemini, the fourth and fifth by Codex only, each with a response table); a
-sixth review is prepared. A report, an executive summary, an essay, a
+**Status, 2 December 2026: work in progress after six rounds of independent review**
+(the first three by Codex and Gemini, the fourth to sixth by Codex only, each with a response table). A report, an executive summary, an essay, a
 change manifest of all 63 articles, a dependency analysis, fiscal estimates, a study of the
 contribution cap, a hypothesis review and claim-by-claim checks of both referendum campaigns
-are published; 321 sources are captured. None of it is legal advice, and no lawyer or
+are published; 327 sources are captured. None of it is legal advice, and no lawyer or
 economist has reviewed it. The referendum is on 6 December 2026; its result is not yet
 included.
