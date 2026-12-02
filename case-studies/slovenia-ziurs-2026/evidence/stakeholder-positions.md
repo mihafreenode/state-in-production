@@ -204,6 +204,10 @@ to ni pregled stroke.
 
 Arhiv MMC RTV SLO o referendumu (73 člankov do 2. 12. 2026, brez klepetov, ki so v
 [`campaign-chats.md`](campaign-chats.md)) je bil pregledan za gradivo, ki registru doda nekaj novega.
+Kazalo arhiva je zajeto, kot je bilo prebrano ob pregledu (`news-rtv-arhiv-referendum-ziurs-1` do `-6`,
+zasebni korpus), seznam vseh 73 člankov z datumom, načinom branja (21 v celoti, 2 delno, 50 le po
+naslovu) in odločitvijo pa je v [`rtv-archive-review.csv`](rtv-archive-review.csv). Izločitve po naslovu
+so presoja brez branja članka (neodvisni pregled v6, Codex N7).
 Zajetih je devet člankov (zasebni korpus); vneseni so v [`fiscal-estimates.md`](fiscal-estimates.md),
 [`distribution.md`](distribution.md), [`constitutional-court.md`](constitutional-court.md),
 [`government-objections.md`](government-objections.md) (regresni zahtevki, z odločbo U-I-181/16, ki jo je
