@@ -10,7 +10,8 @@ proposed acts again mixed referendum-exempt and non-exempt content). Its organis
   possible;
 - assess jointly the acts that draw on the same fund (the pension and health funds);
 - keep only the genuinely temporary measures (energy VAT, the catering suspension) in narrowly
-  defined intervention acts (acts 8 and 9);
+  defined intervention acts (acts 8 and 9); whether they were urgent enough for a fast procedure is not
+  assessed;
 - put the changes to other acts that a measure depends on into the same act, or, where that would
   mix exempt and non-exempt content, into a separate act adopted first.
 
@@ -133,7 +134,7 @@ Lastna analitična presoja na podlagi popisa:
 | **en omnibus zakon (dejansko stanje)** | en postopek, en politični dogovor, ena seja; omogoča pakete kompromisov; ob zavrnitvi na referendumu velja enoletna prepoved sprejetja vsebinsko nasprotnega zakona (25. člen ZRLI); v kolikšnem obsegu bi vezala DZ pri zakonu z mnogimi vsebinami, je odprto, Ustavno sodišče tega ni presojalo (US 64. točka); pritrdilni ločeni mnenji odgovarjata nasprotno (po Svetliču prepoved ne zajema davčnih vsebin in vsebin, ki odpravljajo protiustavnost, po Šugman Stubbs bi po njenem pristopu zavrnitev imela vse posledice, tudi to prepoved), Gorkič vprašanje pušča odprto | volivec in poslanec odločata o celoti; referendum o izvzetih vsebinah skupaj z drugimi; napake se lahko skrijejo v obsegu (po našem sklepu je preštevilčenje celotnega zakona ob vstavljenih členih pustilo napačen sklic v 41. členu); težje pripisovanje odgovornosti za posamezen ukrep | ko so deli res pravno ali operativno neločljivi, ali ko je paket pogoj političnega dogovora in to izrecno povemo |
 | **vzporedni sistemski zakoni** (tabela zgoraj) | granularno glasovanje; ločeni referendumi; zavrnitev zadene le zakon, o katerem se je odločalo, zato je obseg enoletne prepovedi (25. člen ZRLI) predvidoma ožji in jasnejši; to je lasten sklep, ne stališče sodišča; jasna odgovornost; vsak zakon dobi svojo obrazložitev in oceno | več dokumentov in mnenj ZPS; tveganje, da se politični paket razpade, ko so glasovanja ločena | ko so deli ločljivi in ko je politični dogovor dovolj trden, da prenese ločena glasovanja |
 | **postopno zaporedje** | čas za učenje med koraki, spremljanje učinkov prvih ukrepov | počasneje; izguba političnega momenta; tveganje, da se kasnejši koraki ne zgodijo | ko so učinki negotovi in ko so na voljo kazalniki za spremljanje |
-| **sistemski zakoni in ozek interventni zakon** | nujni in začasni ukrepi (DDV na energente) gredo hitro, sistemske spremembe v redne postopke | dve hitrosti; interventni zakon se lahko spet razširi | ko obstaja dokazana časovna nujnost za del ukrepov; pri ZIURS po popisu le za začasne ukrepe |
+| **sistemski zakoni in ozek interventni zakon** | nujni in začasni ukrepi (DDV na energente) gredo hitro, sistemske spremembe v redne postopke | dve hitrosti; interventni zakon se lahko spet razširi | ko je za del ukrepov dokazana časovna nujnost; pri ZIURS bi bili kandidati za tak preizkus kvečjemu začasni ukrepi (DDV na energente), njihova nujnost pa ni presojena |
 
 ## Najmočnejši ugovor
 
