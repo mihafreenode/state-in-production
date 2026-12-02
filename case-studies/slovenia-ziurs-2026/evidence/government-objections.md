@@ -157,7 +157,10 @@ ureditve v izpodbijanih določbah v neskladju z navedeno človekovo pravico (del
 Kaj to pomeni (lastni sklep):
 - Odločba pove, da je bila prejšnja ureditev ustavna; ne pove, da je bila ustavno zapovedana. ZIURS
   odgovornosti ne odpravi, temveč jo zoži (huda malomarnost, zgornja meja). Ali zožitev zadene misel iz
-  27. točke, ki je izrečena mimogrede in pogojno, je odprto pravno vprašanje (`Q-REGRES-USTAVA`).
+  27. točke, ki je izrečena mimogrede in pogojno, je odprto pravno vprašanje (`Q-REGRES-USTAVA`). Ločeni
+  mnenji k odločbi ga ne obravnavata: Jadek Pensa nasprotuje temu, da sodišče ni presojalo 190. člena
+  ZPIZ-2 (odgovornost delodajalca za delavca), Pavčnik (pridružil se mu je Accetto) piše o pomenski
+  določljivosti zakona (`usrs-u-i-181-16-pritrdilno-jadek-pensa`, `usrs-u-i-181-16-pritrdilno-pavcnik`).
 - ZIURS spremeni le ZZVZZ. Vzporedni 191. člen ZPIZ-2, ki ga je sodišče presojalo skupaj z ZZVZZ in ju
   štelo za »enaki v bistvenem« (37. točka, str. 13), ostane nespremenjen (`ul-2022-48-zpiz2-upb18`,
   str. 88; tudi v prečiščenem besedilu `pisrs-zpiz2-npb-400298307`; ZIURS in ZPIZ-2O 191. člena ne
