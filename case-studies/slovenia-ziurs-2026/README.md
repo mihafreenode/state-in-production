@@ -15,7 +15,9 @@
 > energente; vsi angleški povzetki so preverjeni ob slovenskem besedilu. Peti pregled (kandidat `c2a880f`)
 > je našel devet novih napak brez P1; vse so popravljene, ocene hipotez se niso spremenile. Iz arhiva RTV o
 > referendumu so dodani napovedani rebalans, stališča o prenosu DDV v cene in odločba U-I-181/16, ki pokaže,
-> da ZIURS regresne zahtevke omeji za ZZZS, za ZPIZ pa ne. Referendum bo 6. 12. 2026; njegov izid še ni vključen.
+> da ZIURS regresne zahtevke omeji za ZZZS, za ZPIZ pa ne, ter dokazi o prenosu DDV v cene. Šesti
+> neodvisni pregled je pripravljen: [`docs/reviews/ziurs-research-v6/`](../../docs/reviews/ziurs-research-v6/README.md)
+> (kandidat `b386bb4`). Referendum bo 6. 12. 2026; njegov izid še ni vključen.
 
 ## Za kaj gre
 
@@ -104,7 +106,8 @@ what was genuinely urgent, and what the manner of its adoption means for scrutin
 voters and for future governments. Ten starting hypotheses are tested, not assumed.
 
 **Status, 2 December 2026: work in progress after five rounds of independent review**
-(the first three by Codex and Gemini, the fourth and fifth by Codex only, each with a response table). A report, an executive summary, an essay, a
+(the first three by Codex and Gemini, the fourth and fifth by Codex only, each with a response table); a
+sixth review is prepared. A report, an executive summary, an essay, a
 change manifest of all 63 articles, a dependency analysis, fiscal estimates, a study of the
 contribution cap, a hypothesis review and claim-by-claim checks of both referendum campaigns
 are published; 321 sources are captured. None of it is legal advice, and no lawyer or

@@ -216,6 +216,10 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   saved through the owner's browser) makes full pass-through an upper bound (`evidence/distribution.md`);
   the Fiscal Council president says its dynamic result is close to the ministry's 647 million but reached
   only after a year or two; economists Damijan and Mrak added (`evidence/stakeholder-positions.md`).
+  Then all READMEs and English abstracts were checked again (three fresh-context agents; 37 abstract
+  discrepancies corrected) and the independent review of version 6 (candidate b386bb4) was prepared in
+  `docs/reviews/ziurs-research-v6/` (brief and identical prompt for any reviewer; the owner chooses the
+  reviewers; each writes only to its own subfolder).
 - semantic-core re-pinned to 655e82e (PR #3) on 1 December 2026. `P-PRAG-SPREMENJEN` in
   `model/participants-inquiry.json` is now an analyst conclusion (`analyses`, answer qualified
   `ANALYST_INFERENCE`), corrected to say the two thresholds govern different payments;
