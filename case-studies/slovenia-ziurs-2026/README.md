@@ -102,10 +102,11 @@ that must keep running: what the act really changes, whether its parts belong to
 what was genuinely urgent, and what the manner of its adoption means for scrutiny, for
 voters and for future governments. Ten starting hypotheses are tested, not assumed.
 
-**Status, 1 December 2026: work in progress after three rounds of independent review**
-(Codex and Gemini, each with a response table). A report, an executive summary, an essay, a
+**Status, 2 December 2026: work in progress after four rounds of independent review**
+(the first three by Codex and Gemini, the fourth by Codex only, each with a response table; the fifth,
+by Codex only, is being answered). A report, an executive summary, an essay, a
 change manifest of all 63 articles, a dependency analysis, fiscal estimates, a study of the
 contribution cap, a hypothesis review and claim-by-claim checks of both referendum campaigns
-are published; 279 sources are captured. None of it is legal advice, and no lawyer or
+are published; 304 sources are captured. None of it is legal advice, and no lawyer or
 economist has reviewed it. The referendum is on 6 December 2026; its result is not yet
 included.
