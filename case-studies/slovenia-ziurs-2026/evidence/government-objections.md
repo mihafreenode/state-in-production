@@ -18,7 +18,8 @@ changes run in the direction of a specific Government objection without citing i
   service after 40 years to be regulated or abolished; an amendment added that service
   during the 100 % payment does not count for it (traced on 1 December 2026).
 
-That last amendment also produced a potential defect. Its rationale assumes a base of 45 %
+The amendment on the reduced base for the self-employed and farmers (new 145.a ZPIZ-2) also produced a
+potential defect. Its rationale assumes a base of 45 %
 of the *monthly* minimum wage and gives an example of EUR 666.85. The adopted text says "at
 most 45 % of the *annual* minimum wage" and no longer converts to a month. The Government and the adopted act also cite the same decree under different Official
 Gazette numbers. The captured Gazette settles it: 321/2026 is the decree, as the act says,
