@@ -24,7 +24,8 @@ Qualifications are lost mainly in the fiscal headline and on who gains:
 - "forced retirement" and "dismissal without a reason" omit the continuation procedure.
 
 The opponents' own figures differ: the ZZZS loss is given as 113, 137 or 207 million EUR. "About 100
-million" for long-term care is above every estimate in the register.
+million" for the total long-term care shortfall is close to ZZZS's reported estimate of 98 million for
+all five measures together; it is above every estimate for the pensioners' contribution alone.
 
 Four claims are contradicted:
 - the exit threshold for side-activity lump-sum filers was 30,000 or 50,000 EUR, not 12,500;
@@ -95,8 +96,11 @@ Lastni sklepi na podlagi [`opponents-claims.csv`](opponents-claims.csv):
   med mediano in zgornjim kvartilom plač zdravnikov ([`cap-study.md`](cap-study.md)). Trditvi, da
   normiranci do 80.000 EUR ne pridobijo ničesar in da je bil izstopni prag za popoldanske normirance
   12.500 EUR, nasprotuje popis sprememb (2. in 3. člen).
-- **Dolgotrajna oskrba.** »Okoli 100 mio EUR« izpada je več kot katerakoli ocena v registru (65 do 81 mio
-  EUR, ZZZS 74 mio EUR); presoja je »deloma«.
+- **Dolgotrajna oskrba.** »Okoli 100 mio EUR« skupnega izpada je blizu ocene ZZZS, kot jo je 2. 12. 2026
+  poročal MMC: 98 mio EUR letno za vseh pet ukrepov skupaj ([`participants-objections.md`](participants-objections.md)).
+  Za sam prispevek upokojencev so ocene nižje (65 do 81 mio EUR, ZZZS 74 mio EUR); trditev, ki 100 mio EUR
+  pripiše le ukinitvi tega prispevka, ostane nad vsemi. Presoja je »deloma« po pravilu 3 (en ocenjevalec,
+  v trditvi neimenovan).
 - **Različne številke med nasprotniki samimi.** Izpad ZZZS je naveden kot 113, 137 ali 207 mio EUR,
   povprečna korist kapice kot 10.000 ali 20.000 EUR letno. Vsaka navedba je zapisana posebej.
 - **Ne preverjeno.** Trditve o lastni odškodnini poškodovanih delavcev se opirajo na pravo, ki ni zajeto;

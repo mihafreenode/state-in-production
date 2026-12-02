@@ -9,8 +9,9 @@ technical background:
 - how fast it was adopted, and how little of the Government's and interest groups' objections reached
   the adopted text;
 - what it costs according to the available estimates;
-- whom the contribution cap reaches, who gains from the food VAT cut, and that how the long-term care
-  shortfall will be covered is not known;
+- whom the contribution cap reaches, who gains from the food VAT cut, and that the long-term care
+  shortfall is, by ZZZS's reported account, covered in the short term by a surplus carried into 2027,
+  while how it will be covered after that is not known;
 - that only Government bills must include an impact assessment, so any majority can bypass it through a
   members' bill;
 - why the Constitutional Court allowed a referendum, and what a rejection would mean;
@@ -116,7 +117,9 @@ Proti govori, da je odziv domačih strokovnjakov majhen in da kapica ni omejena 
 skupinah, bi gospodinjstva z najvišjimi dohodki v evrih pridobila okoli dvakrat več kot tista z
 najnižjimi, ker porabijo več; glede na celotno porabo pa največ gospodinjstva z najnižjimi dohodki.
 Podatki teh predpostavk ne preverijo. Kapica zadeva zavezance za prispevke z osnovo nad 7.500 EUR; med zaposlenimi so to tisti z najvišjimi plačami. Kdo bo plačal strošek, ki ga rast ne povrne,
-zakon ne določa. Tudi kako bo pokrit izpad v blagajni za dolgotrajno oskrbo, ni znano. Opozicija je nanj
+zakon ne določa. Izpad v blagajni za dolgotrajno oskrbo (po oceni ZZZS, kot jo poroča MMC, 98 mio EUR letno)
+bo po navedbah ZZZS kratkoročno pokril presežek, prenesen v leto 2027; ali zadošča in s čim bo izpad pokrit
+po njegovi porabi, ni znano. Opozicija je nanj
 opozorila pred glasovanjem, amandma Levice Vesne in Svobode k 22. členu je bil zavrnjen, iskanje po
 zapisu seje pa ne najde izjave predlagateljev, kako bo izpad pokrit. Zakon o dolgotrajni oskrbi sicer določa, da
 primanjkljaj tega zavarovanja krije državni proračun do 190 mio EUR letno; koliko tega okvira je že porabljenega, ni

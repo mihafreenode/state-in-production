@@ -389,7 +389,9 @@ navedel izračun ZZZS o 136.964.962 EUR pričakovanega minusa (preglednica, ki j
 Levice Vesne in Svobode k 22. členu je bil zavrnjen s 29 glasovi za in 47 proti. Izjave predlagateljev,
 kako bo izpad pokrit, iskanje po zapisu ne najde. Zakonska podlaga za kritje obstaja: po prvem odstavku
 58. člena ZDOsk-1 državni proračun krije primanjkljaj tega zavarovanja do 190 mio EUR letno; koliko tega
-okvira je že porabljenega, je odprto. Kako je izpad pokrit, ostaja odprto
+okvira je že porabljenega, je odprto. ZZZS po poročanju MMC (2. 12. 2026) ocenjuje skupni izpad v blagajni
+za DO na 98 mio EUR letno in pravi, da ga bo kratkoročno pokril presežek, prenesen v leto 2027. Odprto
+ostaja, ali presežek zadošča, koliko časa in s čim bo izpad pokrit po njegovi porabi
 ([`../evidence/participants-objections.md`](../evidence/participants-objections.md)).
 
 Porazdelitev ([`../evidence/distribution.md`](../evidence/distribution.md)): po scenariju iz podatkov SURS
