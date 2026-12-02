@@ -249,7 +249,8 @@ ukrepu ...«). Izbranih je 28 predlogov, sprejetih 23.
   Državnega sveta) ni bilo sprejetih.
 - **ZIURS je edini v izboru, pri katerem je v odprtih podatkih zabeležena faza zakonodajnega
   referenduma.** Odprti podatki starejših mandatov referendumske faze beležijo (v mandatu VI štiri, v IX
-  pet zakonov), zato to ni posledica manjkajočih zapisov; pobude, ki niso prišle do faze, niso vidne.
+  pet zakonov), polje se torej uporablja; da je zapis popoln za vsak zakon in mandat, s tem ni dokazano, ker
+  neodvisnega popisa referendumov skript nima. Pobude, ki niso prišle do faze, niso vidne.
 - Vladni interventni zakoni po nujnem postopku so bili sprejeti v 2 do 24 dneh (ZUJF 24, prvi
   protikoronski zakon ZIUZEOP 4). ZIURS je po rednem postopku potreboval 31 dni.
 
