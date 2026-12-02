@@ -75,6 +75,28 @@ prispevek namesto upokojencev plačal ZPIZ. Sprejeti 22. člen prispevka od poko
 ZPIZ ni plačnik; obstoj splošne proračunske podlage v 58. členu ZDOsk-1 te poti prek ZPIZ ne dokazuje
 (pregled v4, Codex N8).
 
+Kar je znano 2. 12. 2026 (`news-rtv-801829-dolgotrajna-oskrba`, MMC RTV SLO, 1. 12. 2026; novinarsko poročilo
+z izjavami ZZZS, IRSSV in Skupnosti CSD, zasebni korpus; zneski so ocene ZZZS, kot jih poroča članek, ne
+iz zajetega dokumenta ZZZS):
+- ZZZS ocenjuje izpad v blagajni za DO na 98 milijonov evrov letno: 74 milijonov zaradi ukinitve
+  prispevka upokojencev, 13,2 zaradi kapice, 4,5 zaradi nižje osnove za samozaposlene in kmete, 3,2 zaradi
+  popoldanskega s.p. in 3,1 zaradi drugih pravnih razmerij. Skupni izpad v blagajni ZZZS ocenjuje na 211
+  milijonov letno (98 za DO in 113 za OZZ).
+- ZZZS kratkoročno ne pričakuje okrnitve pravic: blagajna za DO posluje s presežkom, ki ga bo prenesel v
+  leto 2027 izključno za zakonsko določene pravice; presežek pripisuje temu, da se nekatere pravice, zlasti
+  DO na domu, še niso v celoti uveljavile.
+- Skupnost CSD pravi, da zakon izpad povzroči, ne določa pa vira, ki bi ga nadomestil.
+- IRSSV opozarja na lastno udeležbo. Po 150. členu ZDOsk-1 se 57. člen (lastna udeležba 10 oziroma 20
+  odstotkov) začne uporabljati 1. 1. 2028; vlada lahko začetek vsako leto, prvič leta 2027, do 15. decembra
+  podaljša za naslednje leto, če ugotovi, da bodo načrtovani prihodki iz prispevkov po 56. členu zadoščali
+  za financiranje vseh pravic in drugih stroškov (`pisrs-zdosk1-npb-296817353`, preverjeno 2. 12. 2026).
+
+Lasten sklep: kratkoročno je izpad po navedbah ZZZS pokrit s prenesenim presežkom, ne s proračunom;
+trajnega vira zakon ne določa. Nižji prihodki iz prispevkov otežijo pogoj za odložitev lastne udeležbe iz
+150. člena ZDOsk-1. To je pravna vez med ZIURS in ZDOsk-1, ne napoved: ali bo vlada lastno udeležbo
+odložila, je odvisno od njenega izračuna prihodkov in odhodkov. `Q-DOSK-KRITJE` ostaja odprt za čas po
+porabi presežka; odgovor bosta dala finančni načrt ZZZS za 2027 in sklep vlade po 150. členu ZDOsk-1.
+
 ## Predlogi ZZZS in sprejeto besedilo
 
 | predlog ZZZS (stran) | sprejeto besedilo | oznake |

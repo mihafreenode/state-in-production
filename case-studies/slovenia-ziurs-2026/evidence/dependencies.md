@@ -62,7 +62,9 @@ Stanje: 1. 12. 2026. Odvisnosti so v stolpcu `dependencies` v
 
 Pregled je zavrnil povezave, ki bi se lahko zdele očitne:
 - kapica ne seže v prispevek za dolgotrajno oskrbo (po ZPS in Vladi; posredna pot prek osnov za
-  zdravstveno zavarovanje ostaja odprta);
+  zdravstveno zavarovanje ostaja odprta; ZZZS, ki prispevek pobira, kapico bere kot omejitev tudi
+  prispevka za DO in izpad ocenjuje na okoli 13 milijonov evrov letno, glej
+  [`cap-study.md`](cap-study.md));
 - prispevek od pokojnin ni povezan s polno pokojnino ob delu;
 - dohodnina od najema ni povezana z ZGos-1;
 - delo zdravstvenih delavcev po podjemnih pogodbah ni povezano s 119.a ZDR-1.

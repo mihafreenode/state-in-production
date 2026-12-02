@@ -47,7 +47,13 @@ torej prispevki po ZPSV; prispevek za dolgotrajno oskrbo ureja ZDOsk-1, ki ga po
 ga doseže posredno prek osnov po ZZVZZ, je odprto pravno vprašanje (`dependency-review.csv`, par 14–23):
 četrti odstavek 56. člena ZDOsk-1 določa, da se prispevek za DO plačuje od osnove, od katere se plačuje
 zdravstveni prispevek (`pisrs-zdosk1-npb-296817353`, preverjeno 1. 12. 2026). Ali je to osnova pred
-kapico ali po njej, besedilo ne pove; ZPS meni, da kapica prispevka za DO ne zajame.
+kapico ali po njej, besedilo ne pove; ZPS meni, da kapica prispevka za DO ne zajame. ZZZS, ki prispevek
+pobira, meni nasprotno: kapica se po njegovem mnenju z dne 6. 5. 2026 »nanaša na plačevanje prispevkov za
+socialno varnost za vse zavezance in vse prispevke, kamor sodijo tudi prispevki za OZZ in prispevki za
+OZDO«, izpad v OZDO ocenjuje na okoli 13 milijonov evrov letno (`dz-15x-81b0572696ad-1`, str. 3;
+preglednica `-2`: 13.213.847 EUR; oboje preverjeno ob sliki 2. 12. 2026). Isti znesek (13,2 milijona)
+ZZZS navaja tudi decembra 2026 (`news-rtv-801829-dolgotrajna-oskrba`). Obe branji sta zapisani; katero
+velja, bo pokazal obračun prispevkov po uveljavitvi ali presoja ministrstva oziroma sodišča.
 Zavezanci niso le zaposleni; podatki SURS spodaj pa zajemajo le plače zaposlenih. Znesek je nominalen. Fiskalni svet ocenjuje, da je ob
 napovedani povprečni plači za leto 2027 prag približno 2,6-kratnik povprečne plače in da bo
 upravičencev skoraj 22 tisoč ([`fiscal-estimates.md`](fiscal-estimates.md)). Z rastjo plač se
