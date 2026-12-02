@@ -21,7 +21,7 @@ which stays not testable. No verdict category changed.
 | **H1** (no long-term breakthrough) | undecided: "breakthrough" has no measurable definition; the modelled GDP effects are small and widely uncertain |
 | **H7** (small-change principles partly transferable) | supported with explicit limits |
 | **H10** (stability and predictability as development factors) | supported by expert assessment, not by causal evidence |
-| **H5** (resembles a political programme) | partly supported, strengthened: the coalition agreement names four of 13 groups of measures explicitly and four more as a direction; the parties' own programmes supply most of the rest and the exact parameters (cap, lump-sum thresholds, rental rate, food list); 119.a, the ZZZS recovery claims and the energy VAT option have no programme source |
+| **H5** (resembles a political programme) | partly supported, strengthened: the coalition agreement names four of 13 groups of measures explicitly and four more as a direction; the parties' own programmes contain two of the five missing groups (food VAT, ZGos-1) and more detailed parameters for several covered ones (cap floor, lump-sum thresholds, rental rate); 119.a, the ZZZS recovery claims and the energy VAT option have no programme source |
 | **H8** (precedent) | not testable yet; among 28 intervention laws of terms VI to X, ZIURS is the only members' bill adopted, the only one under the regular procedure and the only one with a recorded referendum stage: a new form, not a continuation of a pattern; whether it becomes a precedent depends on future legislators. The comparison does not measure breadth |
 | **H9** (personal gain is a poor welfare measure) | a conceptual claim that the evidence can illustrate but not settle |
 
@@ -167,8 +167,9 @@ pogoji. Kot smer so v njej pokojnina ob delu, zdravstvo, znižana osnova za samo
 zahteva, da ukrepi, ki zmanjšujejo prihodke, ne ogrožajo fiskalne vzdržnosti; ZIURS vira za izpad ne določa.
 
 **Volilni programi** ([`coalition-agreement.md`](../evidence/coalition-agreement.md), razdelek »Volilni
-programi«): natančni parametri ZIURS so iz strankarskih gradiv (kapica 7.500 EUR in meje za normirance iz
-programa NSi iz decembra 2025, stopnja 15 % za najem iz programa Demokratov), DDV na živila je ponovitev
+programi«): podrobnejši parametri več zajetih ukrepov so v strankarskih gradivih (meje za normirance iz
+programa NSi iz decembra 2025, kjer je kapica določena kot najmanj 7.500 EUR, stopnja 15 % za najem iz
+programa Demokratov), DDV na živila je ponovitev
 predloga NSi ZDDV-1P iz leta 2025 z istimi 15 živili, ukinitev omejitev kratkoročnega oddajanja je obljuba
 SDS. 119.a ZDR-1, regresnih zahtevkov in DDV na energente ni v nobenem zajetem gradivu (DDV na energente ima
 predhodnika v vladnem zakonu iz leta 2022).
@@ -178,7 +179,9 @@ zajet le kot povzetek predstavitev.
 Lastni sklep: zakon je deloma programski (ukrepi
 pogodbe, sprejeti pred oblikovanjem vlade, med njimi oba po oceni Fiskalnega sveta največja po strošku, a s
 parametri, ki jih pogodba ne določa), deloma pa vsebuje ukrepe, ki jih pogodba ne omenja. H5 je zato podprta
-deloma; strankarski programi jo krepijo, ker pokažejo izvor večine ukrepov in njihovih parametrov. Prva različica je pokojnino ob delu napačno štela med ukrepe, ki jih v pogodbi ni (neodvisni
+deloma; strankarski programi jo krepijo le v obsegu ugotovljenih ujemanj (dve od petih manjkajočih skupin in
+parametri več zajetih ukrepov). Izvor iz programov je sklep iz ujemanj, ne izpričana zgodovina priprave, in
+ujemanje s programi ne izključuje sistemske reforme; strukturni del H5 se opira na zgradbo zakona. Prva različica je pokojnino ob delu napačno štela med ukrepe, ki jih v pogodbi ni (neodvisni
 pregled Gemini, P1-1).
 
 ## H6: združevanje heterogenih sprememb ustvarja dodatna institucionalna in operativna tveganja

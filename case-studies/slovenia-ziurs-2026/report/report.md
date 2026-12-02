@@ -40,7 +40,8 @@ What the research finds:
   direction without citing them. Of the interest groups' specific requests, only the doctors' reached
   the act.
 - **Origin and precedent.** The coalition agreement names four of 13 groups of measures explicitly and
-  four as a direction; the parties' own programmes supply most of the rest and their exact parameters.
+  four as a direction; the parties' own programmes contain two of the five missing groups and more detailed
+  parameters for several covered ones (an inference about origin, not a documented drafting history).
   Among 28 intervention laws of terms VI to X, ZIURS is the only members' bill adopted, the only one
   passed under the regular procedure and the only one with a recorded referendum stage: a new form, not
   yet a precedent.
@@ -517,7 +518,7 @@ Pregled je v [`hypothesis-review.md`](hypothesis-review.md) (rezultat E). Na kra
 | H2, H4, H6, H7 | večinoma podprte, z mejami |
 | H1, H3 | neodločeni: modelirani učinki na BDP so majhni in negotovi, samofinanciranja ni v nobeni simulaciji; merila za »preboj« in primerjave z alternativami ni |
 | H10 | podprta kot strokovna ocena |
-| H5 | deloma podprta in okrepljena: od 13 skupin ukrepov so štiri v koalicijski pogodbi izrecno, štiri kot smer; strankarski programi dajo večino drugih in natančne parametre (kapica 7.500 EUR in normiranci iz programa NSi, najem 15 % Demokratov, živila iz predloga NSi ZDDV-1P, ZGos-1 SDS); brez programskega vira so 119.a, regresni zahtevki in DDV na energente |
+| H5 | deloma podprta in okrepljena: od 13 skupin ukrepov so štiri v koalicijski pogodbi izrecno, štiri kot smer; strankarski programi vsebujejo dve od petih manjkajočih skupin in podrobnejše parametre več zajetih (kapica najmanj 7.500 EUR in normiranci iz programa NSi, najem 15 % Demokratov, živila iz predloga NSi ZDDV-1P, ZGos-1 SDS); brez programskega vira so 119.a, regresni zahtevki in DDV na energente |
 | H8 | še ni preizkusljiva; med 28 interventnimi zakoni mandatov VI–X je ZIURS edini sprejeti poslanski predlog, edini po rednem postopku in edini z referendumom, torej nova oblika, še ne precedens |
 | H9 | konceptualna |
 

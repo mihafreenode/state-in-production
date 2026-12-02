@@ -34,9 +34,10 @@ measures:
 Even the named measures differ in parameters or conditions. The agreement also commits the coalition to
 measures that do not endanger fiscal sustainability; ZIURS sets no source for its revenue loss.
 
-The parties' own programmes, read on 2 December 2026, supply the exact parameters the agreement lacks,
-and two of the five groups missing from it. The NSi programme of December 2025 has a monthly cap of at
-least EUR 7,500 and the lump-sum thresholds exactly as adopted. NSi's 2025 bill (ZDDV-1P) proposed the
+The parties' own programmes, read on 2 December 2026, contain two of the five groups missing from the
+agreement and more detailed parameters for several groups it already covers. The NSi programme of December
+2025 sets a monthly cap of at least EUR 7,500 (a floor, not the single amount ZIURS adopts) and the
+lump-sum thresholds exactly as adopted. NSi's 2025 bill (ZDDV-1P) proposed the
 same 15 foods at 5 % as the ZIURS bill, and the Demokrati programme has the 15 % rental rate. SDS
 promised to repeal the short-term letting limits at once. Article 119.a, the ZZZS recovery claims and the
 energy VAT option appear in no captured programme; the energy option has a precedent in a 2022
@@ -158,11 +159,11 @@ katere davčni program je zajet. Odsotnost pomeni »ni v zajetih besedilih«.
 | skupina ukrepov ZIURS | koalicijska pogodba | SDS | NSi | Demokrati |
 | --- | --- | --- | --- | --- |
 | kapica | 2,5- do 3-kratnik povprečne plače | »razvojna kapica za pokojninsko zavarovanje« (le pokojninsko) | zgornja meja »na mesečni ravni je najmanj 7500 EUR bruto« (str. 9) | razvojna kapica, brez zneska |
-| normiranci | smer | »ponovno ... enostaven sistem za normirance« in višji prihodkovni prag | 80 % do 100.000, 70 % do 120.000, 40 % do 150.000 EUR (str. 13); **enako kot ZIURS** | normirani popoldanski s.p. za študente in upokojence |
+| normiranci | izrecno, splošno | »ponovno ... enostaven sistem za normirance« in višji prihodkovni prag | 80 % do 100.000, 70 % do 120.000, 40 % do 150.000 EUR (str. 13); **enako kot ZIURS** | normirani popoldanski s.p. za študente in upokojence |
 | popoldanski s.p. | drugačna zasnova | – | 80 % do 50.000, 70 % do 70.000 EUR in odprava dvojnega plačevanja prispevkov za zdravstveno in pokojninsko zavarovanje (str. 14); **meje enake kot ZIURS**, prispevki ne (ZIURS ukine le prispevek za DO) | – |
 | dohodnina od najema | izrecno | nižja stopnja za dolgoročno oddajo | – | »s 25 % na 15 %«; **enako kot ZIURS** |
 | pokojnina ob delu | smer | »daljšo delovno aktivnost tistih, ki bodo že izpolnili pogoje za upokojitev« | – | – |
-| znižana osnova (145.a ZPIZ-2) | ni | pavšal za obrtnike in kmete do 100.000 EUR prometa (drug ukrep) | – | – |
+| znižana osnova (145.a ZPIZ-2) | smer | pavšal za obrtnike in kmete do 100.000 EUR prometa (drug ukrep) | – | – |
 | prispevek za DO | izrecno | za upokojence ukiniti; kjer se podvaja, »prepolovili«; drugim zamrzniti do začetka storitev | odprava dvojnega plačevanja (za ZZ in PIZ, ne DO) | – |
 | 119.a ZDR-1 | ni | – | – | – |
 | DDV na osnovna živila | ni | – | predlog ZDDV-1P: 5 % za istih 15 živil kot v predlogu ZIURS (ZIURS je med postopkom dodal izdelke za posebne prehranske potrebe in »pšenično belo moko« spremenil v »pšenično moko«) | – |
@@ -176,11 +177,17 @@ Kaj to pomeni (lastni sklep):
   (NSi, kot vložen predlog zakona z enakim seznamom) in ZGos-1 (SDS). DDV na energente ima predhodnika v
   vladnem ZNUDDVE iz leta 2022 (EPA 0197-IX, nujni postopek; le naslov v odprtih podatkih), ne v zajetih
   programih. 119.a ZDR-1 in regresnih zahtevkov ni v nobenem zajetem besedilu.
-- Natančni parametri ZIURS izvirajo iz strankarskih gradiv, ne iz pogodbe: znesek kapice 7.500 EUR in
-  meje pri normirancih iz programa NSi, stopnja 15 % za najem iz programa Demokratov.
-- ZIURS je torej v veliki meri sestavljen iz programskih predlogov posameznih koalicijskih strank. To
-  krepi H5: zakon je po izvoru zbirka strankarskih zavez, ne ena sistemska reforma. Dva ukrepa z
-  delovnopravnim in zdravstvenim učinkom (119.a, regresni zahtevki) v zajetih programih nimata predhodnika.
+- Pri več ukrepih, ki jih pogodba že zajema, so parametri ZIURS v strankarskih gradivih, v pogodbi pa ne:
+  meje pri normirancih in popoldanskih s.p. so v programu NSi enake kot v ZIURS, stopnja 15 % za najem v
+  programu Demokratov. Pri kapici program NSi določa spodnjo mejo (»najmanj 7500 EUR«), ZIURS pa en znesek
+  7.500 EUR; to je skladnost, ne enak parameter.
+- Lasten sklep: dve od petih skupin, ki jih v pogodbi ni, in podrobnejši parametri več že zajetih ukrepov
+  imajo predhodnika v gradivu posameznih koalicijskih strank. Da je zakon nastal iz teh gradiv, je sklep iz
+  ujemanj, ne izpričana zgodovina priprave. Ujemanje s programi samo po sebi ne pove, ali je zakon sistemska
+  reforma ali ne; to presoja H5 na podlagi zgradbe zakona (popis sprememb, odvisnosti). Trije ukrepi (119.a,
+  regresni zahtevki, DDV na energente) v zajetih programih nimajo predhodnika.
+- Razvrstitev v tej tabeli sledi tabeli »Branje po ukrepih«; prva objava 2. 12. 2026 je normirance označila
+  kot »smer« in znižano osnovo kot »ni«, kar je bilo neskladno (neodvisni pregled v5, Codex N2).
 
 ## Popravek
 
