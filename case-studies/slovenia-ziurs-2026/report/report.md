@@ -379,7 +379,7 @@ je preverjeno po istem postopku: opisi ukrepov so večinoma pravilni, pridržki 
 milijarde vsako leto« (ocena Fiskalnega sveta velja za 2027 in vključuje začasne ukrepe) in pri tem,
 kdo pridobi. Obe strani se oprata na oceno, ki jima ustreza; primerjava je v
 [`../evidence/campaign-claims.md`](../evidence/campaign-claims.md). Na straneh kampanje je pri
-zagovornikih 184 vrstic trditev (skupaj s tistimi, ki jih register ne obravnava), nobena v nasprotju z registrom, pri nasprotnikih 380, od tega štiri
+zagovornikih 184 vrstic trditev (skupaj s tistimi, ki jih register ne obravnava), ena v nasprotju z registrom, pri nasprotnikih 380, od tega štiri
 v nasprotju; števila ne merijo poštenosti, ker sta strani objavili različno gradivo
 ([`../data/derived/campaign-claims-summary.csv`](../data/derived/campaign-claims-summary.csv)). Enak vzorec kažejo odgovori 33 organizatorjev obeh strani na ista
 vprašanja v referendumskih klepetih RTV (880 vrstic trditev; [`../evidence/campaign-chats.md`](../evidence/campaign-chats.md)).

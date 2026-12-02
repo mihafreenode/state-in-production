@@ -16,7 +16,9 @@ the research had lacked. Captured:
 Every factual claim in the campaign pages was checked against the evidence register: 184 claim rows (21 of them from GZS and the Gospodarski krog, added on 2 December 2026).
 From 4za.si only the section on the act is assessed. Two rows from its consultative-referendum section
 were removed after review. Its claim that public-network health workers may not work for private
-providers was changed from supported to partly, because it does not hold for concessionaires.
+providers was changed from supported to partly after review v4, and to contradicted after review v5:
+concessionaires are private providers in the public network, so the claim fails for a significant part
+of the group it names (rule 4).
 
 Descriptions of what the act does are mostly accurate. Qualifications are lost in headline tables
 and household calculators:
@@ -28,7 +30,7 @@ and household calculators:
 Claims that the money comes back are partly founded: the Fiscal Council puts the return at about half
 over ten years, and no simulation shows self-financing.
 
-No claim is contradicted. The weakest is the FAQ answer, on two sites, that puts the cap's cost at 50 to
+One claim is contradicted: the 4za.si sentence on health workers above. The weakest of the others is the FAQ answer, on two sites, that puts the cap's cost at 50 to
 60 million EUR. It matches only the proposers' own estimate, and every other estimate is far higher. It
 was first marked as contradicted and changed to partly, so that one rule applies to both sides. The
 opponents' claims are checked the same way in [`opponents-material.md`](opponents-material.md), and the
@@ -109,12 +111,14 @@ Lastni sklepi na podlagi [`supporters-claims.csv`](supporters-claims.csv):
   ali je predmet posvetovalnega vprašanja, iz strani ni razvidno. V razdelku o zakonu stran ne pove, da je
   DDV na energente le začasna možnost vlade.
 - **4za.si o delu zdravstvenih delavcev pri zasebnikih.** Stavek »Zdravstveni delavci iz javne mreže ne smejo
-  delati pri zasebnikih« je bil označen kot podprt. Po pregledu v4 (Codex N7) je »deloma«: prejšnji 53.b
+  delati pri zasebnikih« je bil označen kot podprt, po pregledu v4 (Codex N7) kot »deloma«, po pregledu v5
+  je »v nasprotju« (pravilo 4): prejšnji 53.b
   člen ZZDej je zaposlenim v javnih zavodih s soglasjem dovoljeval delo pri izvajalcih v mreži javne
   zdravstvene službe, med katerimi so tudi zasebni koncesionarji (`dz-1917ix-zzdejn-ul`, str. 34). Za
   zasebnike zunaj mreže stavek drži, za koncesionarje ne. Zaposlenih pri koncesionarjih, ki so tudi del javne
-  mreže, 53.b ni urejal; dobesedno branje bi po pravilu 4 dalo »v nasprotju«, vendar stavek opisuje ureditev,
-  ki je veljala le za zaposlene v javnih zavodih.
+  mreže, 53.b ni urejal. Zajeta stran »javne mreže« ne omeji na javne zavode in »zasebnikov« ne na izvajalce
+  zunaj mreže. Branje v4, da stavek opisuje le ureditev za zaposlene v javnih zavodih, je umaknjeno: tudi za
+  njih prepoved ni veljala za pomemben del zasebnikov (koncesionarje).
 - **Socialni dialog.** Trditev, da so sindikati onemogočili obravnavo na ESS, je »deloma«. Poročilo STA
   s seje 17. 4. 2026 kaže, da sindikati niso pristali na obliko obravnave iz dnevnega reda. Predsedujoči
   in predsednik ZSSS pa navajata tudi pravila ESS in položaj vlade ([`timeline.md`](timeline.md)).

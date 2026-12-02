@@ -5,7 +5,7 @@ the same method and rules ([`supporters-material.md`](supporters-material.md),
 [`opponents-material.md`](opponents-material.md)). The counts by verdict are in
 [`../data/derived/campaign-claims-summary.csv`](../data/derived/campaign-claims-summary.csv).
 
-On the campaign pages none of the supporters' claims and four of the opponents' are contradicted. That
+On the campaign pages one of the supporters' claims and four of the opponents' are contradicted. That
 number is too small to judge either side; what matters is where qualifications are lost.
 
 The pattern is similar on both sides:
@@ -62,7 +62,7 @@ Fiskalnem svetu; vsaka opomba navaja rast na skoraj 22 tisoč v letu 2027.
 | kapica | strošek 50 do 60 mio EUR; zadrži razvojni kader | koristi le bogatim; zdravniki nič |
 | starejši delavci | »se sami odločijo« | »prisilno upokojevanje«, »brez navedbe razloga« |
 | DDV na hrano | izračuni s popolnim prenosom v cene | dvom o prenosu v cene |
-| v nasprotju z registrom (iz `campaign-claims-summary.csv`) | 0 | 4 |
+| v nasprotju z registrom (iz `campaign-claims-summary.csv`) | 1 | 4 |
 
 Število trditev v nasprotju je za presojo strani premajhno; pomembnejše je, kje se pridržki izgubijo.
 
