@@ -11,7 +11,8 @@ zadoščata Node.js in Git, brez omrežja. To ni sprememba pripete različice or
 how to install them on Windows. Extracted text and OCR output depend on the tool and its
 version, so the same tools must be used by anyone rerunning the work, and the versions
 actually used are recorded in `data/derived/tool-versions.txt`. Check an installation with
-`node tools/check-tools.mjs`.
+`node tools/check-tools.mjs`. It also records the tool versions used for the independent review of
+semantic-core PR #1 (Node.js 24.19.0, npm 11.17.0, Git 2.55.0, GitHub CLI 2.103.3).
 
 Rezultati luščenja besedila in OCR so odvisni od orodja in njegove različice. Kdor želi
 izračune ponoviti, mora uporabiti ista orodja. Ta seznam in seznam v

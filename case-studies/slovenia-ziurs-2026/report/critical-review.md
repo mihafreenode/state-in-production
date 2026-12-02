@@ -33,7 +33,7 @@ the same repository. Its legal and economic views are opinions, not sources.
 
 The research responded on 30 November 2026. Nineteen items were corrected and item 9 in part: H1 keeps
 a warning that "development breakthrough" has no measurable definition. Whether the cap reduces pension
-rights is now marked open in all documents.
+rights was, at the time of the response, marked open in all documents.
 
 Stanje: 30. 11. 2026. Pregledani dokumenti: `report/report.md`, `report/executive-summary.md`,
 `report/hypothesis-review.md`, `report/alternative-architecture.md`. Primerjani z datotekami v

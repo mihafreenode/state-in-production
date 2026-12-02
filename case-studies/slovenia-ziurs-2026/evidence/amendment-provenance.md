@@ -1,8 +1,9 @@
 # Od kod sprejeto besedilo: amandmaji v odboru
 
 **English abstract.** A first, mechanical pass at amendment provenance. The committee's
-overview of amendments (working material, 7 May 2026) is parsed into 92 entries with
-proposer and filing date, and each entry's quoted new wording is searched for verbatim in
+overview of amendments (working material, 7 May 2026) is parsed into 92 entries, 80 of them with a
+recognised proposer and filing date (92 is the number of recognised entries, not a confirmed count of
+amendments filed), and each entry's quoted new wording is searched for verbatim in
 the adopted text. Wording proposed by the PS NSi, SLS, FOKUS group is found in the
 adopted text (14 of its 27 quoted passages); none of the wording quoted in opposition
 amendments is. The overview records neither which amendments were adopted nor why they were
@@ -83,6 +84,9 @@ Amandmaji brez prepoznanega predlagatelja, po členu predloga in zaporedni štev
 pri 43. členu. Treba jih je prebrati ročno.
 
 ## Naslednji korak
+
+Opravljeno pozneje v [`amendment-tracing.md`](amendment-tracing.md); spodnji odstavek je zapis načrta ob
+prvem prehodu.
 
 Povezati vsako od 19 vsebinskih sprememb (18 iz prve primerjave in pozneje ugotovljeni 29. člen) ([`ziurs-changes-in-procedure.csv`](ziurs-changes-in-procedure.csv))
 z amandmajem, odločitvijo odbora in obrazložitvijo, ter primerjati obrazložitev s

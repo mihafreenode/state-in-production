@@ -27,9 +27,10 @@ table nets static costs against some second-round revenue. A ministry news item 
 as the static figure. That does not match the sum of the measures in its own table (EUR 766 million),
 and how it was computed is not explained. The same item cites an IMF figure that is not in the captured
 sources. The minister said the budget would be revised if the act stands; no costed offsetting measures
-are in any captured document. The Fiscal Council's president said its dynamic result is close to the ministry's in size
-(EUR 600–700 million) but is reached only gradually, after a year or two; the ministry applies it from the
-first year. All figures are model results of their
+are in any captured document. As reported by RTV, the Fiscal Council's president said its dynamic result is "fairly close" to the
+ministry's, but that the deficit would fall to about EUR 600–700 million only gradually, after a year or
+two. Our own conclusion: the two figures are close in size, not in timing, because the ministry applies the
+dynamic effect from the first year. All figures are model results of their
 authors, not facts. The table lines them up
 but does not reconcile them.
 

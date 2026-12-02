@@ -20,8 +20,10 @@ covered fuels are the same share of energy spending in every quintile; this is w
 because households heat in different ways. The data do not test the assumptions; the indices are a
 scenario, not measured incidence.
 
-Full pass-through is an upper bound. In Croatia, after the 2022 cut on food, only a third of traders
-reported passing the cut on in full, and prices rose again within a month (Tax Administration survey). An
+Our own conclusion, from mixed evidence: full pass-through is an upper bound, not an expected value. In
+Croatia, after the 2022 cut on food, only a third of traders reported passing the cut on in full, and by
+30 April 2022 prices had risen again for most product groups (Tax Administration survey of traders' own
+reports, with no control group). An
 IMF working paper puts the average pass-through of reduced-rate changes in the euro area at about 30 %;
 a CESifo paper finds more than full average pass-through on reduced-rate goods in Germany's temporary
 2020 cut, with wide variation across products. The relative indices do not depend on a uniform pass-through

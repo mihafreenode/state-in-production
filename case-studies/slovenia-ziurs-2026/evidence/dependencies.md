@@ -18,7 +18,7 @@ or operational dependencies:
 Clusters are, by construction, the groups that legal links join, so the substantive finding is
 narrower than "no legal dependency between clusters". Two reviews examined 117 article-pair records;
 every one of the 55 pairs of the final clusters has at least one. The second review found two legal
-links that merged three health clusters, so 14 clusters became 12. Two of its five open records were
+links that merged three health clusters into one. Two of its five open records were
 settled on 1 December 2026, once ZZDej was captured, as a legal link between articles 28 and 47, so
 12 clusters became 11; three records stay open. The remaining ties are shared
 funds (the pension fund, the health insurance fund, VAT revenue) and, among the health clusters, a

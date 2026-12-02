@@ -43,8 +43,11 @@ promised to repeal the short-term letting limits at once. Article 119.a, the ZZZ
 energy VAT option appear in no captured programme; the energy option has a precedent in a 2022
 Government act. SLS has no 2026 programme on its site, and the FOKUS programme names no ZIURS measure.
 
-Our own conclusion: ZIURS is largely assembled from individual coalition parties' proposals. This
-supports H5: by origin the act is a set of party commitments, not one systemic reform.
+Our own conclusion: two of the five groups missing from the agreement, and the detailed parameters of
+several it covers, have precedents in individual coalition parties' material. That the act was built from
+them is inferred from these matches, not documented. The matches alone do not settle H5, which is judged
+on the act's structure. Article 119.a, the recovery claims and the energy VAT option have no programme
+precedent.
 
 Stanje: 30. 11. 2026, dopolnjeno 2. 12. 2026. Vir je kopija pogodbe na gov.si (`kp26-koalicijska-pogodba`, Word; zasebni korpus,
 ker pogoji ponovne uporabe niso prebrani). Besedilo je izluščeno iz datoteke Word, ne prepoznano. Mesta so

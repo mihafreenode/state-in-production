@@ -26,8 +26,12 @@ million. The provision was not changed before the vote on 11 May. In the plenary
 asked repeatedly who would cover the shortfall, and an amendment to keep the contribution failed,
 29 to 47. No statement on how it would be covered was found in the record. Article 58 ZDOsk-1
 allows the budget to cover the long-term care insurance deficit up to EUR 190 million a year.
-According to ZZZS, as reported by RTV SLO on 1 December 2026, the shortfall is covered for now by a
-surplus carried into 2027; the act sets no lasting source. Our own conclusion: lower contribution
+According to ZZZS, as reported by RTV SLO on 1 December 2026, the total long-term care shortfall is EUR 98
+million a year (74 from the pensioners' contribution, 13.2 from the cap), its total loss EUR 211 million,
+and the shortfall is covered for now by a surplus carried into 2027; the act sets no lasting source. On 2
+November 2026 the Ministry of Finance said that "additional measures" were being prepared for long-term
+care, without details, and that the budget would be revised if the act stands; this does not answer how
+the shortfall will be covered. Our own conclusion: lower contribution
 revenue makes the condition for postponing the co-payment under article 150 ZDOsk-1 harder to meet.
 
 All three measures the ZPIZ council opposed are in the act. No ZPIZ analysis and no IER

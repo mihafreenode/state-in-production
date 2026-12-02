@@ -42,7 +42,8 @@ anti-discrimination instruments and assesses neither separately.
 The labour courts treated the ZUJF provisions as a new way for a contract to end by law, and the ZUJF
 severance as a special scheme, not as the general severance under other rules.
 
-These are verified facts about earlier law and decisions. Whether the same reasoning applies to
+The texts and decisions are verified facts; the dissents are the minority judges' opinions, and the
+comparisons with 119.a are our own observations. Whether the same reasoning applies to
 119.a, which also covers private employers, and whether severance under article 132 ZDR-1 is due when
 a contract ends under 119.a, are legal questions the research does not settle.
 

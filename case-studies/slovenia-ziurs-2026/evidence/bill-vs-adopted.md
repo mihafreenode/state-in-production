@@ -4,12 +4,12 @@
 10 April 2026 against the text adopted on 11 May 2026. The bill has 59 articles, the
 adopted text 63. Four articles were added during the procedure; the other 59 keep their
 order. A word-level similarity score per article pair shows where the texts differ and is
-used only to decide what to read next. One difference is established here: a penalty
+used only to decide what to read next. Among the differences established here: a penalty
 provision still cites "article 37" although the provision it refers to became article 40.
 Every differing pair was then read. We classify 19 changes as substantive, 11 as technical and
 10 as no apparent change; the classification is our own. Among the substantive changes: the
 severance sentence in the new article 119.a ZDR-1 was deleted, and the energy VAT cut went from a
-fixed period to an option the Government may use by decision for at most nine months.
+fixed period (read only in the OCR text of the bill) to an option the Government may use by decision for at most nine months.
 What changed inside each article is recorded in `ziurs-changes-in-procedure.csv`,
 and which amendment changed it and why in `amendment-tracing.md`; the four added articles are traced
 below (1 December 2026).

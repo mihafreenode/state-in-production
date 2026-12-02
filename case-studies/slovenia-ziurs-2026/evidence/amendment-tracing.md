@@ -2,8 +2,8 @@
 
 **Correction, 30 November 2026.** The change register now lists 19 substantive changes: article 29 (ZZDej article 5, paragraph 7 also deleted) was misclassified. It is now traced in the inquiry (`P-29-SEDMI`): the PS NSi, SLS, FOKUS amendment to bill article 28, adopted by the committee, added paragraph 7 and cites the Legislative Service's opinion; so it is also a Legislative Service objection that was followed. The statements below about »18« refer to the first comparison.
 
-**English abstract.** All 19 substantive changes between the ZIURS bill and the adopted
-act came through amendments: 17 filed by the PS NSi, SLS, FOKUS parliamentary group and
+**English abstract.** On our classification of substantive changes, all 19 changes between the ZIURS bill
+and the adopted act came through amendments: 17 filed by the PS NSi, SLS, FOKUS parliamentary group and
 adopted by the committee on 7 May 2026, one committee amendment and one reconciling
 amendment adopted in plenary. The committee adopted none of the opposition's amendments,
 and voted 9 to 0 after the opposition groups announced an obstruction. Some objections of

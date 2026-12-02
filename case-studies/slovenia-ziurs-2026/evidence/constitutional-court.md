@@ -21,7 +21,11 @@ not find the omnibus technique unconstitutional. The dissent argued that a contr
 the same constitutional nature whatever act contains it. Three concurring judges supported the ruling
 but not all its reasons. Two of them disagree on whether the one-year bar on a contrary law after
 rejection (art. 25 ZRLI) would cover the tax content; the court left that scope open (point 64). An
-emeritus professor said experts are still somewhat divided but mostly lean towards the bar applying. Whether an exempt act may be made
+emeritus professor said experts are still somewhat divided but mostly lean towards the bar applying. As
+reported by RTV, Matej Avbelj holds that a rejection cannot reach the tax provisions, because the
+Constitution excludes a referendum on them, and Jaka Kukavica warns that the voters' decision would be hard
+to read. Our own conclusion: experts also differ on whether rejection affects the tax provisions at all,
+so the legal consequences of rejection are open. Whether an exempt act may be made
 conditional on a non-exempt one is an open legal question; on the captured sources, adopting them in
 sequence is the only option that raises no constitutional question. What the court held is a verified
 fact; how it bears on omnibus legislation generally is legal interpretation.

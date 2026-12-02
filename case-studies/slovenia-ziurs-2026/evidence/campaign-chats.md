@@ -22,7 +22,8 @@ Seven claims are contradicted by the register:
   organisers say the act was passed by the urgent procedure (it was the regular one), and one puts
   ZZZS's 137 million on the cap alone and the health fund alone (review v4, Codex N3).
 
-Seven contradicted claims are too few to judge either side.
+Seven claims are contradicted, one supporters' and six opponents'; the research does not use the count to
+judge either side.
 
 An agent that had not seen the verdicts re-judged a random sample of 60 rows and agreed on 51; four
 verdicts were corrected. This shows the verdicts are mostly repeatable, not that they are all right.

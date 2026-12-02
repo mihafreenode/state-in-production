@@ -10,7 +10,8 @@ the research had lacked. Captured:
 - three GZS pages: its referendum position and two positions of the Gospodarski krog, a group of 17
   business organisations, on the cap and on article 119.a (added 2 December 2026);
 - the new government's and the Ministry of Finance's pages, with its fiscal estimate;
-- the SDS campaign site 4za.si (home page and advertising notice), which first could not be reached from
+- the site 4za.si (home page and an advertising notice that names SDS as sponsor but covers the October
+  2026 referendums), which first could not be reached from
   this network and was captured on 1 December 2026.
 
 Every factual claim in the campaign pages was checked against the evidence register: 184 claim rows (21 of them from GZS and the Gospodarski krog, added on 2 December 2026).

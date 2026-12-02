@@ -32,7 +32,7 @@ What the research finds:
   2026 (it does not name ZIURS; the link is ours) and, in
   November, at around 1.2 % of GDP in 2027, forecasting a 2027 deficit of 4.5 % of GDP with them; the
   estimates differ in method and year.
-- **Long-term care.** ZZZS, as reported by MMC on 2 December 2026, puts the shortfall at EUR 98 million a
+- **Long-term care.** ZZZS, as reported by MMC on 1 December 2026, puts the shortfall at EUR 98 million a
   year and says a surplus carried into 2027 covers it in the short term. Whether that suffices, and what
   covers it afterwards, is open; by law the state budget covers deficits of this insurance up to EUR 190
   million a year.
@@ -413,7 +413,7 @@ navedel izračun ZZZS o 136.964.962 EUR pričakovanega minusa (preglednica, ki j
 Levice Vesne in Svobode k 22. členu je bil zavrnjen s 29 glasovi za in 47 proti. Izjave predlagateljev,
 kako bo izpad pokrit, iskanje po zapisu ne najde. Zakonska podlaga za kritje obstaja: po prvem odstavku
 58. člena ZDOsk-1 državni proračun krije primanjkljaj tega zavarovanja do 190 mio EUR letno; koliko tega
-okvira je že porabljenega, je odprto. ZZZS po poročanju MMC (2. 12. 2026) ocenjuje skupni izpad v blagajni
+okvira je že porabljenega, je odprto. ZZZS po poročanju MMC (1. 12. 2026) ocenjuje skupni izpad v blagajni
 za DO na 98 mio EUR letno in pravi, da ga bo kratkoročno pokril presežek, prenesen v leto 2027. Odprto
 ostaja, ali presežek zadošča, koliko časa in s čim bo izpad pokrit po njegovi porabi
 ([`../evidence/participants-objections.md`](../evidence/participants-objections.md)).

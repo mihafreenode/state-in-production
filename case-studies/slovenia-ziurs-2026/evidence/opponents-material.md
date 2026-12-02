@@ -96,7 +96,7 @@ Lastni sklepi na podlagi [`opponents-claims.csv`](opponents-claims.csv):
   med mediano in zgornjim kvartilom plač zdravnikov ([`cap-study.md`](cap-study.md)). Trditvi, da
   normiranci do 80.000 EUR ne pridobijo ničesar in da je bil izstopni prag za popoldanske normirance
   12.500 EUR, nasprotuje popis sprememb (2. in 3. člen).
-- **Dolgotrajna oskrba.** »Okoli 100 mio EUR« skupnega izpada je blizu ocene ZZZS, kot jo je 2. 12. 2026
+- **Dolgotrajna oskrba.** »Okoli 100 mio EUR« skupnega izpada je blizu ocene ZZZS, kot jo je 1. 12. 2026
   poročal MMC: 98 mio EUR letno za vseh pet ukrepov skupaj ([`participants-objections.md`](participants-objections.md)).
   Za sam prispevek upokojencev so ocene nižje (65 do 81 mio EUR, ZZZS 74 mio EUR); trditev, ki 100 mio EUR
   pripiše le ukinitvi tega prispevka, ostane nad vsemi. Presoja je »deloma« po pravilu 3 (en ocenjevalec,

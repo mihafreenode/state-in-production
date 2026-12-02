@@ -25,8 +25,9 @@ For ZIURS: the 63 articles form 11 clusters, with legal dependencies only within
 63 articles are temporary measures. Eight are hard to reverse. The act has no provision for
 evaluating its effects; this is our own observation and needs checking.
 
-Where the analogy breaks is equally important. A statute cannot be canaried on a subset of
-citizens in most cases. Rollback does not undo ended contracts or behaviour. Democratic
+Where the analogy breaks is equally important. Trying a statute on a subset of
+citizens is often impermissible or politically unacceptable, because equal treatment is a constitutional
+principle. Rollback does not undo ended contracts or behaviour. Democratic
 bargaining can legitimately need a package. This is a draft: the literature on legislative quality
 (OECD, European Commission, Venice Commission) and empirical work on review size beyond Google
 are not yet captured.

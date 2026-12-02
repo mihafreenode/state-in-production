@@ -5,8 +5,9 @@ apart from legal interpretation. A script lists every reference the act makes to
 articles (10) and flags one: the penalty provision in article 41 cites "article 37".
 Tracing it through three versions of the text shows the reference was correct in the bill
 and in the committee's amended bill, where four inserted articles were numbered 27.a,
-29.a, 33.a and 43.a, and became wrong when the adopted text was renumbered 1 to 63 and the
-reference was left unchanged. That is a confirmed drafting defect. What it means legally
+29.a, 33.a and 43.a. We infer from the three texts that it became wrong when the adopted text was
+renumbered 1 to 63 without updating the reference; no document describing the renumbering was found. The
+wrong reference itself is a confirmed drafting defect. What it means legally
 is a separate, open question.
 
 A second defect, found on 1 December 2026, concerns a reference to another act: article 6 amends the

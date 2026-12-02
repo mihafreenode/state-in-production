@@ -25,7 +25,12 @@ most 45 % of the *annual* minimum wage" and no longer converts to a month. The G
 Gazette numbers. The captured Gazette settles it: 321/2026 is the decree, as the act says,
 and 32/2026 is a different act, so the error is in the Government's opinion. The phrase
 "damage caused intentionally", which the Government called linguistically wrong, survives, in
-altered form, in the adopted text. Three open questions remain, each naming who could settle it.
+altered form, in the adopted text. In U-I-181/16 (2018) the Constitutional Court held unanimously that
+the previous ZZVZZ recovery rules and article 191 ZPIZ-2 were constitutional; it did not say they were
+required. ZIURS narrows only ZZVZZ (gross negligence, a cap), so after it takes effect ZPIZ could still
+recover full damages for ordinary negligence and ZZZS could not. Whether the narrowing conflicts with
+point 27 of that decision, and whether the difference is justified, are open legal questions. Four open
+questions remain, each naming who could settle it.
 
 Traced on 1 December 2026: the lump-sum thresholds and the care contribution from side
 occupations stayed as in the bill. The ZZDej and ZDIUPZ objections were not met: the contested

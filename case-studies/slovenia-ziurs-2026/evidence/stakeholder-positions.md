@@ -20,7 +20,8 @@ measure-specific:
 
 That reflects who filed documents, not the distribution of support: the main
 employer organisations (GZS, ZDS, OZS) and the proposers' referendum material are not in the
-register (their own campaign material and one economist's interview are summarised at the end). The exception is the National Council's employers' group, which supports the act as a
+register (their own campaign material, three economists' views and a selection from the RTV referendum
+archive are summarised at the end). The exception is the National Council's employers' group, which supports the act as a
 whole. Of the specific changes the groups asked for before adoption, only the doctors' organisations'
 request to extend the 2025 health reform's deadlines reached the act, through the proposers' own
 amendments, which do not cite them (traced 1 December 2026).
@@ -36,6 +37,10 @@ would set the cap lower (EUR 6,000, twice the average wage, EUR 5,500), which is
 costly. GZS names where it expects replacement revenue (taxes from added growth, a better structure of
 public spending) and asks the government for a transparent financing plan; Masten would offset the food
 VAT cut with a higher rate on other goods. None presents a costed plan that covers the whole act.
+Economists Damijan and Mrak, as reported by RTV, call the act a heavy fiscal burden. Damijan would phase
+in the cap and the pension while working over four years and drop the VAT cuts; Mrak supports some form of
+cap but not this one, and puts the needed budget revision at about EUR 700 million. With Masten, none of
+the three supports the act as adopted without reservation. This is not a survey of the profession.
 
 Stanje: 30. 11. 2026, dopolnjeno 2. 12. 2026. Register je [`stakeholder-positions.csv`](stakeholder-positions.csv), ena
 vrstica na par dokument–ukrep, z lokatorjem in oznako, ali so številke in navedki preverjeni ob

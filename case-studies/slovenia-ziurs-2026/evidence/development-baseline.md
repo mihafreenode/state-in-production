@@ -2,7 +2,8 @@
 
 **English abstract.** The assignment asks first what long-term development means for Slovenia
 and which structural challenges matter. This file takes IMAD's (UMAR's) Development Report 2026
-as the baseline, the government's own independent analytical body. The report was
+as the baseline, the government's analytical body, professionally independent though not necessarily
+neutral; its assessments are expert opinion. The report was
 published in July 2026, after the act was adopted, and does not mention it.
 
 IMAD names as main challenges:
