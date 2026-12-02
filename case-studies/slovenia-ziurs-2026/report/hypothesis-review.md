@@ -324,14 +324,16 @@ ki jih predlaga izvršilna oblast ([`international-assessments.md`](../evidence/
 
 ## Kaj manjka za trdnejše sklepe
 
-- Ločena programa SLS in FOKUS ter celoten volilni program SDS (H5); primerjava s pogodbo in zajetimi
-  strankarskimi gradivi je narejena.
+- Celoten volilni program SDS in akcijski načrt skupne liste NSi, SLS in FOKUS 2026–2030 (H5): na straneh
+  strank nista več objavljena; SLS ločenega programa za 2026 nima, program FOKUS ukrepov ZIURS ne omenja.
 - Stališča ekonomistov, naklonjenih davčnim razbremenitvam, so zajeta le v eni izjavi (Masten); gradivo
   delodajalskih organizacij je zajeto (skupna izjava, pismo ZDS, stališča GZS in Gospodarskega kroga).
 - Celovita analiza porazdelitve učinkov po gospodinjstvih; narejena sta scenarija za DDV na hrano in na energente, za
   druge ukrepe so potrebni mikropodatki (H9).
 - Primerjava z drugimi omnibus zakoni po širini (H6, H8): po postopku je ZIURS primerjan z 28 interventnimi
-  zakoni mandatov VI–X; koliko zakonov je vsak spreminjal, odprti podatki ne povedo.
+  zakoni mandatov VI–X; koliko zakonov je vsak spreminjal, odprti podatki ne povedo. Besedila bi dal PISRS,
+  a izpeljave iz njega po politiki licenciranja ostanejo zasebne; Uradni list, ki bi bil javen vir, na tem
+  omrežju ne vzpostavi povezave TLS.
 - Pravna presoja učinka napak v sklicih (H6) in prenosljivosti odločbe U-I-146/12 na 119.a ZDR-1.
 - Zapisnik ESS z 17. 4. 2026 (H8); objavljen je le uradni povzetek seje.
 - Kako bo izpad pri dolgotrajni oskrbi pokrit po porabi presežka in ali bo vlada odložila lastno udeležbo

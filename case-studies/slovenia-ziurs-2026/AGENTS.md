@@ -65,7 +65,7 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
 
 ## Status, 30 November 2026
 
-- 303 sources captured (2 December 2026; 285 on 30 November) (127 at the first layer; 132 public): the complete National Assembly file (EPA 15-X), Official Gazette
+- 304 sources captured (2 December 2026; 285 on 30 November) (127 at the first layer; 132 public): the complete National Assembly file (EPA 15-X), Official Gazette
   items (including the official consolidated ZPIZ-2 and ZPIZ-2O), the Constitutional Court decision, Fiscal Council analyses. `sources/README.md`
   lists what is still missing.
 - The adopted text is indexed article by article in `evidence/`. Its README lists five
@@ -193,8 +193,11 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   only one with a referendum stage; `evidence/timeline.md`). Coalition parties' programmes captured the
   same day (SDS convention summary, NSi tax programme and bill ZDDV-1P, Demokrati economy page): they supply
   most ZIURS measures and their exact parameters; 119.a, the ZZZS recovery claims and the energy VAT option
-  have no programme source (`evidence/coalition-agreement.md`). Not done: breadth (acts amended) is not in
-  the open data; separate SLS and FOKUS programmes; microdata for the other measures.
+  have no programme source (`evidence/coalition-agreement.md`). SLS has no 2026 programme on its site and the
+  FOKUS programme page names no ZIURS measure. Not done: breadth (acts amended) is not in the open data,
+  PISRS derivations would have to stay private and uradni-list.si fails TLS here; microdata for the other
+  measures. What remains depends on outside events: the referendum (6 December), the ZZZS 2027 financial
+  plan and the Government decision under 150 ZDOsk-1, the IMF mission (January 2027).
 - semantic-core re-pinned to 655e82e (PR #3) on 1 December 2026. `P-PRAG-SPREMENJEN` in
   `model/participants-inquiry.json` is now an analyst conclusion (`analyses`, answer qualified
   `ANALYST_INFERENCE`), corrected to say the two thresholds govern different payments;

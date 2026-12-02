@@ -143,7 +143,11 @@ Zajeto (zasebni korpus, razen predloga zakona in odprtih podatkov DZ):
   odprtih podatkih DZ se je postopek končal v drugi obravnavi brez sprejetja (`dz-opendata-pz9-20261202`);
 - Demokrati: programska stran »Gospodarstvo in davki« (`party-demokrati-program-gospodarstvo`).
 
-Programov SLS in FOKUS ločeno nismo zajeli. Odsotnost pomeni »ni v zajetih besedilih«.
+SLS in FOKUS (2. 12. 2026): SLS na svoji strani objavlja le programa iz let 2015 in 2018, ločenega
+programa za volitve 2026 ni; programska stran FOKUS (`party-fokus-program`, besedilo iz leta 2025) nobenega
+od ukrepov ZIURS ne omenja (iskanje po DDV, kapici, normirancih, najemu, pokojninah, dolgotrajni oskrbi,
+kratkoročnem oddajanju, prispevkih). Obe stranki sta na volitvah 2026 nastopili na skupni listi z NSi,
+katere davčni program je zajet. Odsotnost pomeni »ni v zajetih besedilih«.
 
 | skupina ukrepov ZIURS | koalicijska pogodba | SDS | NSi | Demokrati |
 | --- | --- | --- | --- | --- |
