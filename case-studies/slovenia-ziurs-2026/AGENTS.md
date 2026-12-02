@@ -186,7 +186,7 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   from its consultative-referendum section were removed after review v4: `evidence/supporters-material.md`).
 - Gaps from `report/hypothesis-review.md` ("Kaj manjka") worked on 2 December 2026: the ESS's own summary
   of 17 April (members agreed to withdraw the item; rules did not cover a members' bill filed before a new
-  government); no IMF assessment after ZIURS yet (next mission January 2027); long-term care shortfall
+  government); no public IMF assessment after ZIURS found (next mission January 2027); long-term care shortfall
   covered for now by a ZZZS surplus carried into 2027, no lasting source, a legal link to the 2028
   co-payment (150 ZDOsk-1); ZZZS reads the cap as reaching the DO contribution (13.2 million), against
   ZPS and the Government; GZS and Gospodarski krog material (21 claim rows, none contradicted) and one
