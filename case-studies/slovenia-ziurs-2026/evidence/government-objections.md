@@ -23,16 +23,23 @@ of the *monthly* minimum wage and gives an example of EUR 666.85. The adopted te
 most 45 % of the *annual* minimum wage" and no longer converts to a month. The Government and the adopted act also cite the same decree under different Official
 Gazette numbers. The captured Gazette settles it: 321/2026 is the decree, as the act says,
 and 32/2026 is a different act, so the error is in the Government's opinion. The phrase
-"damage caused intentionally", which the Government called linguistically wrong, survives in
-the adopted text. Three open questions remain, each naming who could settle it.
+"damage caused intentionally", which the Government called linguistically wrong, survives, in
+altered form, in the adopted text. Three open questions remain, each naming who could settle it.
 
-Traced on 1 December 2026: the lump-sum thresholds, the care contribution from side
-occupations, and the ZZDej and ZDIUPZ objections all stayed as in the bill. The Government
+Traced on 1 December 2026: the lump-sum thresholds and the care contribution from side
+occupations stayed as in the bill. The ZZDej and ZDIUPZ objections were not met: the contested
+deletions stayed, and article 5 ZZDej loses one paragraph more than in the bill. The Government
 had warned that the 44.f renumbering was not carried into article 88 ZZDej, which is now a
 confirmed defect. Tracing them also found an amendment to article 33 (53.b ZZDej) that the
 comparison tool had missed; it is a drafting change only.
 
-Stanje: 30. 11. 2026. Vse spodaj je zapisano v [zapisu preiskave](../model/government-inquiry.json),
+The new government, in its opinion of 14 October 2026 on the referendum decree, supports the act. It
+says the act lowers no pension. That holds for pensions already paid; the cap can lower the pension
+base for future rights. It describes the base for the self-employed and farmers as 45 % of the minimum
+wage, which matches the amendment rationale but not the adopted text. These are the new government's
+claims, not findings.
+
+Stanje: 30. 11. 2026, dopolnjeno 1. 12. 2026. Vse spodaj je zapisano v [zapisu preiskave](../model/government-inquiry.json),
 ki ga preveri orodje semantic-core (stroga slovenska jezikovna politika); izrisan dokument
 z dokazi in sledjo je [`data/derived/government-inquiry.md`](../data/derived/government-inquiry.md).
 Vir je mnenje Vlade `dz-15x-59cf07104085-2` (besedilna plast izvirnega dokumenta); vsak

@@ -1,8 +1,10 @@
 # Razvojna kapica: koga zajame prag 7.500 EUR
 
 **English abstract.** The adopted act caps the base for the social security contributions under
-ZPSV at EUR 7,500 gross a month (new article 6.a ZPSV), for all contribution payers; whether the
-long-term care contribution is covered is open. In October 2025, between 1.34 % and 1.37 % of employees earned more
+ZPSV at EUR 7,500 gross a month (new article 6.a ZPSV), for all contribution payers. The
+Legislative Service (ZPS) holds that the long-term care contribution is not covered. ZZZS, which
+collects it, reads the cap as covering it and puts the shortfall at about EUR 13 million a year.
+Which reading applies is open. In October 2025, between 1.34 % and 1.37 % of employees earned more
 than that (the threshold cuts one 50 EUR pay class). Where the threshold falls in each occupation's pay distribution:
 - mechanical, electrical and electronics engineers, software developers and systems analysts:
   between the 90th and 99th percentile, so 1–10 % of each group earn above it; their medians are
@@ -31,7 +33,7 @@ higher, but weakly for domestic workers. The cap is not targeted at newcomers.
 This study was revised after an adversarial review (`reviews/2026-11-30-adversarial-review.md`),
 which found a classification bug and two overstated conclusions.
 
-Stanje: 30. 11. 2026, popravljeno po adversarialnem pregledu. Vir porazdelitev: SURS (SiStat 0711359S
+Stanje: 30. 11. 2026, popravljeno po adversarialnem pregledu; dopolnjeno 2. 12. 2026. Vir porazdelitev: SURS (SiStat 0711359S
 in 0782584S, `surs-0711359s`, `surs-0782584s`). Izpeljava je naša:
 [`analysis/cap-occupations.mjs`](../analysis/cap-occupations.mjs) zapiše
 [`data/derived/cap-occupations.csv`](../data/derived/cap-occupations.csv) za 607 skupin poklicev in

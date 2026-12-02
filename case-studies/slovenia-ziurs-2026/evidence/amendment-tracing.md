@@ -8,10 +8,13 @@ adopted by the committee on 7 May 2026, one committee amendment and one reconcil
 amendment adopted in plenary. The committee adopted none of the opposition's amendments,
 and voted 9 to 0 after the opposition groups announced an obstruction. Some objections of
 the National Assembly's Legislative Service were met (the rental-income restriction, the
-VAT food list, a severance rule it called contrary to labour law); others remain in the
-adopted text (the suspension of the hospitality act, the contribution cap). After the last
-vote the text was also edited and renumbered without any voted amendment, and the stale
-reference in article 41 arose in that step. Whether a worker whose contract ends by law
+VAT food list, a severance rule it called contrary to labour law). Others remain in the
+adopted text: the suspension of the hospitality act stays, though it was extended to
+implementing regulations as the Service asked, and the contribution cap is unchanged. After the
+last vote the text was also edited and renumbered without any voted amendment. We infer that the
+stale reference in article 41 arose in that step. Under article 141 PoDZ-1 the Legislative
+Service prepares the final text from the Assembly's decisions; who made these edits, and whether
+they go beyond those decisions, is not established. Whether a worker whose contract ends by law
 under the new article 119.a ZDR-1 is still entitled to retirement severance is asserted in
 an amendment's rationale but not in the act, and is left open as a legal question.
 

@@ -37,7 +37,7 @@ Od vložitve do sprejetja je minilo 31 dni. O njem bomo 6. decembra odločali na
 O tem, ali so ukrepi dobri, se razpravlja veliko. Ta esej sprašuje nekaj drugega: kako naj država, ki
 se med spremembami ne sme ustaviti, te spremembe izvaja.
 
-## Ena odločitev za devet vprašanj
+## Ena odločitev za enajst sklopov
 
 Raziskava je zakon razstavila člen za členom. Njegovih 63 členov se razdeli v 11 sklopov. Med njimi
 raziskava ni našla pravnih vezi, čeprav vseh parov členov ni preverila. Kapica na prispevke ne potrebuje nižjega DDV na kruh. Polna pokojnina ob

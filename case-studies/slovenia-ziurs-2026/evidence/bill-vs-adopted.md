@@ -6,11 +6,15 @@ adopted text 63. Four articles were added during the procedure; the other 59 kee
 order. A word-level similarity score per article pair shows where the texts differ and is
 used only to decide what to read next. One difference is established here: a penalty
 provision still cites "article 37" although the provision it refers to became article 40.
-What changed inside each article was established afterwards in `ziurs-changes-in-procedure.csv`,
+Every differing pair was then read. We classify 19 changes as substantive, 11 as technical and
+10 as no apparent change; the classification is our own. Among the substantive changes: the
+severance sentence in the new article 119.a ZDR-1 was deleted, and the energy VAT cut went from a
+fixed period to an option the Government may use by decision for at most nine months.
+What changed inside each article is recorded in `ziurs-changes-in-procedure.csv`,
 and which amendment changed it and why in `amendment-tracing.md`; the four added articles are traced
 below (1 December 2026).
 
-Stanje: 30. 11. 2026. Primerjava pove, **kje** se besedili razlikujeta in **kaj** se je
+Stanje: 30. 11. 2026, dopolnjeno 2. 12. 2026. Primerjava pove, **kje** se besedili razlikujeta in **kaj** se je
 spremenilo. **Kdo** je spremembo predlagal in **zakaj**, je izsledeno pozneje v
 [`amendment-tracing.md`](amendment-tracing.md).
 
@@ -92,8 +96,8 @@ Delež ujemanja je merilo, **kaj prebrati najprej**, ne ugotovitev o spremembi:
   19. člen (novi 115.a člen ZPIZ-2: 74 besed v predlogu, 472 v sprejetem besedilu),
   53. člen (51 in 193), 30. člen (16 in 65), 58. člen (22 in 68), 22. člen (24 in 63).
 
-En primer vsebinske razlike, viden že v prepoznanem besedilu in **še ne preverjen ob sliki
-strani**: predlog v 37. členu določa znižano stopnjo DDV za energente za obdobje »od
+En primer vsebinske razlike, viden že v prepoznanem besedilu (drugi odstavek je pozneje preverjen ob
+sliki strani 45, obdobje v prvem odstavku le v prepoznanem besedilu; glej spodaj): predlog v 37. členu določa znižano stopnjo DDV za energente za obdobje »od
 1. julija 2026 do vključno 31. marca 2027« (stran 44), sprejeti 40. člen pa določa, da
 jo za enkratno obdobje največ devetih mesecev lahko s sklepom uvede Vlada.
 
@@ -137,7 +141,7 @@ Vsebinske spremembe, preverjene ob sliki strani predloga:
   nadomeščeni s širšo opredelitvijo izdelkov, prilagojenih posebnim zdravstvenim,
   presnovnim ali fiziološkim potrebam; »pšenična bela moka« je postala »pšenična moka«.
 - **DDV na energente (40. člen).** Predlog je določal obdobje od 1. julija 2026 do
-  31. marca 2027. Sprejeto besedilo pooblašča Vlado, da ukrep s sklepom uvede za enkratno
+  31. marca 2027 (prvi odstavek, le v prepoznanem besedilu; drugi odstavek preverjen ob sliki strani 45). Sprejeto besedilo pooblašča Vlado, da ukrep s sklepom uvede za enkratno
   obdobje največ devetih mesecev. Obvezna določba je postala diskrecijska.
 - **Neuporaba ZGos-1 (42. člen).** Razširjena na podzakonske predpise; v dopolnjenem
   predlogu je člen izpisan krepko, torej ga je spremenil odbor.

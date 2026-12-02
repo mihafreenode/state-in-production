@@ -1,6 +1,6 @@
 # Država ni development branch: ZIURS in upravljanje sprememb v delujočem sistemu
 
-Raziskovalno poročilo (rezultat A), različica 1, 30. 11. 2026, dopolnjena 1. 12. 2026.
+Raziskovalno poročilo (rezultat A), različica 1, 30. 11. 2026, dopolnjena 1. in 2. 12. 2026.
 
 **English abstract.** Slovenia's Act on Intervention Measures for the Development of Slovenia (ZIURS) was
 adopted on 11 May 2026, 31 days after it was filed as a bill by a group of MPs while the outgoing
@@ -25,17 +25,28 @@ What the research finds:
   (1.48 % of GDP), including temporary measures. Growth recovers about a quarter in the short run and
   about half over ten years in its average simulations, with wide model uncertainty. The new
   government's Ministry of Finance puts the annual effect at EUR 647 million (0.8 % of GDP), lower on
-  every measure. The European Commission put the measures at 0.5 to 1.0 % of GDP in 2026 and, in
+  every measure. The European Commission put the measures adopted on 11 May at 0.5 to 1.0 % of GDP in
+  2026 (it does not name ZIURS; the link is ours) and, in
   November, at around 1.2 % of GDP in 2027, forecasting a 2027 deficit of 4.5 % of GDP with them; the
   estimates differ in method and year.
 - **The cap.** It sits between the 90th and 99th percentile of pay for typical engineers and
   developers, and below the median for chief executives.
-- **Pace of procedure.** The procedure took about as long as urgent-procedure bills. The Government's opinion
+- **Pace of procedure.** The procedure was closer in length to urgent-procedure bills than to regular ones
+  (small sample). Only Government bills must include an impact assessment and an account of public
+  participation; a members' bill such as ZIURS need not, so their absence broke no rule. The Government's opinion
   reached the committee on the day of its session (the hour is not known), and a National Council
   hearing set for the same day was cancelled because of that session.
 - **Objections.** Most of the Government's objections were not followed; five changes moved in their
   direction without citing them. Of the interest groups' specific requests, only the doctors' reached
   the act.
+- **Origin and precedent.** The coalition agreement names four of 13 groups of measures explicitly and
+  four as a direction; the parties' own programmes supply most of the rest and their exact parameters.
+  Among 28 intervention laws of terms VI to X, ZIURS is the only members' bill adopted, the only one
+  passed under the regular procedure and the only one with a recorded referendum stage: a new form, not
+  yet a precedent.
+- **Article 119.a.** A 2012 precedent (ZUJF) ended public employees' contracts on the same basis but
+  provided severance expressly; ZIURS does not, and whether general retirement severance applies is an
+  open legal question.
 - **Defects and gaps.** Several reference errors are confirmed in the texts, most of them left by
   renumbering; their legal effect is not ours to judge. Other possible defects and transitional gaps,
   some caused by the referendum delay, are our observations, not established defects.
@@ -79,7 +90,7 @@ pregledal agentni adversarialni pregled dokazov ([`../evidence/reviews/2026-11-3
 **Omejitve.** Raziskavo izvajajo AI agenti brez pravnega in ekonomskega strokovnega pregleda človeka.
 Viri so večinoma uradni dokumenti in javni podatki. Stanje dokazov:
 - ni zajeto: morebitne poznejše objave IMF;
-- zajeto in uporabljeno z omejitvami: koalicijska pogodba in gradiva koalicijskih strank (primerjava po ukrepih; SLS in FOKUS nista zajeti ločeno); Poslovnik DZ
+- zajeto in uporabljeno z omejitvami: koalicijska pogodba in gradiva koalicijskih strank (primerjava po ukrepih; SLS ločenega programa za 2026 nima, program FOKUS ukrepov ZIURS ne omenja); Poslovnik DZ
   (neuradno prečiščeno besedilo); stališče delodajalskih organizacij (novinarsko poročilo o konferenci 5. 11. 2026 ter skupna izjava petih
   organizacij in pismo ZDS, zajeta s kampanjskim gradivom);
 - analizirano le delno: porazdelitev (scenarij za DDV na hrano; za druge ukrepe le, kdo je upravičen),

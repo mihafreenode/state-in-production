@@ -14,12 +14,16 @@ The sources:
 - Herzig and Zeller (2013): a peer-reviewed empirical study of tangled changes.
 
 The strongest transferable point is not "small is good". It is these claims, kept apart:
-- bundling unrelated changes removes granularity at the final decision, the vote on the whole act
-  and the referendum, while amendments and committee votes stay per article;
+- bundling unrelated changes in one act ties the decision on one measure to the others at
+  adoption;
 - simultaneous entry into force makes later attribution of effects harder, whether the changes sit
   in one act or in several acts that take effect on the same day;
 - emergency procedures are meant for small, genuinely urgent changes, followed by a full review
   afterwards.
+
+For ZIURS: the 63 articles form 11 clusters, with legal dependencies only within them. Nine of the
+63 articles are temporary measures. Eight are hard to reverse. The act has no provision for
+evaluating its effects; this is our own observation and needs checking.
 
 Where the analogy breaks is equally important. A statute cannot be canaried on a subset of
 citizens in most cases. Rollback does not undo ended contracts or behaviour. Democratic

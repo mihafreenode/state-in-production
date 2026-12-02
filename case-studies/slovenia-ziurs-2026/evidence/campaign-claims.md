@@ -5,20 +5,21 @@ the same method and rules ([`supporters-material.md`](supporters-material.md),
 [`opponents-material.md`](opponents-material.md)). The counts by verdict are in
 [`../data/derived/campaign-claims-summary.csv`](../data/derived/campaign-claims-summary.csv).
 
-The counts do not measure honesty, for three reasons:
-- the sides published different amounts and kinds of material;
-- text repeated across pages is counted once per page;
-- a 'supported' verdict often means a correctly described mechanism or a correct citation.
+On the campaign pages none of the supporters' claims and four of the opponents' are contradicted. That
+number is too small to judge either side; what matters is where qualifications are lost.
 
 The pattern is similar on both sides:
 - each describes what the act does mostly accurately;
 - each loses qualifications where it is most persuasive: supporters in household gains and in the cost
   of the cap, opponents in the fiscal headline and in who gains;
 - each side relies on the fiscal estimate that suits it: the supporters on the proposers' low figures,
-  the opponents on the Fiscal Council's, which they set against the proposers' to discredit it; neither
-  mentions the new Ministry of Finance's estimate, which lies between them.
+  the opponents on the Fiscal Council's.
 
-Stanje: 1. 12. 2026. Presoje so lastne analitične presoje raziskave, ne ugotovitve organa.
+In the RTV referendum chats, where 33 organisers answered the same questions
+([`campaign-chats.md`](campaign-chats.md)), the pattern is the same: one supporters' claim and six
+opponents' claims are contradicted, again too few to judge a side.
+
+Stanje: 2. 12. 2026. Presoje so lastne analitične presoje raziskave, ne ugotovitve organa.
 
 ## Pravila, ki veljajo za obe strani
 
@@ -55,7 +56,7 @@ Fiskalnem svetu; vsaka opomba navaja rast na skoraj 22 tisoč v letu 2027.
 
 | | zagovorniki | nasprotniki |
 | --- | --- | --- |
-| zajeti viri | skupna stran koalicije, vprašanja NSi, SDS, gospodarske organizacije | dve skupni strani, ZSSS, SVIZ, Svoboda, SD, CNVOS, Danes je nov dan |
+| zajeti viri | skupna stran koalicije, vprašanja NSi, SDS, gospodarske organizacije; pozneje 4za.si (SDS), pismo ZDS, GZS in Gospodarski krog | dve skupni strani, ZSSS, SVIZ, Svoboda, SD, CNVOS, Danes je nov dan; pozneje kalkulator ZSSS, zakonzabogate.si, Pergam, Levica |
 | oznaka naročnika | stran o preglednosti na zaslovenijo.si; šest strank | obvestili ZSSS in SD; na skupnih straneh ni naveden |
 | fiskalni strošek | nizke ocene (predlagatelji); »denar se vrne« | ocena Fiskalnega sveta kot »vsako leto« |
 | kapica | strošek 50 do 60 mio EUR; zadrži razvojni kader | koristi le bogatim; zdravniki nič |
@@ -71,4 +72,4 @@ Primerljivejše gradivo so odgovori 33 organizatorjev na ista vprašanja bralcev
 objavila MMC RTV SLO ([`campaign-chats.md`](campaign-chats.md)). Presojeni so po istih pravilih; štetje je v
 vrsticah `klepeti` izpeljane tabele. Vzorec je enak kot na straneh kampanje: obe strani mehaniko ukrepov
 opišeta večinoma pravilno in izgubita pridržke tam, kjer prepričujeta. V nasprotju z registrom so ena
-trditev zagovornikov in pet trditev nasprotnikov (dve o nujnem postopku); tudi tu je število za presojo strani premajhno.
+trditev zagovornikov in šest trditev nasprotnikov (dve o nujnem postopku); tudi tu je število za presojo strani premajhno.

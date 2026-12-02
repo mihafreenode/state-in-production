@@ -6,13 +6,16 @@ material. This register records what each says about ZIURS or about the policies
 Four of them address the act after its adoption:
 - The Council's recommendation of July 2026, on a Commission proposal, puts the cost of the measures
   adopted on 11 May 2026 at 0.5 to 1.0 % of GDP in 2026, mostly not temporary.
-- The OECD Economic Survey of June 2026 calls the package expansionary, says it adds to the fiscal
-  risk, and calls its VAT cuts temporary, although the food cut in the act is permanent.
+- The OECD Economic Survey of June 2026 says that continuing the expansionary stance in 2027 would
+  worsen public finances and that the effect on the 2026 budget is uncertain. It calls the package's
+  VAT cuts temporary, although the food cut in the act is permanent.
 - The Bank of Slovenia leaves the act out of its projections, as does the new government's 2027
   draft budgetary plan.
 - The Commission's opinion on that plan, of 24 November 2026, names ZIURS and includes it in its
-  forecast at around 1.2 % of GDP: a 2027 deficit of 4.5 % of GDP instead of the plan's 2.5 %, and a
-  risk of material non-compliance with the recommended net expenditure path.
+  forecast at around 1.2 % of GDP. It forecasts a 2027 deficit of 4.5 % of GDP instead of the plan's
+  2.5 %. It attributes the gap to ZIURS and to the Government's spending-restraint measures, which it
+  counts only where they are specified in enough detail. It finds a risk of material non-compliance
+  with the recommended net expenditure path.
 
 The IMF report predates the act; its advice is a baseline. No later IMF assessment exists yet: an IMF
 staff visit took place from 23 to 29 September 2026, and the next concluding statement is due after the
@@ -25,7 +28,8 @@ labour and finance it from other sources. The details differ by body:
 - the IMF (before the act): broader VAT and personal income tax bases, property tax, fewer goods at
   reduced VAT rates.
 
-ZIURS follows the first part only for the top of the pay scale (the cap). It replaces the lost
+ZIURS follows the first part only for narrow groups: the top of the pay scale (the cap) and
+self-employed people with low income (the reduced base). It replaces the lost
 revenue with nothing, and it moves basic foods from the 9.5 % rate to the existing 5 % special rate,
 against the OECD's and the IMF's VAT advice. The OECD also finds regulatory impact
 assessment weak in Slovenia. Its indicator covers only laws initiated by the executive, which are 83 %
@@ -35,7 +39,7 @@ Procedure show.
 Each body's statements are its expert opinion or model result. Comparing them with ZIURS is our own
 conclusion.
 
-Stanje: 1. 12. 2026. Viri so v manifestu; vsi navedki so preverjeni ob slikah strani. Viri IMF, OECD in
+Stanje: 1. 12. 2026, dopolnjeno 2. 12. 2026. Viri so v manifestu; vsi navedki so preverjeni ob slikah strani. Viri IMF, OECD in
 pogoji Sveta EU so bili zajeti prek brskalnika, ker strežniki avtomatiziran prenos zavrnejo
 (`capture-source.mjs --from-file`; vrstica manifesta to navaja). Pogoji uporabe IMF so bili prebrani, a
 ne zajeti, ker spletno mesto ne dovoli prenosa iz strani.

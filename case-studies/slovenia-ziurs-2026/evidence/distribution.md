@@ -3,22 +3,28 @@
 **English abstract.** A first distributional reading of the main measures (assignment, section 8),
 limited to what data allow.
 
-Lower VAT on food, and since 2 December 2026 the optional lower VAT on energy, can be put in a scenario
-by income. Using SURS household
+Lower VAT on food, and the lower VAT on energy that the act allows the Government to apply for up to
+nine months (scenario added on 2 December 2026), can be put in a scenario by income. Using SURS household
 budget data for 2022, and assuming that the foods listed in ZIURS are the same share of food spending
 in every quintile and that the cut passes fully into prices:
 - in euros, the richest fifth of households would gain about twice as much as the poorest fifth,
   because it spends more on food;
 - as a share of total spending, the poorest fifth would gain most.
 
-Under these assumptions both the Government's objection (higher spenders gain more) and the
-proposers' claim (it relieves lower incomes) hold, each by a different measure. Eurostat's 2020 survey
-gives the same pattern for energy (electricity, gas and other fuels): in absolute terms the richest fifth
-gains most, relative to spending the poorest, and the relative gap is wider than for food. The data do not test
-the assumptions; the indices are a scenario, not measured incidence.
+Under these assumptions the Government's point (higher spenders gain more in euros) holds, and so does
+the opposite reading (lower incomes gain more relative to spending), each by a different measure.
+Eurostat's 2020 survey gives the same pattern for energy (electricity, gas and other fuels): in absolute
+terms the richest fifth gains most, relative to spending the poorest, and the relative gap is wider than
+for food. The energy scenario assumes that the Government uses the option. It also assumes that the
+covered fuels are the same share of energy spending in every quintile; this is weaker than for food,
+because households heat in different ways. The data do not test the assumptions; the indices are a
+scenario, not measured incidence.
 
 For the other measures we can say who is eligible, not how much each household gains:
 - the cap reaches the top 1.34–1.37 % of employees by pay, and other contribution payers above it;
+  it may also lower their pension base, depending on insurance history;
+- the reduced base helps self-employed people and farmers with income up to the minimum wage, but a
+  lower base also means lower rights;
 - the full pension while working reaches those meeting the full retirement conditions who keep
   working;
 - the tax changes reach the lump-sum self-employed and landlords;
@@ -26,7 +32,7 @@ For the other measures we can say who is eligible, not how much each household g
 
 How the cost is financed, which decides who ultimately pays, is not known.
 
-Stanje: 30. 11. 2026. Izračun: [`../analysis/food-vat-distribution.mjs`](../analysis/food-vat-distribution.mjs)
+Stanje: 30. 11. 2026, dopolnjeno 2. 12. 2026 (DDV na energente). Izračun: [`../analysis/food-vat-distribution.mjs`](../analysis/food-vat-distribution.mjs)
 → [`../data/derived/food-vat-distribution.csv`](../data/derived/food-vat-distribution.csv). Vir: SURS (SiStat
 0878715S, `surs-0878715s`); izpeljava je naša.
 

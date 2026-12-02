@@ -14,13 +14,19 @@ the research had lacked. Captured:
   this network and was captured on 1 December 2026.
 
 Every factual claim in the campaign pages was checked against the evidence register: 184 claim rows (21 of them from GZS and the Gospodarski krog, added on 2 December 2026).
+From 4za.si only the section on the act is assessed. Two rows from its consultative-referendum section
+were removed after review. Its claim that public-network health workers may not work for private
+providers was changed from supported to partly, because it does not hold for concessionaires.
 
-Descriptions of what the act does are mostly accurate. Most qualifications are lost in headline tables
+Descriptions of what the act does are mostly accurate. Qualifications are lost in headline tables
 and household calculators:
 - the energy VAT cut is a temporary government option, not an automatic rate;
 - the 5 % rent rate applies only to young tenants or families;
 - the cheaper contributions for micro sole traders are limited and temporary;
 - the calculators assume full pass-through into prices.
+
+Claims that the money comes back are partly founded: the Fiscal Council puts the return at about half
+over ten years, and no simulation shows self-financing.
 
 No claim is contradicted. The weakest is the FAQ answer, on two sites, that puts the cap's cost at 50 to
 60 million EUR. It matches only the proposers' own estimate, and every other estimate is far higher. It
@@ -28,7 +34,7 @@ was first marked as contradicted and changed to partly, so that one rule applies
 opponents' claims are checked the same way in [`opponents-material.md`](opponents-material.md), and the
 comparison is in [`campaign-claims.md`](campaign-claims.md).
 
-Stanje: 30. 11. 2026; 4za.si dodan 1. 12. 2026. Zapisi: [`supporters-claims.csv`](supporters-claims.csv) (vir, mesto, povzetek trditve,
+Stanje: 30. 11. 2026; 4za.si dodan 1. 12. 2026, strani GZS in Gospodarskega kroga 2. 12. 2026. Zapisi: [`supporters-claims.csv`](supporters-claims.csv) (vir, mesto, povzetek trditve,
 navedek do 15 besed, presoja, sklic na register, opomba); štetje:
 [`../analysis/campaign-claims-summary.mjs`](../analysis/campaign-claims-summary.mjs) →
 [`../data/derived/campaign-claims-summary.csv`](../data/derived/campaign-claims-summary.csv). Viri so v
@@ -145,4 +151,4 @@ Lastni sklepi na podlagi [`supporters-claims.csv`](supporters-claims.csv):
   navaja (WordPress REST API), obvestila za decembrske referendume ni. Stran se 1. 12. 2026 sprva ni naložila (ime se je razrešilo v naslov, ki je bil videti kot
   blokada omrežnega filtra). Pozneje istega dne se je razrešila v drug naslov in odgovorila prek varne
   povezave; obhoda nismo uporabili.
-- Ali so se strani kampanje po zajemu spremenile; zajeti so bajti z dne 30. 11. 2026 (4za.si 1. 12. 2026).
+- Ali so se strani kampanje po zajemu spremenile; zajeti so bajti z dne 30. 11. 2026 (4za.si 1. 12. 2026, strani GZS in Gospodarskega kroga 2. 12. 2026).

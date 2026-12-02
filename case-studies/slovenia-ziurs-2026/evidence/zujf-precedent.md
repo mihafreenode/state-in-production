@@ -4,7 +4,8 @@
 the conditions for an old-age pension. Slovenia has done this before. In 2012 the Fiscal Balance Act
 (ZUJF) did the same for public employees, in articles 188 and 246, with three similarities:
 - the same kind of trigger, meeting the conditions for an old-age pension;
-- continuation by agreement with the employer;
+- a possibility to continue employment with the employer's consent (under ZIURS on the worker's
+  proposal, with the employer's silence counting as consent, unlike ZUJF);
 - an almost identical clause letting the employer obtain the data from the pension institute (ZPIZ).
 
 It differed in two ways that matter here:
@@ -17,7 +18,7 @@ open. Its bill referred to severance under article 108 ZDR-1, and that reference
 deleted. The 2017 public-sector pay act (ZUPPJS17, article 9) did the same again for those meeting the
 conditions in 2017, again with express severance, and applied the men's conditions to both sexes.
 
-In U-I-146/12 (14 November 2013) the Constitutional Court held the ZUJF scheme unconstitutional only
+In U-I-146/12 the Constitutional Court held the ZUJF scheme unconstitutional only
 for women who had not yet met the men's conditions, and otherwise consistent with the ban on age
 discrimination; that last point passed six votes to three, with three dissenting opinions. It relied on:
 - two aims it accepted, a balanced age structure of public employees and avoiding disputes about fitness
@@ -27,7 +28,9 @@ discrimination; that last point passed six votes to three, with three dissenting
 Separately, it answered a complaint of unequal treatment by holding public employees not comparable with
 private-sector workers. ZIURS differs on the delay, the severance and the scope. Its transitional article
 56 gives a year to those who meet the conditions of article 27(4) ZPIZ-2 by the end of 2026; those who
-meet only 27(3) are not expressly covered, although 119.a applies to them.
+meet only 27(3) are not expressly covered, although 119.a applies to them. The conditions 119.a
+refers to are the same for men and women, so the ground of the partial finding in U-I-146/12 does not
+recur; this is an observation about the text, not a constitutional assessment.
 
 The three dissents (Jadek Pensa, Korpič-Horvat, Sovdat) held that the real aim was budgetary, which
 under the CJEU's Fuchs and Köhler judgment cannot by itself justify age discrimination; that the

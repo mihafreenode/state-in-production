@@ -7,21 +7,26 @@ at EUR 1,195 million (1.48 % of GDP) for 2027, including temporary measures. Mos
 difference comes from two measures:
 - the full pension while working, which the proposers did not count at all and the Fiscal
   Council puts at EUR 257 million;
-- the contribution cap: 55.7 (proposers), 146 (Government) and 265 (Fiscal Council, close to
-  the estimates of ZPIZ and ZZZS).
+- the contribution cap: 55.7 (proposers), 146 (Government) and 265 (Fiscal Council).
 
-The cap's threshold is nominal, so the number of beneficiaries grows with wages, from about 13
-to about 22 thousand. The Fiscal Council's dynamic simulations recover about a quarter of the
-cost in the short run and about half after ten years. Debt is on average just over 8
+The cap's threshold is nominal, so the number of beneficiaries grows with wages. The Fiscal Council
+expects almost 22 thousand in 2027. In its dynamic simulations the deficit is 0.7–1.4 % of GDP higher
+in the first year and 0.3–1.0 % after ten years. Debt is on average just over 8
 percentage points of GDP higher after ten years; full self-financing would need a multiplier
-above 2. The European Commission, in the Council's recommendation of July 2026, puts the cost of the
+above 2. In June 2026 the Fiscal Council found that ZIURS together with the costed measures of the
+coalition agreement could raise the deficit to about 5.5 to 6.5 % of GDP without offsetting measures.
+It calls this simulation indicative. It left the cap out, because the coalition agreement itself
+announces a cap. The European Commission, in the Council's recommendation of July 2026, puts the cost of the
 measures adopted on 11 May 2026 at 0.5 to 1.0 % of GDP in 2026, mostly not temporary; it does
 not name ZIURS. The new government's draft budgetary plan for 2027 does not mention ZIURS and its
 projections do not include it. In its opinion of 24 November 2026 the Commission names ZIURS, puts it at
 around 1.2 % of GDP and includes it in its forecast: a 2027 deficit of 4.5 % of GDP against the plan's
 2.5 %, and a risk of material non-compliance with the fiscal rules. In November 2026 the new government's Ministry of Finance put the
 annual effect at EUR 647 million (0.8 % of GDP), below the Fiscal Council on every measure; its own
-table nets static costs against some second-round revenue. All figures are model results of their
+table nets static costs against some second-round revenue. A ministry news item gives EUR 848 million
+as the static figure. That does not match the sum of the measures in its own table (EUR 766 million),
+and how it was computed is not explained. The same item cites an IMF figure that is not in the captured
+sources. All figures are model results of their
 authors, not facts. The table lines them up
 but does not reconcile them.
 

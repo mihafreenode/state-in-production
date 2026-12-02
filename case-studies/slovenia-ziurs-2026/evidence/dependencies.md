@@ -24,7 +24,9 @@ settled on 1 December 2026, once ZZDej was captured, as a legal link between art
 funds (the pension fund, the health insurance fund, VAT revenue) and, among the health clusters, a
 shared stated goal. On this reading the clusters are separable from each other and could have been
 separate acts, possibly entering into force on the same day. This agrees with the Constitutional
-Court's remark that separating the content would have been a simple drafting task.
+Court's remark that separating the content would have been a relatively simple drafting task. A link between
+the cap and the long-term care contribution was rejected on the reading of the Legislative Service
+and the Government; ZZZS, which collects the contribution, reads it otherwise.
 
 Separable is not self-contained. Several clusters, the cap above all, depend on statutes the act did
 not amend: the Legislative Service and the Government say the cap needs matching changes in the

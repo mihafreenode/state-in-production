@@ -4,10 +4,11 @@
 structural reading of the adopted text, one row per article (63), checked mechanically against
 the captured source. Later layers compare the bill with the adopted text, trace amendments and
 objections, and record the change manifest with prior law, purpose, effects and dependencies.
-Further files cover the timeline, fiscal estimates, the Constitutional Court decision, the cap,
-the dependency analysis, stakeholder positions, the development baseline, distribution, the
-coalition agreement and the engineering principles. Each file states its sources and the kind
-of each claim. The table below lists them.
+Further files cover the timeline, fiscal estimates, the Constitutional Court decision, the ZUJF
+precedent for article 119.a ZDR-1, the cap, the dependency analysis, the reference check,
+stakeholder positions, both campaigns' material and claims, international assessments, the
+development baseline, distribution, the coalition agreement and the engineering principles.
+Each file states its sources and the kind of each claim. The table below lists them.
 
 ## Kaj je tukaj
 
@@ -23,7 +24,7 @@ of each claim. The table below lists them.
 | [`bill-vs-adopted.md`](bill-vs-adopted.md) | strukturna primerjava predloga in sprejetega besedila | dejstva o obeh besedilih; lastni sklepi so označeni |
 | [`change-manifest.md`](change-manifest.md) (+ `.csv`) | popis vseh 63 členov: prejšnja ureditev, namen, učinki, odvisnosti, izvedba, povratnost (rezultat C) | dejstva iz besedil; presoje so analitične |
 | [`dependencies.md`](dependencies.md) | sklopi pravno povezanih členov in pregled vseh parov sklopov (rezultat F) | lasten analitični sklep; pregledani so pari sklopov, ne vsi pari členov |
-| [`timeline.md`](timeline.md) | potek postopka od vložitve do referenduma, Poslovnik DZ | dejstva iz spisa; trajanje izračunano |
+| [`timeline.md`](timeline.md) | potek postopka od vložitve do referenduma, Poslovnik DZ, primerjava z interventnimi zakoni mandatov VI–X | dejstva iz spisa; trajanje izračunano |
 | [`fiscal-estimates.md`](fiscal-estimates.md) | ocene predlagateljev, odhajajoče vlade, Fiskalnega sveta, Ministrstva za finance nove vlade in Komisije | navedbe virov in rezultati modelov |
 | [`constitutional-court.md`](constitutional-court.md) | odločba U-I-106/26 in odklonilno mnenje | dejstva o odločbi; pravne interpretacije označene |
 | [`zujf-precedent.md`](zujf-precedent.md) | ZUJF (2012) kot domači precedens za 119.a ZDR-1: besedili, U-I-146/12, sodna praksa o odpravnini | dejstva o besedilih in odločbah; lastni sklepi in odprta pravna vprašanja označeni |
@@ -31,7 +32,7 @@ of each claim. The table below lists them.
 | [`stakeholder-positions.md`](stakeholder-positions.md) | stališča deležnikov | navedbe deležnikov, ne ugotovitve |
 | [`development-baseline.md`](development-baseline.md) | diagnoza UMAR ob ukrepih ZIURS | strokovna ocena UMAR; primerjava je lasten sklep |
 | [`distribution.md`](distribution.md) | porazdelitev: scenarij za DDV na hrano, upravičenci drugih ukrepov | scenarij ob predpostavkah |
-| [`coalition-agreement.md`](coalition-agreement.md) | ZIURS in koalicijska pogodba 2026–2030 | iskanje po ključnih besedah |
+| [`coalition-agreement.md`](coalition-agreement.md) | ZIURS in koalicijska pogodba 2026–2030 (prebrana v celoti 2. 12. 2026), volilni programi koalicijskih strank in njihovi predhodni predlogi | primerjava po ukrepih je lasten sklep; programi so navedbe strank |
 | [`supporters-material.md`](supporters-material.md), [`opponents-material.md`](opponents-material.md) (+ `*-claims.csv`), [`campaign-claims.md`](campaign-claims.md), [`campaign-chats.md`](campaign-chats.md) (+ `campaign-chats-claims.csv`) | gradivo obeh strani v kampanji in odgovori organizatorjev v klepetih RTV, preverjanje trditev ob registru po istih pravilih, primerjava | navedbe strani; presoje so lastne |
 | [`international-assessments.md`](international-assessments.md) | ocene in priporočila OECD, Komisije in Sveta EU, IMF, Banke Slovenije in Ministrstva za finance | strokovne ocene in rezultati modelov; primerjava z ZIURS je lasten sklep |
 | [`engineering-principles.md`](engineering-principles.md) | načela upravljanja sprememb iz programskega inženirstva in njihove meje | viri literature; prenos je lasten sklep |

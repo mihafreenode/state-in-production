@@ -1,8 +1,8 @@
 # Odgovori organizatorjev kampanje v referendumskih klepetih RTV
 
-**English abstract.** Before the 6 December 2026 referendum, MMC RTV SLO collected readers' questions,
-chose a set of broad ones and sent the same questions to every registered campaign organiser. It
-published the answers of 33 organisers on 25 November 2026. Because every organiser answered the same
+**English abstract.** Before the 6 December 2026 referendum, MMC RTV SLO put readers' questions to
+campaign organisers and published the answers of 33 of them on 25 November 2026; how the questions were
+chosen is not known. Because every organiser answered the same
 questions, this is the most comparable material the research has from the two sides. All 33 pages are
 captured, and every factual claim was checked against the evidence register by the rules used for the
 campaign pages ([`campaign-claims.md`](campaign-claims.md)): 880 claim rows after review.
@@ -17,11 +17,15 @@ Seven claims are contradicted by the register:
 - one supporter says a lease of at least three years lowers the rental tax; the act sets no such
   condition;
 - six opponents: the full pension while working is said to be only for employees, a minimum-wage
-  worker is said to gain the care contribution, the cap is said to help only a handful of doctors, two
+  worker is said to gain only the abolition of the long-term care contribution (which stays for
+  employees), the cap is said to help only a handful of doctors, two
   organisers say the act was passed by the urgent procedure (it was the regular one), and one puts
   ZZZS's 137 million on the cap alone and the health fund alone (review v4, Codex N3).
 
-The counts do not measure honesty, for the reasons given in `campaign-claims.md`.
+Seven contradicted claims are too few to judge either side.
+
+An agent that had not seen the verdicts re-judged a random sample of 60 rows and agreed on 51; four
+verdicts were corrected. This shows the verdicts are mostly repeatable, not that they are all right.
 
 Stanje: 1. 12. 2026. Zapisi: [`campaign-chats-claims.csv`](campaign-chats-claims.csv) (stran, vir,
 mesto, povzetek trditve, navedek do 15 besed, presoja, sklic na register, opomba); štetje:

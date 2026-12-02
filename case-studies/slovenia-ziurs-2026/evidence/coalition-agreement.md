@@ -4,7 +4,8 @@
 self-contained reform. We compared the act with the coalition agreement "Koalicija za uspešno
 Slovenijo" for 2026–2030, signed on 21 May 2026, ten days after ZIURS was adopted.
 
-Several ZIURS measures appear in the agreement:
+The first comparison, by keyword search, is superseded by the full reading below. It found several
+ZIURS measures in the agreement:
 - the cap, which the agreement sets at 2.5 to 3 times the average wage, not as a fixed amount;
 - simplification for lump-sum entrepreneurs;
 - lower tax on long-term rentals;
@@ -33,14 +34,18 @@ measures:
 Even the named measures differ in parameters or conditions. The agreement also commits the coalition to
 measures that do not endanger fiscal sustainability; ZIURS sets no source for its revenue loss.
 
-The parties' own programmes, read on 2 December 2026, fill most of the gaps. The NSi programme of
-December 2025 has the cap at EUR 7,500 and the lump-sum thresholds exactly as adopted. NSi's 2025 bill
-(ZDDV-1P) proposed the same 15 foods at 5 %, and the Demokrati programme has the 15 % rental rate. SDS
+The parties' own programmes, read on 2 December 2026, supply the exact parameters the agreement lacks,
+and two of the five groups missing from it. The NSi programme of December 2025 has a monthly cap of at
+least EUR 7,500 and the lump-sum thresholds exactly as adopted. NSi's 2025 bill (ZDDV-1P) proposed the
+same 15 foods at 5 % as the ZIURS bill, and the Demokrati programme has the 15 % rental rate. SDS
 promised to repeal the short-term letting limits at once. Article 119.a, the ZZZS recovery claims and the
 energy VAT option appear in no captured programme; the energy option has a precedent in a 2022
-Government act.
+Government act. SLS has no 2026 programme on its site, and the FOKUS programme names no ZIURS measure.
 
-Stanje: 30. 11. 2026. Vir je kopija pogodbe na gov.si (`kp26-koalicijska-pogodba`, Word; zasebni korpus,
+Our own conclusion: ZIURS is largely assembled from individual coalition parties' proposals. This
+supports H5: by origin the act is a set of party commitments, not one systemic reform.
+
+Stanje: 30. 11. 2026, dopolnjeno 2. 12. 2026. Vir je kopija pogodbe na gov.si (`kp26-koalicijska-pogodba`, Word; zasebni korpus,
 ker pogoji ponovne uporabe niso prebrani). Besedilo je izluščeno iz datoteke Word, ne prepoznano. Mesta so
 zaporedne številke odstavkov v izluščenem besedilu, ki ga da `unzip -p kp26-koalicijska-pogodba.docx
 word/document.xml`, razdeljen na vrstice po koncu odstavka (`</w:p>`), brez oznak. Primerjava je
@@ -86,8 +91,9 @@ turist, regres, interventn, pokojnin, upokojen.
 
 ## Odprto
 
-- Ali so ukrepi, ki jih v pogodbi ni, prišli iz drugih programskih dokumentov (volilni programi, izhodišča
-  koalicijske pogodbe), ni preverjeno.
+- Ali so ukrepi, ki jih v pogodbi ni, prišli iz drugih programskih dokumentov: volilni programi strank so
+  pregledani 2. 12. 2026 (razdelek »Volilni programi strank in predhodni predlogi«); izhodišča koalicijske
+  pogodbe niso preverjena.
 - Ali se besedilo na gov.si ujema s podpisano pogodbo, ni preverjeno. Kopije strank (NSi, SLS) niso
   zajete.
 

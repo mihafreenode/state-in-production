@@ -16,13 +16,24 @@ form an opinion is the workers' interest group's conclusion. The Council did not
 The Assembly declared a referendum inadmissible. The Constitutional Court annulled that
 decision on 24 July, and the referendum is on 6 December, 209 days after adoption. The
 proposers answered criticism of the short consultation by saying the unions had blocked
-discussion in the Economic and Social Council. A press agency (STA) report confirms there was no
-discussion of substance and that the unions did not accept the proposed form; it does not show that
-they alone prevented it (our conclusion). The Economic and Social Council's minutes were not found.
-The Government that gave its opinion was a caretaker government; from two documents we conclude it was
-the coalition of Svoboda, SD and Levica.
+discussion in the Economic and Social Council. The Council's minutes were not found. Its official
+summary of 17 April says the members agreed to withdraw the item after debating the agenda, because
+its rules did not cover a members' bill filed before a new government. The Council did not discuss
+the act again before it was adopted. A press agency (STA) report confirms there was no discussion of
+substance and that the unions did not accept the proposed form. Neither source confirms that the
+unions alone prevented the discussion (our conclusion). The Government that gave its opinion was a
+caretaker government; from two documents we conclude it was the coalition of Svoboda, SD and Levica.
 
-Stanje: 1. 12. 2026. Datumi so v [`ziurs-timeline-events.csv`](ziurs-timeline-events.csv),
+Under the Assembly's Rules of Procedure (art. 115(4)), an impact assessment and an account of public
+participation are required only in Government bills, so their absence was not a breach (our reading).
+Among the laws of the current term, ZIURS's 31 days were closer to the urgent laws (median 28) than to
+the other law under the regular procedure (149); the sample is small. Of 28 intervention bills in
+terms VI–X, selected by title, 23 were adopted. ZIURS is the only one adopted under the regular
+procedure, the only adopted one proposed by members, and the only one with a referendum stage
+recorded. Government intervention laws under the urgent procedure took 2 to 24 days. Breadth (the
+number of acts amended) was not compared.
+
+Stanje: 2. 12. 2026. Datumi so v [`ziurs-timeline-events.csv`](ziurs-timeline-events.csv),
 vsak z virom in mestom v njem. Razmike izračuna [`tools/timeline.mjs`](../tools/timeline.mjs)
 v [`data/derived/ziurs-timeline.csv`](../data/derived/ziurs-timeline.csv). Datum iz odprtih
 podatkov DZ je datum dokumenta v izvozu. Pove dan, ne ure, razen pri glasovanjih.

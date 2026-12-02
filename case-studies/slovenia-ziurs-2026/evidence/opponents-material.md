@@ -9,7 +9,11 @@ the method applied to the supporters ([`supporters-material.md`](supporters-mate
 - Gibanje Svoboda's call to vote against;
 - the SD rebuttal of ten coalition claims and its transparency notice;
 - CNVOS and Danes je nov dan;
-- the ZSSS calculator and the zakonzabogate.si game (1 December 2026).
+- the ZSSS calculator and the zakonzabogate.si game (1 December 2026);
+- the Pergam campaign page and its transparency notice (1 December 2026);
+- Levica's page on joining the signature drive (its site has no other ZIURS material).
+
+KSJS's site could not be reached; its position, like Pergam's, is in the RTV chats.
 
 The claims were checked against the evidence register: 380 claim rows (Pergam added on 1 December 2026).
 
@@ -18,6 +22,9 @@ Qualifications are lost mainly in the fiscal headline and on who gains:
 - the Council's EUR 1,195 million is for 2027, includes temporary measures and is not a permanent
   annual cost, yet the campaign says "1.2 billion every year";
 - "forced retirement" and "dismissal without a reason" omit the continuation procedure.
+
+The opponents' own figures differ: the ZZZS loss is given as 113, 137 or 207 million EUR. "About 100
+million" for long-term care is above every estimate in the register.
 
 Four claims are contradicted:
 - the exit threshold for side-activity lump-sum filers was 30,000 or 50,000 EUR, not 12,500;

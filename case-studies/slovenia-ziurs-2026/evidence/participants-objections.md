@@ -12,20 +12,29 @@ names ZZZS:
 The threshold differs. ZZZS proposed 30 working days and described that as the current rule.
 It is: the current rule is in article 40.a(3) of ZPIZ-2, not in 39.a as first assumed, and the
 official consolidated text was checked. The act deletes 40.a and sets 30 calendar days for the
-new full payment. Our own reading, not a defect, is that the threshold becomes shorter; the
-amendment rationale does not mention the change of unit. Everything else ZZZS asked for was not taken up: deleting
-the contribution cap, the reduced minimum base and the limit on its recovery claims, and the
-5 % VAT rate for medical devices.
+new full payment. Thirty calendar days pass sooner than thirty working days, but the two
+provisions govern different payments, so this is not a shorter threshold for the same payment;
+whether they are comparable is open (our own reading, not a defect). The amendment rationale does not mention the change of unit.
+The other traced ZZZS proposals were not taken up: deleting the contribution cap, the reduced
+minimum base and the changes to its recovery claims, and the 5 % VAT rate for medical devices.
+One proposal, on pay under service contracts in public institutions, is not traced.
 
 ZZZS first judged the transfer of pensioners' long-term-care contributions to be fiscally
 neutral, because only the payer changed. After the committee amendment abolished the
 contribution instead, ZZZS warned on 8 May of an annual shortfall it estimates at EUR 74
-million. The provision was not changed before the vote on 11 May.
+million. The provision was not changed before the vote on 11 May. In the plenary the opposition
+asked repeatedly who would cover the shortfall, and an amendment to keep the contribution failed,
+29 to 47. No statement on how it would be covered was found in the record. Article 58 ZDOsk-1
+allows the budget to cover the long-term care insurance deficit up to EUR 190 million a year.
+According to ZZZS, as reported by RTV SLO on 1 December 2026, the shortfall is covered for now by a
+surplus carried into 2027; the act sets no lasting source. Our own conclusion: lower contribution
+revenue makes the condition for postponing the co-payment under article 150 ZDOsk-1 harder to meet.
 
-All three measures the ZPIZ council opposed are in the act. The legislative file contains no
-ZPIZ analysis and no IER calculation of the kind the council requested.
+All three measures the ZPIZ council opposed are in the act. No ZPIZ analysis and no IER
+calculation of the kind the council requested appears among the file's attachments; it may exist
+outside the file.
 
-Stanje: 1. 12. 2026. Vse spodaj je v [zapisu preiskave](../model/participants-inquiry.json)
+Stanje: 1. 12. 2026, dopolnjeno 2. 12. 2026. Vse spodaj je v [zapisu preiskave](../model/participants-inquiry.json)
 (semantic-core, stroga slovenska politika); izrisan dokument je
 [`data/derived/participants-inquiry.md`](../data/derived/participants-inquiry.md). Viri:
 - mnenje ZZZS z dne 6. 5. 2026 (`dz-15x-81b0572696ad-1`, preglednica `-2`);

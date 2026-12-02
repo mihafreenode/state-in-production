@@ -8,8 +8,11 @@ technical background:
 - what the act changes;
 - how fast it was adopted, and how little of the Government's and interest groups' objections reached
   the adopted text;
-- what it costs according to independent estimates;
-- whom the contribution cap reaches;
+- what it costs according to the available estimates;
+- whom the contribution cap reaches, who gains from the food VAT cut, and that how the long-term care
+  shortfall will be covered is not known;
+- that only Government bills must include an impact assessment, so any majority can bypass it through a
+  members' bill;
 - why the Constitutional Court allowed a referendum, and what a rejection would mean;
 - which drafting defects the adopted text contains;
 - what software engineering can and cannot teach about changing a state that must keep running.

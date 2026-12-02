@@ -22,12 +22,16 @@ question, left open.
 Article 30 renumbers the points of article 29(2) ZZDej but leaves the references to them in 29.a and
 29.c unchanged. The Legislative Service and the Government had warned that both articles still required
 the condition in point 7, which the bill deleted. The committee then added the renumbering, which turned
-those references into references to other points. In 29.a the list now covers the intended points except
-for a reference to a point that no longer exists. In 29.c it changes which conditions apply.
+those references into references to other points. This is a confirmed defect. In 29.a the list now
+covers the intended points except for a reference to a point that no longer exists. In 29.c it changes
+which conditions apply.
 
 A systematic check, also on 1 December 2026, compared every amending instruction with the captured
-texts and listed every provision that cites what ZIURS deletes or renumbers. Apart from the ZPZR
-paragraph, every unit the instructions name exists and every wording to be replaced occurs. It found the
+texts and listed the provisions it could recognise that cite what ZIURS deletes or renumbers. Apart from
+the ZPZR paragraph, every unit the instructions name exists and every wording to be replaced occurs; the
+heading of chapter III of ZPZR is not checked. Independent review v4 found that the tool missed lists of
+articles. After the fix one more reference appeared, in a provision ZIURS itself amends, so there is no
+new defect. The list is what the tool recognises, not proof that there are no others. It found the
 references above and three more:
 - ZPIZ-2 202(8), on occupational insurance, still refers to article 39.a, which ZIURS deletes; the new
   115.a(3) carries the same restriction forward, so the defect has little practical effect;
@@ -37,7 +41,7 @@ references above and three more:
 - the ZZDej penalty in 88(1), point 11, still cites point 10 of 44.f(1), which becomes point 9. The
   ZZDej-N text the National Assembly sent to the Official Gazette confirms both provisions, so this is a
   confirmed defect; the Gazette page itself is still not seen.
-The meaning is clear from the purpose in each case; the legal effect is not ours to judge.
+In the ZDOsk-1 case the purpose is clear; the legal effect of all of them is not ours to judge.
 
 Stanje: 1. 12. 2026.
 

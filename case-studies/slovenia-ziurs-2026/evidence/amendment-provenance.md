@@ -3,12 +3,13 @@
 **English abstract.** A first, mechanical pass at amendment provenance. The committee's
 overview of amendments (working material, 7 May 2026) is parsed into 92 entries with
 proposer and filing date, and each entry's quoted new wording is searched for verbatim in
-the adopted text. Wording proposed by the bill's own sponsors' group is found in the
-adopted text; none of the wording quoted in opposition amendments is. The overview records
-neither which amendments were adopted nor why they were filed, so this shows where
-identical wording was proposed, not a decision trail and not a rationale.
+the adopted text. Wording proposed by the PS NSi, SLS, FOKUS group is found in the
+adopted text (14 of its 27 quoted passages); none of the wording quoted in opposition
+amendments is. The overview records neither which amendments were adopted nor why they were
+filed, so this shows where identical wording was proposed, not a decision trail and not a
+rationale. Which amendments were adopted, and why, is traced later in `amendment-tracing.md`.
 
-Stanje: 30. 11. 2026. To je strojni prvi korak. Obrazložitve amandmajev so prebrane pozneje v
+Stanje: 30. 11. 2026, dopolnjeno 2. 12. 2026. To je strojni prvi korak. Obrazložitve amandmajev so prebrane pozneje v
 [`amendment-tracing.md`](amendment-tracing.md).
 
 ## Vir in postopek
@@ -83,7 +84,7 @@ pri 43. členu. Treba jih je prebrati ročno.
 
 ## Naslednji korak
 
-Povezati vsako od 18 vsebinskih sprememb ([`ziurs-changes-in-procedure.csv`](ziurs-changes-in-procedure.csv))
+Povezati vsako od 19 vsebinskih sprememb (18 iz prve primerjave in pozneje ugotovljeni 29. člen) ([`ziurs-changes-in-procedure.csv`](ziurs-changes-in-procedure.csv))
 z amandmajem, odločitvijo odbora in obrazložitvijo, ter primerjati obrazložitev s
 sprejetim besedilom. Tam je treba ločiti, kaj amandma trdi, kaj besedilo dokazuje in kaj
 je naš sklep; to je delo za zapis preiskave po metodi semantic-core.

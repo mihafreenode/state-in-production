@@ -12,24 +12,32 @@ food and energy, with safeguards, and moving the rest to social dialogue. That i
 alternative put forward by a party to the dispute.
 
 Among the documents filed in EPA 15-X and on the National Council's pages, support is mostly
-measure-specific. That reflects who filed documents, not the distribution of support: the main
-employer organisations (GZS, ZDS, OZS) and the proposers' referendum material are not in the
-register (their own campaign material and one economist's interview are summarised at the end). The exception is the National Council's employers' group, which supports the act as a
-whole. Of the specific changes the groups asked for before adoption, only the doctors' organisations'
-request to extend the 2025 health reform's deadlines reached the act, through the proposers' own
-amendments, which do not cite them (traced 1 December 2026).
+measure-specific:
 - the technology forum backs the cap;
 - doctors' organisations back reversing parts of the 2025 health reform;
 - the farmers' chamber backs the farm measures;
 - the hosts back suspending the catering act.
 
+That reflects who filed documents, not the distribution of support: the main
+employer organisations (GZS, ZDS, OZS) and the proposers' referendum material are not in the
+register (their own campaign material and one economist's interview are summarised at the end). The exception is the National Council's employers' group, which supports the act as a
+whole. Of the specific changes the groups asked for before adoption, only the doctors' organisations'
+request to extend the 2025 health reform's deadlines reached the act, through the proposers' own
+amendments, which do not cite them (traced 1 December 2026).
+
 The craft union calls the cap's effect limited for small firms. Every figure in the register is
 the stakeholder's claim, not a finding. For example, the unions' estimate that costs are
 understated by over EUR 400 million is not reconciled with the fiscal register.
 
-Stanje: 30. 11. 2026. Register je [`stakeholder-positions.csv`](stakeholder-positions.csv), ena
+The employer organisations, as reported, admit that the procedure was not what they wanted. They
+propose monitoring the effects and correcting the act after it takes effect. GZS, the Gospodarski
+krog and one economist (Masten) support the act as a direction, not a final solution. All three
+would set the cap lower (EUR 6,000, twice the average wage, EUR 5,500), which is broader and more
+costly. None names a source to replace the lost revenue; GZS asks the government for one.
+
+Stanje: 30. 11. 2026, dopolnjeno 2. 12. 2026. Register je [`stakeholder-positions.csv`](stakeholder-positions.csv), ena
 vrstica na par dokument–ukrep, z lokatorjem in oznako, ali so številke in navedki preverjeni ob
-sliki strani (45 od 61 vrstic). Viri so priloge spisa EPA 15-X in gradiva Državnega sveta. Večina
+sliki strani (64 od 67 vrstic). Viri so priloge spisa EPA 15-X in gradiva Državnega sveta. Večina
 jih je v zasebnem korpusu, ker pravica do objave ni ugotovljena (`sources/rights.csv`). Register
 povzema z lastnimi besedami in kratkimi navedki.
 

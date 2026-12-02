@@ -17,11 +17,15 @@ are hard to reverse, mostly because they end contracts or fix past periods.
 Building the manifest found new problems:
 - several dated deadlines that the referendum delay has overtaken;
 - gaps in the pension rules for old-age and widow's pensioners who work;
-- a provision of the long-term care act left inconsistent with the amended one;
+- a provision of the long-term care act that may conflict with the amended one;
 - two misclassified articles in the earlier change register, now corrected.
 
+None of these is an established defect; each needs confirmation by the competent body or a court.
+
 Prior rules come from the bill's own quotation of the amended articles. That is the law as the
-proposer quoted it in April 2026, not a consolidated text. Each row says where it comes from.
+proposer quoted it in April 2026, not a consolidated text. ZPIZ-2 was also checked against the
+official consolidated text. Where the bill does not quote the prior rule, consolidated texts were
+checked on 1 December 2026. Each row says where it comes from.
 
 Stanje: 1. 12. 2026. Popis je [`change-manifest.csv`](change-manifest.csv), ena vrstica na člen
 sprejetega besedila. [`tools/manifest.mjs`](../tools/manifest.mjs) preveri popolnost in lestvice

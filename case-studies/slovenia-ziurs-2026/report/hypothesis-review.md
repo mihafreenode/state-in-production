@@ -6,8 +6,11 @@ what contradicts it, and what remains uncertain. It distinguishes empirical find
 legal findings and our own analytical judgments. On 1 December 2026 it was updated with the confirmed
 reference defects (one warned about by the Government and left uncorrected, and one created when the
 committee responded to a warning by renumbering), the ZUJF precedent, the dispute over
-the Economic and Social Council, the open question of how the long-term care shortfall is covered and the
-Constitutional Court's separate opinions on the post-referendum bar; no verdict changed.
+the Economic and Social Council, how the long-term care shortfall is covered (for now by a ZZZS surplus
+carried into 2027, with no lasting source) and the Constitutional Court's separate opinions on the
+post-referendum bar. On 2 December 2026 it added the coalition parties' own programmes, which strengthen H5
+within its "partly supported" verdict, and a comparison with 28 intervention laws of terms VI to X for H8,
+which stays not testable. No verdict category changed.
 
 | | verdict |
 | --- | --- |
@@ -18,8 +21,8 @@ Constitutional Court's separate opinions on the post-referendum bar; no verdict 
 | **H1** (no long-term breakthrough) | undecided: "breakthrough" has no measurable definition; the modelled GDP effects are small and widely uncertain |
 | **H7** (small-change principles partly transferable) | supported with explicit limits |
 | **H10** (stability and predictability as development factors) | supported by expert assessment, not by causal evidence |
-| **H5** (resembles a political programme) | partly supported, strengthened: the coalition agreement names four of 13 groups of measures; the parties' own programmes supply most of the rest and the exact parameters (cap, lump-sum thresholds, rental rate, food list); 119.a, the ZZZS recovery claims and the energy VAT option have no programme source |
-| **H8** (precedent) | not testable yet; among 28 intervention laws of terms VI to X, ZIURS is the only members' bill adopted, the only one under the regular procedure and the only one with a referendum |
+| **H5** (resembles a political programme) | partly supported, strengthened: the coalition agreement names four of 13 groups of measures explicitly and four more as a direction; the parties' own programmes supply most of the rest and the exact parameters (cap, lump-sum thresholds, rental rate, food list); 119.a, the ZZZS recovery claims and the energy VAT option have no programme source |
+| **H8** (precedent) | not testable yet; among 28 intervention laws of terms VI to X, ZIURS is the only members' bill adopted, the only one under the regular procedure and the only one with a recorded referendum stage: a new form, not a continuation of a pattern; whether it becomes a precedent depends on future legislators. The comparison does not measure breadth |
 | **H9** (personal gain is a poor welfare measure) | a conceptual claim that the evidence can illustrate but not settle |
 
 Several findings favour the proposers:
@@ -32,8 +35,9 @@ Several findings favour the proposers:
   legislature's discretion.
 
 Stanje: 30. 11. 2026, dopolnjeno 1. 12. 2026 z ugotovitvami registra z istega dne (napake v sklicih,
-precedens ZUJF, ESS, izpad pri dolgotrajni oskrbi, ločena mnenja U-I-106/26); ocene hipotez se zaradi
-njih niso spremenile. Ta pregled je sinteza. Vsaka trditev se sklicuje na dokument v `evidence/`, kjer
+precedens ZUJF, ESS, izpad pri dolgotrajni oskrbi, ločena mnenja U-I-106/26) in 2. 12. 2026 (programi
+koalicijskih strank za H5, primerjava z interventnimi zakoni za H8, uradni povzetek ESS, kritje izpada pri
+dolgotrajni oskrbi, scenarij za DDV na energente); kategorije ocen hipotez se niso spremenile. Ta pregled je sinteza. Vsaka trditev se sklicuje na dokument v `evidence/`, kjer
 so viri in strani. Kjer pišemo »lastni sklep«, gre za presojo raziskave, ne za ugotovitev vira.
 Pregled je narejen po adversarialnem pregledu ugotovitev
 ([`../evidence/reviews/2026-11-30-adversarial-review.md`](../evidence/reviews/2026-11-30-adversarial-review.md)).
@@ -169,7 +173,8 @@ predloga NSi ZDDV-1P iz leta 2025 z istimi 15 živili, ukinitev omejitev kratkor
 SDS. 119.a ZDR-1, regresnih zahtevkov in DDV na energente ni v nobenem zajetem gradivu (DDV na energente ima
 predhodnika v vladnem zakonu iz leta 2022).
 
-**Negotovost.** Programi SLS in FOKUS niso zajeti ločeno; program SDS je zajet le kot povzetek predstavitev.
+**Negotovost.** SLS ločenega programa za 2026 nima, program FOKUS ukrepov ZIURS ne omenja; program SDS je
+zajet le kot povzetek predstavitev.
 Lastni sklep: zakon je deloma programski (ukrepi
 pogodbe, sprejeti pred oblikovanjem vlade, med njimi oba po oceni Fiskalnega sveta največja po strošku, a s
 parametri, ki jih pogodba ne določa), deloma pa vsebuje ukrepe, ki jih pogodba ne omenja. H5 je zato podprta

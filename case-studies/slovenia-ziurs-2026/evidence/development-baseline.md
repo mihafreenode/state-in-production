@@ -26,7 +26,14 @@ Against IMAD:
   VAT and income tax on lump-sum and rental income;
 - IMAD counts the 2025 limits on short-term rentals as progress, which ZIURS suspends;
 - IMAD wants energy support far more targeted than in 2022;
-- IMAD stresses regulatory predictability.
+- the end of employment by law, if it reduces work by older people;
+- scrapping the long-term care contribution from pensions, while IMAD says the reform is at an early
+  stage;
+- partly repealing the 2025 health act amendment, which IMAD counts as strengthening the public
+  network; the aim of shorter waiting times is shared.
+
+Unclear: how the act was adopted. IMAD stresses a predictable regulatory framework and respect for
+consultation standards, but those standards bind mainly Government bills.
 
 These comparisons are our analytical judgments; IMAD's statements are recorded with pages in
 `umar-diagnosis.csv`.

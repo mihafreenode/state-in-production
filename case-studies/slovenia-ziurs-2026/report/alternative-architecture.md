@@ -1,20 +1,30 @@
 # Alternativna arhitektura zakonodajnega paketa (rezultat G)
 
 **English abstract.** How the same political goals could have been organised as smaller, self-contained
-acts, without slowing them down. The proposal starts from the 11 legally linked clusters of the change
+acts, and how far that would have slowed them down. The proposal starts from the 11 legally linked clusters of the change
 manifest and groups them into eleven acts (revised after the critical review, which found that two
 proposed acts again mixed referendum-exempt and non-exempt content). Its organising principles:
-- separate legal fields;
-- separate referendum-exempt from non-exempt content, which the Constitutional Court called a simple
-  drafting task;
-- assess jointly the acts that draw on the same fund (the pension fund);
-- keep only the genuinely temporary measures (energy VAT, the catering suspension) in a narrowly
-  defined intervention act.
+- keep legally linked provisions together, splitting a cluster only where the exempt/non-exempt line
+  requires it, and then writing down the links and the consequences of delay or rejection;
+- separate referendum-exempt from non-exempt content, which the Constitutional Court considered
+  possible;
+- assess jointly the acts that draw on the same fund (the pension and health funds);
+- keep only the genuinely temporary measures (energy VAT, the catering suspension) in narrowly
+  defined intervention acts (acts 8 and 9);
+- put the changes to other acts that a measure depends on into the same act, or, where that would
+  mix exempt and non-exempt content, into a separate act adopted first.
 
-Several acts can be adopted at the same session and enter into force on the same day, so modularity
-need not mean slower reform. Four architectures are compared: the actual omnibus act; parallel
-systemic acts; sequencing; and systemic acts plus a narrow intervention act. Each comparison covers
-benefits, costs, risks and the conditions under which it fits.
+Three of the acts (1, 5 and 8) could go through the same session and enter into force on the same day.
+The cap (2a) must follow the changes to the bases for rights (2b), and the pension acts depend on social
+dialogue. Modularity need not mean slower reform, but not every part can move at once. The 2a/2b and
+6a/6b splits are described with their links. Whether 2a may be made conditional on 2b is an open
+constitutional question, so 2b would be adopted first. Four architectures are compared: the actual
+omnibus act; parallel systemic acts; sequencing; and systemic acts plus a narrow intervention act.
+Each comparison covers benefits, costs, risks and the conditions under which it fits.
+
+The strongest objection is that a package can be the condition of a political compromise. Our own
+judgment, which cannot be verified, is that separate votes in the National Assembly would probably have
+given a similar result. Separate acts would, however, let voters decide on them separately.
 
 This is our analytical proposal, not a finding. It takes the measures' goals as given and does not
 judge whether they are desirable. In our judgment it would not have prevented most of the reference
