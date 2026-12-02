@@ -133,8 +133,15 @@ Kaj sledi glasovanju (ZRLI, neuradno prečiščeno besedilo `pisrs-zrli-npb-5313
   z nujnim postopkom, javnost je bila skoraj izključena, sindikati so imeli pet minut.
 - **Predlagatelji** (poročilo, str. 4, preverjeno ob sliki): splošna razprava je bila
   opravljena na seji DZ, sindikati pa so možnost razprave zavrnili, ker so na
-  Ekonomsko-socialnem svetu onemogočili obravnavo predloga. Zapisnikov ESS iz aprila in maja 2026
-  nismo našli; zapisnik bi dal uradni odgovor.
+  Ekonomsko-socialnem svetu onemogočili obravnavo predloga. Zapisnika ESS nismo našli; uradni povzetek
+  seje na spletni strani ESS je zajet (spodaj).
+- **Uradni povzetek ESS** (`ess-aktualno-2026-12-02`, stran »Aktualno«, zajeta 2. 12. 2026; povzetek, ne
+  zapisnik). Člani ESS so se na izredni seji 17. 4. 2026 »po opravljeni razpravi o dnevnem redu strinjali z
+  umikom točk«, med njimi mnenja k predlogu ZIURS. Pod točko razno so ugotovili, da pravila o delovanju ESS
+  ne zajemajo zakonov, ki jih ne predlaga vlada in so vloženi pred imenovanjem nove vlade, in kolegiju
+  naložili, naj spremembe pravil predlaga do prihodnje redne seje, predvidoma do 15. 5. 2026. Naslednja
+  seja na seznamu je 371. seja 17. 7. 2026, prva v mandatu nove vlade; ESS do sprejetja zakona 11. 5. 2026
+  o njem ni več razpravljal. Ali so bila pravila pozneje spremenjena, iz strani ni razvidno.
 - **Poročilo STA z dne seje** (`sta-2026-04-17-ess-brez-razprave`, zasebni korpus; poročilo o izjavah, ne
   zapisnik ESS). ESS na izredni seji 17. 4. 2026 vsebinske razprave o predlogu ni opravil; večino časa je
   porabil za potrjevanje dnevnega reda.
@@ -152,9 +159,10 @@ Kaj sledi glasovanju (ZRLI, neuradno prečiščeno besedilo `pisrs-zrli-npb-5313
   minut niso dovolili sprejeti dnevnega reda in so mu preprečili predstavitev
   (`dz-mag-2026-05-07-skupni-odbor-3`). To je njegova navedba.
 
-  Lasten sklep: poročilo potrjuje, da do razprave ni prišlo in da sindikati niso pristali na obliko, ki jo
-  je predlagal dnevni red. Ne potrjuje pa, da so obravnavo »onemogočili« sami; obe strani navajata tudi
-  pravila ESS in položaj vlade.
+  Lasten sklep: poročilo in uradni povzetek potrjujeta, da do razprave ni prišlo. Po povzetku ESS je bil
+  umik točke skupna odločitev članov, sprejeta po razpravi o dnevnem redu, razlog pa vrzel v pravilih za
+  zakone, ki jih ne predlaga vlada. Poročilo STA dodaja, da sindikati niso pristali na obliko, ki jo je
+  predlagal dnevni red. Navedbe, da so obravnavo »onemogočili« sami sindikati, noben od virov ne potrjuje.
 
 Trajanje je izračunano. Ali je bilo prekratko, je vprašanje meril.
 
@@ -239,6 +247,6 @@ zaporedju dokumentov. Ministri, ki so jo zastopali v DZ, so našteti v spremnem 
 
 | vprašanje | kdo ali kaj odgovori |
 | --- | --- |
-| Je ESS obravnavo onemogočil, kot pravijo predlagatelji? | zapisniki in sporočila ESS, april–maj 2026 |
+| Je ESS obravnavo onemogočil, kot pravijo predlagatelji? (Uradni povzetek ESS: umik točke po dogovoru članov zaradi vrzeli v pravilih; razprava o dnevnem redu ni povzeta.) | zapisnik izredne seje 17. 4. 2026 (ni objavljen na spletni strani ESS); ESS |
 | Ob kateri uri je odbor prejel mnenje Vlade? (Žig nosi le datum; metapodatki povedo le, kdaj sta nastali datoteki.) | evidenca prejema DZ, Vlada |
 | Ali so bili pri tretji obravnavi na isti seji izpolnjeni pogoji 138. člena PoDZ-1, in ali veljajo standardi ReNDej za predloge poslancev? (Roki Poslovnika so povzeti zgoraj.) | glasovanja in amandmaji v spisu DZ; ReNDej (`ul-2009-95-rendej`) |

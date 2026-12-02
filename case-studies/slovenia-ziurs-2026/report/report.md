@@ -167,8 +167,11 @@ da pravila tega položaja ne pokrivajo, a menil, da bi predlog ob volji predlaga
 V prid predlagateljem: večino časa je ESS porabil za potrjevanje dnevnega reda, predstavnik
 predlagateljev ni prišel do besede, predlagatelj Janez Cigler Kralj pa je na seji odbora 7. 5. dejal, da
 sindikati dve uri in dvajset minut niso dovolili sprejeti dnevnega reda (njegova navedba). Lasten sklep: sindikati
-niso pristali na predlagano obliko; da so obravnavo onemogočili sami, poročilo ne pokaže. Zapisnika ESS
-nismo našli ([`../evidence/timeline.md`](../evidence/timeline.md)).
+niso pristali na predlagano obliko; da so obravnavo onemogočili sami, poročilo ne pokaže. Uradni povzetek
+seje na spletni strani ESS pravi, da so se člani po razpravi o dnevnem redu strinjali z umikom točke, in
+ugotavlja, da pravila ESS ne zajemajo zakonov, ki jih ne predlaga vlada in so vloženi pred imenovanjem
+nove vlade; do sprejetja zakona ESS o njem ni več razpravljal. Zapisnik ni objavljen
+([`../evidence/timeline.md`](../evidence/timeline.md)).
 
 Državni svet veta ni sprejel (14 ZA, 21 PROTI). Državni zbor je razglasil referendum za nedopusten,
 Ustavno sodišče je to odločitev odpravilo, referendum je 6. 12. 2026. Do konca referendumskega postopka
@@ -480,8 +483,9 @@ paket. Ta raziskava jih uporablja za način sprejemanja, ne za vsebino ukrepov.
   Vlade ni upoštevana; od konkretnih zahtev interesnih skupin je v zakon prišla le zahteva zdravniških
   organizacij;
 - po navedbi sindikatov in Interesne skupine delojemalcev socialni dialog ni bil omogočen;
-  predlagatelji navajajo, da so ga sindikati zavrnili (oboje navedbe; poročilo STA potrjuje le, da
-  razprave na ESS ni bilo in da sindikati niso pristali na predlagano obliko);
+  predlagatelji navajajo, da so ga sindikati zavrnili (oboje navedbe; poročilo STA in uradni povzetek ESS
+  potrjujeta le, da razprave na ESS ni bilo, da so člani umik točke sprejeli skupaj in da pravila ESS
+  takega zakona niso predvidevala);
 - mnenje Vlade je prišlo na dan seje odbora (ura ni znana), seja komisij Državnega sveta je bila
   zaradi seje odbora odpovedana;
 - postopek je bil po trajanju bližje nujnim kot rednim (majhen vzorec);

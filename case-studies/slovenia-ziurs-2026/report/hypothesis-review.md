@@ -252,9 +252,10 @@ Pri ZIURS:
   obliko. V prid predlagateljem: večino časa je ESS porabil za potrjevanje dnevnega reda, njihov
   predstavnik ni prišel do besede, predsednik ZSSS je menil, da bi predlog ob volji predlagateljev lahko
   obravnavali, predlagatelj Janez Cigler Kralj pa je na odboru 7. 5. dejal, da sindikati 2 uri in
-  20 minut niso dovolili sprejeti dnevnega reda (njegova navedba). Da so obravnavo onemogočili sami, kot
-  pravijo predlagatelji, ni pokazano, ker obe strani navajata tudi pravila ESS in položaj vlade (lastni
-  sklep; zapisnika ESS nismo našli).
+  20 minut niso dovolili sprejeti dnevnega reda (njegova navedba). Uradni povzetek ESS pravi, da so se
+  člani po razpravi o dnevnem redu strinjali z umikom točke, in kot razlog navaja vrzel v pravilih za
+  zakone, ki jih ne predlaga vlada; do sprejetja zakona ESS o njem ni več razpravljal. Da so obravnavo
+  onemogočili sami sindikati, kot pravijo predlagatelji, ni pokazano (lastni sklep; zapisnik ni objavljen).
 
 **Proti.**
 - Ustavno sodišče je referendum dopustilo in postavilo merilo, da mora biti omnibus utemeljena
