@@ -195,7 +195,9 @@ reading), **C** reusable reasoning procedure, **D** human expert judgment.
   of digits inside hexadecimal record IDs (`UNID`) and file hashes. The 6 hits reported for the term X
   export since 30 November were the same false positive and had been reported without being judged.
 - **What exists.** `lib-env.mjs` `inHexId()`: a phone-number match inside a run of at least 16
-  hexadecimal characters that contains a letter is dropped. Tested in `tools/lib-env.test.mjs`.
+  hexadecimal characters that contains a letter is dropped, and only when the match itself is
+  hexadecimal, so a formatted number (spaces, `+`) is never dropped (review v5, N5). Tested in
+  `tools/lib-env.test.mjs`.
 - **Limits.** A real number written directly against a long hexadecimal string would be missed; a
   number inside a long run of digits alone is still reported.
 

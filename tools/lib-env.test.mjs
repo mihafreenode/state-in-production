@@ -25,5 +25,8 @@ test("inHexId separates digits inside record IDs and hashes from a written phone
   assert.equal(inHexId(phone, phone.indexOf("041305427"), 9), false);
   const digitsOnly = "številka 12345678041305427123"; // a long digit run without letters is not an ID
   assert.equal(inHexId(digitsOnly, digitsOnly.indexOf("041305427"), 9), false);
+  const formatted = "Tel. +386 41 000 000Fax:"; // synthetic; a formatted number touching hex letters
+  const number = "+386 41 000 000";
+  assert.equal(inHexId(formatted, formatted.indexOf(number), number.length), false);
 });
 

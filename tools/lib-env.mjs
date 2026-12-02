@@ -92,8 +92,11 @@ export function privateIds() {
 // True when text[index, index + length) lies inside a run of at least 16 hexadecimal characters that
 // contains a letter: a record ID or a hash, as in the National Assembly's open data, not a number a
 // person would write. Used by personal-data-scan.mjs to drop phone-number matches inside such IDs.
+// The match itself must be hexadecimal: a formatted number ("+386 41 000 000") next to hex letters
+// ("...000Fax") is never treated as part of an ID.
 export function inHexId(text, index, length) {
   const hex = /[0-9A-Fa-f]/;
+  if (!/^[0-9A-Fa-f]+$/.test(text.slice(index, index + length))) return false;
   let a = index, b = index + length;
   while (a > 0 && hex.test(text[a - 1])) a--;
   while (b < text.length && hex.test(text[b])) b++;
