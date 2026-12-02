@@ -190,7 +190,10 @@ pregled Gemini, P1-1).
 - fiksne datume, ki jih je prehitel referendum, npr. kapico od 1. 7. 2026;
 - vrzeli pri uživalcih pokojnine, ki delajo, in pri vdovski pokojnini;
 - morebitno neskladje v ZDOsk-1 (deseti odstavek 56. člena proti spremenjenemu 55. členu) in mogočo napako v 145.a členu ZPIZ-2;
-- redakcijske spremembe po glasovanju.
+- redakcijske spremembe po glasovanju;
+- različno ureditev regresnih zahtevkov: ZIURS zoži odgovornost delodajalca do ZZZS, vzporedni 191. člen
+  ZPIZ-2 ostane, čeprav ju je Ustavno sodišče leta 2018 presojalo skupaj (U-I-181/16;
+  [`government-objections.md`](../evidence/government-objections.md); dodano 2. 12. 2026).
 
 Sistematično preverjanje navodil in sklicev (1. 12. 2026) je našlo več potrjenih napak
 ([`structural-integrity.md`](../evidence/structural-integrity.md)):

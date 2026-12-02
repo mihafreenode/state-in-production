@@ -148,7 +148,13 @@ Druge pomanjkljivosti so lastna analitična presoja, ki jo mora potrditi pristoj
 - morebitno neskladje med desetim odstavkom 56. člena in spremenjenim 55. členom ZDOsk-1;
 - mogoča napaka v 145.a členu ZPIZ-2 (mesečna proti letni minimalni plači);
 - 32. člen ZDIUPZ, ki ga ZIURS črta, velja le do 31. 12. 2026, zato črtanje po referendumu nima
-  dolgega učinka.
+  dolgega učinka;
+- regresni zahtevki proti delodajalcu: ZIURS jih za ZZZS omeji na namen in hudo malomarnost ter pri
+  hudi malomarnosti do 20-kratnika najnižje pokojninske osnove, vzporednega 191. člena ZPIZ-2 pa ne
+  spremeni, zato bi ZPIZ za isti dogodek še naprej lahko zahteval celotno škodo ob navadni malomarnosti.
+  Ustavno sodišče je obe ureditvi leta 2018 presojalo skupaj in ju štelo za enaki v bistvenem (U-I-181/16);
+  gradivo predlagateljev razloga za razliko ne navaja
+  ([`../evidence/government-objections.md`](../evidence/government-objections.md)).
 
 Navedba »ZMEPIZ-1« med predpisi, ki spreminjajo ZPIZ-2, je opažanje o nomotehniki, ne napaka v sklicu
 ([`../evidence/participants-objections.md`](../evidence/participants-objections.md)).
