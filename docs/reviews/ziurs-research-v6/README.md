@@ -2,7 +2,7 @@
 
 **English abstract.** This folder prepares the sixth independent review of the ZIURS case study. The
 candidate is commit `b386bb49e8054c6c7ece03c42dfdc01a70acc6a2` on `main`. The brief and the prompt are
-the same for any reviewer; the owner chooses the reviewers.
+the same for any reviewer; the owner chose one review, by Codex only (2 December 2026).
 
 Version 6 differs from version 5 (`c2a880f`) in four ways:
 - it answers the findings of the fifth review (Codex only)
