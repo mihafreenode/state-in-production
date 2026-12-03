@@ -47,7 +47,9 @@ on each side.
 - Nominalnih mej za Litvo in Poljsko nismo zajeli iz nacionalnih virov; ostajata zakonska večkratnika,
   prikazana posebej.
 - Ustreznosti licence CC BY 4.0 za izpeljane tabele ob pogojih OECD nismo presojali pravno; pogoj je zapisan
-  ob tabeli. Če bi bila potrebna drugačna licenca izpeljanih tabel, je to odločitev lastnika.
+  ob tabeli. Lastnik je 3. 12. 2026 odgovoril, da ga ureditev ne moti; ostane tako: naš prispevek k tabeli
+  (razvrstitev, izpeljava) je pod CC BY 4.0, podatki OECD v njej ostanejo pod pogoji OECD, ki jih glava
+  tabele navaja.
 - Brief pregleda v7 je zamrznjen in še navaja prejšnja števila (pet trditev v nasprotju v razpravi).
 
 Preverjanje po popravkih (3. 12. 2026): testi orodij 31 od 31; viri 355 vrstic, 0 težav; razredi pravic
