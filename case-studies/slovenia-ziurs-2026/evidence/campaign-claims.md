@@ -83,3 +83,10 @@ objavila MMC RTV SLO ([`campaign-chats.md`](campaign-chats.md)). Presojeni so po
 vrsticah `klepeti` izpeljane tabele. Vzorec je enak kot na straneh kampanje: obe strani mehaniko ukrepov
 opišeta večinoma pravilno in izgubita pridržke tam, kjer prepričujeta. V nasprotju z registrom so ena
 trditev zagovornikov in šest trditev nasprotnikov (dve o nujnem postopku); tudi tu je število za presojo strani premajhno.
+
+## Razprava v Državnem zboru 2. 12. 2026 (dopolnitev 3. 12. 2026)
+
+Na 32. izredni seji DZ so poslanci in predstavniki Vlade štiri dni pred referendumom razpravljali o zakonu
+([`dz-debate.md`](dz-debate.md)). Po istih pravilih je presojenih 309 trditev (vrstice `dz-2026-12-02`); v
+nasprotju z registrom sta dve trditvi koalicije in Vlade ter tri opozicije, med njimi spet »nujni postopek«.
+Vzorec je enak kot v kampanji.
