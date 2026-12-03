@@ -21,7 +21,9 @@ measure-specific:
 That reflects who filed documents, not the distribution of support: the main
 employer organisations (GZS, ZDS, OZS) and the proposers' referendum material are not in the
 register (their own campaign material, three economists' views and a selection from the RTV referendum
-archive are summarised at the end). The exception is the National Council's employers' group, which supports the act as a
+archive are summarised at the end; so is a consultant's LinkedIn analysis, whose factual claims are
+checked in `commentary-claims.csv`: of 28 rows 7 are supported, 12 partly, 4 contradicted and 5 not
+addressed, and its poverty and inequality projections give no method). The exception is the National Council's employers' group, which supports the act as a
 whole. Of the specific changes the groups asked for before adoption, only the doctors' organisations'
 request to extend the 2025 health reform's deadlines reached the act, through the proposers' own
 amendments, which do not cite them (traced 1 December 2026).
@@ -233,3 +235,33 @@ organizatorjev, ki so v registru že iz njihovih lastnih gradiv, ali o volilnih 
 - **Delodajalci in sindikati o regresnih zahtevkih** so povzeti pri regresnem zahtevku v
   [`government-objections.md`](government-objections.md).
 - Mediji kot celota niso zajeti; izbor je namenski.
+
+## Analiza Primoža Verbiča na LinkedInu (dopolnitev 3. 12. 2026)
+
+Primož Verbič, svetovalec za razvoj poslovanja (ScaleCraft Advisors, po navedbi v dokumentu), je 2. 12. 2026
+na LinkedInu objavil 13-stranski dokument »ZIURS 2026 — Anti-razvojna ocena« s sklepom, da zakon povečuje
+revščino, poglablja neenakost in izčrpava socialni sistem (`li-verbic-2026-12-ziurs-ocena`, zasebni korpus).
+Dokumenta ni mogoče prenesti; zajet je kot posnetki zaslona objave in vseh 13 strani v brskalniku lastnika,
+združeni v PDF (besedilna plast je OCR, izpeljava). Navedki so preverjeni ob posnetkih.
+
+Dejanske trditve so presojene po pravilih iz [`campaign-claims.md`](campaign-claims.md) in zapisane v
+[`commentary-claims.csv`](commentary-claims.csv) (28 vrstic: 7 podprtih, 12 deloma, 4 v nasprotju, 5 ni
+obravnavanih). Ločeno od kampanj, ker avtor ni organizator kampanje.
+- **V nasprotju:** upokojenci naj bi plačevali 2 % prispevka za dolgotrajno oskrbo (plačevali so 1 %);
+  oprostitev upokojencev naj bi stala 200–250 mio EUR (ocene so 65–81 mio EUR, prispevek od pokojnin je
+  prinašal okoli 70 mio EUR) in naj bi šla v breme pokojninske blagajne (gre za blagajno za dolgotrajno
+  oskrbo pri ZZZS); zakon naj bi omejil odgovornost delavca (omeji regresno odgovornost delodajalca do
+  ZZZS).
+- **Deloma:** večina fiskalnih zneskov brez vira, praviloma nad vsemi ocenami v registru; skupni »strukturni
+  letni strošek« vključuje začasni DDV na energente in izpusti polno pokojnino ob delu in znižano osnovo;
+  »minimalna osnova« za samozaposlene obrne zgornjo mejo; prejšnji prag za normirance je bil 60.000 EUR.
+- **Ni obravnavano:** napovedi stopnje tveganja revščine (14,4 → 16,7 % do 2035), Ginijevega koeficienta
+  in sprememb kupne moči po decilih so avtorjeve, brez navedene metode, modela ali podatkov; register takih
+  napovedi nima.
+- **Podprto:** opisi ukrepov za najem, kapico, polno pokojnino ob delu, delo v zdravstvu, podjemne pogodbe
+  in odlog ZGos-1.
+
+Lasten sklep: dokument pravilno opiše več ukrepov in ima prav, da zakon vira za izpad ne določa, ključne
+številke, na katerih gradi sklep o »izčrpavanju socialnega sistema«, pa so brez vira, večinoma višje od vseh
+ocen v registru, ena pa pripisana napačni blagajni. Napovedi revščine in neenakosti so neponovljive. To je
+eno mnenje posameznika, ne pregled stroke.
