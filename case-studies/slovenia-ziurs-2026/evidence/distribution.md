@@ -28,7 +28,16 @@ cuts above the 7 % due (oils 9.16 %), and by 30 April 2022 prices had risen agai
 average pass-through of reduced-rate changes in the euro area at about 30 %; a CESifo paper estimates an
 average of 126 % on reduced-rate goods in Germany's temporary 2020 cut, with wide variation across
 products. The relative indices do not depend on a uniform pass-through rate; the euro amounts would change
-in proportion, down or up.
+in proportion, down or up. Two economists quoted by MMC (3 December 2026) expect the cut to lower prices,
+though not necessarily in full; their foreign examples are not captured.
+
+Neighbours' VAT rates (Commission TEDB, 3 December 2026; the food-to-CN mapping is ours): every neighbour
+taxes part of the ZIURS food list below Slovenia's 9.5 %, none the whole list, and some items above it
+(meat in Italy and Austria, eggs in Italy, fruit and vegetables in Hungary). Claims that all four
+neighbours have about 5 % on comparable products are therefore partly supported; claims that every
+neighbour has a reduced rate for some foods are supported. Eurostat's 2025 food price levels (Slovenia
+100.1, Italy 103.3, Austria 110.2, Croatia 102.3, Hungary 94.3; EU = 100) reflect more than VAT and in our
+reading neither support nor refute claims about cross-border shopping baskets.
 
 For the other measures we can say who is eligible, not how much each household gains:
 - the cap reaches the top 1.34–1.37 % of employees by pay, and other contribution payers above it;
@@ -42,7 +51,7 @@ For the other measures we can say who is eligible, not how much each household g
 
 How the cost is financed, which decides who ultimately pays, is not known.
 
-Stanje: 30. 11. 2026, dopolnjeno 2. 12. 2026 (DDV na energente). Izračun: [`../analysis/food-vat-distribution.mjs`](../analysis/food-vat-distribution.mjs)
+Stanje: 30. 11. 2026, dopolnjeno 2. 12. 2026 (DDV na energente, tuji dokazi o prenosu) in 3. 12. 2026 (ekonomista za MMC, ravni cen hrane in stopnje DDV pri sosedah). Izračun: [`../analysis/food-vat-distribution.mjs`](../analysis/food-vat-distribution.mjs)
 → [`../data/derived/food-vat-distribution.csv`](../data/derived/food-vat-distribution.csv). Vir: SURS (SiStat
 0878715S, `surs-0878715s`); izpeljava je naša.
 
@@ -141,7 +150,7 @@ Omejitve: preslikava živil v oznake KN je naša in groba; izjem v besedilnih op
 podatke vnašajo države in niso pravno zavezujoči; TEDB sam opozarja, da AT, HR, IT in SI niso izpolnili
 vseh oznak KN, zato »standardna« stopnja pri njih lahko pomeni manjkajočo oznako. Lasten sklep: vse štiri
 sosede imajo za del seznama ZIURS nižjo stopnjo kot Slovenija danes, nobena pa ne za ves seznam; pri nekaterih
-živilih (meso in jajca v Italiji in Avstriji, sadje in zelenjava na Madžarskem) je stopnja višja od
+živilih (meso v Italiji in Avstriji, jajca v Italiji, sadje in zelenjava na Madžarskem) je stopnja višja od
 slovenskih 9,5 %. Trditve, da imajo »vse štiri sosede za primerljive izdelke okoli 5 %«, so zato »deloma«,
 trditev, da imajo vse sosede znižano stopnjo vsaj za nekatera živila, pa podprta.
 

@@ -35,9 +35,13 @@ One claim is contradicted: the 4za.si sentence on health workers above. The weak
 60 million EUR. It matches only the proposers' own estimate, and every other estimate is far higher. It
 was first marked as contradicted and changed to partly, so that one rule applies to both sides. The
 opponents' claims are checked the same way in [`opponents-material.md`](opponents-material.md), and the
-comparison is in [`campaign-claims.md`](campaign-claims.md).
+comparison is in [`campaign-claims.md`](campaign-claims.md). On 3 December 2026, after foreign pass-through
+evidence, neighbours' VAT rates and EU contribution ceilings were captured, seven rows were recoded from
+not addressed: "at least 17 of 27 EU members have a cap" and "Austria and Germany also cap" are supported;
+"among the few without a cap" (twice), "about 5 % in all four neighbours" and "about 70 % pass-through in
+Germany" (twice) are partly supported.
 
-Stanje: 30. 11. 2026; 4za.si dodan 1. 12. 2026, strani GZS in Gospodarskega kroga 2. 12. 2026. Zapisi: [`supporters-claims.csv`](supporters-claims.csv) (vir, mesto, povzetek trditve,
+Stanje: 30. 11. 2026; 4za.si dodan 1. 12. 2026, strani GZS in Gospodarskega kroga 2. 12. 2026, sedem presoj popravljenih 3. 12. 2026 (spodaj). Zapisi: [`supporters-claims.csv`](supporters-claims.csv) (vir, mesto, povzetek trditve,
 navedek do 15 besed, presoja, sklic na register, opomba); štetje:
 [`../analysis/campaign-claims-summary.mjs`](../analysis/campaign-claims-summary.mjs) →
 [`../data/derived/campaign-claims-summary.csv`](../data/derived/campaign-claims-summary.csv). Viri so v
@@ -147,6 +151,11 @@ Lastni sklepi na podlagi [`supporters-claims.csv`](supporters-claims.csv):
 - »Delodajalec ni imel nobene besede« (dvakrat): ko ZDR-1 ni bil zajet, »ni obravnavano«. Po zajetem ZDR-1
   (77., 114. in 119. člen) pogodba ob izpolnitvi pogojev ni prenehala sama, delodajalec pa jo je po izpolnitvi
   pogojev lahko odpovedal iz običajnih razlogov; 1. 12. 2026 popravljeno v »deloma«.
+- Ko so bili 3. 12. 2026 zajeti tuji dokazi o prenosu DDV, stopnje pri sosedah (TEDB) ter zgornje meje
+  prispevkov v EU (OECD, TEDB, MISSOC; [`cap-study.md`](cap-study.md), [`distribution.md`](distribution.md)),
+  je sedem vrstic iz »ni obravnavano« popravljenih: »vsaj 17 od 27« članic ima zgornjo mejo (GZS) in
+  »Avstrija in Nemčija imata kapico« (Gospodarski krog) sta »podprto«; »med redkimi državami brez meje«
+  (dvakrat), »okoli 5 % pri vseh štirih sosedah« in nemški prenos »okoli 70 %« (dvakrat) so »deloma«.
 
 ## Česa ne vemo
 

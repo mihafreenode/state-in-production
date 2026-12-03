@@ -9,26 +9,30 @@ facts. It was adopted 57 to 0 with 63 deputies present. Most of the debate was a
 
 The session's verbatim transcript is captured. Every factual claim about the act was checked against
 the register by the campaign rules ([`campaign-claims.md`](campaign-claims.md)): 309 claim rows from 42
-speakers, 197 by the coalition and the Government, 112 by the opposition. Of these:
+speakers, 197 by the act's supporters (the coalition parties, Resni.ca, the Government and one unaffiliated
+deputy) and 112 by its opponents (Svoboda, SD, Levica). Of these:
 - 130 are supported, 120 partly, 54 not addressed and 5 contradicted.
 - Two of the contradicted rows are by the coalition and the Government. A state secretary said the cap
   is "not a measure for existing managers"; it applies to everyone above EUR 7,500. A deputy said the
   act loosens the tax wedge so that workers have more in their pocket; for about 98.6 % of employees
   the contributions do not change.
 - Three are by the opposition: that the act was adopted by the urgent procedure (it was the regular
-  one), that 800 of a billion euros go to 2 % of people (only the cap's 265 million is confined to top
-  earners), and that concessionaires will no longer have to do emergency duty (the duty stays in ZZDej).
+  one), that 800 of a billion euros go to 2 % of people (of the Fiscal Council's EUR 1,195 million only the
+  cap's 265 million is confined to top earners), and that concessionaires will no longer have to do emergency duty (the duty stays in ZZDej).
 
 The pattern is the one seen in the campaign:
 - both sides describe the measures mostly correctly;
 - qualifications are lost where a speech persuades;
-- many fiscal figures are given without saying whose estimate they are (rule 3).
+- many fiscal figures are given without saying whose estimate they are (rule 3), and some opposition
+  figures are higher than every captured estimate (EUR 1.3 billion; 300 million for the cap).
 
-Coalition speakers four times called the lower tax on rental income "VAT", and four times said the act
+Coalition and Government speakers four times called the lower tax on rental income "VAT", and four times said the act
 does not lower pensions without the caveat that the cap can lower some future pension bases.
 
-An agent that had not seen the verdicts re-judged a random sample of 45 rows and agreed on 41; two
-verdicts were corrected. As with the chats, this shows the verdicts are mostly repeatable, not that
+In our review of the agents' verdicts two were changed: an unsourced attribution of a view to the prime
+minister and the finance minister became "not addressed", and the "800 million to 2 %" claim became
+contradicted. An agent that had not seen the verdicts then re-judged a random sample of 45 rows and agreed
+on 41; two more verdicts were corrected. As with the chats, this shows the verdicts are mostly repeatable, not that
 they are all right. The research does not use the counts to judge either side: the transcript records
 what each side chose to say in one debate.
 
@@ -59,12 +63,12 @@ navedek do 15 besed, presoja, sklic na register, opomba); štetje:
 ## Kako je preverjeno
 
 - Zajet je dobesedni zapis seje, kot ga je DZ objavil 3. 12. 2026 (nelektoriran). Pregledana je 1. točka
-  (priporočilo z razpravo o ZIURS); 2. točka (mandatno-volilne zadeve) se zakona ne tiče.
+  (priporočilo); večina razprave pri njej je bila o ZIURS samem; 2. točka (mandatno-volilne zadeve) se zakona ne tiče.
 - Trditve so izluščili in ob registru presodili trije agenti po istem navodilu, vsak za tretjino razprave, s
   petimi pravili in razjasnitvami iz `campaign-claims.md` ter z že presojenimi vrsticami kampanj, klepetov in
   komentarjev kot zrcali (pravilo 5). Izpuščeni so mnenja, retorika, napovedi brez preverljive vsebine in
   trditve o drugih zadevah (drugi referendumi, mediji, strankarske strategije).
-- Stran: ZA so koalicijske poslanske skupine in predstavniki Vlade, PROTI Svoboda, SD in Levica; nepovezani
+- Stran: ZA so koalicijske poslanske skupine, Resni.ca in predstavniki Vlade, PROTI Svoboda, SD in Levica; nepovezani
   poslanec, ki je napovedal glas za zakon, je uvrščen med ZA (opomba v vrsticah).
 - Vsak navedek je strojno preverjen kot dobeseden ob zajetem besedilu zapisa in ni daljši od 15 besed.
 - Ročno so pregledane vse vrstice »v nasprotju« in vrstice, pri katerih so agenti navedli negotovost. Popravljeni
@@ -85,7 +89,7 @@ Presoje so lastne analitične presoje, ne ugotovitve sodišča ali ustanove.
 
 - Obe strani ukrepe večinoma opišeta pravilno; pridržki se izgubijo tam, kjer govor prepričuje.
 - V nasprotju z registrom je pet trditev, dve koalicije in Vlade, tri opozicije (naštete v povzetku zgoraj).
-- Ponavljajoči se nenatančnosti koalicije: nižji davek od oddajanja v najem je štirikrat imenovan »DDV«
+- Ponavljajoči se nenatančnosti koalicije in Vlade: nižji davek od oddajanja v najem je štirikrat imenovan »DDV«
   (člen 4 ZIURS spremeni dohodnino, 135.č ZDoh-2), trditev, da zakon ne znižuje pokojnin, pa je štirikrat
   »deloma«, ker kapica lahko zniža nekatere prihodnje pokojninske osnove; izplačevanih pokojnin zakon ne zniža.
 - Ponavljajoče se nenatančnosti opozicije: fiskalne številke brez navedbe ocenjevalca ali višje od vseh zajetih

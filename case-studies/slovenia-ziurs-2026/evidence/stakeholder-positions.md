@@ -20,7 +20,7 @@ measure-specific:
 
 That reflects who filed documents, not the distribution of support: the main
 employer organisations (GZS, ZDS, OZS) and the proposers' referendum material are not in the
-register (their own campaign material, three economists' views and a selection from the RTV referendum
+register (their own campaign material, four economists' views, a labour-law scholar and a selection from the RTV referendum
 archive are summarised at the end; so is a consultant's LinkedIn analysis, whose factual claims are
 checked in `commentary-claims.csv`: of 28 rows 7 are supported, 13 partly, 4 contradicted and 4 not
 addressed, and its poverty and inequality projections give no method; a Delo column by Peter Glavič is
@@ -43,9 +43,16 @@ VAT cut with a higher rate on other goods. None presents a costed plan that cove
 Economists Damijan and Mrak, as reported by RTV, call the act a heavy fiscal burden. Damijan would phase
 in the cap and the pension while working over four years and drop the VAT cuts; Mrak supports some form of
 cap but not this one, and puts the needed budget revision at about EUR 700 million. With Masten, none of
-the three supports the act as adopted without reservation. This is not a survey of the profession.
+the three supports the act as adopted without reservation. Jaklič, also reported by MMC, finds a temporary
+energy VAT cut sensible in a price shock but would prefer targeted aid to a lasting food VAT cut. Labour-law
+scholar Strban calls the full pension while working a non-systemic measure that may favour employers and the
+self-employed, may amount to state aid for the self-employed, and partly conflicts with termination by law
+(as reported). Glavič would shift the burden to employers' contributions and to taxes on wealth and capital
+rather than cap contributions; Slovenia's total taxes and contributions are below the EU average by
+Eurostat (39.1 % against 40.7 % of GDP in 2025), as he says, though his own figures differ. This is not a
+survey of the profession.
 
-Stanje: 30. 11. 2026, dopolnjeno 2. 12. 2026. Register je [`stakeholder-positions.csv`](stakeholder-positions.csv), ena
+Stanje: 30. 11. 2026, dopolnjeno 2. in 3. 12. 2026 (komentar na LinkedInu, kolumna v Delu, ekonomista o DDV, pravnik o pokojninskih ukrepih). Register je [`stakeholder-positions.csv`](stakeholder-positions.csv), ena
 vrstica na par dokument–ukrep, z lokatorjem in oznako, ali so številke in navedki preverjeni ob
 sliki strani (64 od 67 vrstic). Viri so priloge spisa EPA 15-X in gradiva Državnega sveta. Večina
 jih je v zasebnem korpusu, ker pravica do objave ni ugotovljena (`sources/rights.csv`). Register

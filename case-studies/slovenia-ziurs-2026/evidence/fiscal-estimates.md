@@ -29,13 +29,17 @@ and how it was computed is not explained. The same item cites an IMF figure that
 sources. The minister said the budget would be revised if the act stands; no costed offsetting measures
 are in any captured document. As reported by RTV, the Fiscal Council's president said its dynamic result is "fairly close" to the
 ministry's, but that the deficit would fall to about EUR 600–700 million only gradually, after a year or
-two. The first-year ranges overlap (Fiscal Council 0.7–1.4 % of GDP, ministry 0.78–0.88 %), and the static
-costs per measure already differ; how much of the gap is timing, how much the static estimates and how much
-other model assumptions has not been decomposed. All figures are model results of their
+two. In our reading the first-year ranges overlap (Fiscal Council 0.7–1.4 % of GDP, ministry 0.78–0.88 %),
+and the static costs per measure already differ; how much of the gap is timing, how much the static
+estimates and how much other model assumptions has not been decomposed. MMC (3 December 2026) reported
+ZPIZ's own scenarios for the pension fund alone: EUR 60–240 million for the full pension while working,
+45–180 million for the reduced base and 150 million for the cap. Their maxima add up to the 570 million
+the campaigns attribute to ZPIZ; in our reading they are not directly comparable with the estimates above,
+which cover all contributions or all public finances. All figures are model results of their
 authors, not facts. The table lines them up
 but does not reconcile them.
 
-Stanje: 1. 12. 2026. Vsaka številka je v [`fiscal-estimates.csv`](fiscal-estimates.csv) z virom in
+Stanje: 1. 12. 2026, dopolnjeno 2. 12. 2026 (izjava predsednika Fiskalnega sveta, rebalans) in 3. 12. 2026 (scenariji ZPIZ). Vsaka številka je v [`fiscal-estimates.csv`](fiscal-estimates.csv) z virom in
 stranjo. Vse so preverjene ob slikah strani. Primerjavo izračuna [`tools/fiscal-compare.mjs`](../tools/fiscal-compare.mjs)
 v [`data/derived/fiscal-comparison.csv`](../data/derived/fiscal-comparison.csv).
 
@@ -286,7 +290,8 @@ oziroma vse javne finance, zato niso neposredno primerljive. Največji scenarij 
 delu (240 mio EUR) je blizu ocene Fiskalnega sveta (257 mio EUR, ki jo svet sam opiše kot skoraj enako
 oceni ZPIZ); za znižano osnovo je največji scenarij ZPIZ (180 mio EUR za pokojninsko blagajno) višji od ocene
 Fiskalnega sveta za vse prispevke (132 mio EUR za okoli 26 tisoč oseb), kar je odvisno od deleža
-upravičencev, ki ga scenarij predpostavi. Razlik ne usklajujemo.
+upravičencev, ki ga scenarij predpostavi. Največji scenariji (240 + 180 + 150) dajo skupaj 570 mio EUR, kar je
+znesek, ki ga kampanji pripisujeta ZPIZ; dokument ZPIZ sam ni zajet. Razlik ne usklajujemo.
 
 ## Česar nobena ocena ne zajame
 

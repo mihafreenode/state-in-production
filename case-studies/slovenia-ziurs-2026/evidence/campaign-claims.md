@@ -19,7 +19,14 @@ In the RTV referendum chats, where 33 organisers answered the same questions
 ([`campaign-chats.md`](campaign-chats.md)), the pattern is the same: one supporters' claim and six
 opponents' claims are contradicted, again too few to judge a side.
 
-Stanje: 2. 12. 2026. Presoje so lastne analitične presoje raziskave, ne ugotovitve organa.
+On 3 December 2026 both sides' claims about VAT pass-through and neighbours' rates were re-judged by the
+same rules after the Croatian, IMF, CESifo and TEDB sources were captured: the opponents' Croatian claims
+are mostly partly supported, where they drop that a third of traders reported a full cut; the supporters'
+"about 70 % in Germany" is partly supported; "about 5 % in all four neighbours" is partly supported. In the
+National Assembly debate of 2 December 2026 ([`dz-debate.md`](dz-debate.md)), 309 claims were checked: two
+by the act's supporters and three by its opponents are contradicted, and the pattern is the same.
+
+Stanje: 2. 12. 2026, dopolnjeno 3. 12. 2026 (ponovna presoja prenosa DDV in sosed, razprava v DZ). Presoje so lastne analitične presoje raziskave, ne ugotovitve organa.
 
 ## Pravila, ki veljajo za obe strani
 
@@ -43,7 +50,7 @@ uporabljena enako v vseh vrsticah. Pri ponovnem branju veljajo še tri razjasnit
   pokrit; odprto financiranje ne naredi pravilne trditve o plačnikih »delne«;
 - trditev, da ocena obstaja, se presoja ločeno od trditve, da je ocena popolna;
 - znesek, ki se ujema z oceno drugega ocenjevalca, ne potrdi pripisa: navedba »po oceni ZPIZ« brez
-  zajete ocene ZPIZ je »ni obravnavano«, kot pri ZPIZ-ovih 570 mio EUR in izračunu TZS.
+  zajete ocene ZPIZ je »ni obravnavano«, kot pri ZPIZ-ovih 570 mio EUR (vsota največjih scenarijev ZPIZ, kot jih je 3. 12. 2026 poročal MMC; dokument ZPIZ ni zajet) in izračunu TZS.
 
 Popravljenih je 13 vrstic: pri zagovornikih pet (iz »deloma« v »podprto«), pri nasprotnikih osem
 (trije pripisi ZPIZ v »ni obravnavano«; dve neoznačeni številki 240 mio EUR, »avtomatično

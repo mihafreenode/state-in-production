@@ -33,7 +33,13 @@ Four claims are contradicted:
 - sole traders under 80,000 EUR are not all left without gain;
 - the 5 % rental tax is not for non-profit lets (ZSSS calculator): it depends on the tenant.
 
-Stanje: 1. 12. 2026. Zapisi: [`opponents-claims.csv`](opponents-claims.csv) (enaki stolpci kot pri
+On 3 December 2026, after the Croatian, IMF and CESifo evidence and decision U-I-16/21 were captured, seven
+rows were recoded from not addressed to partly supported: five claims about Croatia's 2022 cut, which drop
+that a third of traders reported a full cut, and two claims that the Constitutional Court had already ruled
+forced retirement unconstitutional (U-I-16/21 annulled dismissal without a valid reason and expressly
+distinguished termination by law).
+
+Stanje: 1. 12. 2026, sedem presoj popravljenih 3. 12. 2026 (spodaj). Zapisi: [`opponents-claims.csv`](opponents-claims.csv) (enaki stolpci kot pri
 zagovornikih); štetje obeh strani: [`../analysis/campaign-claims-summary.mjs`](../analysis/campaign-claims-summary.mjs)
 → [`../data/derived/campaign-claims-summary.csv`](../data/derived/campaign-claims-summary.csv). Viri so v
 zasebnem korpusu (`camp-*`). Trditve je izluščil in presodil agent po istem navodilu kot pri zagovornikih,
@@ -147,3 +153,9 @@ imenovanih posameznikov (predsednik uprave banke, predsednik DZ) niso izluščen
 - Kalkulator ZSSS, »pavšalni prispevek … od julija 2026 (odpade DO del)«: agent je označil »v nasprotju«.
   Popravljeno v »deloma«: del za DO pri popoldanskem s.p. res odpade, a od prvega dne meseca po
   uveljavitvi zakona, ne od julija 2026; jedro drži, datum ne (1. 12. 2026).
+- Ko so bili 3. 12. 2026 zajeti analiza hrvaške Porezne uprave, delovna dokumenta IMF in CESifo ter odločba
+  U-I-16/21 ([`distribution.md`](distribution.md), [`zujf-precedent.md`](zujf-precedent.md)), je sedem vrstic
+  iz »ni obravnavano« popravljenih v »deloma«: pet trditev o hrvaški izkušnji (izpustijo, da je tretjina
+  trgovcev navedla znižanje za ves znesek in da uprava ugotavlja znižanje »ne v znesku nižjega DDV«) in dve
+  trditvi, da je Ustavno sodišče prisilno upokojevanje že razglasilo za neustavno (U-I-16/21 je razveljavila
+  odpoved brez utemeljenega razloga, prenehanje po zakonu pa izrecno ločila).

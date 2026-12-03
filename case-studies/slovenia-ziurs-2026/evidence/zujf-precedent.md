@@ -45,22 +45,25 @@ article 4 of ILO Convention 158 and article 24 of the revised Social Charter. It
 ZUJF's termination by law. A concurring opinion quotes the European Committee of Social Rights: article
 24 does not cover employment ending automatically by law at a statutory retirement age, and EU law on age
 discrimination should also have been assessed. Whether 119.a, a termination by law whose continuation
-depends on the employer, falls under that standard is an open legal question.
+depends on the employer, falls under that standard is an open legal question; in our reading U-I-16/21
+neither settles it nor supports the claim that 119.a is unconstitutional.
 
 The labour courts treated the ZUJF provisions as a new way for a contract to end by law, and the ZUJF
 severance as a special scheme, not as the general severance under other rules.
 
-The texts and decisions are verified facts; the dissents are the minority judges' opinions, and the
+The texts and decisions are verified facts; the separate opinions (the U-I-146/12 dissents and the
+U-I-16/21 concurrence) are their authors' views, not the Court's, and the
 comparisons with 119.a are our own observations. Whether the same reasoning applies to
 119.a, which also covers private employers, and whether severance under article 132 ZDR-1 is due when
 a contract ends under 119.a, are legal questions the research does not settle.
 
-Stanje: 1. 12. 2026. Viri: `ul-2012-40-zujf` (Uradni list RS, št. 40/2012; 188. in 246. člen
+Stanje: 1. 12. 2026, dopolnjeno 3. 12. 2026 (U-I-16/21). Viri: `ul-2012-40-zujf` (Uradni list RS, št. 40/2012; 188. in 246. člen
 preverjena ob slikah strani 4249 ter 4254–4255), `usrs-u-i-146-12-odlocba` in ločena mnenja
 `usrs-u-i-146-12-lm-jadek-pensa`, `usrs-u-i-146-12-lm-korpic-horvat`, `usrs-u-i-146-12-lm-sovdat` (javni viri), sodbe iz
 zbirke sodne prakse `sodnapraksa-vsrs-viii-ips-221-2015`, `sodnapraksa-vdss-pdp-741-2014` in
 `sodnapraksa-vsrs-viii-ips-65-2015` (zasebni korpus, razred 3; citirane po ECLI); ZUPPJS17:
-`ul-2016-88-zuppjs17` (9. člen, str. 13360, preverjen ob sliki strani) in `sodnapraksa-vdss-pdp-1049-2018`. Sled je izhajala iz
+`ul-2016-88-zuppjs17` (9. člen, str. 13360, preverjen ob sliki strani) in `sodnapraksa-vdss-pdp-1049-2018`;
+U-I-16/21: `usrs-u-i-16-21-odlocba`, `usrs-u-i-16-21-pritrdilno-accetto` in `usrs-u-i-16-21-sklep`. Sled je izhajala iz
 kritičnega pregleda (`../report/critical-review.md`, »Domača primerljiva primera«), ki je zahteval,
 da se zakona in odločbe pred uporabo zajamejo.
 
@@ -242,3 +245,4 @@ potrjuje trditve, da bi bil 119.a neustaven.
 | --- | --- |
 | Ali delavcu ob prenehanju po 119.a pripada odpravnina po 132. členu ZDR-1? | strokovnjak za delovno pravo; dokončno delovno sodišče |
 | Ali presoja iz U-I-146/12 velja za ureditev, ki zajema tudi zasebni sektor? | ustavnopravni strokovnjak; dokončno Ustavno sodišče |
+| Ali je za 119.a odločilen standard iz U-I-16/21 (24. člen MESL, 4. člen Konvencije MOD št. 158) ali pravo EU o starostni diskriminaciji (`Q-119A-MOD`)? | strokovnjak za ustavno, delovno in evropsko pravo; dokončno Ustavno sodišče ali Sodišče EU |
