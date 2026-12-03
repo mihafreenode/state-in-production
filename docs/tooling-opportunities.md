@@ -201,6 +201,20 @@ reading), **C** reusable reasoning procedure, **D** human expert judgment.
 - **Limits.** A real number written directly against a long hexadecimal string would be missed; a
   number inside a long run of digits alone is still reported.
 
+## 13. Reading Excel workbooks — built, shared
+
+- **Problem.** The Commission publishes the MISSOC comparative tables (social protection rules of
+  all EU members, by branch) only as an interactive report and as .xlsx files. The contribution
+  ceilings by branch are free text in workbook cells, and no xlsx reader was available
+  (Python's openpyxl is not installed, and no new dependency is wanted).
+- **What exists.** `tools/xlsx.mjs` reads a workbook into rows of cell strings: ZIP central
+  directory (stored or deflated), shared, rich and inline strings, every sheet. Tests in
+  `tools/xlsx.test.mjs` build small workbooks in memory. First use:
+  `case-studies/slovenia-ziurs-2026/analysis/eu-ssc-branches.mjs`, which checks each quoted
+  MISSOC cell before using it.
+- **Limits.** No ZIP64, encryption or .xls; numbers are returned as stored text, without number
+  formats or dates; no CRC check.
+
 ## What is not here
 
 Regression scenarios and fiscal consistency checks have not come up in the research yet.
