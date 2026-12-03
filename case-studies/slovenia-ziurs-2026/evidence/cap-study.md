@@ -37,8 +37,11 @@ Slovenia among them. Claims of "at least 17" or "18 of 27" match this count; "19
 country. The Commission's MISSOC tables (January 2026) confirm the same 18 and show which branches are capped:
 six of the 18 leave health insurance uncapped (Croatia, Czechia, France, Lithuania, Poland, Slovakia), Sweden
 caps only the employee pension contribution, and the main ceiling ranges from 0.88 times the 2025 average wage
-(Malta) to 8.3 times (Slovakia), with a median of 1.96. The ZIURS cap would be 2.31 times Slovenia's average
-wage, above 10 of the 18 main ceilings, and unlike those six it would cap health contributions too. Slovenia's
+(Malta) to 8.3 times (Slovakia), with a median of 1.96. On the same Eurostat measure of the average wage the
+ZIURS cap would be 2.31 times Slovenia's, above 10 of the 18 main ceilings, and unlike those six it would cap
+health contributions too. Against the SURS mean gross wage the cap is about three times the average, so the
+ratios compare countries only on one common measure; they also run high by about a year's wage growth,
+because the ceilings are for 2026 and the wages for 2025. Slovenia's
 average employee contribution rate at the average wage (24.1 %) is the highest among the 22 OECD members of
 the EU; its employer rate (16.6 %) is below their mean.
 
@@ -196,7 +199,7 @@ Predlog zakona (`dz-15x-232cf9f433bc-1`, str. 20, preverjeno ob sliki) primerja 
 | Nemčija | letna meja za zdravstveno in negovalno zavarovanje približno 69.750 EUR, za pokojninsko približno 101.400 EUR |
 | Češka | letna osnova približno 2.350.416 CZK (96.440 EUR) za pokojninsko in socialno zavarovanje; zdravstveno zavarovanje ni omejeno |
 
-To so navedbe predlagateljev; zneskov za leto 2026 s tujimi uradnimi viri nismo preverili.
+To so navedbe predlagateljev. Zneske potrjujejo tabele MISSOC za leto 2026 (spodaj): Avstrija 6.930 EUR na mesec, Nemčija 101.400 in 69.750 EUR na leto, Češka 2.350.416 CZK na leto, kar MISSOC preračuna v 96.904 EUR (predlog 96.440 EUR, drugačen tečaj).
 
 **Zgornje meje v EU (dodano 3. 12. 2026).** Podatkovna zbirka OECD o davkih
 (`oecd-data-ssc-employee-rates-2025`, `oecd-data-ssc-employer-rates-2025`, `oecd-data-pit-ssc-average-rates-2025`,
@@ -249,13 +252,17 @@ leta 2025 (Eurostat, `eurostat-earn-nt-net-grs-aw100-2025`, samska oseba brez ot
   Šest od 18 izrecno pusti zdravstveno zavarovanje neomejeno (Hrvaška, Češka, Francija, Litva, Poljska,
   Slovaška).
 - Glavna meja (pokojninska, kjer jih je več) znaša od 0,88-kratnika (Malta) do 8,3-kratnika (Slovaška) letne
-  povprečne plače, mediana 18 držav je 1,96. Kapica ZIURS (7.500 EUR na mesec) je 2,31-kratnik slovenske
+  povprečne plače, mediana 18 držav je 1,96. Kapica ZIURS (7.500 EUR na mesec) je po isti meri 2,31-kratnik slovenske
   povprečne plače; 10 od 18 glavnih mej je nižjih. Nizke so meje v Franciji (1,08, le del stopnje), na Švedskem
   (1,24, le prispevek delojemalca), na Nizozemskem (1,31), v Bolgariji (1,36), Avstriji (1,55), Nemčiji in
   Španiji (1,75); visoke na Hrvaškem (5,83), v Litvi (5, zakonski večkratnik) in na Slovaškem.
 
-Omejitve te primerjave: meje so za leto 2026, plače za leto 2025, zato so razmerja za približno enoletno rast
-plač previsoka (tudi slovensko); posebna izplačila (13. in 14. plača) so upoštevana le, kjer jih MISSOC navaja
+Omejitve te primerjave: razmerja uporabljajo Eurostatovo povprečno bruto plačo samske osebe (za Slovenijo 38.964
+EUR na leto, 3.247 EUR na mesec) za vse države enako; glede na povprečno mesečno bruto plačo SURS (2.519 EUR,
+oktober 2025, `cap-occupations.csv`) je kapica okoli 3-kratnik, kot navajata nova vlada (»nekaj manj kot
+trikratnik«) in Fiskalni svet (okoli 2,6-kratnik leta 2027), zato je razmerje odvisno od izbrane mere in je
+primerljivo le znotraj te tabele; meje so za leto 2026, plače za leto 2025, zato so razmerja za približno enoletno
+rast plač previsoka (tudi slovensko); posebna izplačila (13. in 14. plača) so upoštevana le, kjer jih MISSOC navaja
 (Avstrija); za Litvo in Poljsko MISSOC navaja le zakonski večkratnik nacionalne povprečne plače, ki ni Eurostatova;
 veja, ki je MISSOC ne omeni, je »ni navedeno«, ne »neomejeno«; branje besedila je naše. Lasten sklep: ZIURS bi
 uvedel mejo, ki je glede na plače višja od večine evropskih, a za razliko od šestih članic z mejo omeji tudi

@@ -119,8 +119,8 @@ Za kapico govorita dva argumenta:
 
 Zgornjo mejo prispevkov ima v neki obliki 18 od 27 članic EU, Slovenija je med devetimi brez nje (naša
 razvrstitev). Proti govori, da je odziv domačih strokovnjakov majhen in da kapica ni omejena na prišleke;
-kapica bi bila tudi višja od večine evropskih mej glede na povprečno plačo (2,31-kratnik, mediana 18 držav
-1,96) in bi za razliko od šestih članic z mejo omejila tudi zdravstveni prispevek
+kapica bi bila tudi višja od večine evropskih mej glede na povprečno plačo (po Eurostatovi meri 2,31-kratnik,
+mediana 18 držav 1,96) in bi za razliko od šestih članic z mejo omejila tudi zdravstveni prispevek
 ([`../evidence/cap-study.md`](../evidence/cap-study.md)).
 
 ## Kdo pridobi
