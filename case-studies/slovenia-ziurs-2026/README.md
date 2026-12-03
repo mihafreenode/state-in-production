@@ -73,7 +73,7 @@ politične odločitve. Celotna naloga je shranjena dobesedno:
 | [Odvisnosti med ukrepi](evidence/dependencies.md) | 63 členov tvori 11 sklopov s pravnimi odvisnostmi; med sklopi le skupne blagajne in cilji; graf odvisnosti |
 | [Razvojna izhodišča (UMAR)](evidence/development-baseline.md) | ključni strukturni izzivi po Poročilu o razvoju 2026 in kje so ukrepi ZIURS v smeri UMAR-jevih priporočil in kje ne |
 | [ZIURS in koalicijska pogodba](evidence/coalition-agreement.md) | od 13 skupin ukrepov so štiri v pogodbi izrecno, štiri kot smer, pet jih ni; strankarski programi vsebujejo dve od manjkajočih (DDV na živila, ZGos-1) in podrobnejše parametre več zajetih; 119.a ZDR-1, regresni zahtevki in DDV na energente nimajo programskega vira |
-| [Porazdelitev učinkov](evidence/distribution.md) | scenarija za nižji DDV na hrano in energente: v evrih več za premožnejše, glede na porabo več za revnejše; popoln prenos v cene je referenčna predpostavka, tuji dokazi so neenotni (Hrvaška 2022, IMF, Nemčija 2020) |
+| [Porazdelitev učinkov](evidence/distribution.md) | scenarija za nižji DDV na hrano in energente: v evrih več za premožnejše, glede na porabo več za revnejše; popoln prenos v cene je referenčna predpostavka, tuji dokazi so neenotni (Hrvaška 2022, IMF, Nemčija 2020); stopnje DDV na živila pri sosedah (TEDB) |
 | [Časovnica postopka](evidence/timeline.md) | od vložitve do sprejetja 31 dni, od splošne razprave do sprejetja 12; seja ESS 17. 4. brez razprave (obe strani); skupna seja komisij DS 7. 5. odpovedana zaradi seje odbora DZ; časovne omejitve na seji odbora; Državni svet veta ni sprejel (14 : 21); Ustavno sodišče je odpravilo sklep o nedopustnosti referenduma; referendum 6. 12. 2026; med 28 interventnimi zakoni mandatov VI–X edini sprejeti poslanski, edini po rednem postopku in edini z zabeleženo fazo referenduma |
 | [Pripombe ZZZS in Sveta ZPIZ](evidence/participants-objections.md) | upoštevana sta dva predloga ZZZS (ustavitev pokojnine ob daljši bolniški, podatki ZPIZ delodajalcu); ZZZS je po amandmaju o dolgotrajni oskrbi opozoril na izpad, ki ga ocenjuje na 74 milijonov evrov letno, decembra pa po poročanju MMC skupni izpad v blagajni za DO na 98 milijonov, kratkoročno pokrit s presežkom; trajnega vira ni; vsi trije ukrepi, ki jim je nasprotoval Svet ZPIZ, so v zakonu |
 | [Amandmaji v odboru, strojno](evidence/amendment-provenance.md) | 92 amandmajev, vloženih 6. in 7. maja 2026 |
@@ -81,7 +81,7 @@ politične odločitve. Celotna naloga je shranjena dobesedno:
 | [Domači precedens za 119.a člen ZDR-1](evidence/zujf-precedent.md) | ZUJF (2012) in ZUPPJS17 (2016) sta pogodbo ob izpolnitvi pogojev za pokojnino prav tako končala po zakonu, a z izrecno odpravnino; odločba U-I-146/12 (6 : 3) in ločena mnenja |
 | [Mednarodne ocene](evidence/international-assessments.md) | OECD, Evropska komisija, IMF, Banka Slovenije in ministrstvo za finance o fiskalnih tveganjih; Komisija ZIURS ocenjuje na okoli 1,2 % BDP; javne ocene IMF po ZIURS iskanje ni našlo |
 | Gradivo kampanj: [zagovorniki](evidence/supporters-material.md), [nasprotniki](evidence/opponents-material.md), [referendumski klepeti](evidence/campaign-chats.md), [primerjava](evidence/campaign-claims.md) | trditve obeh strani, preverjene po istih pravilih: 184 vrstic zagovornikov, 380 nasprotnikov, 880 iz klepetov |
-| [Zbrani viri](sources/README.md) | 334 virov (146 javnih), med njimi celoten zakonodajni spis Državnega zbora, sejna zapisa odbora in seje DZ ter zakoni, ki jih ZIURS spreminja |
+| [Zbrani viri](sources/README.md) | 335 virov (147 javnih), med njimi celoten zakonodajni spis Državnega zbora, sejna zapisa odbora in seje DZ ter zakoni, ki jih ZIURS spreminja |
 
 Popis pove, kaj v zakonu piše. Učinke ocenjujejo ločeni dokumenti; vsak navede, na čem temelji in česa ne ve.
 
@@ -109,6 +109,6 @@ voters and for future governments. Ten starting hypotheses are tested, not assum
 (the first three by Codex and Gemini, the fourth to sixth by Codex only, each with a response table). A report, an executive summary, an essay, a
 change manifest of all 63 articles, a dependency analysis, fiscal estimates, a study of the
 contribution cap, a hypothesis review and claim-by-claim checks of both referendum campaigns
-are published; 334 sources are captured. None of it is legal advice, and no lawyer or
+are published; 335 sources are captured. None of it is legal advice, and no lawyer or
 economist has reviewed it. The referendum is on 6 December 2026; its result is not yet
 included.
