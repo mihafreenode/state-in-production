@@ -1,0 +1,43 @@
+{
+  "details" : {
+    "label" : "tedb.lbl.taxform.ssc_employees.rateAmountContribution.general.rateAmountSscEmployees.title",
+    "values" : [ {
+      "label" : "tedb.lbl.taxform.ssc_employees.rateAmountContribution.general.rateAmountSscEmployees.rate",
+      "value" : "8.78 %"
+    }, {
+      "label" : "tedb.lbl.taxform.ssc_employees.rateAmountContribution.general.rateAmountSscEmployees.amount",
+      "value" : null
+    } ]
+  },
+  "contributions" : {
+    "label" : "tedb.lbl.taxform.ssc_employees.rateAmountContribution.general.cappedContribution.tilte",
+    "type" : null,
+    "footnoteIdList" : null,
+    "value" : [ {
+      "isSubElement" : null,
+      "isCrossed" : true,
+      "value" : "No cap"
+    }, {
+      "isSubElement" : null,
+      "isCrossed" : true,
+      "value" : "Cap in % of the tax base :"
+    }, {
+      "isSubElement" : null,
+      "isCrossed" : false,
+      "value" : "Cap in monetary units :"
+    }, {
+      "isSubElement" : false,
+      "isCrossed" : false,
+      "value" : "2 111.64 EUR"
+    }, {
+      "isSubElement" : null,
+      "isCrossed" : true,
+      "value" : "Multiple caps :"
+    } ],
+    "activeValues" : null
+  },
+  "footnotes" : [ {
+    "footnoteId" : -1,
+    "value" : "<p>The persons born after 31 December 1959 pay 6.58% pension contribution rate to the State Social Insurance Fund and 2.2% contribution rate for supplementary compulsory pension insurance.</p><p>The lowest minimum insurance threshold for the SSCs is EUR 550.66. The maximum insurance threshold on which SSCs are levied is EUR 2111.64 per month. The minimum insurance thresholds for the SSCs are set at a monthly base and are differentiated by occupational groups and type of economic activity.</p>"
+  } ]
+}

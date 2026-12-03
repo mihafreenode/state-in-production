@@ -1,0 +1,13 @@
+{
+  "comments" : [ {
+    "label" : null,
+    "type" : "PREPARED",
+    "footnoteIdList" : null,
+    "value" : [ {
+      "isSubElement" : null,
+      "isCrossed" : false,
+      "value" : "<p>The tax rate for work insurance contribution is 2.25%.</p>"
+    } ],
+    "activeValues" : null
+  } ]
+}

@@ -1,0 +1,36 @@
+{
+  "details" : {
+    "label" : "tedb.lbl.taxform.ssc_employees.rateAmountContribution.general.rateAmountSscEmployees.title",
+    "values" : [ {
+      "label" : "tedb.lbl.taxform.ssc_employees.rateAmountContribution.general.rateAmountSscEmployees.rate",
+      "value" : "10 %"
+    }, {
+      "label" : "tedb.lbl.taxform.ssc_employees.rateAmountContribution.general.rateAmountSscEmployees.amount",
+      "value" : null
+    } ]
+  },
+  "contributions" : {
+    "label" : "tedb.lbl.taxform.ssc_employees.rateAmountContribution.general.cappedContribution.tilte",
+    "type" : null,
+    "footnoteIdList" : null,
+    "value" : [ {
+      "isSubElement" : null,
+      "isCrossed" : false,
+      "value" : "No cap"
+    }, {
+      "isSubElement" : null,
+      "isCrossed" : true,
+      "value" : "Cap in % of the tax base :"
+    }, {
+      "isSubElement" : null,
+      "isCrossed" : true,
+      "value" : "Cap in monetary units :"
+    }, {
+      "isSubElement" : null,
+      "isCrossed" : true,
+      "value" : "Multiple caps :"
+    } ],
+    "activeValues" : null
+  },
+  "footnotes" : [ ]
+}
