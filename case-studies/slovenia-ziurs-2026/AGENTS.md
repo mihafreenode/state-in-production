@@ -65,7 +65,7 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
 
 ## Status, 30 November 2026
 
-- 337 sources captured (3 December 2026; 285 on 30 November) (127 at the first layer; 148 public): the complete National Assembly file (EPA 15-X), Official Gazette
+- 340 sources captured (3 December 2026; 285 on 30 November) (127 at the first layer; 151 public): the complete National Assembly file (EPA 15-X), Official Gazette
   items (including the official consolidated ZPIZ-2 and ZPIZ-2O), the Constitutional Court decision, Fiscal Council analyses. `sources/README.md`
   lists what is still missing.
 - The adopted text is indexed article by article in `evidence/`. Its README lists five
@@ -239,7 +239,9 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   Campaign claims on Croatia's 2022 cut and foreign pass-through were then re-checked against the Croatian
   survey, the IMF and CESifo papers (both sides by the same rules; `evidence/campaign-claims.md`).
   A Delo column by Peter Glavič was added with Eurostat's tax-to-GDP data; its 6 claims are in
-  `evidence/commentary-claims.csv`.
+  `evidence/commentary-claims.csv`. OECD 2025 contribution schedules then settled how many EU members cap
+  contributions (`analysis/eu-ssc-ceilings.mjs`: 14 of the 22 covered, 8 without, Slovenia among them; BG, CY,
+  HR, MT, RO not covered); claims about the count were recoded on both sides (`evidence/cap-study.md`).
 - semantic-core re-pinned to 655e82e (PR #3) on 1 December 2026. `P-PRAG-SPREMENJEN` in
   `model/participants-inquiry.json` is now an analyst conclusion (`analyses`, answer qualified
   `ANALYST_INFERENCE`), corrected to say the two thresholds govern different payments;
