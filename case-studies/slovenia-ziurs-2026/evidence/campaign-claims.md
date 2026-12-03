@@ -24,9 +24,12 @@ same rules after the Croatian, IMF, CESifo and TEDB sources were captured: the o
 are mostly partly supported, where they drop that a third of traders reported a full cut; the supporters'
 "about 70 % in Germany" is partly supported; "about 5 % in all four neighbours" is partly supported. In the
 National Assembly debate of 2 December 2026 ([`dz-debate.md`](dz-debate.md)), 309 claims were checked: two
-by the act's supporters and two by its opponents are contradicted, and the pattern is the same.
+by the act's supporters and two by its opponents are contradicted, and the pattern is the same. In MMC's
+live summary of the closing TV debate of 3 December 2026, 41 claims were checked: two by supporters are
+contradicted (that the Government can extend the energy VAT cut at any time, and that the budget hole is a
+lie), none by opponents.
 
-Stanje: 2. 12. 2026, dopolnjeno 3. 12. 2026 (ponovna presoja prenosa DDV in sosed, razprava v DZ). Presoje so lastne analitične presoje raziskave, ne ugotovitve organa.
+Stanje: 2. 12. 2026, dopolnjeno 3. 12. 2026 (ponovna presoja prenosa DDV in sosed, razprava v DZ, sklepno soočenje). Presoje so lastne analitične presoje raziskave, ne ugotovitve organa.
 
 ## Pravila, ki veljajo za obe strani
 
@@ -97,3 +100,17 @@ Na 32. izredni seji DZ so poslanci in predstavniki Vlade štiri dni pred referen
 ([`dz-debate.md`](dz-debate.md)). Po istih pravilih je presojenih 309 trditev (vrstice `dz-2026-12-02`); v
 nasprotju z registrom sta dve trditvi koalicije in Vlade ter dve opozicije, med njimi spet »nujni postopek«.
 Vzorec je enak kot v kampanji.
+
+## Sklepno soočenje na TV Slovenija 3. 12. 2026 (dopolnitev 3. 12. 2026)
+
+MMC RTV SLO je med sklepnim soočenjem sproti objavljal povzetek izjav z navedki (`news-rtv-802191-sklepno-soocenje`,
+zasebni korpus; zajeto po zadnji spremembi ob 21.00; povzetek novinarja, ne dobesedni zapis; oddaje nismo
+pregledali). Strani sta kot ju je razporedila RTV: 8 zagovornikov in 9 nasprotnikov s povzetimi izjavami. Po istih
+pravilih je presojenih 41 trditev ([`tv-debate-claims.csv`](tv-debate-claims.csv), vrstice
+`soocenje-2026-12-03`): zagovorniki 21 (4 podprte, 10 deloma, 5 ni obravnavano, 2 v nasprotju), nasprotniki 20
+(7 podprtih, 8 deloma, 5 ni obravnavano, nobena v nasprotju). V nasprotju sta trditvi Marka Lotriča, da lahko
+vlada znižanje DDV na energijo »v vsakem trenutku« podaljša (40. člen dovoljuje enkratno obdobje največ devetih
+mesecev), in da je »laž«, da bo zakon skopal luknjo v proračunu (izpad izkazujejo vse ocene, tudi ministrstva za
+finance nove vlade, 647 mio EUR). Trditev, da 93 % samostojnih podjetnikov od zakona ne bi imelo nič, je »ni
+obravnavano«: register nima porazdelitve koristi med njimi, upravičenost pa je ne meri. Vzorec je enak kot v
+kampanji; število trditev v nasprotju v enem povzetku ne meri poštenosti strani.

@@ -10,7 +10,9 @@
  * referendum chats; its column side is ZA or PROTI, read from each organiser's own answers). The
  * chats are counted per organiser and in a separate total, "klepeti", next to each side's "all". The
  * claims made in the National Assembly debate of 2 December 2026 (evidence/dz-debate-claims.csv, side ZA
- * for the coalition and the Government, PROTI for the opposition) are counted in a total "dz-2026-12-02". Text
+ * for the coalition and the Government, PROTI for the opposition) are counted in a total "dz-2026-12-02", and
+ * those reported from the closing TV debate of 3 December 2026 (evidence/tv-debate-claims.csv, MMC's live
+ * summary, side as RTV seated the guests) in a total "soocenje-2026-12-03". Text
  * repeated on several pages is recorded under each source, so the rows count claim records, not
  * distinct claims; the side totals are therefore not a measure of how many distinct claims each side
  * made, and the shares depend on what each side chose to publish.
@@ -33,7 +35,7 @@ for (const [side, file] of SIDES) {
   for (const s of [...new Set(rows.map((r) => r.source_id))]) line(s, (r) => r.source_id === s);
   line("all", () => true);
 }
-for (const [file, total, perSource] of [["evidence/campaign-chats-claims.csv", "klepeti", true], ["evidence/dz-debate-claims.csv", "dz-2026-12-02", false]]) {
+for (const [file, total, perSource] of [["evidence/campaign-chats-claims.csv", "klepeti", true], ["evidence/dz-debate-claims.csv", "dz-2026-12-02", false], ["evidence/tv-debate-claims.csv", "soocenje-2026-12-03", false]]) {
   const sided = parseCsv(readFileSync(file, "utf8"));
   const unknown = sided.filter((r) => !VERDICTS.includes(r.verdict) || !["ZA", "PROTI"].includes(r.side));
   if (unknown.length) throw new Error(`${file}: ${unknown.length} rows with an unknown verdict or side`);
