@@ -43,8 +43,8 @@ What the research finds:
 - **The cap.** It sits between the 90th and 99th percentile of pay for typical engineers and
   developers, and below the median for chief executives. By our classification 18 of the 27 EU members
   cap contributions in some form and 9, Slovenia among them, do not; the ZIURS cap would be 2.31 times
-  the average wage on Eurostat's common measure (about three times the SURS mean), above 10 of the 18 main
-  ceilings, and unlike six of those members it would also cap
+  the average wage on Eurostat's common measure (about three times the SURS mean), above 10 of the 16 main
+  ceilings on that measure (median 1.84), and unlike six capping members it would also cap
   health contributions.
 - **Pace of procedure.** The procedure was closer in length to urgent-procedure bills than to regular ones
   (small sample). Only Government bills must include an impact assessment and an account of public
@@ -368,7 +368,8 @@ se letno usklajuje z rastjo plač, kapica v ZIURS pa je nominalna (navedbe predl
 Po podatkih OECD za leto 2025 (22 članic EU) ter TEDB in nacionalnih virih za leto 2026 (Bolgarija, Ciper,
 Hrvaška, Malta, Romunija) ima zgornjo mejo vsaj enega prispevka ali padajočo stopnjo 18 od 27 članic EU,
 9 pa nobene, med njimi Slovenija; razvrstitev je naša. Po tabelah MISSOC (2026) jih šest od 18 zdravstvenega
-zavarovanja ne omeji, glavna meja pa je od 0,88- do 8,3-kratnik povprečne plače (mediana 1,96); kapica ZIURS bi
+zavarovanja ne omeji, glavna meja 16 držav pa je od 0,64- do 8,3-kratnik Eurostatove povprečne plače (mediana
+1,84; Litva in Poljska le kot zakonski večkratnik); kapica ZIURS bi
 bila 2,31-kratnik po isti Eurostatovi meri (glede na povprečno plačo SURS okoli 3-kratnik) in bi omejila tudi
 zdravstveni prispevek. Slovenska povprečna stopnja prispevkov
 delojemalca pri povprečni plači (24,1 %) je med 22 članicami EU, ki jih zajema OECD, najvišja, stopnja
@@ -542,7 +543,7 @@ paket. Ta raziskava jih uporablja za način sprejemanja, ne za vsebino ukrepov.
 - noben model Fiskalnega sveta ne pokaže samofinanciranja, dolg naraste (rezultat modelov);
 - razbremenitev ni financirana tako, kot priporoča UMAR (strokovna ocena UMAR);
 - tipični razvojni inženirji so pod pragom kapice (podatki SURS);
-- kapica ZIURS bi bila po Eurostatovi meri 2,31-kratnik povprečne plače, višja od 10 od 18 glavnih mej v EU, in bi za razliko
+- kapica ZIURS bi bila po Eurostatovi meri 2,31-kratnik povprečne plače, višja od 10 od 16 glavnih mej v EU, ki jih je mogoče primerjati z isto mero, in bi za razliko
   od šestih članic z mejo omejila tudi zdravstveni prispevek (naša primerjava, tabele MISSOC);
 - sindikati, ZZZS, Svet ZPIZ, Vlada in ZPS so opozorili na tveganja. Od petih izsledenih pripomb ZPS so
   bile tri upoštevane, ena delno, ena ne; ZZZS je bil upoštevan pri dveh predlogih; večina ugovorov

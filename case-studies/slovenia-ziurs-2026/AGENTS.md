@@ -245,7 +245,8 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   27 cap at least one contribution in some form, 9 do not (a 'full ceiling' sub-count was withdrawn after review v7); claims about the count were recoded on both sides (`evidence/cap-study.md`).
   The Commission's MISSOC tables (January 2026, read with the new `../../tools/xlsx.mjs`) then gave the capped
   branches and each ceiling against Eurostat's 2025 average wage (`analysis/eu-ssc-branches.mjs`): six of the 18
-  leave health uncapped; main ceilings 0.88 to 8.3 times Eurostat's average wage, median 1.96; the ZIURS cap 2.31 on that measure
+  leave health uncapped; main ceilings 0.64 to 8.3 times Eurostat's average wage, median 1.84 for the 16 on that measure (corrected
+  after review v7); the ZIURS cap 2.31 on that measure
   (about 3 against the SURS mean).
   An MMC report on the National Assembly's 32nd extraordinary session (2 December 2026: a recommendation on
   communication ethics, adopted 57 to 0, and a debate on ZIURS) led to the session transcript; its 309 factual

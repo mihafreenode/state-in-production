@@ -36,10 +36,12 @@ members have a ceiling on at least one contribution or a rate that falls at high
 Slovenia among them. Claims of "at least 17" or "18 of 27" match this count; "19 of 27" does not, by one
 country. The Commission's MISSOC tables (January 2026) confirm the same 18 and show which branches are capped:
 six of the 18 leave health insurance uncapped (Croatia, Czechia, France, Lithuania, Poland, Slovakia), Sweden
-caps only the employee pension contribution, and the main ceiling ranges from 0.88 times the 2025 average wage
-(Malta) to 8.3 times (Slovakia), with a median of 1.96. On the same Eurostat measure of the average wage the
-ZIURS cap would be 2.31 times Slovenia's, above 10 of the 18 main ceilings, and unlike those six it would cap
-health contributions too. Against the SURS mean gross wage the cap is about three times the average, so the
+caps only the employee pension contribution, and Spain funds health care from taxes. On Eurostat's 2025 average
+wage the main ceiling of 16 members ranges from 0.64 times (the Netherlands' national insurance base) to 8.3
+times (Slovakia), with a median of 1.84; Lithuania and Poland state theirs only as statutory multiples of a
+national average wage (5 and 2.5) and are shown apart. On the same measure the ZIURS cap would be 2.31 times
+Slovenia's average wage, above 10 of those 16 ceilings, and unlike the six members above it would cap health
+contributions too. Against the SURS mean gross wage the cap is about three times the average, so the
 ratios compare countries only on one common measure; they also run high by about a year's wage growth,
 because the ceilings are for 2026 and the wages for 2025. Slovenia's
 average employee contribution rate at the average wage (24.1 %) is the highest among the 22 OECD members of
@@ -247,7 +249,10 @@ leta 2025 (Eurostat, `eurostat-earn-nt-net-grs-aw100-2025`, samska oseba brez ot
   Grčija, Španija, Latvija (nad mejo se plača solidarnostni davek), Malta (stalen najvišji prispevek),
   Luksemburg (razen prispevka za dolgotrajno oskrbo) in Ciper (prispevki službi za socialno zavarovanje; za druge
   MISSOC v tej vrstici ne pove); Nemčija ima dve meji, za pokojninsko in brezposelno zavarovanje ter nižjo za
-  zdravstveno in oskrbo; na Nizozemskem sta omejena prispevka za nacionalna zavarovanja in za zavarovanja zaposlenih.
+  zdravstveno in oskrbo; na Nizozemskem sta omejena prispevka za nacionalna zavarovanja (starost, preživeli,
+  dolgotrajna oskrba) in za zavarovanja zaposlenih (brezposelnost, invalidnost, bolezen). V Španiji se zdravstveno
+  varstvo financira iz splošnih davkov, zato zdravstvenega prispevka ni; splošna najvišja osnova velja za vse
+  kontingence, z ločenima osnovama za brezposelnost in nezgode pri delu.
 - Le del prispevkov omejijo: Hrvaška (pokojninsko, zdravstveno ne), Češka (pokojninsko, bolniško in brezposelno,
   zdravstveno ne), Litva (socialno zavarovanje, zdravstveno ne), Slovaška (razen zdravstvenega in nesreč pri
   delu), Poljska (pokojninsko in invalidsko; zdravstveno, bolniško, nesreče in brezposelnost ne), Francija (del
@@ -255,11 +260,16 @@ leta 2025 (Eurostat, `eurostat-earn-nt-net-grs-aw100-2025`, samska oseba brez ot
   brezposelno »no ceiling«) in Švedska (le 7-odstotni pokojninski prispevek delojemalca; prispevki delodajalca ne).
   Šest od 18 izrecno pusti zdravstveno zavarovanje neomejeno (Hrvaška, Češka, Francija, Litva, Poljska,
   Slovaška).
-- Glavna meja (pokojninska, kjer jih je več) znaša od 0,88-kratnika (Malta) do 8,3-kratnika (Slovaška) letne
-  povprečne plače, mediana 18 držav je 1,96. Kapica ZIURS (7.500 EUR na mesec) je po isti meri 2,31-kratnik slovenske
-  povprečne plače; 10 od 18 glavnih mej je nižjih. Nizke so meje v Franciji (1,08, le del stopnje), na Švedskem
-  (1,24, le prispevek delojemalca), na Nizozemskem (1,31), v Bolgariji (1,36), Avstriji (1,55), Nemčiji in
-  Španiji (1,75); visoke na Hrvaškem (5,83), v Litvi (5, zakonski večkratnik) in na Slovaškem.
+- Glavna meja (pokojninska, kjer jih je več) znaša pri 16 državah, kjer jo je mogoče deliti z isto Eurostatovo
+  plačo, od 0,64-kratnika (Nizozemska, osnova nacionalnih zavarovanj) do 8,3-kratnika (Slovaška) letne povprečne
+  plače, mediana 16 držav je 1,84. Litva (5) in Poljska (2,5) navajata mejo le kot zakonski večkratnik nacionalne
+  povprečne plače, zato sta prikazani posebej in nista v mediani. Kapica ZIURS (7.500 EUR na mesec) je po isti
+  meri 2,31-kratnik slovenske povprečne plače; 10 od 16 glavnih mej je nižjih. Nizke so meje na Nizozemskem
+  (0,64), na Malti (0,88), v Franciji (1,08, le del stopnje), na Švedskem (1,24, le prispevek delojemalca), v
+  Bolgariji (1,36), Avstriji (1,55), Nemčiji in
+  Španiji (1,75); visoke na Hrvaškem (5,83) in na Slovaškem (8,3). (Popravljeno po neodvisnem pregledu v7, Codex N2
+  in N3: prej je bila kot glavna nizozemska meja izbrana meja zavarovanj zaposlenih, 1,31, mediana pa je zajela
+  tudi zakonska večkratnika in znašala 1,96 za 18 držav.)
 
 Omejitve te primerjave: razmerja uporabljajo Eurostatovo povprečno bruto plačo samske osebe (za Slovenijo 38.964
 EUR na leto, 3.247 EUR na mesec) za vse države enako; glede na povprečno mesečno bruto plačo SURS (2.519 EUR,
@@ -270,7 +280,8 @@ rast plač previsoka (tudi slovensko); posebna izplačila (13. in 14. plača) so
 (Avstrija); za Litvo in Poljsko MISSOC navaja le zakonski večkratnik nacionalne povprečne plače, ki ni Eurostatova;
 veja, ki je MISSOC ne omeni, je »ni navedeno«, ne »neomejeno«; branje besedila je naše. Lasten sklep: ZIURS bi
 uvedel mejo, ki je glede na plače višja od večine evropskih, a za razliko od šestih članic z mejo omeji tudi
-zdravstveni prispevek, kot to storijo Avstrija, Nemčija (z nižjo mejo), Luksemburg, Španija in Grčija.
+zdravstveni prispevek, kot to storijo Avstrija, Nemčija (z nižjo mejo), Luksemburg in Grčija (Španija
+zdravstvenega prispevka nima; popravljeno po pregledu v7, Codex N4).
 
 Povprečni stopnji prispevkov pri povprečni plači (samska oseba brez otrok, % bruto plače, le članice OECD): v
 Sloveniji 24,1 % za delojemalca (z zdravstvenim pavšalom) in 16,6 % za delodajalca; neutežena povprečja 22
