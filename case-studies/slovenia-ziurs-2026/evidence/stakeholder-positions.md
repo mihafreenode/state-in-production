@@ -54,7 +54,7 @@ rather than cap contributions; Slovenia's total taxes and contributions are belo
 Eurostat (39.1 % against 40.7 % of GDP in 2025), as he says, though his own figures differ. This is not a
 survey of the profession.
 
-Stanje: 30. 11. 2026, dopolnjeno 2. in 3. 12. 2026 (komentar na LinkedInu, kolumna v Delu, ekonomista o DDV, pravnik o pokojninskih ukrepih, izjave politikov in sindikatov po STA). Register je [`stakeholder-positions.csv`](stakeholder-positions.csv), ena
+Stanje: 30. 11. 2026, dopolnjeno 2. in 3. 12. 2026 (komentar na LinkedInu, kolumna v Delu, ekonomista o DDV, pravnik o pokojninskih ukrepih, izjave politikov in sindikatov po STA, soočenje v Delu). Register je [`stakeholder-positions.csv`](stakeholder-positions.csv), ena
 vrstica na par dokument–ukrep, z lokatorjem in oznako, ali so številke in navedki preverjeni ob
 sliki strani (64 od 67 vrstic). Viri so priloge spisa EPA 15-X in gradiva Državnega sveta. Večina
 jih je v zasebnem korpusu, ker pravica do objave ni ugotovljena (`sources/rights.csv`). Register
@@ -322,3 +322,10 @@ noben sindikat: po poročilu odbora so na njej sodelovali predstavniki štirih s
 ([`timeline.md`](timeline.md)); da je bila razprava poslancev »prepovedana«, je »deloma« (časovno omejena).
 Delež 4,5 % BDP, pripisan Fiskalnemu svetu, je napoved Evropske komisije; nobena zajeta ocena Fiskalnega sveta
 ga ne navaja, zato je pripis »ni obravnavano«.
+
+Delo je istega dne objavil videosoočenje Martine Vuk (KSJS) in Miroslava Smrekarja (ZDS)
+(`news-delo-2026-12-03-vuk-smrekar-soocenje`, zasebni korpus). Brez naročnine sta dostopna le uvod in napis pod
+fotografijo; posnetka in preostalega besedila nismo pregledali. Dve dejanski trditvi iz napisa sta v
+[`commentary-claims.csv`](commentary-claims.csv): okoli 13.000 ljudi nad pragom kapice je »podprto«; da ima dve
+tretjini zaposlenih manj kot 2.600 EUR bruto, register ne more presoditi (mediana po SURS 2.139 EUR, zgornji
+kvartil 2.998 EUR), zato »ni obravnavano«.
