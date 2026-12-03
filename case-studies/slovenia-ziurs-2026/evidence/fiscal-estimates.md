@@ -269,6 +269,25 @@ Lastni sklepi:
   predlagateljev. Z 0,8 % BDP je znotraj razpona Komisije za leto 2026 (0,5–1,0 % BDP) in nižja od
   jesenske ocene Komisije za leto 2027 (okoli 1,2 % BDP); metode se razlikujejo. Razlike po ukrepih so v tabeli; največji sta pri kapici in DDV na energente. Viri razlik niso pojasnjeni.
 
+## ZPIZ o učinku na pokojninsko blagajno (navedbe v MMC, 3. 12. 2026)
+
+MMC RTV SLO je objavil izračune ZPIZ (`news-rtv-801963-upokojevanje`, zasebni korpus; navedbe ZPIZ, kot jih
+poroča članek, ne zajet dokument ZPIZ):
+- polna pokojnina ob delu: 60, 120, 180 ali 240 mio EUR več odhodkov letno, če ostane zaposlenih in prejema
+  polno pokojnino 25, 50, 75 ali 100 % upravičencev; del bi pokrili prispevki tistih, ki ostanejo (članek:
+  50 do 100 mio EUR);
+- znižana osnova za samozaposlene in kmete: 45, 90, 135 ali 180 mio EUR manj prispevkov pri 25 do 100 %
+  upravičencev;
+- kapica: 150 mio EUR letno izpada za pokojninsko blagajno;
+- oktobra 2026 je bilo 22.895 prejemnikov dela starostne pokojnine in 6.662 prejemnikov delne pokojnine.
+
+Lasten sklep: ZPIZ ocenjuje le pokojninsko blagajno, ocene v tabeli zgoraj pa veljajo za vse prispevke
+oziroma vse javne finance, zato niso neposredno primerljive. Največji scenarij ZPIZ za polno pokojnino ob
+delu (240 mio EUR) je blizu ocene Fiskalnega sveta (257 mio EUR, ki jo svet sam opiše kot skoraj enako
+oceni ZPIZ); za znižano osnovo je največji scenarij ZPIZ (180 mio EUR za pokojninsko blagajno) višji od ocene
+Fiskalnega sveta za vse prispevke (132 mio EUR za okoli 26 tisoč oseb), kar je odvisno od deleža
+upravičencev, ki ga scenarij predpostavi. Razlik ne usklajujemo.
+
 ## Česar nobena ocena ne zajame
 
 - prihranka države kot delodajalca pri kapici;

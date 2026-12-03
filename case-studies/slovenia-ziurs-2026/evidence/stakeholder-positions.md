@@ -22,7 +22,7 @@ That reflects who filed documents, not the distribution of support: the main
 employer organisations (GZS, ZDS, OZS) and the proposers' referendum material are not in the
 register (their own campaign material, three economists' views and a selection from the RTV referendum
 archive are summarised at the end; so is a consultant's LinkedIn analysis, whose factual claims are
-checked in `commentary-claims.csv`: of 28 rows 7 are supported, 12 partly, 4 contradicted and 5 not
+checked in `commentary-claims.csv`: of 28 rows 7 are supported, 13 partly, 4 contradicted and 4 not
 addressed, and its poverty and inequality projections give no method). The exception is the National Council's employers' group, which supports the act as a
 whole. Of the specific changes the groups asked for before adoption, only the doctors' organisations'
 request to extend the 2025 health reform's deadlines reached the act, through the proposers' own
@@ -227,6 +227,15 @@ organizatorjev, ki so v registru že iz njihovih lastnih gradiv, ali o volilnih 
   kot jih poroča MMC. Skupaj z Mastnom (zgoraj) se trije ekonomisti strinjajo, da je obremenitev dela
   previsoka, in nobeden ne podpira zakona v sprejeti obliki brez pridržka: dva bi spremenila kapico (nižji
   prag), dva odsvetujeta nižji DDV na hrano. To ni pregled stroke.
+- **Pravnik o pokojninskih ukrepih.** Grega Strban (predstojnik Katedre za delovno in socialno pravo na
+  Pravni fakulteti v Ljubljani, po navedbi članka) za MMC (`news-rtv-801963-upokojevanje`, 3. 12. 2026):
+  polna pokojnina ob nezmanjšani ekonomski aktivnosti je »nesistemski ukrep«, v nasprotju z načeli
+  obveznega pokojninskega zavarovanja; najbolj bi koristila delodajalcem in samozaposlenim, v škodo mlajših;
+  za samozaposlene bi lahko pomenila nedovoljeno državno pomoč; cilja polne pokojnine ob delu in prenehanja
+  pogodbe po samem zakonu si »vsaj delno nasprotujeta«; kapica je v korist višjih dohodkov in zasebnih
+  zavarovalnic ter v škodo vertikalne solidarnosti, kar lahko vpliva na najnižjo in zagotovljeno pokojnino;
+  spremembe potrebujejo dovolj dolgo prehodno obdobje. Strokovno mnenje, kot ga poroča MMC. (Strban je
+  soavtor članka o »prisilni upokojitvi«, ki ga navaja odločba U-I-16/21, op. 10.)
 - **Davčni svetovalec o normirancih.** Ivan Kranjec (CMS Slovenija) ocenjuje ureditev za normirance kot
   »objektivno ugodnejšo« od veljavne; takojšen prihranek naj bi imeli polni normiranci nad 60.000 EUR in
   popoldanski nad 12.500 EUR prihodkov (`news-rtv-801019-normiranci`; strokovno mnenje). Pragovi in
@@ -245,7 +254,7 @@ Dokumenta ni mogoče prenesti; zajet je kot posnetki zaslona objave in vseh 13 s
 združeni v PDF (besedilna plast je OCR, izpeljava). Navedki so preverjeni ob posnetkih.
 
 Dejanske trditve so presojene po pravilih iz [`campaign-claims.md`](campaign-claims.md) in zapisane v
-[`commentary-claims.csv`](commentary-claims.csv) (28 vrstic: 7 podprtih, 12 deloma, 4 v nasprotju, 5 ni
+[`commentary-claims.csv`](commentary-claims.csv) (28 vrstic: 7 podprtih, 13 deloma, 4 v nasprotju, 4 ni
 obravnavanih). Ločeno od kampanj, ker avtor ni organizator kampanje.
 - **V nasprotju:** upokojenci naj bi plačevali 2 % prispevka za dolgotrajno oskrbo (plačevali so 1 %);
   oprostitev upokojencev naj bi stala 200–250 mio EUR (ocene so 65–81 mio EUR, prispevek od pokojnin je
