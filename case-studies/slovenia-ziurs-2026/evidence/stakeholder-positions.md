@@ -24,7 +24,9 @@ register (their own campaign material, four economists' views, a labour-law scho
 archive are summarised at the end; so is a consultant's LinkedIn analysis, whose factual claims are
 checked in `commentary-claims.csv`: of 28 rows 6 are supported, 14 partly, 4 contradicted and 4 not
 addressed, and its poverty and inequality projections give no method; a Delo column by Peter Glavič is
-checked the same way, 6 rows). The exception is the National Council's employers' group, which supports the act as a
+checked the same way, 6 rows, as are 13 claims from an STA report of 3 December 2026 quoting the prime
+minister, the opposition and unions: one former union leader's claim that no union was invited to the
+committee session is contradicted by the committee's report). The exception is the National Council's employers' group, which supports the act as a
 whole. Of the specific changes the groups asked for before adoption, only the doctors' organisations'
 request to extend the 2025 health reform's deadlines reached the act, through the proposers' own
 amendments, which do not cite them (traced 1 December 2026).
@@ -52,7 +54,7 @@ rather than cap contributions; Slovenia's total taxes and contributions are belo
 Eurostat (39.1 % against 40.7 % of GDP in 2025), as he says, though his own figures differ. This is not a
 survey of the profession.
 
-Stanje: 30. 11. 2026, dopolnjeno 2. in 3. 12. 2026 (komentar na LinkedInu, kolumna v Delu, ekonomista o DDV, pravnik o pokojninskih ukrepih). Register je [`stakeholder-positions.csv`](stakeholder-positions.csv), ena
+Stanje: 30. 11. 2026, dopolnjeno 2. in 3. 12. 2026 (komentar na LinkedInu, kolumna v Delu, ekonomista o DDV, pravnik o pokojninskih ukrepih, izjave politikov in sindikatov po STA). Register je [`stakeholder-positions.csv`](stakeholder-positions.csv), ena
 vrstica na par dokument–ukrep, z lokatorjem in oznako, ali so številke in navedki preverjeni ob
 sliki strani (64 od 67 vrstic). Viri so priloge spisa EPA 15-X in gradiva Državnega sveta. Večina
 jih je v zasebnem korpusu, ker pravica do objave ni ugotovljena (`sources/rights.csv`). Register
@@ -305,3 +307,18 @@ novembra 2026) so bili skupni davki in neto socialni prispevki leta 2025 v Slove
 in na Hrvaškem 38,9 %: Slovenija je pod povprečjem EU, kot trdi avtor, njegovi številki (38,5 in 39,4 %) pa se
 z objavljenimi ne ujemata. Trditev o 1,2 milijarde EUR primanjkljaja zamenja oceno Fiskalnega sveta za sam ZIURS
 z učinkom ZIURS skupaj z izdatki za obrambo. Kolumna je eno mnenje, ne pregled stroke.
+
+## Izjave politikov in sindikatov tri dni pred referendumom (dopolnitev 3. 12. 2026)
+
+Poročilo STA na 24ur.com (`news-24ur-2026-12-03-jansa-golob-sindikati`, 3. 12. 2026, zasebni korpus; izjave, kot
+jih poroča članek) povzema predsednika vlade, ki nasprotnikom zakona očita laganje in pravi, da bo vlada ostala
+ne glede na izid; predsednika Gibanja Svoboda Goloba (zakon je napisan slabo in je »temeljna reforma
+koalicije«); poslanca Boštjančiča (razbremenitve so trajne, zakon ni fiskalno nevtralen); ZSSS (Zorko, Drmota:
+posledice za pokojninsko in zdravstveno blagajno ter dolgotrajno oskrbo, 1,2 milijarde EUR, 4,5 % BDP) in nekdanje
+sindikaliste (Jerkič, Rebolj, Roksandić). Politična stališča niso predmet presoje; 13 dejanskih trditev je
+presojenih po pravilih kampanj v [`commentary-claims.csv`](commentary-claims.csv): 2 podprti, 6 deloma, 4 ni
+obravnavano, 1 v nasprotju. V nasprotju je trditev Lidije Jerkič, da na sejo odbora 7. 5. 2026 ni bil vabljen
+noben sindikat: po poročilu odbora so na njej sodelovali predstavniki štirih sindikalnih konfederacij
+([`timeline.md`](timeline.md)); da je bila razprava poslancev »prepovedana«, je »deloma« (časovno omejena).
+Delež 4,5 % BDP, pripisan Fiskalnemu svetu, je napoved Evropske komisije; nobena zajeta ocena Fiskalnega sveta
+ga ne navaja, zato je pripis »ni obravnavano«.
