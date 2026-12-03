@@ -2,7 +2,7 @@
 
 **English abstract.** This folder prepares the seventh independent review of the ZIURS case study. The
 candidate is commit `86e6ad5171d63b57dd7cee0a338680d3cdc68ed2` on `main`. The brief and the prompt are
-the same for any reviewer; which reviewers run it is the owner's choice.
+the same for any reviewer; the owner chose one review, by Codex only (3 December 2026).
 
 Version 7 differs from version 6 (`b386bb4`) in four ways:
 - it answers the findings of the sixth review (Codex only)
@@ -173,7 +173,7 @@ ga berite; pri prioritetah 2 do 7 najprej oblikujte lastne ugotovitve in nato oz
 
 ## Oddaja ugotovitev
 
-Vsak pregledovalec piše le v svojo podmapo (npr. `codex/` ali `gemini/`). Datoteka `README.md` v podmapi
+Pregledovalec (Codex) piše le v svojo podmapo, `codex/`. Datoteka `README.md` v podmapi
 naj vsebuje:
 
 1. **Priporočilo**: sprejeti / sprejeti s popravki / zahtevati popravke, z enim odstavkom utemeljitve.

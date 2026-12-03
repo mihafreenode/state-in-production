@@ -254,8 +254,8 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   a blind sample of 45 agreed on 41).
   The documents changed since the v6 candidate were then checked again by two fresh-context agents (25
   discrepancies corrected) and the independent review of version 7 (candidate 86e6ad5) was prepared in
-  `docs/reviews/ziurs-research-v7/` (brief and identical prompt for any reviewer; the choice of reviewers
-  is the owner's).
+  `docs/reviews/ziurs-research-v7/` (brief and identical prompt for any reviewer; the owner chose Codex only
+  on 3 December 2026; it writes only to `docs/reviews/ziurs-research-v7/codex/`).
 - semantic-core re-pinned to 655e82e (PR #3) on 1 December 2026. `P-PRAG-SPREMENJEN` in
   `model/participants-inquiry.json` is now an analyst conclusion (`analyses`, answer qualified
   `ANALYST_INFERENCE`), corrected to say the two thresholds govern different payments;
