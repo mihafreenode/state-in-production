@@ -9,7 +9,9 @@
  * Reads the ZIP central directory (stored or deflated entries), the shared strings, the workbook
  * and every worksheet. A cell's value is its shared or inline string, or the raw text of <v> for
  * numbers, booleans and formulas' cached results; no number formats, dates or styles are applied.
- * Rich text runs are joined. Not supported: ZIP64, encrypted workbooks, .xls (BIFF).
+ * Rich text runs are joined. Rows are placed by their r attribute, so a row the file omits (an empty row)
+ * comes back as an empty array at its position (fixed after independent review v7, Codex N8).
+ * Not supported: ZIP64, encrypted workbooks, .xls (BIFF).
  */
 
 import { inflateRawSync } from "node:zlib";
@@ -54,9 +56,11 @@ export function readXlsx(buffer) {
     let target = rels.get(m[0].match(/\br:id="([^"]+)"/)[1]).replace(/^\//, "");
     if (!target.startsWith("xl/")) target = "xl/" + target;
     const rows = [];
-    for (const r of get(target).matchAll(/<row\b[^>]*?(?:\/>|>([\s\S]*?)<\/row>)/g)) {
+    for (const r of get(target).matchAll(/<row\b([^>]*?)(?:\/>|>([\s\S]*?)<\/row>)/g)) {
       const row = [];
-      for (const c of (r[1] ?? "").matchAll(/<c\b([^>]*?)(?:\/>|>([\s\S]*?)<\/c>)/g)) {
+      const n = Number(r[1].match(/\br="(\d+)"/)?.[1] ?? rows.length + 1);
+      while (rows.length < n - 1) rows.push([]);
+      for (const c of (r[2] ?? "").matchAll(/<c\b([^>]*?)(?:\/>|>([\s\S]*?)<\/c>)/g)) {
         const attrs = c[1], body = c[2] ?? "";
         const ref = attrs.match(/\br="([A-Z]+\d+)"/)?.[1];
         const type = attrs.match(/\bt="([^"]+)"/)?.[1];

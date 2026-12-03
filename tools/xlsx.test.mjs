@@ -42,3 +42,11 @@ test("reads stored (uncompressed) entries too", () => {
 test("rejects a file that is not a ZIP", () => {
   assert.throws(() => readXlsx(Buffer.from("not a zip file at all, just some text here")), /not a ZIP/);
 });
+
+test("keeps row positions when the file omits an empty row", () => {
+  const sheet = WORKBOOK["xl/worksheets/sheet1.xml"].replace('<row r="2"/>', "");
+  const rows = readXlsx(zip({ ...WORKBOOK, "xl/worksheets/sheet1.xml": sheet })).get("Tab & 1");
+  assert.equal(rows.length, 3);
+  assert.deepEqual(rows[1], []);
+  assert.equal(rows[2][1], "Max €5,742 <month>");
+});

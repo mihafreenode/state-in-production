@@ -213,7 +213,9 @@ reading), **C** reusable reasoning procedure, **D** human expert judgment.
   `case-studies/slovenia-ziurs-2026/analysis/eu-ssc-branches.mjs`, which checks each quoted
   MISSOC cell before using it.
 - **Limits.** No ZIP64, encryption or .xls; numbers are returned as stored text, without number
-  formats or dates; no CRC check.
+  formats or dates; no CRC check. Rows the file omits are returned as empty rows at their position (the
+  first version shifted later rows up; found by the independent review of version 7, Codex N8, with no
+  effect on the MISSOC workbook, whose 581 rows are all written).
 
 ## What is not here
 
