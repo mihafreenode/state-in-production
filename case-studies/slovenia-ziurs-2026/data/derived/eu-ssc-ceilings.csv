@@ -1,0 +1,31 @@
+# source: OECD Tax Database and Taxing Wages, 2025 (oecd-data-ssc-employee-rates-2025, oecd-data-ssc-employer-rates-2025, oecd-data-pit-ssc-average-rates-2025)
+# coverage: 22 EU members of the OECD; BG, CY, HR, MT, RO not covered
+# schedule classes (ours): ceiling = contributions stop above a threshold or a maximum contribution is given; partial = marginal rate falls; none = no fall
+# avg rates: % of gross wage earnings, single person without children, 100 % of average wage, general government
+# summary: countries with a ceiling on employee or employer contributions: 11 of 22 (AUT DEU ESP GRC ITA LTU LUX LVA NLD SVK SWE)
+# summary: countries with a ceiling or a falling rate (cap in some form) on either side: 14 of 22; neither: BEL DNK EST FIN HUN IRL PRT SVN
+# summary: employee ceiling 10, partial 3, none 8, no schedule 1; employer ceiling 10, partial 3, none 9, no schedule 0
+# summary: unweighted mean employee SSC rate at AW 12.0 % (n=22), employer 21.9 % (n=22)
+country,employee_schedule,employee_stop_threshold,employer_schedule,employer_stop_threshold,tax_base,employee_ssc_avg_rate_at_aw,employer_ssc_avg_rate_at_aw
+AUT,ceiling,90300,ceiling,90300,MGE,17.9,27.6
+BEL,none,,none,,MGE,14.0,27.2
+CZE,none,,partial,,MGE,11.6,33.8
+DEU,ceiling,96600,ceiling,96600,AGE,21.5,20.9
+DNK,no schedule,,none,,,0.0,0.7
+ESP,ceiling,58914,ceiling,58914,AGE,6.5,30.6
+EST,none,,none,,MGE,1.6,33.8
+FIN,none,,none,,AGE,9.5,20.5
+FRA,partial,,partial,,AGE,11.3,36.3
+GRC,ceiling,7572.62,ceiling,7572.62,MGE,13.4,21.8
+HUN,none,,none,,AGE,18.5,13.0
+IRL,none,,none,,AGE,4.1,11.2
+ITA,ceiling,120607,ceiling,120607,AGE,9.5,31.6
+LTU,partial,,ceiling,1038,MGE,19.5,1.8
+LUX,ceiling,160905.4,ceiling,160905.4,AGE,12.3,13.7
+LVA,ceiling,105300,ceiling,105300,AGE,10.5,23.6
+NLD,ceiling,38441,ceiling,75864,TY,10.0,12.6
+POL,partial,,partial,,AGE,17.8,16.3
+PRT,none,,none,,MGE,11.0,23.8
+SVK,ceiling,15730,ceiling,15730,MGE,13.4,32.2
+SVN,none,,none,,MGE,24.1,16.6
+SWE,ceiling,650442,none,,AGE,7.0,31.4
