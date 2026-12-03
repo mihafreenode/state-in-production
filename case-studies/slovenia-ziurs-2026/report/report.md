@@ -58,7 +58,8 @@ What the research finds:
   yet a precedent.
 - **Article 119.a.** A 2012 precedent (ZUJF) ended public employees' contracts on the same basis but
   provided severance expressly; ZIURS does not, and whether general retirement severance applies is an
-  open legal question.
+  open legal question. In 2021 (U-I-16/21) the Court annulled dismissal without a valid reason of workers
+  meeting pension conditions, but distinguished termination by law; which standard governs 119.a is open.
 - **Defects and gaps.** Several reference errors are confirmed in the texts, most of them left by
   renumbering; their legal effect is not ours to judge. Other possible defects and transitional gaps,
   some caused by the referendum delay, are our observations, not established defects. The act narrows
@@ -254,7 +255,13 @@ strukturo javnih uslužbencev, na nezmanjšano pokojnino ter na dvomesečni zami
 Sodnice v manjšini so menile, da je bil resnični cilj proračunski, da so izjeme ukrep naredile nedosleden
 in (dve od treh) da bi bilo treba vprašati Sodišče EU. Konvencije MOD št. 158 in 24. člena
 spremenjene Evropske socialne listine sodišče ni presojalo posebej. ZUPPJS17 (2016) je vzorec ponovil
-za javne uslužbence, prav tako z izrecno odpravnino.
+za javne uslužbence, prav tako z izrecno odpravnino. V U-I-16/21 (2021) je sodišče soglasno razveljavilo
+drugačno ureditev, odpoved na pobudo delodajalca zgolj zaradi izpolnitve pogojev za pokojnino brez
+utemeljenega razloga, kot neskladno s 4. členom Konvencije MOD št. 158 in 24. členom MESL; izrecno jo je
+ločilo od prenehanja po zakonu iz ZUJF. Pritrdilno mnenje navaja, da Evropski odbor za socialne pravice
+avtomatičnega prenehanja na podlagi zakona ne šteje za prenehanje po 24. členu MESL, in opozarja na pravo
+EU o starostni diskriminaciji. Kateri standard velja za 119.a, ki je prenehanje po zakonu, nadaljevanje pa
+veže na odločitev delodajalca, je odprto pravno vprašanje ([`../evidence/zujf-precedent.md`](../evidence/zujf-precedent.md)).
 ZIURS pogodbo konča z dnem izpolnitve pogojev in izrecne določbe o odpravnini nima; predlog je napotil na
 odpravnino po 108. členu ZDR-1, sprejeto besedilo ne. Ali ob prenehanju po 119.a pripada splošna
 odpravnina ob upokojitvi po 132. členu ZDR-1, je odprto pravno vprašanje (`Q-132`). Dvomesečnega zamika nima; prehodni 56. člen daje

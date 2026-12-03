@@ -352,7 +352,7 @@ ki jih predlaga izvršilna oblast ([`international-assessments.md`](../evidence/
   zakoni mandatov VI–X; koliko zakonov je vsak spreminjal, odprti podatki ne povedo. Besedila bi dal PISRS,
   a izpeljave iz njega po politiki licenciranja ostanejo zasebne; Uradni list, ki bi bil javen vir, na tem
   omrežju ne vzpostavi povezave TLS.
-- Pravna presoja učinka napak v sklicih (H6) in prenosljivosti odločbe U-I-146/12 na 119.a ZDR-1.
+- Pravna presoja učinka napak v sklicih (H6) in prenosljivosti odločb U-I-146/12 in U-I-16/21 na 119.a ZDR-1.
 - Zapisnik ESS z 17. 4. 2026 (H8); objavljen je le uradni povzetek seje.
 - Kako bo izpad pri dolgotrajni oskrbi pokrit po porabi presežka in ali bo vlada odložila lastno udeležbo
   (H9); odgovor bosta dala finančni načrt ZZZS za 2027 in sklep vlade po 150. členu ZDOsk-1.

@@ -122,7 +122,8 @@ Lastna analitična presoja na podlagi popisa:
   izpolnitvi pogojev za pokojnino končala po zakonu, a izrecno z odpravnino; ZIURS je ne določa
   ([`../evidence/zujf-precedent.md`](../evidence/zujf-precedent.md)). Ali ob prenehanju po 119.a pripada
   splošna odpravnina ob upokojitvi po 132. členu ZDR-1, je odprto pravno vprašanje (`Q-132`). Ali presoja U-I-146/12 velja tudi za
-  ureditev, ki zajema zasebne delodajalce, je pravno vprašanje. Ločen zakon 3 bi imel svojo
+  ureditev, ki zajema zasebne delodajalce, in kako se 119.a razmeji od odpovedi, ki jo je razveljavila
+  U-I-16/21, je pravno vprašanje. Ločen zakon 3 bi imel svojo
   obrazložitev, v kateri bi bilo to razliko mogoče pojasniti; to je lasten sklep.
 - **Zdravstvo.** Zakona 6a in 6b popravljata nedavno reformo (ZZDej-N, 2025). Prehodne roke je treba
   uskladiti z datumi te reforme, ki so po popisu deloma že potekli.

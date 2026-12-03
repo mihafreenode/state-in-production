@@ -39,6 +39,14 @@ should have asked the CJEU for a preliminary ruling. The petitioner also invoked
 Article 24 of the revised European Social Charter; the decision lists the Charter only among
 anti-discrimination instruments and assesses neither separately.
 
+In U-I-16/21 (2021) the Court unanimously annulled a different scheme, dismissal on the employer's
+initiative of workers who meet the pension conditions without a stated business reason, as contrary to
+article 4 of ILO Convention 158 and article 24 of the revised Social Charter. It expressly distinguished
+ZUJF's termination by law. A concurring opinion quotes the European Committee of Social Rights: article
+24 does not cover employment ending automatically by law at a statutory retirement age, and EU law on age
+discrimination should also have been assessed. Whether 119.a, a termination by law whose continuation
+depends on the employer, falls under that standard is an open legal question.
+
 The labour courts treated the ZUJF provisions as a new way for a contract to end by law, and the ZUJF
 severance as a special scheme, not as the general severance under other rules.
 
@@ -147,6 +155,40 @@ navedena mesta so preverjena ob slikah strani.
     povečalo, število mlajših od 30 let pa zmanjšalo (15. točka, str. 7–8).
   - Do enakega sklepa bi prišla tudi po samem strogem testu sorazmernosti po Ustavi, brez prava EU
     (17. točka, str. 8–9).
+
+## Ustavno sodišče, U-I-16/21, U-I-27/21 (2021)
+
+Dodano 3. 12. 2026; na odločbo je opozoril članek MMC (`news-rtv-801963-upokojevanje`). Zajeti so odločba
+(`usrs-u-i-16-21-odlocba`, 18. 11. 2021), pritrdilno ločeno mnenje sodnika Accetta, ki se mu je pridružil
+sodnik Knez (`usrs-u-i-16-21-pritrdilno-accetto`, 9. 12. 2021), in sklep o začasnem zadržanju
+(`usrs-u-i-16-21-sklep`, 18. 2. 2021). Strani so strani PDF; navedena mesta so preverjena ob slikah strani.
+
+- **Kaj je bilo presojano.** ZIUPOPDVE je v tretjem do petem odstavku 89. člena ZDR-1 in v 156.a členu ZJU
+  uvedel redno odpoved iz poslovnega razloga delavcu, ki izpolnjuje pogoje za starostno pokojnino, brez
+  utemeljitve poslovnega razloga (19. in 20. točka, str. 8–9).
+- **Odločitev.** Sodišče je določbe soglasno razveljavilo (izrek, str. 1; 31. točka, str. 13): odpoved na
+  pobudo delodajalca zgolj zato, ker delavec izpolnjuje pogoje za pokojnino, brez resnih objektivnih
+  razlogov iz sfere delodajalca, je v neskladju s 4. členom Konvencije MOD št. 158 in 24. členom MESL ter
+  posledično z 8. členom Ustave (28. točka, str. 12). Očitkov o diskriminaciji na podlagi starosti ni
+  presojalo (29. točka).
+- **Razlikovanje od ZUJF.** Sodišče je izrecno zapisalo, da se presojana ureditev »bistveno razlikuje« od
+  ZUJF, ki je urejal prenehanje pogodbe na podlagi zakona po sedmi alineji 77. člena ZDR-1, z rokom dveh
+  mesecev in možnostjo dogovora o nadaljevanju (21. točka, str. 9).
+- **Pritrdilno mnenje (Accetto, Knez).** Navaja mnenje Evropskega odbora za socialne pravice: 24. člen MESL
+  zajema le prenehanje na pobudo delodajalca, zato položaji, ko obvezno upokojitveno starost določa zakon
+  in delovno razmerje preneha avtomatično na podlagi zakona, »ne spadajo na področje uporabe te določbe«;
+  odpoved na pobudo delodajalca, ker je delavec dosegel upokojitveno starost, pa je brez veljavnega
+  razloga v nasprotju z MESL (3. točka, str. 1–2). Opozarja še, da bi bilo treba presojati tudi pravo EU
+  (Direktiva 2000/78/ES, 15. in 21. člen Listine; sodbe SEU Fuchs in Köhler, Hörnfeld, Fries), česar
+  odločba ne stori (6. in 7. točka, str. 3–4). To je mnenje dveh sodnikov, ne stališče sodišča.
+
+Lasten sklep: 119.a ZDR-1 ni odpoved na pobudo delodajalca, temveč prenehanje po samem zakonu, kakršno je
+sodišče v 21. točki ločilo od presojane odpovedi in kakršno je po mnenju Evropskega odbora za socialne
+pravice, kot ga navaja pritrdilno mnenje, zunaj 24. člena MESL. Po drugi strani 119.a nadaljevanje
+zaposlitve veže na odločitev delodajalca, ki mora po obrazložitvi zavrnitev utemeljiti, in velja tudi za
+zasebne delodajalce. Ali je za 119.a odločilen standard iz U-I-16/21, iz U-I-146/12 ali pravo EU o
+starostni diskriminaciji, je pravno vprašanje (`Q-119A-MOD`). Odločba U-I-16/21 ga ne razreši; prav tako ne
+potrjuje trditve, da bi bil 119.a neustaven.
 
 ## Sodna praksa delovnih sodišč
 

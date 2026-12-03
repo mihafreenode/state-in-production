@@ -191,7 +191,7 @@ kadar so bili vsi predpisani varnostni ukrepi izvedeni« (`news-rtv-800303-regre
 | | vprašanje | kdo lahko odgovori |
 | --- | --- | --- |
 | `Q-145A` | Kolikšna je osnova po 145.a členu ZPIZ-2 in kaj pomeni »največ«? | ZPIZ, FURS, ministrstvo za delo; sodišče |
-| `Q-119A-MOD` | Je prenehanje po samem zakonu skladno s Konvencijo MOD št. 158, MESL in Ustavo? | delovno in ustavno pravo; Ustavno sodišče |
+| `Q-119A-MOD` | Je prenehanje po samem zakonu skladno s Konvencijo MOD št. 158, MESL in Ustavo? Upoštevni precedensi: U-I-146/12 in U-I-16/21 ([`zujf-precedent.md`](zujf-precedent.md)) | delovno in ustavno pravo; Ustavno sodišče |
 | `Q-NAMENOMA` | Kako razlagati »škoda nastala namenoma« v 87. členu ZZVZZ? | odškodninsko pravo; sodna praksa |
 | `Q-REGRES-USTAVA` | Ali zožitev regresne odgovornosti delodajalca (huda malomarnost, zgornja meja) zadene stališče iz 27. točke U-I-181/16 o pravici delavcev do osebnega dostojanstva in varnosti; ali je različna ureditev za ZZZS in ZPIZ (191. člen ZPIZ-2) utemeljena? | ustavno in odškodninsko pravo; Ustavno sodišče |
 
