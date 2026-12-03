@@ -65,7 +65,7 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
 
 ## Status (from 30 November 2026, last updated 3 December 2026)
 
-- 355 sources captured (3 December 2026; 285 on 30 November) (127 at the first layer; 163 public): the complete National Assembly file (EPA 15-X), Official Gazette
+- 356 sources captured (3 December 2026; 285 on 30 November) (127 at the first layer; 163 public): the complete National Assembly file (EPA 15-X), Official Gazette
   items (including the official consolidated ZPIZ-2 and ZPIZ-2O), the Constitutional Court decision, Fiscal Council analyses. `sources/README.md`
   lists what is still missing.
 - The adopted text is indexed article by article in `evidence/`. Its README lists five
@@ -262,6 +262,10 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   'full ceiling' count withdrawn, the Dutch pension ceiling used, the median kept to one wage measure, Spain's
   tax-funded health care recorded, one debate verdict back to partly, two commentary notes corrected, the xlsx
   reader fixed, the OECD sub-licence condition recorded; no hypothesis verdict changed.
+  An STA report on 24ur.com (3 December 2026: the prime minister, Golob, Boštjančič, ZSSS and former union
+  leaders) was captured and its 13 factual claims checked in `evidence/commentary-claims.csv` (2 supported,
+  6 partly, 4 not addressed, 1 contradicted: no union invited to the committee session; the 4.5 % of GDP
+  attributed to the Fiscal Council is the Commission's forecast).
 - semantic-core re-pinned to 655e82e (PR #3) on 1 December 2026. `P-PRAG-SPREMENJEN` in
   `model/participants-inquiry.json` is now an analyst conclusion (`analyses`, answer qualified
   `ANALYST_INFERENCE`), corrected to say the two thresholds govern different payments;
