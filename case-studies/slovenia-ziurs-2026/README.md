@@ -2,10 +2,10 @@
 
 **Slovenija, ZIURS 2026.** Prva študija primera projekta [State in Production](../../README.md).
 
-> **Stanje 3. 12. 2026: delo v teku, po šestih krogih neodvisnega pregleda.** Rezultati so
-> šli skozi šest krogov pregleda (prvi trije Codex in Gemini, četrti do šesti le Codex), vsakemu sledi tabela odzivov:
+> **Stanje 3. 12. 2026: delo v teku, po sedmih krogih neodvisnega pregleda.** Rezultati so
+> šli skozi sedem krogov pregleda (prvi trije Codex in Gemini, četrti do sedmi le Codex), vsakemu sledi tabela odzivov:
 > [v1](../../docs/reviews/ziurs-research-v1/response.md), [v2](../../docs/reviews/ziurs-research-v2/response.md),
-> [v3](../../docs/reviews/ziurs-research-v3/response.md), [v4](../../docs/reviews/ziurs-research-v4/response.md), [v5](../../docs/reviews/ziurs-research-v5/response.md), [v6](../../docs/reviews/ziurs-research-v6/response.md). Rezultati obsegajo popis sprememb, analizo
+> [v3](../../docs/reviews/ziurs-research-v3/response.md), [v4](../../docs/reviews/ziurs-research-v4/response.md), [v5](../../docs/reviews/ziurs-research-v5/response.md), [v6](../../docs/reviews/ziurs-research-v6/response.md), [v7](../../docs/reviews/ziurs-research-v7/response.md). Rezultati obsegajo popis sprememb, analizo
 > odvisnosti, javnofinančne ocene, študijo kapice, pregled hipotez, poročilo, povzetek in esej. Niso
 > pravno mnenje. Pravnik ali ekonomist jih ni pregledal. Poročilo, povzetek, pregled hipotez, alternativna
 > arhitektura in esej so 1. 12. 2026 usklajeni z dokazi tistega dne, s kritičnim pregledom
@@ -19,7 +19,9 @@
 > Šesti pregled (kandidat `b386bb4`) je našel sedem novih napak brez P1; vse so popravljene, ocene hipotez
 > se niso spremenile. 3. 12. 2026 so dodani odločba U-I-16/21, stopnje DDV na hrano pri sosedah, zgornje meje
 > prispevkov v vseh 27 članicah EU (OECD, TEDB, MISSOC), dejanske trditve dveh komentatorjev in razprave v DZ
-> 2. 12. 2026, preverjene po pravilih kampanj; ocene hipotez se niso spremenile. Referendum bo 6. 12. 2026;
+> 2. 12. 2026, preverjene po pravilih kampanj; ocene hipotez se niso spremenile. Sedmi pregled (kandidat
+> `86e6ad5`) je našel devet novih napak brez P1, večinoma v primerjavi zgornjih mej v EU; vse so popravljene,
+> ocene hipotez se niso spremenile. Referendum bo 6. 12. 2026;
 > njegov izid še ni vključen.
 
 ## Za kaj gre
@@ -108,8 +110,8 @@ that must keep running: what the act really changes, whether its parts belong to
 what was genuinely urgent, and what the manner of its adoption means for scrutiny, for
 voters and for future governments. Ten starting hypotheses are tested, not assumed.
 
-**Status, 3 December 2026: work in progress after six rounds of independent review**
-(the first three by Codex and Gemini, the fourth to sixth by Codex only, each with a response table). A report, an executive summary, an essay, a
+**Status, 3 December 2026: work in progress after seven rounds of independent review**
+(the first three by Codex and Gemini, the fourth to seventh by Codex only, each with a response table). A report, an executive summary, an essay, a
 change manifest of all 63 articles, a dependency analysis, fiscal estimates, a study of the
 contribution cap, a hypothesis review and claim-by-claim checks of both referendum campaigns
 are published; 355 sources are captured. None of it is legal advice, and no lawyer or

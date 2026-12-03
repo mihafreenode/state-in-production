@@ -256,7 +256,12 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   The documents changed since the v6 candidate were then checked again by two fresh-context agents (25
   discrepancies corrected) and the independent review of version 7 (candidate 86e6ad5) was prepared in
   `docs/reviews/ziurs-research-v7/` (brief and identical prompt for any reviewer; the owner chose Codex only
-  on 3 December 2026; it writes only to `docs/reviews/ziurs-research-v7/codex/`).
+  on 3 December 2026; it writes only to `docs/reviews/ziurs-research-v7/codex/`). Codex reviewed v7 (no P1,
+  5 P2 and 4 P3 findings, all held; the v6 corrections held), corrected in commits 4fe1b3d to 512fcb2 with a
+  response table in `docs/reviews/ziurs-research-v7/response.md`: all OECD schedules classified and the
+  'full ceiling' count withdrawn, the Dutch pension ceiling used, the median kept to one wage measure, Spain's
+  tax-funded health care recorded, one debate verdict back to partly, two commentary notes corrected, the xlsx
+  reader fixed, the OECD sub-licence condition recorded; no hypothesis verdict changed.
 - semantic-core re-pinned to 655e82e (PR #3) on 1 December 2026. `P-PRAG-SPREMENJEN` in
   `model/participants-inquiry.json` is now an analyst conclusion (`analyses`, answer qualified
   `ANALYST_INFERENCE`), corrected to say the two thresholds govern different payments;
