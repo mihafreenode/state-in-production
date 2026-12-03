@@ -242,7 +242,7 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   `evidence/commentary-claims.csv`. OECD 2025 contribution schedules then settled how many EU members cap
   contributions (`analysis/eu-ssc-ceilings.mjs`: 14 of the 22 covered, 8 without, Slovenia among them); the five
   members outside the OECD were then classified from TEDB, the Croatian gazette and a Cyprus notice (2026): 18 of
-  27 cap in some form (15 fully), 9 do not; claims about the count were recoded on both sides (`evidence/cap-study.md`).
+  27 cap at least one contribution in some form, 9 do not (a 'full ceiling' sub-count was withdrawn after review v7); claims about the count were recoded on both sides (`evidence/cap-study.md`).
   The Commission's MISSOC tables (January 2026, read with the new `../../tools/xlsx.mjs`) then gave the capped
   branches and each ceiling against Eurostat's 2025 average wage (`analysis/eu-ssc-branches.mjs`): six of the 18
   leave health uncapped; main ceilings 0.88 to 8.3 times Eurostat's average wage, median 1.96; the ZIURS cap 2.31 on that measure

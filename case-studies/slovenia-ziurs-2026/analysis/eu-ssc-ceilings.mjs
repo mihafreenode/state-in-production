@@ -9,12 +9,17 @@
  *     lower and upper thresholds and maximum contributions;
  *   - oecd-data-pit-ssc-average-rates-2025: average employee and employer SSC rates, single person without
  *     children, at 100 % of the average wage, as a percentage of gross wage earnings (general government).
- * Classification of a schedule (schedule 1 only; our rule):
+ * Classification of each schedule (a country can have several, e.g. a second contribution; our rule):
  *   - "ceiling": the top level has an upper threshold, or a maximum contribution is given, so contributions
  *     stop growing above some earnings level;
  *   - "partial": no such stop, but a higher level has a lower marginal rate than an earlier one;
  *   - "none": a single rate, or rates that do not fall;
  *   - "no schedule": the country has no rows in the table.
+ * A side (employee, employer) is "ceiling" if at least one of its schedules stops growing, "partial" if none
+ * does but one has a falling rate, otherwise "none"; the schedule column lists every schedule's class. A
+ * "ceiling" therefore means a ceiling on at least one contribution, not on all: in the 2025 tables Czechia
+ * caps its second employee schedule only, and Luxembourg, Poland and Lithuania have an uncapped second
+ * schedule next to a capped one (corrected after independent review v7, Codex N1; schedule 1 only before).
  * The five EU members outside the OECD (BG, CY, HR, MT, RO) are classified by hand from national or TEDB
  * sources (OTHER_EU below, 2026 rules); each entry names its source and the exact text it rests on, which the
  * script checks in the captured file before counting it (files kept private are checked where present).
@@ -70,9 +75,7 @@ function parseCsv(text) {
 }
 const read = (id) => parseCsv(readFileSync(`sources/files/${id}.csv`, "utf8"));
 
-function classify(rows, country) {
-  const s = rows.filter((r) => r.REF_AREA === country && r.SCHEDULE === "SCHED_01");
-  if (!s.length) return { kind: "no schedule", top: "", rate: "" };
+function classifySchedule(s) {
   const levels = {};
   for (const r of s) {
     if (!/^L\d+$/.test(r.LEVEL)) continue;
@@ -94,6 +97,20 @@ function classify(rows, country) {
   return { kind: falls ? "partial" : "none", top: "", rate: firstRate, base: s.find((r) => r.TAX_BASE !== "_Z")?.TAX_BASE ?? "" };
 }
 
+function classify(rows, country) {
+  const mine = rows.filter((r) => r.REF_AREA === country);
+  const ids = [...new Set(mine.map((r) => r.SCHEDULE))].sort();
+  if (!ids.length) return { kind: "no schedule", top: "", rate: "", detail: "" };
+  const all = ids.map((id) => ({ id, ...classifySchedule(mine.filter((r) => r.SCHEDULE === id)) }));
+  // a schedule with no rate and no stop (an empty second schedule) is dropped when another schedule has content
+  const kept = all.filter((p) => p.rate !== "" || p.kind === "ceiling");
+  const parts = kept.length ? kept : all;
+  const kind = parts.some((p) => p.kind === "ceiling") ? "ceiling" : parts.some((p) => p.kind === "partial") ? "partial" : "none";
+  const first = parts.find((p) => p.kind === kind);
+  return { kind, top: first.top, rate: first.rate, base: parts.find((p) => p.base)?.base ?? "",
+    detail: parts.map((p) => `${p.id.replace("SCHED_0", "S")}:${p.kind}`).join(" ") };
+}
+
 const ee = read("oecd-data-ssc-employee-rates-2025");
 const er = read("oecd-data-ssc-employer-rates-2025");
 const av = read("oecd-data-pit-ssc-average-rates-2025");
@@ -102,13 +119,13 @@ const avRate = (c, m) => {
   return r ? Number(r.OBS_VALUE) : null;
 };
 
-const out = [["country", "employee_schedule", "employee_stop_threshold", "employer_schedule", "employer_stop_threshold", "tax_base", "employee_ssc_avg_rate_at_aw", "employer_ssc_avg_rate_at_aw"]];
+const out = [["country", "employee_schedule", "employee_stop_threshold", "employer_schedule", "employer_stop_threshold", "tax_base", "employee_ssc_avg_rate_at_aw", "employer_ssc_avg_rate_at_aw", "schedules"]];
 const recs = EU_OECD.map((c) => {
   const a = classify(ee, c), b = classify(er, c);
   return { c, a, b, eeAv: avRate(c, "EESSC"), erAv: avRate(c, "ERSSC") };
 });
-for (const r of recs) out.push([r.c, r.a.kind, r.a.top, r.b.kind, r.b.top, r.a.base || r.b.base || "", r.eeAv?.toFixed(1) ?? "", r.erAv?.toFixed(1) ?? ""]);
-for (const o of OTHER_EU) out.push([o.c, o.employee, o.employee === "ceiling" ? o.stop : "", o.employer, o.employer === "ceiling" ? o.stop : "", o.src.map((s) => s[0]).join(" "), "", ""]);
+for (const r of recs) out.push([r.c, r.a.kind, r.a.top, r.b.kind, r.b.top, r.a.base || r.b.base || "", r.eeAv?.toFixed(1) ?? "", r.erAv?.toFixed(1) ?? "", `employee ${r.a.detail}; employer ${r.b.detail}`]);
+for (const o of OTHER_EU) out.push([o.c, o.employee, o.employee === "ceiling" ? o.stop : "", o.employer, o.employer === "ceiling" ? o.stop : "", o.src.map((s) => s[0]).join(" "), "", "", ""]);
 
 const count = (k, side) => recs.filter((r) => r[side].kind === k).map((r) => r.c);
 const anyCeiling = recs.filter((r) => r.a.kind === "ceiling" || r.b.kind === "ceiling").map((r) => r.c);
@@ -116,18 +133,18 @@ const anyForm = recs.filter((r) => ["ceiling", "partial"].includes(r.a.kind) || 
 const noForm = EU_OECD.filter((c) => !anyForm.includes(c));
 const otherCap = OTHER_EU.filter((o) => o.employee === "ceiling" || o.employer === "ceiling").map((o) => o.c);
 const otherNone = OTHER_EU.filter((o) => !otherCap.includes(o.c)).map((o) => o.c);
-const allFull = [...anyCeiling, ...otherCap], allForm = [...anyForm, ...otherCap], allNone = [...noForm, ...otherNone];
+const allForm = [...anyForm, ...otherCap], allNone = [...noForm, ...otherNone];
 const mean = (xs) => xs.reduce((s, x) => s + x, 0) / xs.length;
 const eeVals = recs.map((r) => r.eeAv).filter((x) => x !== null), erVals = recs.map((r) => r.erAv).filter((x) => x !== null);
 const notes = [
   "# source: OECD Tax Database and Taxing Wages, 2025 (oecd-data-ssc-employee-rates-2025, oecd-data-ssc-employer-rates-2025, oecd-data-pit-ssc-average-rates-2025)",
   "# coverage: 22 EU members of the OECD (OECD 2025); BGR CYP HRV MLT ROU classified by hand from TEDB and national sources (2026), tax_base column then lists the source ids",
-  "# schedule classes (ours): ceiling = contributions stop above a threshold or a maximum contribution is given; partial = marginal rate falls; none = no fall",
+  "# schedule classes (ours): ceiling = contributions stop above a threshold or a maximum contribution is given; partial = marginal rate falls; none = no fall; a side is ceiling if any of its schedules is (a ceiling on at least one contribution, not on all)",
   "# avg rates: % of gross wage earnings, single person without children, 100 % of average wage, general government",
-  `# summary: countries with a ceiling on employee or employer contributions: ${anyCeiling.length} of ${EU_OECD.length} (${anyCeiling.join(" ")})`,
+  `# summary: countries where at least one schedule stops growing (a ceiling on at least one contribution): ${anyCeiling.length} of ${EU_OECD.length} (${anyCeiling.join(" ")})`,
   `# summary: countries with a ceiling or a falling rate (cap in some form) on either side: ${anyForm.length} of ${EU_OECD.length}; neither: ${noForm.join(" ")}`,
   `# summary: employee ceiling ${count("ceiling", "a").length}, partial ${count("partial", "a").length}, none ${count("none", "a").length}, no schedule ${count("no schedule", "a").length}; employer ceiling ${count("ceiling", "b").length}, partial ${count("partial", "b").length}, none ${count("none", "b").length}, no schedule ${count("no schedule", "b").length}`,
-  `# summary, all 27 EU members: ceiling or falling rate on either side ${allForm.length} of 27 (full ceiling ${allFull.length}); neither ${allNone.length}: ${allNone.join(" ")} (ROU: employee contributions not capped, employer not stated)`,
+  `# summary, all 27 EU members: ceiling or falling rate on either side ${allForm.length} of 27; neither ${allNone.length}: ${allNone.join(" ")} (ROU: employee contributions not capped, employer not stated in TEDB; MISSOC: no ceiling)`,
   `# summary: unweighted mean employee SSC rate at AW ${mean(eeVals).toFixed(1)} % (n=${eeVals.length}), employer ${mean(erVals).toFixed(1)} % (n=${erVals.length}); OECD members only`,
 ];
 writeFileSync("data/derived/eu-ssc-ceilings.csv", [...notes, ...out.map((r) => r.join(","))].join("\n") + "\n");

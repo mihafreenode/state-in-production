@@ -32,7 +32,7 @@ higher, but weakly for domestic workers. The cap is not targeted at newcomers.
 
 Contribution ceilings are common in the EU. By our classification of OECD 2025 schedules (22 members)
 and of TEDB and national sources for 2026 (Bulgaria, Croatia, Cyprus, Malta, Romania), 18 of the 27
-members have a ceiling or a rate that falls at high earnings (15 a full ceiling) and 9 have none,
+members have a ceiling on at least one contribution or a rate that falls at high earnings and 9 have none,
 Slovenia among them. Claims of "at least 17" or "18 of 27" match this count; "19 of 27" does not, by one
 country. The Commission's MISSOC tables (January 2026) confirm the same 18 and show which branches are capped:
 six of the 18 leave health insurance uncapped (Croatia, Czechia, France, Lithuania, Poland, Slovakia), Sweden
@@ -205,9 +205,13 @@ To so navedbe predlagateljev. Zneske potrjujejo tabele MISSOC za leto 2026 (spod
 (`oecd-data-ssc-employee-rates-2025`, `oecd-data-ssc-employer-rates-2025`, `oecd-data-pit-ssc-average-rates-2025`,
 leto 2025) zajema 22 od 27 članic EU. Skript [`../analysis/eu-ssc-ceilings.mjs`](../analysis/eu-ssc-ceilings.mjs)
 iz lestvic prispevkov razvrsti vsako državo ([`../data/derived/eu-ssc-ceilings.csv`](../data/derived/eu-ssc-ceilings.csv)):
-- zgornjo mejo ali stopnjo, ki pri višjih zaslužkih pade, ima 14 od 22 (polno zgornjo mejo 11: Avstrija,
-  Nemčija, Španija, Grčija, Italija, Litva, Luksemburg, Latvija, Nizozemska, Slovaška, Švedska; padajočo
-  stopnjo še Češka, Francija in Poljska);
+- zgornjo mejo ali stopnjo, ki pri višjih zaslužkih pade, ima 14 od 22 (lestvico, ki se ustavi, vsaj za en
+  prispevek ima 12: Avstrija, Češka (le druga lestvica delojemalca), Nemčija, Španija, Grčija, Italija, Litva,
+  Luksemburg, Latvija, Nizozemska, Slovaška, Švedska; le padajočo stopnjo Francija in Poljska); skript
+  razvrsti vse lestvice OECD, ker ima država lahko več prispevkov (Luksemburg, Poljska in Litva imajo ob
+  omejeni še neomejeno drugo lestvico), zato »meja« pomeni mejo vsaj enega prispevka, ne vseh (popravljeno po
+  neodvisnem pregledu v7, Codex N1: prej le prva lestvica in podštevilo »polnih« mej, ki ga podatki ne
+  utemeljijo);
 - nobene nima 8: Belgija, Danska, Estonija, Finska, Madžarska, Irska, Portugalska in Slovenija.
 
 Pet članic, ki jih OECD ne zajema, je razvrščenih ročno iz virov za leto 2026; skript pred štetjem preveri, da
@@ -227,7 +231,7 @@ navedeno besedilo v zajetem viru res stoji:
   (`ec-tedb-ssc-ro-880-pension-2026`, `ec-tedb-ssc-ro-880-healthcare-2026`); za prispevek delodajalca TEDB
   meje ne navaja.
 
-Skupaj ima zgornjo mejo ali padajočo stopnjo 18 od 27 članic (polno zgornjo mejo 15), nobene 9: osem zgoraj
+Skupaj ima zgornjo mejo vsaj enega prispevka ali padajočo stopnjo 18 od 27 članic, nobene 9: osem zgoraj
 in Romunija.
 
 **Katere veje so omejene in kje je meja glede na plače (dodano 3. 12. 2026).** Primerjalne tabele MISSOC

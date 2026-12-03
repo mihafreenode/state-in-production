@@ -1,37 +1,37 @@
 # source: OECD Tax Database and Taxing Wages, 2025 (oecd-data-ssc-employee-rates-2025, oecd-data-ssc-employer-rates-2025, oecd-data-pit-ssc-average-rates-2025)
 # coverage: 22 EU members of the OECD (OECD 2025); BGR CYP HRV MLT ROU classified by hand from TEDB and national sources (2026), tax_base column then lists the source ids
-# schedule classes (ours): ceiling = contributions stop above a threshold or a maximum contribution is given; partial = marginal rate falls; none = no fall
+# schedule classes (ours): ceiling = contributions stop above a threshold or a maximum contribution is given; partial = marginal rate falls; none = no fall; a side is ceiling if any of its schedules is (a ceiling on at least one contribution, not on all)
 # avg rates: % of gross wage earnings, single person without children, 100 % of average wage, general government
-# summary: countries with a ceiling on employee or employer contributions: 11 of 22 (AUT DEU ESP GRC ITA LTU LUX LVA NLD SVK SWE)
+# summary: countries where at least one schedule stops growing (a ceiling on at least one contribution): 12 of 22 (AUT CZE DEU ESP GRC ITA LTU LUX LVA NLD SVK SWE)
 # summary: countries with a ceiling or a falling rate (cap in some form) on either side: 14 of 22; neither: BEL DNK EST FIN HUN IRL PRT SVN
-# summary: employee ceiling 10, partial 3, none 8, no schedule 1; employer ceiling 10, partial 3, none 9, no schedule 0
-# summary, all 27 EU members: ceiling or falling rate on either side 18 of 27 (full ceiling 15); neither 9: BEL DNK EST FIN HUN IRL PRT SVN ROU (ROU: employee contributions not capped, employer not stated)
+# summary: employee ceiling 11, partial 3, none 7, no schedule 1; employer ceiling 10, partial 3, none 9, no schedule 0
+# summary, all 27 EU members: ceiling or falling rate on either side 18 of 27; neither 9: BEL DNK EST FIN HUN IRL PRT SVN ROU (ROU: employee contributions not capped, employer not stated in TEDB; MISSOC: no ceiling)
 # summary: unweighted mean employee SSC rate at AW 12.0 % (n=22), employer 21.9 % (n=22); OECD members only
-country,employee_schedule,employee_stop_threshold,employer_schedule,employer_stop_threshold,tax_base,employee_ssc_avg_rate_at_aw,employer_ssc_avg_rate_at_aw
-AUT,ceiling,90300,ceiling,90300,MGE,17.9,27.6
-BEL,none,,none,,MGE,14.0,27.2
-CZE,none,,partial,,MGE,11.6,33.8
-DEU,ceiling,96600,ceiling,96600,AGE,21.5,20.9
-DNK,no schedule,,none,,,0.0,0.7
-ESP,ceiling,58914,ceiling,58914,AGE,6.5,30.6
-EST,none,,none,,MGE,1.6,33.8
-FIN,none,,none,,AGE,9.5,20.5
-FRA,partial,,partial,,AGE,11.3,36.3
-GRC,ceiling,7572.62,ceiling,7572.62,MGE,13.4,21.8
-HUN,none,,none,,AGE,18.5,13.0
-IRL,none,,none,,AGE,4.1,11.2
-ITA,ceiling,120607,ceiling,120607,AGE,9.5,31.6
-LTU,partial,,ceiling,1038,MGE,19.5,1.8
-LUX,ceiling,160905.4,ceiling,160905.4,AGE,12.3,13.7
-LVA,ceiling,105300,ceiling,105300,AGE,10.5,23.6
-NLD,ceiling,38441,ceiling,75864,TY,10.0,12.6
-POL,partial,,partial,,AGE,17.8,16.3
-PRT,none,,none,,MGE,11.0,23.8
-SVK,ceiling,15730,ceiling,15730,MGE,13.4,32.2
-SVN,none,,none,,MGE,24.1,16.6
-SWE,ceiling,650442,none,,AGE,7.0,31.4
-BGR,ceiling,2111.64 EUR a month,ceiling,2111.64 EUR a month,ec-tedb-ssc-bg-63-pension-2026 ec-tedb-ssc-bg-64-pension-2026,,
-CYP,ceiling,5742 EUR a month,ceiling,5742 EUR a month,cy-sis-2025-12-anotato-orio-2026,,
-HRV,ceiling,11958 EUR a month (maximum monthly base),not stated,,hr-nn-2025-150-2237-osnovice-doprinosa-2026,,
-MLT,ceiling,fixed weekly contribution from 559.31 EUR a week (born 1962 or later),ceiling,fixed weekly contribution from 559.31 EUR a week (born 1962 or later),ec-tedb-ssc-mt-428-comments-2026 ec-tedb-ssc-mt-429-comments-2026 ec-tedb-ssc-mt-428-comments-2026 ec-tedb-ssc-mt-428-comments-2026,,
-ROU,none,,not stated,,ec-tedb-ssc-ro-880-pension-2026 ec-tedb-ssc-ro-880-healthcare-2026,,
+country,employee_schedule,employee_stop_threshold,employer_schedule,employer_stop_threshold,tax_base,employee_ssc_avg_rate_at_aw,employer_ssc_avg_rate_at_aw,schedules
+AUT,ceiling,90300,ceiling,90300,MGE,17.9,27.6,employee S1:ceiling; employer S1:ceiling
+BEL,none,,none,,MGE,14.0,27.2,employee S1:none; employer S1:none
+CZE,ceiling,186228,partial,,MGE,11.6,33.8,employee S1:none S2:ceiling; employer S1:partial
+DEU,ceiling,96600,ceiling,96600,AGE,21.5,20.9,employee S1:ceiling; employer S1:ceiling
+DNK,no schedule,,none,,,0.0,0.7,employee ; employer S1:none
+ESP,ceiling,58914,ceiling,58914,AGE,6.5,30.6,employee S1:ceiling; employer S1:ceiling
+EST,none,,none,,MGE,1.6,33.8,employee S1:none; employer S1:none
+FIN,none,,none,,AGE,9.5,20.5,employee S1:none; employer S1:none
+FRA,partial,,partial,,AGE,11.3,36.3,employee S1:partial; employer S1:partial
+GRC,ceiling,7572.62,ceiling,7572.62,MGE,13.4,21.8,employee S1:ceiling; employer S1:ceiling
+HUN,none,,none,,AGE,18.5,13.0,employee S1:none; employer S1:none
+IRL,none,,none,,AGE,4.1,11.2,employee S1:none; employer S1:none
+ITA,ceiling,120607,ceiling,120607,AGE,9.5,31.6,employee S1:ceiling; employer S1:ceiling
+LTU,partial,,ceiling,1038,MGE,19.5,1.8,employee S1:partial; employer S1:ceiling S2:none
+LUX,ceiling,160905.4,ceiling,160905.4,AGE,12.3,13.7,employee S1:ceiling S2:none; employer S1:ceiling
+LVA,ceiling,105300,ceiling,105300,AGE,10.5,23.6,employee S1:ceiling; employer S1:ceiling
+NLD,ceiling,38441,ceiling,75864,TY,10.0,12.6,employee S1:ceiling; employer S1:ceiling
+POL,partial,,partial,,AGE,17.8,16.3,employee S1:partial S2:none; employer S1:partial
+PRT,none,,none,,MGE,11.0,23.8,employee S1:none; employer S1:none
+SVK,ceiling,15730,ceiling,15730,MGE,13.4,32.2,employee S1:ceiling; employer S1:ceiling
+SVN,none,,none,,MGE,24.1,16.6,employee S1:none; employer S1:none
+SWE,ceiling,650442,none,,AGE,7.0,31.4,employee S1:ceiling; employer S1:none
+BGR,ceiling,2111.64 EUR a month,ceiling,2111.64 EUR a month,ec-tedb-ssc-bg-63-pension-2026 ec-tedb-ssc-bg-64-pension-2026,,,
+CYP,ceiling,5742 EUR a month,ceiling,5742 EUR a month,cy-sis-2025-12-anotato-orio-2026,,,
+HRV,ceiling,11958 EUR a month (maximum monthly base),not stated,,hr-nn-2025-150-2237-osnovice-doprinosa-2026,,,
+MLT,ceiling,fixed weekly contribution from 559.31 EUR a week (born 1962 or later),ceiling,fixed weekly contribution from 559.31 EUR a week (born 1962 or later),ec-tedb-ssc-mt-428-comments-2026 ec-tedb-ssc-mt-429-comments-2026 ec-tedb-ssc-mt-428-comments-2026 ec-tedb-ssc-mt-428-comments-2026,,,
+ROU,none,,not stated,,ec-tedb-ssc-ro-880-pension-2026 ec-tedb-ssc-ro-880-healthcare-2026,,,

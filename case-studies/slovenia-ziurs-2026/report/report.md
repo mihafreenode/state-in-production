@@ -366,7 +366,7 @@ Podrobno v [`../evidence/cap-study.md`](../evidence/cap-study.md). Oktobra 2025 
 Predlagatelji kapico primerjajo z Avstrijo, Nemčijo in Češko, kjer prispevne meje obstajajo; avstrijska
 se letno usklajuje z rastjo plač, kapica v ZIURS pa je nominalna (navedbe predloga, str. 20).
 Po podatkih OECD za leto 2025 (22 članic EU) ter TEDB in nacionalnih virih za leto 2026 (Bolgarija, Ciper,
-Hrvaška, Malta, Romunija) ima zgornjo mejo ali padajočo stopnjo prispevkov 18 od 27 članic EU (polno mejo 15),
+Hrvaška, Malta, Romunija) ima zgornjo mejo vsaj enega prispevka ali padajočo stopnjo 18 od 27 članic EU,
 9 pa nobene, med njimi Slovenija; razvrstitev je naša. Po tabelah MISSOC (2026) jih šest od 18 zdravstvenega
 zavarovanja ne omeji, glavna meja pa je od 0,88- do 8,3-kratnik povprečne plače (mediana 1,96); kapica ZIURS bi
 bila 2,31-kratnik po isti Eurostatovi meri (glede na povprečno plačo SURS okoli 3-kratnik) in bi omejila tudi
