@@ -66,6 +66,16 @@ Fiskalnem svetu; vsaka opomba navaja rast na skoraj 22 tisoč v letu 2027.
 
 Število trditev v nasprotju je za presojo strani premajhno; pomembnejše je, kje se pridržki izgubijo.
 
+**Prenos DDV v cene in sosede (3. 12. 2026).** Ko so bili zajeti analiza hrvaške Porezne uprave, delovna
+dokumenta IMF in CESifo ter stopnje DDV iz zbirke TEDB ([`distribution.md`](distribution.md)), so trditve
+obeh strani o tem znova presojene po istih pravilih. Trditve nasprotnikov o hrvaški izkušnji so »deloma«,
+kadar izpustijo, da je tretjina trgovcev navedla znižanje za ves znesek in da uprava ugotavlja znižanje »ne
+v znesku nižjega DDV«; »podprta« je trditev, ki ugotovitev uprave povzame in ji jo pripiše. Trditvi
+zagovornikov o nemškem prenosu okoli 70 % sta »deloma«, ker zajeti vir to številko navaja iz druge študije,
+sam pa ocenjuje 126 % pri znižani stopnji; trditve o Portugalski in Poljski ostajajo »ni obravnavano«.
+Trditve o stopnjah pri sosedah so »deloma«, kadar trdijo okoli 5 % za primerljive izdelke v vseh štirih
+državah. Napovedi, ali bodo slovenski trgovci znižanje prenesli, ostajajo »ni obravnavano«.
+
 ## Referendumski klepeti RTV (dopolnitev 1. 12. 2026)
 
 Primerljivejše gradivo so odgovori 33 organizatorjev na ista vprašanja bralcev, ki jih je 25. 11. 2026

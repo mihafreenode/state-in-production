@@ -87,7 +87,7 @@ Lastni sklepi na podlagi [`supporters-claims.csv`](supporters-claims.csv):
   - stopnja 5 % pri najemu velja le za mlade do 30 let ali najemnike z otrokom, splošna je 15 %;
   - znižana osnova za mikro podjetnike velja le pri prihodkih do minimalne plače in največ 24 mesecev;
   - izračuni za gospodinjstva predpostavljajo popoln prenos znižanja DDV v cene, kar sindikati in SOPS
-    izpodbijajo ([`distribution.md`](distribution.md)).
+    izpodbijajo; tuji dokazi so neenotni ([`distribution.md`](distribution.md)).
 - **Strošek kapice.** Odgovor »Danes se govori o 50 ali 60 milijonih« ustreza le neutemeljeni oceni
   predlagateljev (55,7 mio EUR). Odhajajoča vlada je ocenila 146, Fiskalni svet 265, ministrstvo nove
   vlade 158 mio EUR bruto ([`fiscal-estimates.md`](fiscal-estimates.md)). Presoja je »deloma«
