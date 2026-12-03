@@ -15,14 +15,44 @@
  *   - "partial": no such stop, but a higher level has a lower marginal rate than an earlier one;
  *   - "none": a single rate, or rates that do not fall;
  *   - "no schedule": the country has no rows in the table.
- * Limits: covers only the 22 EU members of the OECD (not BG, CY, HR, MT, RO); "ceiling" does not say which
- * branches are capped or at what level relative to wages; a ceiling on one branch can show as "partial";
- * schedules in national currency; 2025 rules (Slovenia's long-term care contribution started in July 2025).
+ * The five EU members outside the OECD (BG, CY, HR, MT, RO) are classified by hand from national or TEDB
+ * sources (OTHER_EU below, 2026 rules); each entry names its source and the exact text it rests on, which the
+ * script checks in the captured file before counting it (files kept private are checked where present).
+ * Limits: "ceiling" does not say which branches are capped or at what level relative to wages; a ceiling on one
+ * branch can show as "partial"; OECD schedules are 2025 rules in national currency, the five others 2026 rules;
+ * TEDB data are provided by the Member States and are not legally binding; average rates exist only for the
+ * OECD members (Slovenia's long-term care contribution started in July 2025).
  */
 
-import { readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
 
 const EU_OECD = ["AUT", "BEL", "CZE", "DEU", "DNK", "ESP", "EST", "FIN", "FRA", "GRC", "HUN", "IRL", "ITA", "LTU", "LUX", "LVA", "NLD", "POL", "PRT", "SVK", "SVN", "SWE"];
+
+// Hand classification of the EU members outside the OECD (2026 rules). quote: text that must occur in the
+// source file (HTML tags and entities removed, whitespace collapsed).
+const OTHER_EU = [
+  { c: "BGR", employee: "ceiling", employer: "ceiling", stop: "2111.64 EUR a month",
+    src: [["ec-tedb-ssc-bg-63-pension-2026", "The maximum insurance threshold on which SSCs are levied is EUR 2111.64 per month"],
+          ["ec-tedb-ssc-bg-64-pension-2026", "The maximum insurance threshold on which SSCs are levied is EUR 2111.64 per month"]] },
+  { c: "CYP", employee: "ceiling", employer: "ceiling", stop: "5742 EUR a month",
+    src: [["cy-sis-2025-12-anotato-orio-2026", "Maximum limit – monthly paid employees : €5,742, as from 01/01/2026"]] },
+  { c: "HRV", employee: "ceiling", employer: "not stated", stop: "11958 EUR a month (maximum monthly base)",
+    src: [["hr-nn-2025-150-2237-osnovice-doprinosa-2026", "Najviša mjesečna osnovica, prema članku 205. Zakona, umnožak je iznosa prosječne plaće i koeficijenta 6,00 te iznosi 11.958,00 eura"]] },
+  { c: "MLT", employee: "ceiling", employer: "ceiling", stop: "fixed weekly contribution from 559.31 EUR a week (born 1962 or later)",
+    src: [["ec-tedb-ssc-mt-428-comments-2026", "All persons whose basic weekly wage is equal to or exceeds the amount indicated"],
+          ["ec-tedb-ssc-mt-429-comments-2026", "All persons whose basic weekly wage is equal to or exceeds the amount indicated"],
+          ["ec-tedb-ssc-mt-428-comments-2026", "559.31"], ["ec-tedb-ssc-mt-428-comments-2026", "55.93"]] },
+  { c: "ROU", employee: "none", employer: "not stated", stop: "",
+    src: [["ec-tedb-ssc-ro-880-pension-2026", '"isCrossed" : false, "value" : "No cap"'],
+          ["ec-tedb-ssc-ro-880-healthcare-2026", '"isCrossed" : false, "value" : "No cap"']] },
+];
+const plain = (t) => t.replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/&#8217;|&rsquo;/g, "’").replace(/&#8211;|&ndash;/g, "–").replace(/&amp;/g, "&").replace(/\s+/g, " ");
+for (const o of OTHER_EU) for (const [id, quote] of o.src) {
+  const f = ["sources/files", "sources/local"].map((d) => `${d}/${id}`).flatMap((b) => ["json", "html"].map((e) => `${b}.${e}`)).find(existsSync);
+  if (!f) { console.warn(`not checked (file not on this machine): ${id}`); continue; }
+  const raw = readFileSync(f, "utf8");
+  if (!raw.includes(quote) && !plain(raw).includes(plain(quote))) throw new Error(`${o.c}: quote not found in ${id}`);
+}
 
 function parseCsv(text) {
   const rows = []; let row = [], cell = "", q = false;
@@ -78,22 +108,27 @@ const recs = EU_OECD.map((c) => {
   return { c, a, b, eeAv: avRate(c, "EESSC"), erAv: avRate(c, "ERSSC") };
 });
 for (const r of recs) out.push([r.c, r.a.kind, r.a.top, r.b.kind, r.b.top, r.a.base || r.b.base || "", r.eeAv?.toFixed(1) ?? "", r.erAv?.toFixed(1) ?? ""]);
+for (const o of OTHER_EU) out.push([o.c, o.employee, o.employee === "ceiling" ? o.stop : "", o.employer, o.employer === "ceiling" ? o.stop : "", o.src.map((s) => s[0]).join(" "), "", ""]);
 
 const count = (k, side) => recs.filter((r) => r[side].kind === k).map((r) => r.c);
 const anyCeiling = recs.filter((r) => r.a.kind === "ceiling" || r.b.kind === "ceiling").map((r) => r.c);
 const anyForm = recs.filter((r) => ["ceiling", "partial"].includes(r.a.kind) || ["ceiling", "partial"].includes(r.b.kind)).map((r) => r.c);
 const noForm = EU_OECD.filter((c) => !anyForm.includes(c));
+const otherCap = OTHER_EU.filter((o) => o.employee === "ceiling" || o.employer === "ceiling").map((o) => o.c);
+const otherNone = OTHER_EU.filter((o) => !otherCap.includes(o.c)).map((o) => o.c);
+const allFull = [...anyCeiling, ...otherCap], allForm = [...anyForm, ...otherCap], allNone = [...noForm, ...otherNone];
 const mean = (xs) => xs.reduce((s, x) => s + x, 0) / xs.length;
 const eeVals = recs.map((r) => r.eeAv).filter((x) => x !== null), erVals = recs.map((r) => r.erAv).filter((x) => x !== null);
 const notes = [
   "# source: OECD Tax Database and Taxing Wages, 2025 (oecd-data-ssc-employee-rates-2025, oecd-data-ssc-employer-rates-2025, oecd-data-pit-ssc-average-rates-2025)",
-  "# coverage: 22 EU members of the OECD; BG, CY, HR, MT, RO not covered",
+  "# coverage: 22 EU members of the OECD (OECD 2025); BGR CYP HRV MLT ROU classified by hand from TEDB and national sources (2026), tax_base column then lists the source ids",
   "# schedule classes (ours): ceiling = contributions stop above a threshold or a maximum contribution is given; partial = marginal rate falls; none = no fall",
   "# avg rates: % of gross wage earnings, single person without children, 100 % of average wage, general government",
   `# summary: countries with a ceiling on employee or employer contributions: ${anyCeiling.length} of ${EU_OECD.length} (${anyCeiling.join(" ")})`,
   `# summary: countries with a ceiling or a falling rate (cap in some form) on either side: ${anyForm.length} of ${EU_OECD.length}; neither: ${noForm.join(" ")}`,
   `# summary: employee ceiling ${count("ceiling", "a").length}, partial ${count("partial", "a").length}, none ${count("none", "a").length}, no schedule ${count("no schedule", "a").length}; employer ceiling ${count("ceiling", "b").length}, partial ${count("partial", "b").length}, none ${count("none", "b").length}, no schedule ${count("no schedule", "b").length}`,
-  `# summary: unweighted mean employee SSC rate at AW ${mean(eeVals).toFixed(1)} % (n=${eeVals.length}), employer ${mean(erVals).toFixed(1)} % (n=${erVals.length})`,
+  `# summary, all 27 EU members: ceiling or falling rate on either side ${allForm.length} of 27 (full ceiling ${allFull.length}); neither ${allNone.length}: ${allNone.join(" ")} (ROU: employee contributions not capped, employer not stated)`,
+  `# summary: unweighted mean employee SSC rate at AW ${mean(eeVals).toFixed(1)} % (n=${eeVals.length}), employer ${mean(erVals).toFixed(1)} % (n=${erVals.length}); OECD members only`,
 ];
 writeFileSync("data/derived/eu-ssc-ceilings.csv", [...notes, ...out.map((r) => r.join(","))].join("\n") + "\n");
 console.log(notes.join("\n"));

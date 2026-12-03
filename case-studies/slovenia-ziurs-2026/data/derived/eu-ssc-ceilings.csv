@@ -1,11 +1,12 @@
 # source: OECD Tax Database and Taxing Wages, 2025 (oecd-data-ssc-employee-rates-2025, oecd-data-ssc-employer-rates-2025, oecd-data-pit-ssc-average-rates-2025)
-# coverage: 22 EU members of the OECD; BG, CY, HR, MT, RO not covered
+# coverage: 22 EU members of the OECD (OECD 2025); BGR CYP HRV MLT ROU classified by hand from TEDB and national sources (2026), tax_base column then lists the source ids
 # schedule classes (ours): ceiling = contributions stop above a threshold or a maximum contribution is given; partial = marginal rate falls; none = no fall
 # avg rates: % of gross wage earnings, single person without children, 100 % of average wage, general government
 # summary: countries with a ceiling on employee or employer contributions: 11 of 22 (AUT DEU ESP GRC ITA LTU LUX LVA NLD SVK SWE)
 # summary: countries with a ceiling or a falling rate (cap in some form) on either side: 14 of 22; neither: BEL DNK EST FIN HUN IRL PRT SVN
 # summary: employee ceiling 10, partial 3, none 8, no schedule 1; employer ceiling 10, partial 3, none 9, no schedule 0
-# summary: unweighted mean employee SSC rate at AW 12.0 % (n=22), employer 21.9 % (n=22)
+# summary, all 27 EU members: ceiling or falling rate on either side 18 of 27 (full ceiling 15); neither 9: BEL DNK EST FIN HUN IRL PRT SVN ROU (ROU: employee contributions not capped, employer not stated)
+# summary: unweighted mean employee SSC rate at AW 12.0 % (n=22), employer 21.9 % (n=22); OECD members only
 country,employee_schedule,employee_stop_threshold,employer_schedule,employer_stop_threshold,tax_base,employee_ssc_avg_rate_at_aw,employer_ssc_avg_rate_at_aw
 AUT,ceiling,90300,ceiling,90300,MGE,17.9,27.6
 BEL,none,,none,,MGE,14.0,27.2
@@ -29,3 +30,8 @@ PRT,none,,none,,MGE,11.0,23.8
 SVK,ceiling,15730,ceiling,15730,MGE,13.4,32.2
 SVN,none,,none,,MGE,24.1,16.6
 SWE,ceiling,650442,none,,AGE,7.0,31.4
+BGR,ceiling,2111.64 EUR a month,ceiling,2111.64 EUR a month,ec-tedb-ssc-bg-63-pension-2026 ec-tedb-ssc-bg-64-pension-2026,,
+CYP,ceiling,5742 EUR a month,ceiling,5742 EUR a month,cy-sis-2025-12-anotato-orio-2026,,
+HRV,ceiling,11958 EUR a month (maximum monthly base),not stated,,hr-nn-2025-150-2237-osnovice-doprinosa-2026,,
+MLT,ceiling,fixed weekly contribution from 559.31 EUR a week (born 1962 or later),ceiling,fixed weekly contribution from 559.31 EUR a week (born 1962 or later),ec-tedb-ssc-mt-428-comments-2026 ec-tedb-ssc-mt-429-comments-2026 ec-tedb-ssc-mt-428-comments-2026 ec-tedb-ssc-mt-428-comments-2026,,
+ROU,none,,not stated,,ec-tedb-ssc-ro-880-pension-2026 ec-tedb-ssc-ro-880-healthcare-2026,,
