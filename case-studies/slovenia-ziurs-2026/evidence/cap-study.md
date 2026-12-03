@@ -30,10 +30,17 @@ mismatch between contributions and benefits. And the empirical literature finds 
 earners' location responds strongly to taxes for foreigners, with elasticities around 1 or
 higher, but weakly for domestic workers. The cap is not targeted at newcomers.
 
+Contribution ceilings are common in the EU. By our classification of OECD 2025 schedules (22 members)
+and of TEDB and national sources for 2026 (Bulgaria, Croatia, Cyprus, Malta, Romania), 18 of the 27
+members have a ceiling or a rate that falls at high earnings (15 a full ceiling) and 9 have none,
+Slovenia among them. Claims of "at least 17" or "18 of 27" match this count; "19 of 27" does not, by one
+country. Slovenia's average employee contribution rate at the average wage (24.1 %) is the highest
+among the 22 OECD members of the EU; its employer rate (16.6 %) is below their mean.
+
 This study was revised after an adversarial review (`reviews/2026-11-30-adversarial-review.md`),
 which found a classification bug and two overstated conclusions.
 
-Stanje: 30. 11. 2026, popravljeno po adversarialnem pregledu; dopolnjeno 2. 12. 2026. Vir porazdelitev: SURS (SiStat 0711359S
+Stanje: 30. 11. 2026, popravljeno po adversarialnem pregledu; dopolnjeno 2. in 3. 12. 2026. Vir porazdelitev: SURS (SiStat 0711359S
 in 0782584S, `surs-0711359s`, `surs-0782584s`). Izpeljava je naša:
 [`analysis/cap-occupations.mjs`](../analysis/cap-occupations.mjs) zapiše
 [`data/derived/cap-occupations.csv`](../data/derived/cap-occupations.csv) za 607 skupin poklicev in
@@ -186,25 +193,46 @@ Predlog zakona (`dz-15x-232cf9f433bc-1`, str. 20, preverjeno ob sliki) primerja 
 
 To so navedbe predlagateljev; zneskov za leto 2026 s tujimi uradnimi viri nismo preverili.
 
-**Zgornje meje v EU po podatkih OECD (dodano 3. 12. 2026).** Podatkovna zbirka OECD o davkih
+**Zgornje meje v EU (dodano 3. 12. 2026).** Podatkovna zbirka OECD o davkih
 (`oecd-data-ssc-employee-rates-2025`, `oecd-data-ssc-employer-rates-2025`, `oecd-data-pit-ssc-average-rates-2025`,
 leto 2025) zajema 22 od 27 članic EU. Skript [`../analysis/eu-ssc-ceilings.mjs`](../analysis/eu-ssc-ceilings.mjs)
 iz lestvic prispevkov razvrsti vsako državo ([`../data/derived/eu-ssc-ceilings.csv`](../data/derived/eu-ssc-ceilings.csv)):
 - zgornjo mejo ali stopnjo, ki pri višjih zaslužkih pade, ima 14 od 22 (polno zgornjo mejo 11: Avstrija,
   Nemčija, Španija, Grčija, Italija, Litva, Luksemburg, Latvija, Nizozemska, Slovaška, Švedska; padajočo
   stopnjo še Češka, Francija in Poljska);
-- nobene nima 8: Belgija, Danska, Estonija, Finska, Madžarska, Irska, Portugalska in Slovenija;
-- Bolgarije, Cipra, Hrvaške, Malte in Romunije OECD ne zajema.
+- nobene nima 8: Belgija, Danska, Estonija, Finska, Madžarska, Irska, Portugalska in Slovenija.
 
-Povprečni stopnji prispevkov pri povprečni plači (samska oseba brez otrok, % bruto plače): v Sloveniji 24,1 %
-za delojemalca (z zdravstvenim pavšalom) in 16,6 % za delodajalca; neutežena povprečja 22 članic sta 12,0 in
-21,9 %. Slovenska stopnja za delojemalca je med 22 članicami najvišja.
+Pet članic, ki jih OECD ne zajema, je razvrščenih ročno iz virov za leto 2026; skript pred štetjem preveri, da
+navedeno besedilo v zajetem viru res stoji:
+- Bolgarija: zgornja meja zavarovalne osnove 2.111,64 EUR na mesec za prispevke delojemalca in delodajalca
+  (Evropska komisija, TEDB, `ec-tedb-ssc-bg-63-pension-2026`, `ec-tedb-ssc-bg-64-pension-2026`, opomba k
+  pokojninskemu prispevku);
+- Ciper: najvišji zavarovani zaslužek 5.742 EUR na mesec za prispevke v sklad socialnega zavarovanja in tri
+  druge sklade (obvestilo cipr. službe za socialno zavarovanje, december 2025, `cy-sis-2025-12-anotato-orio-2026`);
+- Hrvaška: najvišja mesečna osnova 11.958 EUR, šestkratnik povprečne plače (Naredba o iznosima osnovica za
+  2026, NN 150/2025, člen 4, `hr-nn-2025-150-2237-osnovice-doprinosa-2026`); za katere prispevke velja, naredba
+  ne pove, zato je za delodajalca vpisano »ni navedeno«; TEDB za Hrvaško meje ne navaja;
+- Malta: nad tedensko plačo 559,31 EUR (rojeni 1962 ali pozneje) je prispevek stalen, 55,93 EUR na teden za
+  delojemalca in za delodajalca, kar je zgornja meja (TEDB, `ec-tedb-ssc-mt-428-comments-2026`,
+  `ec-tedb-ssc-mt-429-comments-2026`, kategorija D);
+- Romunija: pri pokojninskem (25 %) in zdravstvenem (10 %) prispevku delojemalca je v TEDB označeno »no cap«
+  (`ec-tedb-ssc-ro-880-pension-2026`, `ec-tedb-ssc-ro-880-healthcare-2026`); za prispevek delodajalca TEDB
+  meje ne navaja.
+
+Skupaj ima zgornjo mejo ali padajočo stopnjo 18 od 27 članic (polno zgornjo mejo 15), nobene 9: osem zgoraj
+in Romunija (pri prispevkih delojemalca).
+
+Povprečni stopnji prispevkov pri povprečni plači (samska oseba brez otrok, % bruto plače, le članice OECD): v
+Sloveniji 24,1 % za delojemalca (z zdravstvenim pavšalom) in 16,6 % za delodajalca; neutežena povprečja 22
+članic sta 12,0 in 21,9 %. Slovenska stopnja za delojemalca je med 22 članicami najvišja.
 
 Omejitve: razvrstitev je naša in iz skupne lestvice ne pove, katere veje so omejene in kje je meja glede na
-plače; meja za eno vejo se lahko pokaže kot padajoča stopnja; podatki so za leto 2025. Lasten sklep: trditev,
-da ima »večina« članic EU zgornjo mejo, drži (14 je že več kot polovica od 27); natančna števila 17, 18 ali 19
-od 27 bi zahtevala, da ima mejo tudi tri, štiri ali vseh pet nezajetih držav, česar ti podatki ne pokažejo;
-Slovenija je ena od osmih zajetih brez meje, kar je okoli tretjina, ne »redke«. Kapice za prispevke torej v
+plače; meja za eno vejo se lahko pokaže kot padajoča stopnja; podatki OECD so za leto 2025, za pet drugih
+članic za leto 2026; podatke v TEDB vnašajo države in niso pravno zavezujoči; morebitnih poznejših sprememb
+hrvaške naredbe nismo preverili; hrvaški in ciprski vir sta zasebna (pravice niso urejene). Lasten sklep:
+trditvi, da ima mejo »vsaj 17« ali »18 od 27« članic, se ujemata s štetjem po naši razvrstitvi; »19 od 27« se
+ne, razlika je ena država in je lahko stvar razvrstitve; Slovenija je ena od devetih članic brez meje, kar je
+tretjina, ne »redke«. Kapice za prispevke torej v
 sosednjih državah obstajajo, kar je najmočnejši primerjalni argument zagovornikov. Dve razliki pa
 predlog sam pove ali pokaže:
 - avstrijska meja se vsako leto usklajuje z rastjo plač, kapica v ZIURS pa je nominalna;
