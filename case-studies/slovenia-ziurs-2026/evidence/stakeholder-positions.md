@@ -54,7 +54,7 @@ rather than cap contributions; Slovenia's total taxes and contributions are belo
 Eurostat (39.1 % against 40.7 % of GDP in 2025), as he says, though his own figures differ. This is not a
 survey of the profession.
 
-Stanje: 30. 11. 2026, dopolnjeno 2. in 3. 12. 2026 (komentar na LinkedInu, kolumna v Delu, ekonomista o DDV, pravnik o pokojninskih ukrepih, izjave politikov in sindikatov po STA, soočenje v Delu). Register je [`stakeholder-positions.csv`](stakeholder-positions.csv), ena
+Stanje: 30. 11. 2026, dopolnjeno 2. in 3. 12. 2026 (komentar na LinkedInu, kolumna v Delu, ekonomista o DDV, pravnik o pokojninskih ukrepih, izjave politikov in sindikatov po STA, soočenje v Delu, kolumna nekdanjega predsednika GZS). Register je [`stakeholder-positions.csv`](stakeholder-positions.csv), ena
 vrstica na par dokument–ukrep, z lokatorjem in oznako, ali so številke in navedki preverjeni ob
 sliki strani (64 od 67 vrstic). Viri so priloge spisa EPA 15-X in gradiva Državnega sveta. Večina
 jih je v zasebnem korpusu, ker pravica do objave ni ugotovljena (`sources/rights.csv`). Register
@@ -329,3 +329,13 @@ fotografijo; posnetka in preostalega besedila nismo pregledali. Dve dejanski trd
 [`commentary-claims.csv`](commentary-claims.csv): okoli 13.000 ljudi nad pragom kapice je »podprto«; da ima dve
 tretjini zaposlenih manj kot 2.600 EUR bruto, register ne more presoditi (mediana po SURS 2.139 EUR, zgornji
 kvartil 2.998 EUR), zato »ni obravnavano«.
+
+**Nekdanji predsednik GZS o uvajanju sprememb (3. 12. 2026).** Jožko Čuk je v Delu (gostujoče pero,
+`news-delo-2026-12-03-cuk-socialni-dialog`, zasebni korpus; mnenje avtorja) zapisal, da sprejetje zakona še ne
+pomeni, da je sprememba pripravljena in izvedljiva, in vprašal, kje so načrt komuniciranja, programi
+izobraževanja, ocena stroškov uvedbe, odgovorni izvajalci, časovni načrt in spremljanje učinkov; za zgled navaja
+uvedbo DDV leta 1999. Vključitev GZS v kampanjo za zakon ga »spodbuja k razmisleku«. Edina dejanska trditev o
+zakonu (deset zakonov) je v [`commentary-claims.csv`](commentary-claims.csv) »podprta«. Njegova vprašanja so
+vprašanja, ne trditve; register zanje kaže le, da predlog poslancev ocene posledic ni potreboval
+([`timeline.md`](timeline.md)) in da je sedem členov zahtevnih za izvedbo ([`change-manifest.md`](change-manifest.md)).
+Je eno mnenje, ki se razlikuje od stališča GZS, ne pregled stroke.
