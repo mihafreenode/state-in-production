@@ -65,7 +65,7 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
 
 ## Status, 30 November 2026
 
-- 352 sources captured (3 December 2026; 285 on 30 November) (127 at the first layer; 161 public): the complete National Assembly file (EPA 15-X), Official Gazette
+- 355 sources captured (3 December 2026; 285 on 30 November) (127 at the first layer; 163 public): the complete National Assembly file (EPA 15-X), Official Gazette
   items (including the official consolidated ZPIZ-2 and ZPIZ-2O), the Constitutional Court decision, Fiscal Council analyses. `sources/README.md`
   lists what is still missing.
 - The adopted text is indexed article by article in `evidence/`. Its README lists five
@@ -246,6 +246,11 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   The Commission's MISSOC tables (January 2026, read with the new `../../tools/xlsx.mjs`) then gave the capped
   branches and each ceiling against Eurostat's 2025 average wage (`analysis/eu-ssc-branches.mjs`): six of the 18
   leave health uncapped; main ceilings 0.88 to 8.3 times the average wage, median 1.96; the ZIURS cap 2.31.
+  An MMC report on the National Assembly's 32nd extraordinary session (2 December 2026: a recommendation on
+  communication ethics, adopted 57 to 0, and a debate on ZIURS) led to the session transcript; its 309 factual
+  claims were checked by the campaign rules (`evidence/dz-debate.md`, `evidence/dz-debate-claims.csv`: 130
+  supported, 120 partly, 54 not addressed, 5 contradicted, 2 by the coalition and Government, 3 by the opposition;
+  a blind sample of 45 agreed on 41).
 - semantic-core re-pinned to 655e82e (PR #3) on 1 December 2026. `P-PRAG-SPREMENJEN` in
   `model/participants-inquiry.json` is now an analyst conclusion (`analyses`, answer qualified
   `ANALYST_INFERENCE`), corrected to say the two thresholds govern different payments;
