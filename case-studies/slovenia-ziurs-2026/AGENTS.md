@@ -65,7 +65,7 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
 
 ## Status (from 30 November 2026, last updated 3 December 2026)
 
-- 357 sources captured (3 December 2026; 285 on 30 November) (127 at the first layer; 163 public): the complete National Assembly file (EPA 15-X), Official Gazette
+- 358 sources captured (3 December 2026; 285 on 30 November) (127 at the first layer; 163 public): the complete National Assembly file (EPA 15-X), Official Gazette
   items (including the official consolidated ZPIZ-2 and ZPIZ-2O), the Constitutional Court decision, Fiscal Council analyses. `sources/README.md`
   lists what is still missing.
 - The adopted text is indexed article by article in `evidence/`. Its README lists five
@@ -268,6 +268,8 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   attributed to the Fiscal Council is the Commission's forecast).
   A Delo video debate (Vuk, KSJS; Smrekar, ZDS) was captured; only its lead and a caption are readable without a
   subscription, and their two claims are in `evidence/commentary-claims.csv` (1 supported, 1 not addressed).
+  A Delo guest column by Jožko Čuk, former GZS president, on unprepared implementation and the lost practice of
+  social dialogue, was captured; its one factual claim (ten acts) is supported (`evidence/stakeholder-positions.md`).
 - semantic-core re-pinned to 655e82e (PR #3) on 1 December 2026. `P-PRAG-SPREMENJEN` in
   `model/participants-inquiry.json` is now an analyst conclusion (`analyses`, answer qualified
   `ANALYST_INFERENCE`), corrected to say the two thresholds govern different payments;
