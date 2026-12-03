@@ -41,8 +41,11 @@ drugih in uvaja tri začasne ukrepe. Najpomembnejše spremembe:
   ki pogoje iz četrtega odstavka 27. člena ZPIZ-2 izpolnijo do konca leta 2026, daje leto dni prehodnega
   obdobja (za tiste, ki izpolnijo le pogoje iz tretjega odstavka, prehod ni izrecno določen), da lahko delavec sam predlaga nadaljevanje in molk
   delodajalca šteje kot soglasje, ter da so pogoji za oba spola enaki. Ali presoja iz ZUJF velja tudi za
-  ZIURS, ki zajema tudi zasebne delodajalce, je pravno vprašanje
-  ([precedens](../evidence/zujf-precedent.md)).
+  ZIURS, ki zajema tudi zasebne delodajalce, je pravno vprašanje. Leta 2021 (U-I-16/21) je Ustavno
+  sodišče soglasno razveljavilo drugačno ureditev, odpoved delodajalca brez utemeljenega razloga zgolj
+  zaradi izpolnjenih pogojev za pokojnino, in jo izrecno ločilo od prenehanja po zakonu iz ZUJF; kateri
+  standard velja za 119.a, ki je prenehanje po zakonu, nadaljevanje pa veže na odločitev delodajalca, je
+  odprto ([precedens](../evidence/zujf-precedent.md)).
 - **Nižji davki in prispevki za nekatere.** Za samostojne podjetnike z normiranimi odhodki, za
   oddajanje v najem in za samozaposlene in kmete z nizkimi prihodki.
 - **Ukinitev prispevka za dolgotrajno oskrbo** od pokojnin in pri postranskem poklicu.
@@ -114,7 +117,11 @@ Za kapico govorita dva argumenta:
 - raziskave o tujih nogometaših, izumiteljih in visoko plačanih priseljencih na Danskem kažejo, da se
   tujci močno odzivajo na davke na dohodek; za prispevke in za Slovenijo tega ne vemo.
 
-Proti govori, da je odziv domačih strokovnjakov majhen in da kapica ni omejena na prišleke.
+Zgornjo mejo prispevkov ima v neki obliki 18 od 27 članic EU, Slovenija je med devetimi brez nje (naša
+razvrstitev). Proti govori, da je odziv domačih strokovnjakov majhen in da kapica ni omejena na prišleke;
+kapica bi bila tudi višja od večine evropskih mej glede na povprečno plačo (2,31-kratnik, mediana 18 držav
+1,96) in bi za razliko od šestih članic z mejo omejila tudi zdravstveni prispevek
+([`../evidence/cap-study.md`](../evidence/cap-study.md)).
 
 ## Kdo pridobi
 

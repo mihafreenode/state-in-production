@@ -31,7 +31,7 @@ This is our analytical proposal, not a finding. It takes the measures' goals as 
 judge whether they are desirable. In our judgment it would not have prevented most of the reference
 defects found in the act; it bears only on the one in article 41.
 
-Stanje: 1. 12. 2026. Podlaga so [`../evidence/dependencies.md`](../evidence/dependencies.md) (sklopi in vezi),
+Stanje: 1. 12. 2026, dopolnjeno po šestem pregledu (nujnost začasnih ukrepov) in z odločbo U-I-16/21. Podlaga so [`../evidence/dependencies.md`](../evidence/dependencies.md) (sklopi in vezi),
 [`../evidence/change-manifest.md`](../evidence/change-manifest.md) (zahtevnost, povratnost, datumi),
 [`../evidence/constitutional-court.md`](../evidence/constitutional-court.md) (izvzete in neizvzete
 vsebine, ločena mnenja), [`../evidence/fiscal-estimates.md`](../evidence/fiscal-estimates.md),

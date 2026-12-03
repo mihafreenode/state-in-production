@@ -13,7 +13,8 @@ not testable. It also added the ZZZS's account that the EUR 98 million long-term
 for now by a surplus carried into 2027, with no lasting source (H9); under H6, the divergence between ZZZS
 and ZPIZ recovery claims against employers (U-I-181/16; article 191 of ZPIZ-2 unchanged); the ESS's
 official summary of 17 April (H8); an energy VAT distribution scenario and mixed foreign evidence on
-VAT pass-through, which leaves full pass-through as the reference assumption (H9). No verdict category changed.
+VAT pass-through, which leaves full pass-through as the reference assumption (H9). On 3 December 2026 decision
+U-I-16/21 was added to the open legal questions on article 119.a. No verdict category changed.
 
 | | verdict |
 | --- | --- |
@@ -40,7 +41,7 @@ Several findings favour the proposers:
 Stanje: 30. 11. 2026, dopolnjeno 1. 12. 2026 z ugotovitvami registra z istega dne (napake v sklicih,
 precedens ZUJF, ESS, izpad pri dolgotrajni oskrbi, ločena mnenja U-I-106/26) in 2. 12. 2026 (programi
 koalicijskih strank za H5, primerjava z interventnimi zakoni za H8, uradni povzetek ESS, kritje izpada pri
-dolgotrajni oskrbi, scenarij za DDV na energente); kategorije ocen hipotez se niso spremenile. Ta pregled je sinteza. Vsaka trditev se sklicuje na dokument v `evidence/`, kjer
+dolgotrajni oskrbi, scenarij za DDV na energente) ter 3. 12. 2026 (U-I-16/21 med odprtimi pravnimi vprašanji); kategorije ocen hipotez se niso spremenile. Ta pregled je sinteza. Vsaka trditev se sklicuje na dokument v `evidence/`, kjer
 so viri in strani. Kjer pišemo »lastni sklep«, gre za presojo raziskave, ne za ugotovitev vira.
 Pregled je narejen po adversarialnem pregledu ugotovitev
 ([`../evidence/reviews/2026-11-30-adversarial-review.md`](../evidence/reviews/2026-11-30-adversarial-review.md)).
@@ -343,7 +344,7 @@ ki jih predlaga izvršilna oblast ([`international-assessments.md`](../evidence/
 
 - Celoten volilni program SDS in akcijski načrt skupne liste NSi, SLS in FOKUS 2026–2030 (H5): na straneh
   strank nista več objavljena; SLS ločenega programa za 2026 nima, program FOKUS ukrepov ZIURS ne omenja.
-- Stališča ekonomistov so zajeta v treh izjavah (Masten, Damijan, Mrak; po medijih) in pri Fiskalnem svetu;
+- Stališča ekonomistov so zajeta v štirih izjavah (Masten, Damijan, Mrak, Jaklič; po medijih) in pri Fiskalnem svetu;
   pregleda stroke ni. Gradivo delodajalskih organizacij je zajeto (skupna izjava, pismo ZDS, stališča GZS
   in Gospodarskega kroga).
 - Celovita analiza porazdelitve učinkov po gospodinjstvih; narejena sta scenarija za DDV na hrano in na energente, za

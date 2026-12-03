@@ -63,7 +63,7 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/governme
 node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/participants-inquiry.json --as markdown > ../case-studies/slovenia-ziurs-2026/data/derived/participants-inquiry.md
 ```
 
-## Status, 30 November 2026
+## Status (from 30 November 2026, last updated 3 December 2026)
 
 - 355 sources captured (3 December 2026; 285 on 30 November) (127 at the first layer; 163 public): the complete National Assembly file (EPA 15-X), Official Gazette
   items (including the official consolidated ZPIZ-2 and ZPIZ-2O), the Constitutional Court decision, Fiscal Council analyses. `sources/README.md`

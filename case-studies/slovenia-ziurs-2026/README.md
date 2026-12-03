@@ -2,7 +2,7 @@
 
 **Slovenija, ZIURS 2026.** Prva študija primera projekta [State in Production](../../README.md).
 
-> **Stanje 2. 12. 2026: delo v teku, po šestih krogih neodvisnega pregleda.** Rezultati so
+> **Stanje 3. 12. 2026: delo v teku, po šestih krogih neodvisnega pregleda.** Rezultati so
 > šli skozi šest krogov pregleda (prvi trije Codex in Gemini, četrti do šesti le Codex), vsakemu sledi tabela odzivov:
 > [v1](../../docs/reviews/ziurs-research-v1/response.md), [v2](../../docs/reviews/ziurs-research-v2/response.md),
 > [v3](../../docs/reviews/ziurs-research-v3/response.md), [v4](../../docs/reviews/ziurs-research-v4/response.md), [v5](../../docs/reviews/ziurs-research-v5/response.md), [v6](../../docs/reviews/ziurs-research-v6/response.md). Rezultati obsegajo popis sprememb, analizo
@@ -17,7 +17,10 @@
 > referendumu so dodani napovedani rebalans, stališča o prenosu DDV v cene in odločba U-I-181/16, ki pokaže,
 > da ZIURS regresne zahtevke omeji za ZZZS, za ZPIZ pa ne, ter neenotni tuji dokazi o prenosu DDV v cene.
 > Šesti pregled (kandidat `b386bb4`) je našel sedem novih napak brez P1; vse so popravljene, ocene hipotez
-> se niso spremenile. Referendum bo 6. 12. 2026; njegov izid še ni vključen.
+> se niso spremenile. 3. 12. 2026 so dodani odločba U-I-16/21, stopnje DDV na hrano pri sosedah, zgornje meje
+> prispevkov v vseh 27 članicah EU (OECD, TEDB, MISSOC), dejanske trditve dveh komentatorjev in razprave v DZ
+> 2. 12. 2026, preverjene po pravilih kampanj; ocene hipotez se niso spremenile. Referendum bo 6. 12. 2026;
+> njegov izid še ni vključen.
 
 ## Za kaj gre
 
@@ -69,7 +72,7 @@ politične odločitve. Celotna naloga je shranjena dobesedno:
 | [Razvojna kapica: koga zajame prag](evidence/cap-study.md) | oktobra 2025 je nad 7.500 EUR bruto zaslužilo 1,34–1,37 % zaposlenih; pri inženirjih in razvijalcih je prag med 90. in 99. percentilom, pri zdravnikih nad mediano, pri direktorjih in kontrolorjih zračnega prometa pod mediano; pokojninske pravice so že omejene z najvišjo pokojninsko osnovo; zgornjo mejo ali padajočo stopnjo ima 18 od 27 članic EU (OECD za 22, TEDB in nacionalni viri za pet), brez nje jih je 9, med njimi Slovenija; šest od 18 zdravstvenega zavarovanja ne omeji, kapica ZIURS (2,31-kratnik povprečne plače) bi bila višja od 10 od 18 glavnih mej |
 | [Popis sprememb](evidence/change-manifest.md) | vseh 63 členov: prejšnja in nova ureditev, namen, učinek, prizadeti, odvisnosti, zahtevnost izvedbe, povratnost; referendum je prehitel več fiksnih rokov |
 | [Inženirska načela in ZIURS (osnutek)](evidence/engineering-principles.md) | majhne in ločene spremembe, nujne spremembe, postopno uvajanje, umik, opazljivost: pomen, moč dokazov, analogija, meje analogije in kaj kaže ZIURS |
-| [Stališča interesnih skupin](evidence/stakeholder-positions.md) | 21 dokumentov iz spisa in Državnega sveta ter gradiva GZS, Gospodarskega kroga, trije ekonomisti in izbor iz arhiva RTV; stališča po ukrepih: sindikati nasprotujejo večini ukrepov in postopku, podpora je ožja in vezana na posamezne ukrepe; od konkretnih zahtev je v zakon prišla le zahteva zdravniških organizacij po daljših rokih ZZDej-N |
+| [Stališča interesnih skupin](evidence/stakeholder-positions.md) | 21 dokumentov iz spisa in Državnega sveta ter gradiva GZS, Gospodarskega kroga, štirje ekonomisti in izbor iz arhiva RTV; stališča po ukrepih: sindikati nasprotujejo večini ukrepov in postopku, podpora je ožja in vezana na posamezne ukrepe; od konkretnih zahtev je v zakon prišla le zahteva zdravniških organizacij po daljših rokih ZZDej-N |
 | [Odvisnosti med ukrepi](evidence/dependencies.md) | 63 členov tvori 11 sklopov s pravnimi odvisnostmi; med sklopi le skupne blagajne in cilji; graf odvisnosti |
 | [Razvojna izhodišča (UMAR)](evidence/development-baseline.md) | ključni strukturni izzivi po Poročilu o razvoju 2026 in kje so ukrepi ZIURS v smeri UMAR-jevih priporočil in kje ne |
 | [ZIURS in koalicijska pogodba](evidence/coalition-agreement.md) | od 13 skupin ukrepov so štiri v pogodbi izrecno, štiri kot smer, pet jih ni; strankarski programi vsebujejo dve od manjkajočih (DDV na živila, ZGos-1) in podrobnejše parametre več zajetih; 119.a ZDR-1, regresni zahtevki in DDV na energente nimajo programskega vira |
@@ -78,10 +81,10 @@ politične odločitve. Celotna naloga je shranjena dobesedno:
 | [Pripombe ZZZS in Sveta ZPIZ](evidence/participants-objections.md) | upoštevana sta dva predloga ZZZS (ustavitev pokojnine ob daljši bolniški, podatki ZPIZ delodajalcu); ZZZS je po amandmaju o dolgotrajni oskrbi opozoril na izpad, ki ga ocenjuje na 74 milijonov evrov letno, decembra pa po poročanju MMC skupni izpad v blagajni za DO na 98 milijonov, kratkoročno pokrit s presežkom; trajnega vira ni; vsi trije ukrepi, ki jim je nasprotoval Svet ZPIZ, so v zakonu |
 | [Amandmaji v odboru, strojno](evidence/amendment-provenance.md) | 92 amandmajev, vloženih 6. in 7. maja 2026 |
 | [Strukturna celovitost besedila](evidence/structural-integrity.md) | strojno preverjeni sklici in navodila za spremembe drugih zakonov; potrjene redakcijske napake (sklic v 41. členu, 4. člen ZPZR, 56. člen ZDOsk-1, 88. člen ZZDej) in neusklajeni sklici v ZZDej in ZPIZ-2 |
-| [Domači precedens za 119.a člen ZDR-1](evidence/zujf-precedent.md) | ZUJF (2012) in ZUPPJS17 (2016) sta pogodbo ob izpolnitvi pogojev za pokojnino prav tako končala po zakonu, a z izrecno odpravnino; odločba U-I-146/12 (6 : 3) in ločena mnenja |
+| [Domači precedens za 119.a člen ZDR-1](evidence/zujf-precedent.md) | ZUJF (2012) in ZUPPJS17 (2016) sta pogodbo ob izpolnitvi pogojev za pokojnino prav tako končala po zakonu, a z izrecno odpravnino; odločba U-I-146/12 (6 : 3) in ločena mnenja; U-I-16/21 (2021) je razveljavila odpoved brez utemeljenega razloga zaradi izpolnjenih pogojev za pokojnino in jo ločila od prenehanja po zakonu |
 | [Mednarodne ocene](evidence/international-assessments.md) | OECD, Evropska komisija, IMF, Banka Slovenije in ministrstvo za finance o fiskalnih tveganjih; Komisija ZIURS ocenjuje na okoli 1,2 % BDP; javne ocene IMF po ZIURS iskanje ni našlo |
 | Gradivo kampanj: [zagovorniki](evidence/supporters-material.md), [nasprotniki](evidence/opponents-material.md), [referendumski klepeti](evidence/campaign-chats.md), [razprava v DZ 2. 12. 2026](evidence/dz-debate.md), [primerjava](evidence/campaign-claims.md) | trditve obeh strani, preverjene po istih pravilih: 184 vrstic zagovornikov, 380 nasprotnikov, 880 iz klepetov, 309 iz razprave v DZ (5 v nasprotju: 2 koalicije in Vlade, 3 opozicije) |
-| [Zbrani viri](sources/README.md) | 340 virov (151 javnih), med njimi celoten zakonodajni spis Državnega zbora, sejna zapisa odbora in seje DZ ter zakoni, ki jih ZIURS spreminja |
+| [Zbrani viri](sources/README.md) | 355 virov (163 javnih), med njimi celoten zakonodajni spis Državnega zbora, sejna zapisa odbora in seje DZ ter zakoni, ki jih ZIURS spreminja |
 
 Popis pove, kaj v zakonu piše. Učinke ocenjujejo ločeni dokumenti; vsak navede, na čem temelji in česa ne ve.
 
@@ -105,7 +108,7 @@ that must keep running: what the act really changes, whether its parts belong to
 what was genuinely urgent, and what the manner of its adoption means for scrutiny, for
 voters and for future governments. Ten starting hypotheses are tested, not assumed.
 
-**Status, 2 December 2026: work in progress after six rounds of independent review**
+**Status, 3 December 2026: work in progress after six rounds of independent review**
 (the first three by Codex and Gemini, the fourth to sixth by Codex only, each with a response table). A report, an executive summary, an essay, a
 change manifest of all 63 articles, a dependency analysis, fiscal estimates, a study of the
 contribution cap, a hypothesis review and claim-by-claim checks of both referendum campaigns

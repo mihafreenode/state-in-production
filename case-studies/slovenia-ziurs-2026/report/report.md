@@ -1,6 +1,6 @@
 # Država ni development branch: ZIURS in upravljanje sprememb v delujočem sistemu
 
-Raziskovalno poročilo (rezultat A), različica 1, 30. 11. 2026, dopolnjena 1. in 2. 12. 2026.
+Raziskovalno poročilo (rezultat A), različica 1, 30. 11. 2026, dopolnjena 1., 2. in 3. 12. 2026.
 
 **English abstract.** Slovenia's Act on Intervention Measures for the Development of Slovenia (ZIURS) was
 adopted on 11 May 2026, 31 days after it was filed as a bill by a group of MPs while the outgoing
@@ -41,7 +41,10 @@ What the research finds:
   assumption: Croatian and euro-area (IMF) evidence points to partial pass-through, German evidence to an
   average above full, with wide variation.
 - **The cap.** It sits between the 90th and 99th percentile of pay for typical engineers and
-  developers, and below the median for chief executives.
+  developers, and below the median for chief executives. By our classification 18 of the 27 EU members
+  cap contributions in some form and 9, Slovenia among them, do not; the ZIURS cap would be 2.31 times
+  the average wage, above 10 of the 18 main ceilings, and unlike six of those members it would also cap
+  health contributions.
 - **Pace of procedure.** The procedure was closer in length to urgent-procedure bills than to regular ones
   (small sample). Only Government bills must include an impact assessment and an account of public
   participation; a members' bill such as ZIURS need not, so their absence broke no rule. The Government's opinion
@@ -366,8 +369,8 @@ Hrvaška, Malta, Romunija) ima zgornjo mejo ali padajočo stopnjo prispevkov 18 
 9 pa nobene, med njimi Slovenija; razvrstitev je naša. Po tabelah MISSOC (2026) jih šest od 18 zdravstvenega
 zavarovanja ne omeji, glavna meja pa je od 0,88- do 8,3-kratnik povprečne plače (mediana 1,96); kapica ZIURS bi
 bila 2,31-kratnik in bi omejila tudi zdravstveni prispevek. Slovenska povprečna stopnja prispevkov
-delojemalca pri povprečni plači (24,1 %) je med zajetimi najvišja, stopnja delodajalca (16,6 %) pod
-povprečjem ([`../evidence/cap-study.md`](../evidence/cap-study.md)).
+delojemalca pri povprečni plači (24,1 %) je med 22 članicami EU, ki jih zajema OECD, najvišja, stopnja
+delodajalca (16,6 %) pod njihovim povprečjem ([`../evidence/cap-study.md`](../evidence/cap-study.md)).
 
 Kdo je večina upravičencev, brez individualnih podatkov ni mogoče reči. Prag je nominalen, zato se
 krog upravičencev z rastjo plač širi.
@@ -524,6 +527,8 @@ paket. Ta raziskava jih uporablja za način sprejemanja, ne za vsebino ukrepov.
   to velja po poenostavljenem izračunu šele nad okoli 8.167 EUR bruto, kapica pa seže nižje, zato lahko
   zniža tudi pravice, odvisno od zavarovalne zgodovine in nejasnega prenosa v ZPIZ-2;
 - tuji visoko plačani se odzivajo na davke;
+- zgornjo mejo prispevkov ima v neki obliki 18 od 27 članic EU, Slovenija je med devetimi brez nje (naša
+  razvrstitev iz podatkov OECD, TEDB in MISSOC);
 - starejši zapuščajo trg dela zgodaj (UMAR);
 - po navedbi predlagateljev je zakon nujen odziv na poslabšanje gospodarskega položaja, odhajanje
   podjetij in kadrov ter težave v zdravstvu (poročilo odbora, str. 4);
@@ -535,6 +540,8 @@ paket. Ta raziskava jih uporablja za način sprejemanja, ne za vsebino ukrepov.
 - noben model Fiskalnega sveta ne pokaže samofinanciranja, dolg naraste (rezultat modelov);
 - razbremenitev ni financirana tako, kot priporoča UMAR (strokovna ocena UMAR);
 - tipični razvojni inženirji so pod pragom kapice (podatki SURS);
+- kapica ZIURS bi bila 2,31-kratnik povprečne plače, višja od 10 od 18 glavnih mej v EU, in bi za razliko
+  od šestih članic z mejo omejila tudi zdravstveni prispevek (naša primerjava, tabele MISSOC);
 - sindikati, ZZZS, Svet ZPIZ, Vlada in ZPS so opozorili na tveganja. Od petih izsledenih pripomb ZPS so
   bile tri upoštevane, ena delno, ena ne; ZZZS je bil upoštevan pri dveh predlogih; večina ugovorov
   Vlade ni upoštevana; od konkretnih zahtev interesnih skupin je v zakon prišla le zahteva zdravniških

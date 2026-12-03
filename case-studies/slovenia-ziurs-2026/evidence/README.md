@@ -6,7 +6,8 @@ the captured source. Later layers compare the bill with the adopted text, trace 
 objections, and record the change manifest with prior law, purpose, effects and dependencies.
 Further files cover the timeline, fiscal estimates, the Constitutional Court decision, the ZUJF
 precedent for article 119.a ZDR-1, the cap, the dependency analysis, the reference check,
-stakeholder positions, both campaigns' material and claims, international assessments, the
+stakeholder positions with a review of the RTV referendum archive and two commentators' claims, both
+campaigns' material and claims, the National Assembly debate of 2 December 2026, international assessments, the
 development baseline, distribution, the coalition agreement and the engineering principles.
 Each file states its sources and the kind of each claim. The table below lists them.
 
@@ -27,8 +28,8 @@ Each file states its sources and the kind of each claim. The table below lists t
 | [`timeline.md`](timeline.md) | potek postopka od vložitve do referenduma, Poslovnik DZ, primerjava z interventnimi zakoni mandatov VI–X | dejstva iz spisa; trajanje izračunano |
 | [`fiscal-estimates.md`](fiscal-estimates.md) | ocene predlagateljev, odhajajoče vlade, Fiskalnega sveta, Ministrstva za finance nove vlade in Komisije | navedbe virov in rezultati modelov |
 | [`constitutional-court.md`](constitutional-court.md) | odločba U-I-106/26, vsa štiri ločena mnenja in mnenja pravnikov o obsegu enoletne prepovedi | dejstva o odločbi; pravne interpretacije označene |
-| [`zujf-precedent.md`](zujf-precedent.md) | ZUJF (2012) kot domači precedens za 119.a ZDR-1: besedili, U-I-146/12, sodna praksa o odpravnini | dejstva o besedilih in odločbah; lastni sklepi in odprta pravna vprašanja označeni |
-| [`cap-study.md`](cap-study.md) | kapica v porazdelitvi plač po poklicih, pokojninska osnova, literatura | empirične ugotovitve, rezultati raziskav, lastni sklepi |
+| [`zujf-precedent.md`](zujf-precedent.md) | ZUJF (2012) kot domači precedens za 119.a ZDR-1: besedili, U-I-146/12, sodna praksa o odpravnini; U-I-16/21 (2021) o odpovedi zaradi izpolnjenih pogojev za pokojnino | dejstva o besedilih in odločbah; lastni sklepi in odprta pravna vprašanja označeni |
+| [`cap-study.md`](cap-study.md) | kapica v porazdelitvi plač po poklicih, pokojninska osnova, literatura; zgornje meje prispevkov v 27 članicah EU po vejah in glede na povprečno plačo (OECD, TEDB, MISSOC) | empirične ugotovitve, rezultati raziskav, lastni sklepi |
 | [`stakeholder-positions.md`](stakeholder-positions.md) (+ [`rtv-archive-review.csv`](rtv-archive-review.csv), [`commentary-claims.csv`](commentary-claims.csv)) | stališča deležnikov; pregled arhiva RTV o referendumu z odločitvijo za vsak članek; trditve analize na LinkedInu, presojene po pravilih kampanj | navedbe deležnikov, ne ugotovitve |
 | [`development-baseline.md`](development-baseline.md) | diagnoza UMAR ob ukrepih ZIURS | strokovna ocena UMAR; primerjava je lasten sklep |
 | [`distribution.md`](distribution.md) | porazdelitev: scenarija za DDV na hrano in energente, dokazi o prenosu DDV v cene, stopnje DDV na živila pri sosedah, upravičenci drugih ukrepov | scenarij ob predpostavkah; empirični viri o prenosu |
