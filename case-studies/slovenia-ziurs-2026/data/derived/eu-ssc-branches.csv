@@ -1,0 +1,57 @@
+# source: MISSOC comparative tables, 1 January 2026 (ec-missoc-2026-01-all-countries-en); Eurostat earn_nt_net 2025 (eurostat-earn-nt-net-grs-aw100-2025); Malta threshold from TEDB (ec-tedb-ssc-mt-428-comments-2026)
+# reading of the MISSOC text is ours; ratio = annual ceiling / annual gross average wage 2025 (2026 ceilings, so about one year's wage growth too high); statutory multiples use the national average wage
+# a branch not listed for a country is not stated in MISSOC, not uncapped
+# summary: countries with a ceiling on some contributions 18 of 27; none 9: BE DK EE FI HU IE PT RO SI
+# summary: countries with a ceiling that leave health insurance uncapped: 6 (HR CZ FR LT PL SK)
+# summary: main ceiling as a multiple of the average wage: min 0.88, median 1.96, max 8.30 (n=18); ZIURS cap 2.31; main ceilings below the ZIURS cap: 10 of 18
+country,kind,scope,annual_ceiling_eur,ratio_to_average_wage_2025,ratio_basis,main,missoc_location
+AT,ceiling,"all branches, employee and employer",97020,1.55,Eurostat average wage 2025,yes,MISSOC row 10: Minimum and maximum levels
+AT,none,employer contribution to the family compensation fund,,,,,MISSOC row 10: Minimum and maximum levels
+BE,none,all,,,,,MISSOC row 10: Minimum and maximum levels
+BG,ceiling,all contributions,25340,1.36,Eurostat average wage 2025,yes,MISSOC row 10: Minimum and maximum levels
+HR,ceiling,pension insurance,143496,5.83,Eurostat average wage 2025,yes,MISSOC row 10: Minimum and maximum levels
+HR,none,health insurance,,,,,MISSOC row 10: Minimum and maximum levels
+CY,ceiling,Social Insurance Services contributions,68904,1.99,Eurostat average wage 2025,yes,MISSOC row 10: Minimum and maximum levels
+CZ,ceiling,"pension, sickness and unemployment",96904,3.62,Eurostat average wage 2025,yes,MISSOC row 40: General schemes (5. Old-age)
+CZ,none,health insurance,,,,,MISSOC row 16: General schemes (1. Healthcare)
+DK,none,no earnings ceiling stated; the supplementary pension (ATP) contribution is a flat amount,,,,,MISSOC row 40: General schemes (5. Old-age)
+EE,none,all,,,,,MISSOC row 10: Minimum and maximum levels
+FI,none,earnings-related pension (employees),,,,,MISSOC row 40: General schemes (5. Old-age)
+FI,none,health insurance,,,,,MISSOC row 16: General schemes (1. Healthcare)
+FR,ceiling,"old-age, the capped part of the rate (15.45 %; a further 2.42 % has no ceiling)",48060,1.08,Eurostat average wage 2025,yes,MISSOC row 40: General schemes (5. Old-age)
+FR,ceiling,unemployment,192240,4.33,Eurostat average wage 2025,,MISSOC row 64: General schemes (9. Unemployment)
+FR,none,health insurance,,,,,MISSOC row 16: General schemes (1. Healthcare)
+DE,ceiling,pension and unemployment,101400,1.75,Eurostat average wage 2025,yes,MISSOC row 10: Minimum and maximum levels
+DE,ceiling,health and long-term care,69750,1.20,Eurostat average wage 2025,,MISSOC row 10: Minimum and maximum levels
+EL,ceiling,all risks (the same maximum),93143,3.14,Eurostat average wage 2025,yes,MISSOC row 10: Minimum and maximum levels
+HU,none,all,,,,,MISSOC row 10: Minimum and maximum levels
+IE,none,all,,,,,MISSOC row 10: Minimum and maximum levels
+IT,ceiling,general maximum (the risk rows do not say which branches it reaches),122295,3.05,Eurostat average wage 2025,yes,MISSOC row 10: Minimum and maximum levels
+IT,none,sickness cash benefits,,,,,MISSOC row 22: General schemes (2. Sickness: cash benefits)
+IT,none,unemployment,,,,,MISSOC row 64: General schemes (9. Unemployment)
+LV,ceiling,all contributions; above it a solidarity tax is paid,105300,4.02,Eurostat average wage 2025,yes,MISSOC row 10: Minimum and maximum levels
+LT,multiple,"social insurance (pension, sickness, maternity, invalidity, accidents, unemployment)",,5.00,statutory: 60 x national monthly average wage per year,yes,MISSOC row 10: Minimum and maximum levels
+LT,none,health insurance,,,,,MISSOC row 16: General schemes (1. Healthcare)
+LU,ceiling,"pension (invalidity, old-age, survivors)",162224,1.94,Eurostat average wage 2025,yes,MISSOC row 34: General schemes (4. Invalidity)
+LU,ceiling,health and maternity,162224,1.94,Eurostat average wage 2025,,MISSOC row 16: General schemes (1. Healthcare)
+LU,ceiling,accidents at work,162224,1.94,Eurostat average wage 2025,,MISSOC row 52: General schemes (7. Accidents at work and occupational diseases)
+LU,none,long-term care (dependency contribution),,,,,MISSOC row 76: General schemes (11. Long-term care)
+MT,ceiling,"all contributions (a fixed maximum contribution; earnings threshold from TEDB, born 1962 or later)",29084,0.88,Eurostat average wage 2025,yes,MISSOC row 10: Minimum and maximum levels
+PL,multiple,pension and invalidity (employer and employee combined),,2.50,statutory: 30 x national monthly average wage per year,yes,MISSOC row 40: General schemes (5. Old-age)
+PL,none,health insurance,,,,,MISSOC row 16: General schemes (1. Healthcare)
+PL,none,sickness cash benefits,,,,,MISSOC row 22: General schemes (2. Sickness: cash benefits)
+PL,none,accidents at work,,,,,MISSOC row 52: General schemes (7. Accidents at work and occupational diseases)
+PL,none,unemployment,,,,,MISSOC row 64: General schemes (9. Unemployment)
+PT,none,all,,,,,MISSOC row 10: Minimum and maximum levels
+RO,none,all,,,,,MISSOC row 10: Minimum and maximum levels
+RO,none,employee health contribution,,,,,MISSOC row 16: General schemes (1. Healthcare)
+RO,none,employer contribution (2.25 %),,,,,MISSOC row 22: General schemes (2. Sickness: cash benefits)
+SK,ceiling,"sickness, old-age, disability, guarantee insurance, solidarity reserve fund, short-time work and unemployment",201168,8.30,Eurostat average wage 2025,yes,MISSOC row 10: Minimum and maximum levels
+SK,none,health and accidents at work,,,,,MISSOC row 10: Minimum and maximum levels
+SI,none,all (law in force; ZIURS would add a cap),,,,,MISSOC row 10: Minimum and maximum levels
+ES,ceiling,all contingencies (a single contribution base),61214,1.75,Eurostat average wage 2025,yes,MISSOC row 10: Minimum and maximum levels
+SE,ceiling,employee general pension contribution (7 %) only,62550,1.24,Eurostat average wage 2025,yes,MISSOC row 40: General schemes (5. Old-age)
+SE,none,employer contributions,,,,,MISSOC row 10: Minimum and maximum levels
+NL,ceiling,employee insurance contributions paid by employers,79412,1.31,Eurostat average wage 2025,yes,MISSOC row 9: Earnings base
+NL,ceiling,national insurance contributions (levied with income tax),38883,0.64,Eurostat average wage 2025,,MISSOC row 9: Earnings base
+SI,ZIURS cap (not in force),all contributions under ZPSV,90000,2.31,Eurostat average wage 2025,,evidence/cap-study.md
