@@ -33,7 +33,10 @@ than by a header in every file. Three directories are mixed and are split there:
 - `sources/`: the manifest, the rights register and the README are ours (CC BY 4.0);
   everything under `files/` and `local/` is third-party.
 - `data/derived/`: tables we derive are ours; `ocr/` is the text of third-party documents
-  and follows its sources.
+  and follows its sources. A table built from a dataset whose terms attach a condition to
+  derived work states that condition in its own header and is shared under it: tables from OECD
+  Data must credit the OECD and pass that acknowledgment requirement on to any sub-licensee
+  (OECD terms and conditions, section 3; `eu-ssc-ceilings.csv`).
 - `evidence/`: ours. It quotes and summarises official texts; the quoted law is not ours
   and is not protected (section 4).
 

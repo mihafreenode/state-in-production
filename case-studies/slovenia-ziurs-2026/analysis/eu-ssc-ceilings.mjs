@@ -141,6 +141,7 @@ const notes = [
   "# coverage: 22 EU members of the OECD (OECD 2025); BGR CYP HRV MLT ROU classified by hand from TEDB and national sources (2026), tax_base column then lists the source ids",
   "# schedule classes (ours): ceiling = contributions stop above a threshold or a maximum contribution is given; partial = marginal rate falls; none = no fall; a side is ceiling if any of its schedules is (a ceiling on at least one contribution, not on all)",
   "# avg rates: % of gross wage earnings, single person without children, 100 % of average wage, general government",
+  "# reuse: built from OECD Data; credit the OECD (OECD (2025), Tax Database, data.oecd.org) and include this acknowledgment requirement in any sub-licence, requiring further sub-licensees to do the same (OECD terms and conditions, section 3)",
   `# summary: countries where at least one schedule stops growing (a ceiling on at least one contribution): ${anyCeiling.length} of ${EU_OECD.length} (${anyCeiling.join(" ")})`,
   `# summary: countries with a ceiling or a falling rate (cap in some form) on either side: ${anyForm.length} of ${EU_OECD.length}; neither: ${noForm.join(" ")}`,
   `# summary: employee ceiling ${count("ceiling", "a").length}, partial ${count("partial", "a").length}, none ${count("none", "a").length}, no schedule ${count("no schedule", "a").length}; employer ceiling ${count("ceiling", "b").length}, partial ${count("partial", "b").length}, none ${count("none", "b").length}, no schedule ${count("no schedule", "b").length}`,
