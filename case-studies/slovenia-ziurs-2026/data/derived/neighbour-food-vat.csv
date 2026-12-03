@@ -1,0 +1,20 @@
+# source: European Commission TEDB, situation on 2026-12-03 (ec-tedb-vat-rates-si-it-at-hr-hu-2026-12-03)
+# rates in %; several values = TEDB lists more than one rate for codes in the group; (standard) = no specific entry
+# limits: CN mapping is ours; exceptions in TEDB comments not parsed; TEDB data are non-binding; SI shows law in force, not ZIURS
+# TEDB warns that AT, HR, IT and SI have not filled all CN codes; there (standard) may mean a missing code rather than the standard rate
+food,cn_codes,SI_rate,IT_rate,AT_rate,HR_rate,HU_rate
+pšenična moka,110100,9.5,4,4.9,25 (standard),27 (standard)
+kruh,190590,9.5,4/10,4.9/10,5,18
+testenine,190211 190219,9.5,4,4.9/10,5,27 (standard)
+goveje meso,0201,9.5,10,10,5,5
+svinjsko meso,0203,9.5,10,10,5,5
+piščančje meso,020711 020712 020713 020714,9.5,10,10,5,5
+mleko,0401,9.5,4/10,4.9/10,5,5
+jogurt,040320,9.5,10,4.9/10,25 (standard),5
+poltrdi polmastni sir,040690,9.5,4,10,25 (standard),5
+maslo,040510,9.5,4,4.9/10,5,5
+jajca,040721,9.5,10,4.9/10,5,5
+"sveže sadje (jabolka, agrumi)",0808 0805,9.5,4,4.9/10,5,27 (standard)
+"sveža zelenjava (paradižnik, krompir)",0702 0701,9.5,4,4.9/10,5,27 (standard)
+sončnično olje,1512,9.5,4/10,10,5,27 (standard)
+beli sladkor,170199,9.5,10,10,25 (standard),27 (standard)
