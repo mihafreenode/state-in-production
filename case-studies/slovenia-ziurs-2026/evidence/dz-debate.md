@@ -11,14 +11,15 @@ The session's verbatim transcript is captured. Every factual claim about the act
 the register by the campaign rules ([`campaign-claims.md`](campaign-claims.md)): 309 claim rows from 42
 speakers, 197 by the act's supporters (the coalition parties, Resni.ca, the Government and one unaffiliated
 deputy) and 112 by its opponents (Svoboda, SD, Levica). Of these:
-- 130 are supported, 120 partly, 54 not addressed and 5 contradicted.
+- 130 are supported, 121 partly, 54 not addressed and 4 contradicted.
 - Two of the contradicted rows are by the coalition and the Government. A state secretary said the cap
   is "not a measure for existing managers"; it applies to everyone above EUR 7,500. A deputy said the
   act loosens the tax wedge so that workers have more in their pocket; for about 98.6 % of employees
   the contributions do not change.
-- Three are by the opposition: that the act was adopted by the urgent procedure (it was the regular
-  one), that 800 of a billion euros go to 2 % of people (of the Fiscal Council's EUR 1,195 million only the
-  cap's 265 million is confined to top earners), and that concessionaires will no longer have to do emergency duty (the duty stays in ZZDej).
+- Two are by the opposition: that the act was adopted by the urgent procedure (it was the regular one),
+  and that concessionaires will no longer have to do emergency duty (the duty stays in ZZDej). The claim
+  that 800 of a billion euros go to 2 % of people is partly supported: the register's eligibility data cast
+  doubt on it, but how the amounts of benefit are distributed is not measured.
 
 The pattern is the one seen in the campaign:
 - both sides describe the measures mostly correctly;
@@ -31,7 +32,8 @@ does not lower pensions without the caveat that the cap can lower some future pe
 
 In our review of the agents' verdicts two were changed: an unsourced attribution of a view to the prime
 minister and the finance minister became "not addressed", and the "800 million to 2 %" claim became
-contradicted. An agent that had not seen the verdicts then re-judged a random sample of 45 rows and agreed
+contradicted; after the independent review of version 7 it went back to partly, because eligibility is not
+a measure of how benefits are distributed. An agent that had not seen the verdicts then re-judged a random sample of 45 rows and agreed
 on 41; two more verdicts were corrected. As with the chats, this shows the verdicts are mostly repeatable, not that
 they are all right. The research does not use the counts to judge either side: the transcript records
 what each side chose to say in one debate.
@@ -74,8 +76,9 @@ navedek do 15 besed, presoja, sklic na register, opomba); štetje:
 - Ročno so pregledane vse vrstice »v nasprotju« in vrstice, pri katerih so agenti navedli negotovost. Popravljeni
   sta dve: Arčonova trditev, da Janša in Šircelj zakon štejeta za slab, je pripis brez zajetega vira in je zato
   »ni obravnavano« (formalno mnenje vlade z ministrom Širceljem zakon podpira); Šegovih »800 milijonov za 2 %«
-  je »v nasprotju«, ker je delež izražen s številom, ki se z registrom ne ujema (zrcalna neštevilčna trditev
-  nasprotnikov o »privilegiranem 1 %« ostaja »deloma«).
+  je bilo spremenjeno v »v nasprotju«, ker je delež izražen s številom. Po neodvisnem pregledu v7 (Codex N5) je
+  znova »deloma«: podatki o upravičencih delež postavijo pod vprašaj, porazdelitve zneskov koristi pa register
+  ne meri, zato ga ne ovržejo (enako kot zrcalna neštevilčna trditev nasprotnikov o »privilegiranem 1 %«).
 - Naključni vzorec 45 vrstic (seme 20261203) je slepo presodil še en agent: ujemanje v 41. Popravljeni sta dve
   presoji (»strokovnjaki opozarjajo« na večjo neenakost: iz »ni obravnavano« v »deloma«, ker register navaja
   enega komentatorja; »sosede že imajo te nižje stopnje«: iz »podprto« v »deloma«, ker »te« pomeni stopnjo po
@@ -88,7 +91,7 @@ navedek do 15 besed, presoja, sklic na register, opomba); štetje:
 Presoje so lastne analitične presoje, ne ugotovitve sodišča ali ustanove.
 
 - Obe strani ukrepe večinoma opišeta pravilno; pridržki se izgubijo tam, kjer govor prepričuje.
-- V nasprotju z registrom je pet trditev, dve koalicije in Vlade, tri opozicije (naštete v povzetku zgoraj).
+- V nasprotju z registrom so štiri trditve, dve koalicije in Vlade, dve opozicije (naštete v povzetku zgoraj).
 - Ponavljajoči se nenatančnosti koalicije in Vlade: nižji davek od oddajanja v najem je štirikrat imenovan »DDV«
   (člen 4 ZIURS spremeni dohodnino, 135.č ZDoh-2), trditev, da zakon ne znižuje pokojnin, pa je štirikrat
   »deloma«, ker kapica lahko zniža nekatere prihodnje pokojninske osnove; izplačevanih pokojnin zakon ne zniža.

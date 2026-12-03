@@ -24,7 +24,7 @@ same rules after the Croatian, IMF, CESifo and TEDB sources were captured: the o
 are mostly partly supported, where they drop that a third of traders reported a full cut; the supporters'
 "about 70 % in Germany" is partly supported; "about 5 % in all four neighbours" is partly supported. In the
 National Assembly debate of 2 December 2026 ([`dz-debate.md`](dz-debate.md)), 309 claims were checked: two
-by the act's supporters and three by its opponents are contradicted, and the pattern is the same.
+by the act's supporters and two by its opponents are contradicted, and the pattern is the same.
 
 Stanje: 2. 12. 2026, dopolnjeno 3. 12. 2026 (ponovna presoja prenosa DDV in sosed, razprava v DZ). Presoje so lastne analitične presoje raziskave, ne ugotovitve organa.
 
@@ -95,5 +95,5 @@ trditev zagovornikov in šest trditev nasprotnikov (dve o nujnem postopku); tudi
 
 Na 32. izredni seji DZ so poslanci in predstavniki Vlade štiri dni pred referendumom razpravljali o zakonu
 ([`dz-debate.md`](dz-debate.md)). Po istih pravilih je presojenih 309 trditev (vrstice `dz-2026-12-02`); v
-nasprotju z registrom sta dve trditvi koalicije in Vlade ter tri opozicije, med njimi spet »nujni postopek«.
+nasprotju z registrom sta dve trditvi koalicije in Vlade ter dve opozicije, med njimi spet »nujni postopek«.
 Vzorec je enak kot v kampanji.
