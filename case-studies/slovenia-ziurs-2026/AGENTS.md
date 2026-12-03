@@ -65,7 +65,7 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
 
 ## Status (from 30 November 2026, last updated 3 December 2026)
 
-- 358 sources captured (3 December 2026; 285 on 30 November) (127 at the first layer; 163 public): the complete National Assembly file (EPA 15-X), Official Gazette
+- 359 sources captured (3 December 2026; 285 on 30 November) (127 at the first layer; 163 public): the complete National Assembly file (EPA 15-X), Official Gazette
   items (including the official consolidated ZPIZ-2 and ZPIZ-2O), the Constitutional Court decision, Fiscal Council analyses. `sources/README.md`
   lists what is still missing.
 - The adopted text is indexed article by article in `evidence/`. Its README lists five
@@ -270,6 +270,9 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   subscription, and their two claims are in `evidence/commentary-claims.csv` (1 supported, 1 not addressed).
   A Delo guest column by Jožko Čuk, former GZS president, on unprepared implementation and the lost practice of
   social dialogue, was captured; its one factual claim (ten acts) is supported (`evidence/stakeholder-positions.md`).
+  MMC's live summary of the closing TV debate (3 December 2026, 20:00) was followed until it stopped changing
+  (21:00) and captured; its 41 claims are in `evidence/tv-debate-claims.csv` (supporters 21, 2 contradicted;
+  opponents 20, none contradicted; `evidence/campaign-claims.md`).
 - semantic-core re-pinned to 655e82e (PR #3) on 1 December 2026. `P-PRAG-SPREMENJEN` in
   `model/participants-inquiry.json` is now an analyst conclusion (`analyses`, answer qualified
   `ANALYST_INFERENCE`), corrected to say the two thresholds govern different payments;
