@@ -23,7 +23,8 @@ employer organisations (GZS, ZDS, OZS) and the proposers' referendum material ar
 register (their own campaign material, three economists' views and a selection from the RTV referendum
 archive are summarised at the end; so is a consultant's LinkedIn analysis, whose factual claims are
 checked in `commentary-claims.csv`: of 28 rows 7 are supported, 13 partly, 4 contradicted and 4 not
-addressed, and its poverty and inequality projections give no method). The exception is the National Council's employers' group, which supports the act as a
+addressed, and its poverty and inequality projections give no method; a Delo column by Peter Glavič is
+checked the same way, 6 rows). The exception is the National Council's employers' group, which supports the act as a
 whole. Of the specific changes the groups asked for before adoption, only the doctors' organisations'
 request to extend the 2025 health reform's deadlines reached the act, through the proposers' own
 amendments, which do not cite them (traced 1 December 2026).
@@ -282,3 +283,18 @@ Lasten sklep: dokument pravilno opiše več ukrepov in ima prav, da zakon vira z
 številke, na katerih gradi sklep o »izčrpavanju socialnega sistema«, pa so brez vira, večinoma višje od vseh
 ocen v registru, ena pa pripisana napačni blagajni. Napovedi revščine in neenakosti so neponovljive. To je
 eno mnenje posameznika, ne pregled stroke.
+
+## Kolumna Petra Glaviča v Delu (dopolnitev 3. 12. 2026)
+
+Peter Glavič, zaslužni profesor Univerze v Mariboru, je 2. 12. 2026 v Delu (gostujoče pero) objavil kolumno
+»Slovenija ne obdavčuje preveč, a preveč stisne zaposlene« (`news-delo-2026-12-02-glavic-davki`, zasebni
+korpus; mnenje avtorja). Trdi, da skupni davki in prispevki niso previsoki, previsoki pa so prispevki
+zaposlenih; predlaga premik bremena k prispevkom delodajalcev ter davkom na premoženje in kapital, ne kapice,
+ki po njegovem koristi predvsem vodstvom podjetij.
+
+Dejanske trditve so presojene po pravilih kampanj v [`commentary-claims.csv`](commentary-claims.csv) (6 vrstic:
+1 podprta, 3 deloma, 2 ni obravnavanih). Po Eurostatu (`eurostat-gov-10a-taxag-total-si-eu-hr`, objava
+novembra 2026) so bili skupni davki in neto socialni prispevki leta 2025 v Sloveniji 39,1 % BDP, v EU27 40,7 %
+in na Hrvaškem 38,9 %: Slovenija je pod povprečjem EU, kot trdi avtor, njegovi številki (38,5 in 39,4 %) pa se
+z objavljenimi ne ujemata. Trditev o 1,2 milijarde EUR primanjkljaja zamenja oceno Fiskalnega sveta za sam ZIURS
+z učinkom ZIURS skupaj z izdatki za obrambo. Kolumna je eno mnenje, ne pregled stroke.
