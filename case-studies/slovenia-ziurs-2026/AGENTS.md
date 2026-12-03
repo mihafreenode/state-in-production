@@ -236,6 +236,8 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   captured from the Commission's TEDB (`analysis/neighbour-food-vat.mjs`): every neighbour has a lower rate
   for part of the ZIURS list, none for all of it; eight campaign rows on neighbours' rates were recoded (two
   supported, six partly).
+  Campaign claims on Croatia's 2022 cut and foreign pass-through were then re-checked against the Croatian
+  survey, the IMF and CESifo papers (both sides by the same rules; `evidence/campaign-claims.md`).
 - semantic-core re-pinned to 655e82e (PR #3) on 1 December 2026. `P-PRAG-SPREMENJEN` in
   `model/participants-inquiry.json` is now an analyst conclusion (`analyses`, answer qualified
   `ANALYST_INFERENCE`), corrected to say the two thresholds govern different payments;
