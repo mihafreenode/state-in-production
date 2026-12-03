@@ -226,7 +226,7 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   changed. U-I-181/16 and the ZZZS/ZPIZ comparison were then added to `model/government-inquiry.json`
   (60 answer claims, `P-REGRES-RAZLIKA` as an analyst inference, `Q-REGRES-USTAVA` open).
   On 3 December 2026 a consultant's LinkedIn analysis (Verbič) was captured as browser screenshots and its
-  28 factual claims checked by the campaign rules in `evidence/commentary-claims.csv` (7 supported, 13
+  28 factual claims checked by the campaign rules in `evidence/commentary-claims.csv` (6 supported, 14
   partly, 4 contradicted, 4 not addressed after the ZPIZ figures; `evidence/stakeholder-positions.md`).
   The same day an MMC explainer brought ZPIZ's pension-fund estimates and led to U-I-16/21 (2021), which
   annulled dismissal without a valid reason of workers meeting pension conditions and distinguished

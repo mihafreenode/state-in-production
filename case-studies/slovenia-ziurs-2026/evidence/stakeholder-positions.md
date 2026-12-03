@@ -22,7 +22,7 @@ That reflects who filed documents, not the distribution of support: the main
 employer organisations (GZS, ZDS, OZS) and the proposers' referendum material are not in the
 register (their own campaign material, four economists' views, a labour-law scholar and a selection from the RTV referendum
 archive are summarised at the end; so is a consultant's LinkedIn analysis, whose factual claims are
-checked in `commentary-claims.csv`: of 28 rows 7 are supported, 13 partly, 4 contradicted and 4 not
+checked in `commentary-claims.csv`: of 28 rows 6 are supported, 14 partly, 4 contradicted and 4 not
 addressed, and its poverty and inequality projections give no method; a Delo column by Peter Glavič is
 checked the same way, 6 rows). The exception is the National Council's employers' group, which supports the act as a
 whole. Of the specific changes the groups asked for before adoption, only the doctors' organisations'
@@ -270,7 +270,7 @@ Dokumenta ni mogoče prenesti; zajet je kot posnetki zaslona objave in vseh 13 s
 združeni v PDF (besedilna plast je OCR, izpeljava). Navedki so preverjeni ob posnetkih.
 
 Dejanske trditve so presojene po pravilih iz [`campaign-claims.md`](campaign-claims.md) in zapisane v
-[`commentary-claims.csv`](commentary-claims.csv) (28 vrstic: 7 podprtih, 13 deloma, 4 v nasprotju, 4 ni
+[`commentary-claims.csv`](commentary-claims.csv) (28 vrstic: 6 podprtih, 14 deloma, 4 v nasprotju, 4 ni
 obravnavanih). Ločeno od kampanj, ker avtor ni organizator kampanje.
 - **V nasprotju:** upokojenci naj bi plačevali 2 % prispevka za dolgotrajno oskrbo (plačevali so 1 %);
   oprostitev upokojencev naj bi stala 200–250 mio EUR (ocene so 65–81 mio EUR, prispevek od pokojnin je
