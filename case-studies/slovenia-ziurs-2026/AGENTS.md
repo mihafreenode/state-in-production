@@ -65,7 +65,7 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
 
 ## Status, 30 November 2026
 
-- 328 sources captured (3 December 2026; 285 on 30 November) (127 at the first layer; 142 public): the complete National Assembly file (EPA 15-X), Official Gazette
+- 332 sources captured (3 December 2026; 285 on 30 November) (127 at the first layer; 145 public): the complete National Assembly file (EPA 15-X), Official Gazette
   items (including the official consolidated ZPIZ-2 and ZPIZ-2O), the Constitutional Court decision, Fiscal Council analyses. `sources/README.md`
   lists what is still missing.
 - The adopted text is indexed article by article in `evidence/`. Its README lists five
@@ -226,8 +226,11 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   changed. U-I-181/16 and the ZZZS/ZPIZ comparison were then added to `model/government-inquiry.json`
   (60 answer claims, `P-REGRES-RAZLIKA` as an analyst inference, `Q-REGRES-USTAVA` open).
   On 3 December 2026 a consultant's LinkedIn analysis (Verbič) was captured as browser screenshots and its
-  28 factual claims checked by the campaign rules in `evidence/commentary-claims.csv` (7 supported, 12
-  partly, 4 contradicted, 5 not addressed; `evidence/stakeholder-positions.md`).
+  28 factual claims checked by the campaign rules in `evidence/commentary-claims.csv` (7 supported, 13
+  partly, 4 contradicted, 4 not addressed after the ZPIZ figures; `evidence/stakeholder-positions.md`).
+  The same day an MMC explainer brought ZPIZ's pension-fund estimates and led to U-I-16/21 (2021), which
+  annulled dismissal without a valid reason of workers meeting pension conditions and distinguished
+  termination by law (`evidence/zujf-precedent.md`); three campaign rows on earlier rulings were recoded.
 - semantic-core re-pinned to 655e82e (PR #3) on 1 December 2026. `P-PRAG-SPREMENJEN` in
   `model/participants-inquiry.json` is now an analyst conclusion (`analyses`, answer qualified
   `ANALYST_INFERENCE`), corrected to say the two thresholds govern different payments;
