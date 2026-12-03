@@ -252,6 +252,10 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   claims were checked by the campaign rules (`evidence/dz-debate.md`, `evidence/dz-debate-claims.csv`: 130
   supported, 120 partly, 54 not addressed, 5 contradicted, 2 by the coalition and Government, 3 by the opposition;
   a blind sample of 45 agreed on 41).
+  The documents changed since the v6 candidate were then checked again by two fresh-context agents (25
+  discrepancies corrected) and the independent review of version 7 (candidate 86e6ad5) was prepared in
+  `docs/reviews/ziurs-research-v7/` (brief and identical prompt for any reviewer; the choice of reviewers
+  is the owner's).
 - semantic-core re-pinned to 655e82e (PR #3) on 1 December 2026. `P-PRAG-SPREMENJEN` in
   `model/participants-inquiry.json` is now an analyst conclusion (`analyses`, answer qualified
   `ANALYST_INFERENCE`), corrected to say the two thresholds govern different payments;
