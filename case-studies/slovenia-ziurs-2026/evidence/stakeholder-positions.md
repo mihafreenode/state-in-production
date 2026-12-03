@@ -227,6 +227,14 @@ organizatorjev, ki so v registru že iz njihovih lastnih gradiv, ali o volilnih 
   kot jih poroča MMC. Skupaj z Mastnom (zgoraj) se trije ekonomisti strinjajo, da je obremenitev dela
   previsoka, in nobeden ne podpira zakona v sprejeti obliki brez pridržka: dva bi spremenila kapico (nižji
   prag), dva odsvetujeta nižji DDV na hrano. To ni pregled stroke.
+- **Ekonomista o DDV (3. 12. 2026).** Marko Jaklič (Ekonomska fakulteta UL) začasno znižanje DDV na
+  energente ob cenovnem šoku šteje za smiselno, pri trajnem znižanju na hrani pa bi dal prednost ciljni
+  socialni pomoči; v prid znižanju navaja konkurenčnost trgovcev ob meji. Igor Masten nižjega DDV v zakon ne
+  bi vključil, zlasti ne na energente (raje trošarine), čeprav je dober za potrošnike in relativno bolj
+  koristi revnejšim; sindikalni predlog varoval šteje za neoperativen (`news-rtv-802043-ddv-ekonomista`;
+  podrobneje v [`distribution.md`](distribution.md)). Sindikalnega predloga zakona o nižjem DDV v odprtih
+  podatkih DZ do 30. 11. 2026 ni (v mandatu X je le vladni predlog novele ZDDV-1, EPA 0300-X); opis
+  varoval je navedba v članku.
 - **Pravnik o pokojninskih ukrepih.** Grega Strban (predstojnik Katedre za delovno in socialno pravo na
   Pravni fakulteti v Ljubljani, po navedbi članka) za MMC (`news-rtv-801963-upokojevanje`, 3. 12. 2026):
   polna pokojnina ob nezmanjšani ekonomski aktivnosti je »nesistemski ukrep«, v nasprotju z načeli

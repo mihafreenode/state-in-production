@@ -98,6 +98,31 @@ Predpostavke:
   stopnji se je cena pri okoli četrtini opazovanj ni spremenila, popoln prenos je bil pri 16 %. Gospodinjstva
   z nižjimi dohodki so imela nekoliko večja relativna znižanja cen, v evrih pa so pridobila bogatejša.
 
+**Ekonomista za MMC (3. 12. 2026).** `news-rtv-802043-ddv-ekonomista` (zasebni korpus; strokovni mnenji, kot
+ju poroča članek; tuje študije, ki jih navajata, niso zajete):
+- Marko Jaklič navaja, da se je v nemških supermarketih na kupce preneslo okoli 70 % olajšave, da je bil v
+  Španiji prenos pri večini analiziranih osnovnih živil skoraj popoln in na Hrvaškem leta 2019 opazen, a
+  nepopoln; zaradi konkurence med trgovci pričakuje, da bi v Sloveniji velik del znižanja šel v korist
+  kupcev. Podpira preverljiv prenos ob uvedbi, časovno omejen poostren nadzor in javno spremljanje cen.
+- Igor Masten hrvaško analizo povzame tako, da se okoli tretjina cen ni znižala, tretjina pa za ves znesek
+  (zajeta analiza meri prijave trgovcev, ne cen: 33,21 % trgovcev je navedlo znižanje za ves znesek, 34,04 %
+  nespremenjene cene); nižji DDV po njegovem cene zniža, a ne nujno v celoti. Namesto zakonskih varovalk
+  predlaga javno spremljanje cen s skripto in bojkot trgovcev, ki znižanja ne prenesejo.
+- Oba menita, da nižji DDV na hrano relativno bolj koristi revnejšim, kar se ujema s scenarijem zgoraj
+  (glede na porabo), in oba opozarjata na proračunski strošek. Jaklič za energente navaja, da bi se znesek
+  pri stopnji 22 % ob znižanju na 9,5 % zmanjšal s 100 na 89,75 EUR, za hrano z 9,5 na 5 % s 100 na 95,89
+  EUR ob nespremenjeni ceni brez davka (njegova izračuna).
+
+**Raven cen hrane pri sosedah.** Po Eurostatu (`eurostat-prc-ppp-ind-1-pli-food-2025`, indeksi ravni cen,
+EU27_2020 = 100, leto 2025) je indeks za hrano (A010101) v Sloveniji 100,1, v Italiji 103,3, v Avstriji
+110,2, na Hrvaškem 102,3 in na Madžarskem 94,3; za hrano in brezalkoholne pijače (A0101) v Sloveniji 101,0
+in v Italiji 101,1. To potrdi Jakličevo navedbo, da je bila hrana v Italiji v povprečju nekoliko dražja,
+skupaj s pijačami pa sta državi skoraj izenačeni. Lasten sklep: raven cen odraža več dejavnikov kot DDV;
+Hrvaška ima pri delu živil 5-odstotno stopnjo in višji indeks hrane kot Slovenija, zato povprečni indeksi
+ne podpirajo niti ne ovržejo trditev o nakupovanju čez mejo, ki se nanašajo na posamezne košarice in
+trgovine ob meji. Stopenj DDV pri sosedah register nima (navedbe obeh strani o tem ostajajo »ni
+obravnavano«).
+
 Lasten sklep: dokazi so neenotni. Hrvaški primer, najbližji ZIURS (sosednja država, hrana, znižana
 stopnja), in povprečje IMF za znižane stopnje kažejo na nepopoln prenos; nemški začasni ukrep kaže
 povprečni prenos 126 % pri znižani stopnji, z velikimi razlikami med izdelki. Popoln prenos v scenariju
