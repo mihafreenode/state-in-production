@@ -363,7 +363,9 @@ Predlagatelji kapico primerjajo z Avstrijo, Nemčijo in Češko, kjer prispevne 
 se letno usklajuje z rastjo plač, kapica v ZIURS pa je nominalna (navedbe predloga, str. 20).
 Po podatkih OECD za leto 2025 (22 članic EU) ter TEDB in nacionalnih virih za leto 2026 (Bolgarija, Ciper,
 Hrvaška, Malta, Romunija) ima zgornjo mejo ali padajočo stopnjo prispevkov 18 od 27 članic EU (polno mejo 15),
-9 pa nobene, med njimi Slovenija; razvrstitev je naša. Slovenska povprečna stopnja prispevkov
+9 pa nobene, med njimi Slovenija; razvrstitev je naša. Po tabelah MISSOC (2026) jih šest od 18 zdravstvenega
+zavarovanja ne omeji, glavna meja pa je od 0,88- do 8,3-kratnik povprečne plače (mediana 1,96); kapica ZIURS bi
+bila 2,31-kratnik in bi omejila tudi zdravstveni prispevek. Slovenska povprečna stopnja prispevkov
 delojemalca pri povprečni plači (24,1 %) je med zajetimi najvišja, stopnja delodajalca (16,6 %) pod
 povprečjem ([`../evidence/cap-study.md`](../evidence/cap-study.md)).
 

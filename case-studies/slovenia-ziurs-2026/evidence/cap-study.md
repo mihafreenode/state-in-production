@@ -34,8 +34,13 @@ Contribution ceilings are common in the EU. By our classification of OECD 2025 s
 and of TEDB and national sources for 2026 (Bulgaria, Croatia, Cyprus, Malta, Romania), 18 of the 27
 members have a ceiling or a rate that falls at high earnings (15 a full ceiling) and 9 have none,
 Slovenia among them. Claims of "at least 17" or "18 of 27" match this count; "19 of 27" does not, by one
-country. Slovenia's average employee contribution rate at the average wage (24.1 %) is the highest
-among the 22 OECD members of the EU; its employer rate (16.6 %) is below their mean.
+country. The Commission's MISSOC tables (January 2026) confirm the same 18 and show which branches are capped:
+six of the 18 leave health insurance uncapped (Croatia, Czechia, France, Lithuania, Poland, Slovakia), Sweden
+caps only the employee pension contribution, and the main ceiling ranges from 0.88 times the 2025 average wage
+(Malta) to 8.3 times (Slovakia), with a median of 1.96. The ZIURS cap would be 2.31 times Slovenia's average
+wage, above 10 of the 18 main ceilings, and unlike those six it would cap health contributions too. Slovenia's
+average employee contribution rate at the average wage (24.1 %) is the highest among the 22 OECD members of
+the EU; its employer rate (16.6 %) is below their mean.
 
 This study was revised after an adversarial review (`reviews/2026-11-30-adversarial-review.md`),
 which found a classification bug and two overstated conclusions.
@@ -220,14 +225,48 @@ navedeno besedilo v zajetem viru res stoji:
   meje ne navaja.
 
 Skupaj ima zgornjo mejo ali padajočo stopnjo 18 od 27 članic (polno zgornjo mejo 15), nobene 9: osem zgoraj
-in Romunija (pri prispevkih delojemalca).
+in Romunija.
+
+**Katere veje so omejene in kje je meja glede na plače (dodano 3. 12. 2026).** Primerjalne tabele MISSOC
+Evropske komisije (stanje 1. 1. 2026, `ec-missoc-2026-01-all-countries-en`, tabela I »Financiranje«) opisujejo za
+vsako članico najnižje in najvišje osnove ter financiranje po vejah. Skript
+[`../analysis/eu-ssc-branches.mjs`](../analysis/eu-ssc-branches.mjs) za vsako državo navede omejene in izrecno
+neomejene veje z dobesednim navedkom celice, ki ga pred uporabo preveri, in vsako mejo deli s povprečno bruto plačo
+leta 2025 (Eurostat, `eurostat-earn-nt-net-grs-aw100-2025`, samska oseba brez otrok); izid je
+[`../data/derived/eu-ssc-branches.csv`](../data/derived/eu-ssc-branches.csv).
+- MISSOC potrdi isti nabor: mejo ima 18 članic, nobene 9 (Belgija, Danska, Estonija, Finska, Madžarska, Irska,
+  Portugalska, Romunija, Slovenija); za Romunijo izrecno tudi prispevek delodajalca (2,25 %, »no ceiling«).
+- Vse ali skoraj vse prispevke omejijo Avstrija (razen delodajalčevega prispevka v družinski sklad), Bolgarija,
+  Grčija, Španija, Latvija (nad mejo se plača solidarnostni davek), Malta (stalen najvišji prispevek),
+  Luksemburg (razen prispevka za dolgotrajno oskrbo) in Ciper (prispevki službi za socialno zavarovanje; za druge
+  MISSOC v tej vrstici ne pove); Nemčija ima dve meji, za pokojninsko in brezposelno zavarovanje ter nižjo za
+  zdravstveno in oskrbo; na Nizozemskem sta omejena prispevka za nacionalna zavarovanja in za zavarovanja zaposlenih.
+- Le del prispevkov omejijo: Hrvaška (pokojninsko, zdravstveno ne), Češka (pokojninsko, bolniško in brezposelno,
+  zdravstveno ne), Litva (socialno zavarovanje, zdravstveno ne), Slovaška (razen zdravstvenega in nesreč pri
+  delu), Poljska (pokojninsko in invalidsko; zdravstveno, bolniško, nesreče in brezposelnost ne), Francija (del
+  pokojninske stopnje in brezposelno; zdravstveno ne), Italija (splošna meja; v vrsticah za bolniško in
+  brezposelno »no ceiling«) in Švedska (le 7-odstotni pokojninski prispevek delojemalca; prispevki delodajalca ne).
+  Šest od 18 izrecno pusti zdravstveno zavarovanje neomejeno (Hrvaška, Češka, Francija, Litva, Poljska,
+  Slovaška).
+- Glavna meja (pokojninska, kjer jih je več) znaša od 0,88-kratnika (Malta) do 8,3-kratnika (Slovaška) letne
+  povprečne plače, mediana 18 držav je 1,96. Kapica ZIURS (7.500 EUR na mesec) je 2,31-kratnik slovenske
+  povprečne plače; 10 od 18 glavnih mej je nižjih. Nizke so meje v Franciji (1,08, le del stopnje), na Švedskem
+  (1,24, le prispevek delojemalca), na Nizozemskem (1,31), v Bolgariji (1,36), Avstriji (1,55), Nemčiji in
+  Španiji (1,75); visoke na Hrvaškem (5,83), v Litvi (5, zakonski večkratnik) in na Slovaškem.
+
+Omejitve te primerjave: meje so za leto 2026, plače za leto 2025, zato so razmerja za približno enoletno rast
+plač previsoka (tudi slovensko); posebna izplačila (13. in 14. plača) so upoštevana le, kjer jih MISSOC navaja
+(Avstrija); za Litvo in Poljsko MISSOC navaja le zakonski večkratnik nacionalne povprečne plače, ki ni Eurostatova;
+veja, ki je MISSOC ne omeni, je »ni navedeno«, ne »neomejeno«; branje besedila je naše. Lasten sklep: ZIURS bi
+uvedel mejo, ki je glede na plače višja od večine evropskih, a za razliko od šestih članic z mejo omeji tudi
+zdravstveni prispevek, kot to storijo Avstrija, Nemčija (z nižjo mejo), Luksemburg, Španija in Grčija.
 
 Povprečni stopnji prispevkov pri povprečni plači (samska oseba brez otrok, % bruto plače, le članice OECD): v
 Sloveniji 24,1 % za delojemalca (z zdravstvenim pavšalom) in 16,6 % za delodajalca; neutežena povprečja 22
 članic sta 12,0 in 21,9 %. Slovenska stopnja za delojemalca je med 22 članicami najvišja.
 
-Omejitve: razvrstitev je naša in iz skupne lestvice ne pove, katere veje so omejene in kje je meja glede na
-plače; meja za eno vejo se lahko pokaže kot padajoča stopnja; podatki OECD so za leto 2025, za pet drugih
+Omejitve štetja: razvrstitev je naša; meja za eno vejo se lahko pokaže kot padajoča stopnja (veje in raven meje
+so v odstavku o MISSOC zgoraj); podatki OECD so za leto 2025, za pet drugih
 članic za leto 2026; podatke v TEDB vnašajo države in niso pravno zavezujoči; morebitnih poznejših sprememb
 hrvaške naredbe nismo preverili; hrvaški in ciprski vir sta zasebna (pravice niso urejene). Lasten sklep:
 trditvi, da ima mejo »vsaj 17« ali »18 od 27« članic, se ujemata s štetjem po naši razvrstitvi; »19 od 27« se
