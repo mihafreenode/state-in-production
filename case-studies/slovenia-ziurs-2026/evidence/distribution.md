@@ -120,8 +120,30 @@ in v Italiji 101,1. To potrdi Jakličevo navedbo, da je bila hrana v Italiji v p
 skupaj s pijačami pa sta državi skoraj izenačeni. Lasten sklep: raven cen odraža več dejavnikov kot DDV;
 Hrvaška ima pri delu živil 5-odstotno stopnjo in višji indeks hrane kot Slovenija, zato povprečni indeksi
 ne podpirajo niti ne ovržejo trditev o nakupovanju čez mejo, ki se nanašajo na posamezne košarice in
-trgovine ob meji. Stopenj DDV pri sosedah register nima (navedbe obeh strani o tem ostajajo »ni
-obravnavano«).
+trgovine ob meji.
+
+**Stopnje DDV pri sosedah (dodano 3. 12. 2026).** Stopnje so zajete iz Evropske komisije, podatkovne zbirke
+Taxes in Europe (TEDB), za Slovenijo, Italijo, Avstrijo, Hrvaško in Madžarsko na dan 3. 12. 2026
+(`ec-tedb-vat-rates-si-it-at-hr-hu-2026-12-03`). Skript [`../analysis/neighbour-food-vat.mjs`](../analysis/neighbour-food-vat.mjs)
+za vsako od 15 živil iz ZIURS (brez brezglutenskih) prebere stopnje po oznakah KN v
+[`../data/derived/neighbour-food-vat.csv`](../data/derived/neighbour-food-vat.csv). Povzetek:
+- Slovenija: 9,5 % za vsa (veljavno pravo; 5 % po ZIURS pred referendumom ne velja);
+- Italija: 4 % za moko, testenine, sir, maslo, sadje in zelenjavo, 10 % za meso, jajca, jogurt in sladkor
+  (kruh, mleko, olje deloma 4 %, deloma 10 %);
+- Avstrija: 4,9 % od 1. 7. 2026 za del seznama (Priloga 3 avstrijskega zakona o DDV), 10 % za meso, sir,
+  olje in sladkor;
+- Hrvaška: 5 % za kruh, testenine, meso, mleko, maslo, jajca, sadje, zelenjavo in olje; za moko, jogurt, sir
+  in sladkor TEDB specifične stopnje ne navaja (jogurt je iz 5 % izrecno izvzet);
+- Madžarska: 5 % za meso, mleko, jogurt, sir, maslo in jajca, 18 % za kruh, 27 % za moko, testenine, sadje,
+  zelenjavo, olje in sladkor.
+
+Omejitve: preslikava živil v oznake KN je naša in groba; izjem v besedilnih opombah TEDB skript ne bere;
+podatke vnašajo države in niso pravno zavezujoči; TEDB sam opozarja, da AT, HR, IT in SI niso izpolnili
+vseh oznak KN, zato »standardna« stopnja pri njih lahko pomeni manjkajočo oznako. Lasten sklep: vse štiri
+sosede imajo za del seznama ZIURS nižjo stopnjo kot Slovenija danes, nobena pa ne za ves seznam; pri nekaterih
+živilih (meso in jajca v Italiji in Avstriji, sadje in zelenjava na Madžarskem) je stopnja višja od
+slovenskih 9,5 %. Trditve, da imajo »vse štiri sosede za primerljive izdelke okoli 5 %«, so zato »deloma«,
+trditev, da imajo vse sosede znižano stopnjo vsaj za nekatera živila, pa podprta.
 
 Lasten sklep: dokazi so neenotni. Hrvaški primer, najbližji ZIURS (sosednja država, hrana, znižana
 stopnja), in povprečje IMF za znižane stopnje kažejo na nepopoln prenos; nemški začasni ukrep kaže
