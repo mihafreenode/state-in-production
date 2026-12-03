@@ -293,7 +293,7 @@ zaposlenih; predlaga premik bremena k prispevkom delodajalcev ter davkom na prem
 ki po njegovem koristi predvsem vodstvom podjetij.
 
 Dejanske trditve so presojene po pravilih kampanj v [`commentary-claims.csv`](commentary-claims.csv) (6 vrstic:
-1 podprta, 3 deloma, 2 ni obravnavanih). Po Eurostatu (`eurostat-gov-10a-taxag-total-si-eu-hr`, objava
+1 podprta, 5 deloma po dopolnitvi s podatki OECD; [`cap-study.md`](cap-study.md), »Zgornje meje v EU«). Po Eurostatu (`eurostat-gov-10a-taxag-total-si-eu-hr`, objava
 novembra 2026) so bili skupni davki in neto socialni prispevki leta 2025 v Sloveniji 39,1 % BDP, v EU27 40,7 %
 in na Hrvaškem 38,9 %: Slovenija je pod povprečjem EU, kot trdi avtor, njegovi številki (38,5 in 39,4 %) pa se
 z objavljenimi ne ujemata. Trditev o 1,2 milijarde EUR primanjkljaja zamenja oceno Fiskalnega sveta za sam ZIURS

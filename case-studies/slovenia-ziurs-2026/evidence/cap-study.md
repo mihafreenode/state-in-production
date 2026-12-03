@@ -184,7 +184,27 @@ Predlog zakona (`dz-15x-232cf9f433bc-1`, str. 20, preverjeno ob sliki) primerja 
 | Nemčija | letna meja za zdravstveno in negovalno zavarovanje približno 69.750 EUR, za pokojninsko približno 101.400 EUR |
 | Češka | letna osnova približno 2.350.416 CZK (96.440 EUR) za pokojninsko in socialno zavarovanje; zdravstveno zavarovanje ni omejeno |
 
-To so navedbe predlagateljev; s tujimi uradnimi viri jih nismo preverili. Kapice za prispevke torej v
+To so navedbe predlagateljev; zneskov za leto 2026 s tujimi uradnimi viri nismo preverili.
+
+**Zgornje meje v EU po podatkih OECD (dodano 3. 12. 2026).** Podatkovna zbirka OECD o davkih
+(`oecd-data-ssc-employee-rates-2025`, `oecd-data-ssc-employer-rates-2025`, `oecd-data-pit-ssc-average-rates-2025`,
+leto 2025) zajema 22 od 27 članic EU. Skript [`../analysis/eu-ssc-ceilings.mjs`](../analysis/eu-ssc-ceilings.mjs)
+iz lestvic prispevkov razvrsti vsako državo ([`../data/derived/eu-ssc-ceilings.csv`](../data/derived/eu-ssc-ceilings.csv)):
+- zgornjo mejo ali stopnjo, ki pri višjih zaslužkih pade, ima 14 od 22 (polno zgornjo mejo 11: Avstrija,
+  Nemčija, Španija, Grčija, Italija, Litva, Luksemburg, Latvija, Nizozemska, Slovaška, Švedska; padajočo
+  stopnjo še Češka, Francija in Poljska);
+- nobene nima 8: Belgija, Danska, Estonija, Finska, Madžarska, Irska, Portugalska in Slovenija;
+- Bolgarije, Cipra, Hrvaške, Malte in Romunije OECD ne zajema.
+
+Povprečni stopnji prispevkov pri povprečni plači (samska oseba brez otrok, % bruto plače): v Sloveniji 24,1 %
+za delojemalca (z zdravstvenim pavšalom) in 16,6 % za delodajalca; neutežena povprečja 22 članic sta 12,0 in
+21,9 %. Slovenska stopnja za delojemalca je med 22 članicami najvišja.
+
+Omejitve: razvrstitev je naša in iz skupne lestvice ne pove, katere veje so omejene in kje je meja glede na
+plače; meja za eno vejo se lahko pokaže kot padajoča stopnja; podatki so za leto 2025. Lasten sklep: trditev,
+da ima »večina« članic EU zgornjo mejo, drži (14 je že več kot polovica od 27); natančna števila 17, 18 ali 19
+od 27 bi zahtevala, da ima mejo tudi tri, štiri ali vseh pet nezajetih držav, česar ti podatki ne pokažejo;
+Slovenija je ena od osmih zajetih brez meje, kar je okoli tretjina, ne »redke«. Kapice za prispevke torej v
 sosednjih državah obstajajo, kar je najmočnejši primerjalni argument zagovornikov. Dve razliki pa
 predlog sam pove ali pokaže:
 - avstrijska meja se vsako leto usklajuje z rastjo plač, kapica v ZIURS pa je nominalna;

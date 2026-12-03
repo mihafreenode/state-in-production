@@ -361,6 +361,10 @@ Podrobno v [`../evidence/cap-study.md`](../evidence/cap-study.md). Oktobra 2025 
 
 Predlagatelji kapico primerjajo z Avstrijo, Nemčijo in Češko, kjer prispevne meje obstajajo; avstrijska
 se letno usklajuje z rastjo plač, kapica v ZIURS pa je nominalna (navedbe predloga, str. 20).
+Po podatkih OECD za leto 2025 ima zgornjo mejo ali padajočo stopnjo prispevkov 14 od 22 zajetih članic EU,
+8 pa nobene, med njimi Slovenija; pet članic OECD ne zajema. Slovenska povprečna stopnja prispevkov
+delojemalca pri povprečni plači (24,1 %) je med zajetimi najvišja, stopnja delodajalca (16,6 %) pod
+povprečjem ([`../evidence/cap-study.md`](../evidence/cap-study.md)).
 
 Kdo je večina upravičencev, brez individualnih podatkov ni mogoče reči. Prag je nominalen, zato se
 krog upravičencev z rastjo plač širi.
