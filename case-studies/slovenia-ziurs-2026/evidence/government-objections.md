@@ -46,13 +46,19 @@ base for future rights. It describes the base for the self-employed and farmers 
 wage, which matches the amendment rationale but not the adopted text. These are the new government's
 claims, not findings.
 
-Stanje: 30. 11. 2026, dopolnjeno 1., 2., 3. in 4. 12. 2026 (U-I-16/21 pri `Q-119A-MOD`; obseg regresnih zahtevkov). Vse spodaj je zapisano v [zapisu preiskave](../model/government-inquiry.json),
+The recovery section of ZZZS's 2025 annual report was checked on 4 December. Its prose and
+Table 46 give different totals, and neither isolates the employer work-injury figures reported
+by 24ur. The discrepancy and the narrower figures remain unresolved; the report does not
+establish the effect of the new recovery cap.
+
+Stanje: 30. 11. 2026, dopolnjeno 1., 2., 3. in 4. 12. 2026 (U-I-16/21 pri `Q-119A-MOD`; obseg regresnih zahtevkov). Sled ugovorov je zapisana v [zapisu preiskave](../model/government-inquiry.json),
 tudi dopolnitev o regresnih zahtevkih (U-I-181/16, 191. člen ZPIZ-2, analitični sklep `P-REGRES-RAZLIKA`,
 odprto vprašanje `Q-REGRES-USTAVA`), dodana v model 2. 12. 2026 po neodvisnem pregledu v6 (Codex N5),
 ki ga preveri orodje semantic-core (stroga slovenska jezikovna politika); izrisan dokument
 z dokazi in sledjo je [`data/derived/government-inquiry.md`](../data/derived/government-inquiry.md).
 Vir je mnenje Vlade `dz-15x-59cf07104085-2` (besedilna plast izvirnega dokumenta); vsak
 spodaj naveden citat je preverjen ob sliki strani.
+Poznejše preverjanje zneskov regresnih zahtevkov je v spodnjem registru `ZZZS-REG-2025-*`, ne v modelu preiskave ugovorov.
 
 ## Kaj je ugotovljeno
 
@@ -157,6 +163,20 @@ malomarnostjo, pa ne beleži. Obseg obeh podatkov ni enak (vsi regresi proti del
 proti zahtevkom zaradi poškodb pri delu), zato ju ne usklajujemo. Lasten sklep: ker ZZZS ne beleži stopnje krivde,
 iz zajetih podatkov ni mogoče oceniti, koliko bi omejitev na namen in hudo malomarnost ter zgornja meja ZZZS
 odvzela; odgovor lahko da le ZZZS iz posameznih zadev.
+
+**Preverjanje pri ZZZS, 4. 12. 2026.** Zajeto je `zzzs-annual-report-2025`, razdelek 2.3.1,
+str. 77–78 (PDF strani 79–80; obe preverjeni ob slikah). Naslednji zapisi ločijo podatke poročila
+od naše presoje njihovega dosega:
+
+| zapis | vrsta | mesto in ugotovitev | omejitev |
+| --- | --- | --- | --- |
+| `ZZZS-REG-2025-T46` | preverjeno dejstvo o objavljenem podatku | Tabela 46, stolpec Realizacija 2025: območne enote 2.843.983 EUR, Direkcija 29.606.171 EUR, skupaj ZZZS 32.450.154 EUR | To je tabela izterjave, ne tabela vloženih zahtevkov; ne loči delodajalcev od drugih povzročiteljev niti stopenj krivde. |
+| `ZZZS-REG-2025-TEXT` | preverjeno dejstvo o objavljenem podatku | Besedilo na str. 77 navaja skupne prihodke 32.448.844 EUR; stavek s str. 77 na 78 za poškodbe pri delu in poškodbe po tretji osebi navaja 2.842.673 EUR. | Besedilo in tabela navajata različni vrednosti. Razloga poročilo na teh straneh ne pojasni; nobene ne popravljamo. |
+| `ZZZS-REG-2025-SCOPE` | lasten analitični sklep | Isti razdelek in Tabela 46 ne potrdita niti ne ovržeta ožjih zneskov 4,6 in 1,6 mio EUR iz poročanja 24ur. | Za uskladitev je potrebna razčlenitev ZZZS po povzročitelju, vrsti škode, vloženih in izterjanih zneskih ter obdobju. Brez podatkov po zadevah tudi učinek ZIURS ostaja neocenjen. |
+
+To preverjanje zajema navedeni razdelek letnega poročila, ne vseh evidenc ZZZS. Trditev, da ZZZS
+ne beleži hude malomarnosti, ostaja pripisana poročanju 24ur; odsotnost razčlenitve v letnem
+poročilu sama tega ne dokazuje.
 
 Stavek, ki ga je Vlada označila za jezikovno neustreznega, je v spremenjeni obliki ostal
 (str. 15, slika). Ali to vpliva na razlago, je pravno vprašanje (`Q-NAMENOMA`).
