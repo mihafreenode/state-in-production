@@ -65,7 +65,7 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
 
 ## Status (from 30 November 2026, last updated 3 December 2026)
 
-- 362 sources captured (4 December 2026; 285 on 30 November) (127 at the first layer; 165 public): the complete National Assembly file (EPA 15-X), Official Gazette
+- 363 sources captured (4 December 2026; 285 on 30 November) (127 at the first layer; 165 public): the complete National Assembly file (EPA 15-X), Official Gazette
   items (including the official consolidated ZPIZ-2 and ZPIZ-2O), the Constitutional Court decision, Fiscal Council analyses. `sources/README.md`
   lists what is still missing.
 - The adopted text is indexed article by article in `evidence/`. Its README lists five
@@ -279,6 +279,11 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   `evidence/commentary-claims.csv`). The 2022 rate history was then verified from the captured amending acts
   (ZDoh-2Z, Uradni list RS 39/2022: 27.5 % to 15 % from 2022; ZDoh-2AA, 158/2022: 25 % from 2023; page images) and
   six claim rows on both sides were recoded or annotated; rent trends remain outside the register.
+  A 24ur.com explainer (4 December 2026) with worked examples of the measures was captured; its 65 claims are in
+  `evidence/commentary-claims.csv` (51 supported, 4 partly, 10 not addressed, none contradicted; the examples'
+  arithmetic recomputed from the act's parameters). It reports ZZZS figures not in the register (4.6 million
+  claimed and 1.6 million recovered from employers for work injuries last year; gross negligence not recorded),
+  noted in `evidence/government-objections.md` as reported, not captured.
 - semantic-core re-pinned to 655e82e (PR #3) on 1 December 2026. `P-PRAG-SPREMENJEN` in
   `model/participants-inquiry.json` is now an analyst conclusion (`analyses`, answer qualified
   `ANALYST_INFERENCE`), corrected to say the two thresholds govern different payments;
