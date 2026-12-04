@@ -7,7 +7,7 @@ natančno to, kar je vrnil strežnik, in se ne urejajo.
 Captured primary sources. Each has a row in `manifest.csv`. Files under `files/` are the
 bytes the server returned and are never edited.
 
-**Stanje 4. 12. 2026.** 376 virov. Ta stran jih razvršča po tem, kako jih imenuje izdajatelj, in ne
+**Stanje 4. 12. 2026.** 384 virov. Ta stran jih razvršča po tem, kako jih imenuje izdajatelj, in ne
 povzema, kaj pravijo; to je v registru dokazov ([`../evidence/`](../evidence/)). (Prva različica te
 strani je opisovala stanje ob prvem zajemu, ko vsebina še ni bila prebrana; posodobljeno po neodvisnem
 pregledu Gemini, P2-6.)
@@ -15,7 +15,7 @@ pregledu Gemini, P2-6.)
 ## Javni in zasebni korpus
 
 V repozitoriju (`files/`) so samo viri, za katere je pravica do nadaljnje objave
-ugotovljena z razumno gotovostjo: 165 od 376 (4. 12. 2026). Preostalih 211 (med njimi stališča tretjih
+ugotovljena z razumno gotovostjo: 165 od 384 (4. 12. 2026). Preostalih 219 (med njimi stališča tretjih
 oseb v spisu DZ, gradiva in strani Državnega sveta, druge spletne strani, neuradna prečiščena besedila iz
 PISRS, Nomotehnične smernice, koalicijska pogodba, novinarska poročila, gradiva Ministrstva za finance in
 Banke Slovenije, dokumenti IMF, delovni dokument CESifo, analiza hrvaške Porezne uprave, gradiva strank in
@@ -169,3 +169,8 @@ Glede na seznam v raziskovalni nalogi, 3. poglavje. Nič od tega še ni bilo isk
 | sodna praksa US o omnibusnih in interventnih zakonih | zajeta odločba U-I-106/26 z ločenimi mnenji; prejšnje odločbe, ki jih navaja, ne; zajeti še U-I-146/12 (ZUJF), U-I-16/21 (odpoved ob izpolnitvi pogojev za pokojnino) in U-I-181/16 (regresni zahtevki) z ločenimi mnenji |
 | inženirska literatura | delno: Google (pregled kode, SRE), DORA, Herzig in Zeller 2013; Sadowski in sod. 2018 ni zajet (ni neposredne povezave na PDF) |
 | primerjalnopravna literatura o kakovosti zakonodaje | delno: ReNDej, sporočilo Komisije COM(2021) 219. Beneška komisija (Rule of Law Checklist), OECD (Priporočilo 2012) in EUR-Lex so 30. 11. 2026 avtomatiziran prenos zavrnili (zaščita pred roboti); zajem je mogoč ročno ali prek brskalnika |
+
+Nadaljevanje 4. 12.: zajetih je šest ločenih videoposnetkov zgodb ZaZakon
+(`zazakon-video-*-20261204`); vsi ostanejo lokalno. Besedila zgodb niso prepisi posnetkov;
+avdiovizualna vsebina še ni pregledana. Zajeta sta tudi navodilo SPOT o ustanovitvi d.o.o.
+in pogoji uporabe (`spot-doo-capital-20261204`, `terms-spot-use`), oba lokalno.
