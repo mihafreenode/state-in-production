@@ -17,7 +17,7 @@ nasprotniki,camp-protirazkroju-domov,26,21,1,10,58
 nasprotniki,camp-protirazkroju-letak,1,2,0,1,4
 nasprotniki,camp-protiunicevanju-domov,2,1,0,0,3
 nasprotniki,camp-protiunicevanju-ukrepi,6,2,0,2,10
-nasprotniki,camp-protiunicevanju-data,46,26,0,20,92
+nasprotniki,camp-protiunicevanju-data,47,25,0,20,92
 nasprotniki,camp-zsss-hub,5,3,0,4,12
 nasprotniki,camp-zsss-zakaj-smo-proti,17,11,0,5,33
 nasprotniki,camp-zsss-s-cim-grozi,8,4,0,0,12
@@ -33,7 +33,7 @@ nasprotniki,camp-zakonzabogate-domov,1,0,0,0,1
 nasprotniki,camp-zakonzabogate-kapica,2,3,0,5,10
 nasprotniki,camp-zakonzabogate-dvozivka,11,5,0,6,22
 nasprotniki,camp-pergam-kampanja,5,1,0,0,6
-nasprotniki,all,188,111,4,77,380
+nasprotniki,all,189,110,4,77,380
 zagovorniki,camp-rtv-klepet-ambroz-demsar,13,6,0,6,25
 zagovorniki,camp-rtv-klepet-drustvo-hervardi,18,7,0,9,34
 zagovorniki,camp-rtv-klepet-drustvo-nova-smer,16,13,0,14,43
@@ -57,8 +57,8 @@ nasprotniki,camp-rtv-klepet-drustvo-amnesty-international-slovenije,7,5,0,4,16
 nasprotniki,camp-rtv-klepet-drustvo-center-za-druzbeno-raziskovanje,11,6,0,14,31
 nasprotniki,camp-rtv-klepet-knss-neodvisnost,28,3,0,4,35
 nasprotniki,camp-rtv-klepet-konfederacija-sindikatov-90-slovenije,21,7,0,3,31
-nasprotniki,camp-rtv-klepet-konfederacija-sindikatov-javnega-sektorja-slovenije,20,7,1,14,42
-nasprotniki,camp-rtv-klepet-konfederacija-sindikatov-slovenije-pergam,14,13,0,12,39
+nasprotniki,camp-rtv-klepet-konfederacija-sindikatov-javnega-sektorja-slovenije,21,7,1,13,42
+nasprotniki,camp-rtv-klepet-konfederacija-sindikatov-slovenije-pergam,15,12,0,12,39
 nasprotniki,camp-rtv-klepet-levica,10,12,0,21,43
 nasprotniki,camp-rtv-klepet-mi-socialisti,1,1,0,5,7
 nasprotniki,camp-rtv-klepet-pravni-center-za-varstvo-clovekovih-pravic-in-okolja,22,9,0,10,41
@@ -68,7 +68,7 @@ nasprotniki,camp-rtv-klepet-socialni-demokrati,18,12,1,11,42
 nasprotniki,camp-rtv-klepet-stranka-nic-od-tega,4,5,1,9,19
 nasprotniki,camp-rtv-klepet-visokosolski-sindikat-slovenije,6,8,1,9,24
 nasprotniki,camp-rtv-klepet-zsss,19,9,1,6,35
-nasprotniki,klepeti,229,118,6,143,496
+nasprotniki,klepeti,231,117,6,142,496
 zagovorniki,dz-2026-12-02,88,77,2,30,197
 nasprotniki,dz-2026-12-02,42,44,2,24,112
 zagovorniki,soocenje-2026-12-03,4,10,2,5,21

@@ -161,4 +161,4 @@ imenovanih posameznikov (predsednik uprave banke, predsednik DZ) niso izluščen
   odpoved brez utemeljenega razloga, prenehanje po zakonu pa izrecno ločila).
 - Ko sta bili 4. 12. 2026 zajeti spremembi ZDoh-2 iz leta 2022 (`ul-2022-39-zdoh2z`, `ul-2022-158-zdoh2aa`), je
   trditev, da je bila leta 2022 stopnja 15 % in so najemnine zrasle za 12,5 %, iz »ni obravnavano« popravljena v
-  »deloma«: stopnja drži, porast najemnin v registru ni.
+  »deloma«. Po zajemu SURS 0400608S je »podprto«: 12,5 % je rast indeksa dejanskih najemnin december 2022 / december 2021, ne letno povprečje (18,9 %). To je časovna primerjava, ne vzročna ocena učinka davka; glej `distribution.md` in `analysis/rent-index-check.mjs`.

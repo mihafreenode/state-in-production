@@ -37,9 +37,12 @@ ZPIZ's own scenarios for the pension fund alone: EUR 60–240 million for the fu
 the campaigns attribute to ZPIZ; in our reading they are not directly comparable with the estimates above,
 which cover all contributions or all public finances. All figures are model results of their
 authors, not facts. The table lines them up
-but does not reconcile them.
+but does not reconcile them. The Council's October current-policy baseline projects a 2027
+general-government deficit of 3.4 % of GDP and explicitly excludes ZIURS. Its December bulletin
+instead monitors 2026 state-budget execution. Neither document establishes the attribution to the
+Council of the Commission's 4.5 % forecast; the campaign attribution remains unconfirmed.
 
-Stanje: 1. 12. 2026, dopolnjeno 2. 12. 2026 (izjava predsednika Fiskalnega sveta, rebalans) in 3. 12. 2026 (scenariji ZPIZ). Vsaka številka je v [`fiscal-estimates.csv`](fiscal-estimates.csv) z virom in
+Stanje: 1. 12. 2026, dopolnjeno 2. 12. 2026 (izjava predsednika Fiskalnega sveta, rebalans), 3. 12. 2026 (scenariji ZPIZ) in 4. 12. 2026 (oktobrska projekcija FS in decembrska realizacija). Ocene ukrepov so v [`fiscal-estimates.csv`](fiscal-estimates.csv) z virom in
 stranjo. Vse so preverjene ob slikah strani. Primerjavo izračuna [`tools/fiscal-compare.mjs`](../tools/fiscal-compare.mjs)
 v [`data/derived/fiscal-comparison.csv`](../data/derived/fiscal-comparison.csv).
 
@@ -246,6 +249,28 @@ zdravstvu in okoli 100 mio EUR pri bolniških odsotnostih (delovna skupina minis
 dolgotrajno oskrbo naj bi se pripravljali »dodatni ukrepi«, brez podrobnosti. Poročilo RTV ocene IMF ne
 omenja. Lasten sklep: kako bo zakon financiran, vlada napoveduje za rebalans po referendumu; ovrednotenih
 ukrepov ni v nobenem zajetem dokumentu.
+
+### Oktobrska projekcija FS in decembrska realizacija (preverjeno 4. 12. 2026)
+
+Spodnji register loči projekcijo sektorja država od realizacije državnega proračuna in dodatnega
+učinka ZIURS. Vira sta `fs-2026-10-budget-assessment` in `fs-2026-12-monthly`; navedene strani so
+preverjene ob slikah. Številke so prepisane iz virov, ne seštete v novo napoved.
+
+| zapis | vrsta | vir in mesto | kaj vir izkazuje | omejitev |
+| --- | --- | --- | --- | --- |
+| FS-OCT-BASE-2027 | model result | `fs-2026-10-budget-assessment`, str. 16, tabela 3.1, vrstica saldo; str. 14 in 17 | Saldo sektorja država po FS: −3,2 % BDP v 2026, −3,4 % v 2027 in −3,8 % v 2028. | Osnovna projekcija veljavnih politik; brez ZIURS in brez nezadostno opredeljenih konsolidacijskih ukrepov. Ni denarna realizacija državnega proračuna. |
+| FS-OCT-ZIURS-SHORT | model result | isti vir, str. 17, odstavek o potencialni uveljavitvi ZIURS | Kratkoročno povečanje primanjkljaja okoli 1,2 mrd EUR oziroma 1,5 % BDP. | Svet se sklicuje na septembrsko analizo; zaradi negotovega referendumskega izida tega učinka ne vključi v osnovno projekcijo. Seštevek z osnovno projekcijo ne bi bil neposredno navedena napoved FS. |
+| FS-OCT-ZIURS-LONG | model result | isti vir, str. 17, zadnji stavek istega odstavka | Trajno poslabšanje javnih financ okoli 0,7 odstotne točke BDP; spodbujena aktivnost izhodiščnega poslabšanja ne nadomesti v celoti. | Dolgoročni učinek ni dodatni učinek prav za leto 2027. |
+| FS-OCT-CONSOLIDATION | model result | isti vir, str. 14, drugi odstavek | Razlika projekcije sredstev za zaposlene in socialnih nadomestil FS od ciljnega scenarija MF v 2027 je okoli 1,3 mrd EUR oziroma 1,7 % BDP; FS ocenjuje povratno znižanje prihodkov okoli 400 mio EUR oziroma 0,5 % BDP glede na cilj MF. | Ocena povratnega učinka konsolidacije, ne strošek ZIURS ali samostojna napoved celotnega primanjkljaja. |
+| FS-DEC-CASH-2026 | verified fact | `fs-2026-12-monthly`, str. 3, prva alineja in opomba 1; str. 4, prva alineja | FS poroča o primanjkljaju državnega proračuna 1,5 mrd EUR januar–november 2026 (leto prej 1,0 mrd). | Zaokrožene navedbe vira, podatki znani 1. decembra. Realizacija državnega proračuna za 2026 ni projekcija sektorja država za 2027. |
+| FS-DEC-REBALANCE-2026 | model result | `fs-2026-12-monthly`, str. 3, prva alineja; str. 4, prva alineja | Po FS bi za uresničitev celoletne projekcije rebalansa z 2,2 mrd EUR primanjkljaja decembrski primanjkljaj znašal 0,7 mrd EUR. | Pogojna ocena vira za državni proračun 2026, ne že dosežena decembrska realizacija ali projekcija sektorja država 2027. |
+
+**Lasten analitični sklep o pripisu.** Pregled celotnih besedil obeh dokumentov ter slik navedenih
+strani ne potrdi pripisa primanjkljaja 4,5 % BDP Fiskalnemu svetu v poročilu 24ur o izjavi Drmote
+(`commentary-claims.csv`, `news-24ur-2026-12-03-jansa-golob-sindikati`). Zato ostaja »ni obravnavano«:
+ujemanje z napovedjo Komisije ne potrdi avtorstva FS. To je omejen rezultat iskanja v zajetem korpusu,
+ne dokaz, da FS tega ni povedal drugje. Pripis bi lahko razrešil neposredni dokument ali posnetek
+navedene ocene FS. Ocene ni mogoče ustvariti s prištevanjem dolgoročnega učinka k letni osnovi.
 
 **Fiskalni svet o razliki do ocene ministrstva (2. 11. 2026).** Predsednik Fiskalnega sveta Davorin Kračun je
 v Odmevih (`news-rtv-798831-kracun-mrak`, zasebni korpus; kot ga povzema MMC) povedal, da je 1,2 milijarde

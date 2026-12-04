@@ -119,8 +119,7 @@ Lastni sklepi na podlagi [`campaign-chats-claims.csv`](campaign-chats-claims.csv
   delu (ZZVZZ, 47. in 49. člen).
 - Ko sta bili 4. 12. 2026 zajeti spremembi ZDoh-2 iz leta 2022 (`ul-2022-39-zdoh2z`, `ul-2022-158-zdoh2aa`), je
   trditev, da je bil davek na najemnine že leta 2022 znižan na 15 % in so najemnine rasle, iz »ni obravnavano«
-  popravljena v »deloma«; trditvi o učinkih (najemnine se niso znižale, zvišanje jih je dvignilo) ostajata »ni
-  obravnavano«, ker podatki o najemninah niso zajeti.
+  popravljena v »deloma«. Po zajemu SURS 0400608S sta časovni navedbi Pergama in KSJS »podprto«: indeks je leta 2022 zrasel za 12,5 % december/december oziroma 18,9 % na letnih povprečjih. Enaka časovna razlaga velja za obe navedbi; vzročni učinek ni ugotovljen. Trditev Družinske pobude o vplivu zvišanja davka na najemnine in prihodke ostaja »ni obravnavano«. Primerjava 2015–2023 ne ponovi 73 % iz sestavljene navedbe Danes je nov dan; potrebujemo njeno izvorno serijo. Glej `distribution.md` in `analysis/rent-index-check.mjs`.
 
 ## Slepi pregled vzorca (1. 12. 2026)
 

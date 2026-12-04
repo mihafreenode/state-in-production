@@ -1,0 +1,395 @@
+{
+  "source_id": "surs-rent-cpi-0400608s-20261204",
+  "source_sha256": "9b8a9a7af923243c3acff6876abca3e5f8c4cf24337601ce2bd1df022bc0257c",
+  "publisher": "Statistični urad Republike Slovenije (SURS)",
+  "derivation": "Own calculations from captured SURS data",
+  "runtime": "v24.19.0",
+  "matrix": "0400608S",
+  "category_code": "041",
+  "category": "04.1 Dejanske najemnine za stanovanje",
+  "measure_code": "33",
+  "measure": "Indeks (mesec / povprečje leta 2025)",
+  "methodology_reference": "surs-cpi-methodology-2026 pp6–8 (page images checked)",
+  "limits": [
+    "CPI actual-rent component, not a rent level in euros or a pure private asking-rent series.",
+    "No causal estimate of the 2022 tax cut; no inference that all rental contracts changed alike.",
+    "Historical series uses the captured ECOICOP version 2 release; no splicing with the archived classification.",
+    "2026 is incomplete; its mean growth compares the same available months of 2025.",
+    "Ratios of rounded index levels can differ from directly published growth rates."
+  ],
+  "periods": [
+    {
+      "year": 2021,
+      "period": "full_year",
+      "months": 12,
+      "first_month": "2021M01",
+      "last_month": "2021M12",
+      "mean_index_2025_100": 69.005,
+      "same_months_previous_year_mean_index": 66.595833,
+      "mean_growth_percent": 3.617594,
+      "published_mean_growth_percent": 3.6,
+      "last_month_annual_growth_percent": 17.9499,
+      "published_last_month_annual_growth_percent": 17.9
+    },
+    {
+      "year": 2022,
+      "period": "full_year",
+      "months": 12,
+      "first_month": "2022M01",
+      "last_month": "2022M12",
+      "mean_index_2025_100": 82.0275,
+      "same_months_previous_year_mean_index": 69.005,
+      "mean_growth_percent": 18.871821,
+      "published_mean_growth_percent": 18.9,
+      "last_month_annual_growth_percent": 12.482085,
+      "published_last_month_annual_growth_percent": 12.5
+    },
+    {
+      "year": 2023,
+      "period": "full_year",
+      "months": 12,
+      "first_month": "2023M01",
+      "last_month": "2023M12",
+      "mean_index_2025_100": 92.200833,
+      "same_months_previous_year_mean_index": 82.0275,
+      "mean_growth_percent": 12.402345,
+      "published_mean_growth_percent": 12.4,
+      "last_month_annual_growth_percent": 9.289934,
+      "published_last_month_annual_growth_percent": 9.3
+    },
+    {
+      "year": 2024,
+      "period": "full_year",
+      "months": 12,
+      "first_month": "2024M01",
+      "last_month": "2024M12",
+      "mean_index_2025_100": 98.106667,
+      "same_months_previous_year_mean_index": 92.200833,
+      "mean_growth_percent": 6.405401,
+      "published_mean_growth_percent": 6.4,
+      "last_month_annual_growth_percent": 5.596184,
+      "published_last_month_annual_growth_percent": 5.6
+    },
+    {
+      "year": 2025,
+      "period": "full_year",
+      "months": 12,
+      "first_month": "2025M01",
+      "last_month": "2025M12",
+      "mean_index_2025_100": 100,
+      "same_months_previous_year_mean_index": 98.106667,
+      "mean_growth_percent": 1.929872,
+      "published_mean_growth_percent": 1.9,
+      "last_month_annual_growth_percent": 0.271003,
+      "published_last_month_annual_growth_percent": 0.3
+    },
+    {
+      "year": 2026,
+      "period": "partial_year",
+      "months": 10,
+      "first_month": "2026M01",
+      "last_month": "2026M10",
+      "mean_index_2025_100": 106.884,
+      "same_months_previous_year_mean_index": 100.05,
+      "mean_growth_percent": 6.830585,
+      "published_mean_growth_percent": 6.8,
+      "last_month_annual_growth_percent": 11.337092,
+      "published_last_month_annual_growth_percent": 11.3
+    }
+  ],
+  "historical_2015_2023": {
+    "start_year": 2015,
+    "end_year": 2023,
+    "start_year_mean_index": 57.540833,
+    "end_year_mean_index": 92.200833,
+    "annual_mean_growth_percent": 60.235485,
+    "december_to_december_growth_percent": 62.00206,
+    "limit": "Endpoint alternatives for the rent component only; no tourist-bed or housing-price calculation."
+  },
+  "check_2022": {
+    "published_december_to_december_percent": 12.5,
+    "published_annual_average_percent": 18.9
+  },
+  "monthly": [
+    {
+      "month": "2021M01",
+      "index_2025_100": 65.16
+    },
+    {
+      "month": "2021M02",
+      "index_2025_100": 65.09
+    },
+    {
+      "month": "2021M03",
+      "index_2025_100": 65.25
+    },
+    {
+      "month": "2021M04",
+      "index_2025_100": 65.3
+    },
+    {
+      "month": "2021M05",
+      "index_2025_100": 65.29
+    },
+    {
+      "month": "2021M06",
+      "index_2025_100": 65.71
+    },
+    {
+      "month": "2021M07",
+      "index_2025_100": 69.55
+    },
+    {
+      "month": "2021M08",
+      "index_2025_100": 70.62
+    },
+    {
+      "month": "2021M09",
+      "index_2025_100": 70.46
+    },
+    {
+      "month": "2021M10",
+      "index_2025_100": 71.51
+    },
+    {
+      "month": "2021M11",
+      "index_2025_100": 77.37
+    },
+    {
+      "month": "2021M12",
+      "index_2025_100": 76.75
+    },
+    {
+      "month": "2022M01",
+      "index_2025_100": 77.03
+    },
+    {
+      "month": "2022M02",
+      "index_2025_100": 76.9
+    },
+    {
+      "month": "2022M03",
+      "index_2025_100": 76.3
+    },
+    {
+      "month": "2022M04",
+      "index_2025_100": 81.07
+    },
+    {
+      "month": "2022M05",
+      "index_2025_100": 82.41
+    },
+    {
+      "month": "2022M06",
+      "index_2025_100": 81.83
+    },
+    {
+      "month": "2022M07",
+      "index_2025_100": 82.83
+    },
+    {
+      "month": "2022M08",
+      "index_2025_100": 83.81
+    },
+    {
+      "month": "2022M09",
+      "index_2025_100": 84.28
+    },
+    {
+      "month": "2022M10",
+      "index_2025_100": 85.86
+    },
+    {
+      "month": "2022M11",
+      "index_2025_100": 85.68
+    },
+    {
+      "month": "2022M12",
+      "index_2025_100": 86.33
+    },
+    {
+      "month": "2023M01",
+      "index_2025_100": 87.11
+    },
+    {
+      "month": "2023M02",
+      "index_2025_100": 85.59
+    },
+    {
+      "month": "2023M03",
+      "index_2025_100": 86.56
+    },
+    {
+      "month": "2023M04",
+      "index_2025_100": 91.37
+    },
+    {
+      "month": "2023M05",
+      "index_2025_100": 91.32
+    },
+    {
+      "month": "2023M06",
+      "index_2025_100": 92.37
+    },
+    {
+      "month": "2023M07",
+      "index_2025_100": 92.55
+    },
+    {
+      "month": "2023M08",
+      "index_2025_100": 94.84
+    },
+    {
+      "month": "2023M09",
+      "index_2025_100": 96.75
+    },
+    {
+      "month": "2023M10",
+      "index_2025_100": 97.77
+    },
+    {
+      "month": "2023M11",
+      "index_2025_100": 95.83
+    },
+    {
+      "month": "2023M12",
+      "index_2025_100": 94.35
+    },
+    {
+      "month": "2024M01",
+      "index_2025_100": 94.77
+    },
+    {
+      "month": "2024M02",
+      "index_2025_100": 96.3
+    },
+    {
+      "month": "2024M03",
+      "index_2025_100": 94.84
+    },
+    {
+      "month": "2024M04",
+      "index_2025_100": 97.56
+    },
+    {
+      "month": "2024M05",
+      "index_2025_100": 97.99
+    },
+    {
+      "month": "2024M06",
+      "index_2025_100": 98.33
+    },
+    {
+      "month": "2024M07",
+      "index_2025_100": 97.81
+    },
+    {
+      "month": "2024M08",
+      "index_2025_100": 99.44
+    },
+    {
+      "month": "2024M09",
+      "index_2025_100": 102.09
+    },
+    {
+      "month": "2024M10",
+      "index_2025_100": 99.37
+    },
+    {
+      "month": "2024M11",
+      "index_2025_100": 99.15
+    },
+    {
+      "month": "2024M12",
+      "index_2025_100": 99.63
+    },
+    {
+      "month": "2025M01",
+      "index_2025_100": 100.1
+    },
+    {
+      "month": "2025M02",
+      "index_2025_100": 98.67
+    },
+    {
+      "month": "2025M03",
+      "index_2025_100": 98.48
+    },
+    {
+      "month": "2025M04",
+      "index_2025_100": 100.5
+    },
+    {
+      "month": "2025M05",
+      "index_2025_100": 99.95
+    },
+    {
+      "month": "2025M06",
+      "index_2025_100": 99.81
+    },
+    {
+      "month": "2025M07",
+      "index_2025_100": 101.78
+    },
+    {
+      "month": "2025M08",
+      "index_2025_100": 101.64
+    },
+    {
+      "month": "2025M09",
+      "index_2025_100": 100.25
+    },
+    {
+      "month": "2025M10",
+      "index_2025_100": 99.32
+    },
+    {
+      "month": "2025M11",
+      "index_2025_100": 99.6
+    },
+    {
+      "month": "2025M12",
+      "index_2025_100": 99.9
+    },
+    {
+      "month": "2026M01",
+      "index_2025_100": 99.29
+    },
+    {
+      "month": "2026M02",
+      "index_2025_100": 99.11
+    },
+    {
+      "month": "2026M03",
+      "index_2025_100": 98.64
+    },
+    {
+      "month": "2026M04",
+      "index_2025_100": 108.51
+    },
+    {
+      "month": "2026M05",
+      "index_2025_100": 110.52
+    },
+    {
+      "month": "2026M06",
+      "index_2025_100": 109.61
+    },
+    {
+      "month": "2026M07",
+      "index_2025_100": 109.91
+    },
+    {
+      "month": "2026M08",
+      "index_2025_100": 111.51
+    },
+    {
+      "month": "2026M09",
+      "index_2025_100": 111.16
+    },
+    {
+      "month": "2026M10",
+      "index_2025_100": 110.58
+    }
+  ]
+}

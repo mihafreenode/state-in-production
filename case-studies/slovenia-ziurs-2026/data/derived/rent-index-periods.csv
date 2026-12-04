@@ -1,0 +1,7 @@
+year,period,months,first_month,last_month,mean_index_2025_100,same_months_previous_year_mean_index,mean_growth_percent,published_mean_growth_percent,last_month_annual_growth_percent,published_last_month_annual_growth_percent
+2021,full_year,12,2021M01,2021M12,69.005,66.595833,3.617594,3.6,17.9499,17.9
+2022,full_year,12,2022M01,2022M12,82.0275,69.005,18.871821,18.9,12.482085,12.5
+2023,full_year,12,2023M01,2023M12,92.200833,82.0275,12.402345,12.4,9.289934,9.3
+2024,full_year,12,2024M01,2024M12,98.106667,92.200833,6.405401,6.4,5.596184,5.6
+2025,full_year,12,2025M01,2025M12,100,98.106667,1.929872,1.9,0.271003,0.3
+2026,partial_year,10,2026M01,2026M10,106.884,100.05,6.830585,6.8,11.337092,11.3

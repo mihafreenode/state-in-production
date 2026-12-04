@@ -225,10 +225,60 @@ začasna odprava omejitev kratkoročnega oddajanja (vrstici 42 in 45) lahko na t
 nasprotni smeri. Njegovo navedbo o stopnjah potrjujeta zajeti spremembi ZDoh-2: ZDoh-2Z (Uradni list RS, št.
 39/2022, str. 2042, 26. in 30. člen) je stopnjo v 135.č členu znižal s 27,5 na 15 % za davčna leta od 1. 1. 2022,
 ZDoh-2AA (št. 158/2022, str. 13169 in 13171, 14. in 21. člen) jo je zvišal na 25 % od 1. 1. 2023 (preverjeno ob
-slikah strani; `ul-2022-39-zdoh2z`, `ul-2022-158-zdoh2aa`). Da so najemnine v tem času rasle, register ne more
-presoditi, ker podatki o najemninah niso zajeti; enoletno obdobje je po Kerblerju tudi prekratko za oceno učinkov. Dve nepremičninski posrednici za TV Slovenija prav tako ne pričakujeta hitrega znižanja najemnin.
+slikah strani; `ul-2022-39-zdoh2z`, `ul-2022-158-zdoh2aa`). Zajeta časovna vrsta SURS zdaj potrjuje rast
+uradnega indeksa dejanskih najemnin v letu 2022 (spodaj), ne pa vzročnega učinka davka. Enoletno obdobje je
+po Kerblerju prekratko za oceno učinkov. Dve nepremičninski posrednici za TV Slovenija prav tako ne pričakujeta
+hitrega znižanja najemnin.
 Trditve so v [`commentary-claims.csv`](commentary-claims.csv).
 
+## Dejanske najemnine: časovna vrsta SURS
+
+**Empirična ugotovitev; lasten izračun iz podatkov SURS.** Vir `surs-rent-cpi-0400608s-20261204`,
+tabela 0400608S, kategorija **041** (dejanske najemnine za stanovanje), meritev **33** (mesec / povprečje
+leta 2025). Ne uporabljamo posebnega agregata, ki najemninam dodaja vzdrževanje in popravila stanovanj.
+[`rent-index-check.mjs`](../analysis/rent-index-check.mjs) iz zajetega PX brez omrežja izračuna povprečja
+in primerjave ter jih preveri ob neposredno objavljenih meritvah 2 in 6. Rezultata sta
+[`rent-index-check.json`](../data/derived/rent-index-check.json) in
+[`rent-index-periods.csv`](../data/derived/rent-index-periods.csv); izračuni so naše predelave podatkov SURS.
+
+| obdobje | rast povprečja glede na iste mesece prejšnjega leta, objavljeno (%) | rast zadnjega meseca glede na isti mesec prejšnjega leta, objavljeno (%) |
+| --- | ---: | ---: |
+| 2021, januar–december | 3,6 | 17,9 |
+| 2022, januar–december | 18,9 | 12,5 |
+| 2023, januar–december | 12,4 | 9,3 |
+| 2024, januar–december | 6,4 | 5,6 |
+| 2025, januar–december | 1,9 | 0,3 |
+| 2026, samo januar–oktober | 6,8 | 11,3 |
+
+Navedba kampanje o 12,5-odstotni rasti leta 2022 je torej podprta kot **december 2022 / december 2021**,
+ne kot rast letnega povprečja. Razmerji zaokroženih indeksov z osnovo 2025 izračunata 12,482085 % in
+18,871821 %, neposredno objavljeni stopnji pa sta 12,5 % in 18,9 %. Podprte so tudi časovne navedbe,
+da so najemnine ob znižanju davka rasle oziroma na teh primerjavah niso padle. To ne pomeni neprekinjene
+rasti vsak mesec ali enake spremembe vsake pogodbe. Leto 2026 ni zaključeno; prvo merilo primerja
+januar–oktober z istimi meseci 2025, drugo oktober z oktobrom.
+
+**Meje merjenja.** `surs-cpi-methodology-2026`, str. 6–8 (preverjeno ob slikah strani), loči nacionalno
+porabo ICŽP od domače porabe HICŽP in opozarja na prerazporeditev preteklih nižjih ravni ob uvedbi
+ECOICOP ver. 2. Uporabljamo eno zajeto različico, ne spajamo je s staro klasifikacijo.
+Eurostatov pregled `eurostat-hicp-si-review-2016`, str. 3 (preverjeno ob sliki), je za takratni HICŽP
+navedel nove in obstoječe socialne najemnine, za tržne pa nove pogodbe oziroma oglaševane cene; vključitev
+obstoječih tržnih pogodb je bila priporočilo. To je zgodovinski opis, ne dokaz nespremenjenega vzorca
+v letih 2021–2026. Metapodatki `eurostat-hicp-si-metadata-2025`, razdelek 18.5.5 o administriranih cenah,
+vključujejo neprofitne najemnine, ne razrešijo pa današnjega zajema obstoječih tržnih pogodb.
+Za natančen vzorec in njegovo spreminjanje bi moral podatke pojasniti SURS. Serije zato ne označujemo kot
+merilo vseh obstoječih zasebnih pogodb ali kot čisto serijo novih tržnih oglasov; tudi ne podaja ravni v EUR/m².
+
+**Lasten analitični sklep.** Rast opazovanega indeksa ob nižjem davku ne dokazuje, da znižanje davka ni
+vplivalo na najemnine: brez njega bi lahko zrasle bolj. Prav tako rast po zvišanju leta 2023 ne dokazuje,
+da jo je povzročil davek. Za incidenco so potrebni ustrezna primerjava, dejavniki ponudbe in povpraševanja,
+inflacija, spremembe neprofitnih najemnin in druge sočasne politike; ta izračun ni vzročna ocena.
+Napovedi o najemninah in davčnih prihodkih zato ostanejo ločene od opaženega gibanja indeksa.
+
+**Odprto vprašanje o drugem obdobju.** Klepet Danes je nov dan navaja 73-odstotno rast najemnin med
+2015 in 2023 skupaj z rastjo turističnih postelj in cen stanovanj. Ista serija ICŽP da 60,235485 % med
+letnima povprečjema oziroma 62,002060 % med decembroma (`historical_2015_2023` v izhodnem JSON).
+Nobena primerjava ne ponovi 73 %. Pred presojo celotne sestavljene trditve potrebujemo njeno serijo,
+območje in obdobje; drugačno merilo bi lahko razliko pojasnilo. Postelje in cene stanovanj s to serijo niso preverjene.
 ## Kdo plača
 
 Fiskalni svet ocenjuje, da se ukrepi ne financirajo sami. Brez kompenzacijskih ukrepov se poveča
