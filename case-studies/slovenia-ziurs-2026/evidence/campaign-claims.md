@@ -64,6 +64,15 @@ Fiskalnem svetu; vsaka opomba navaja rast na skoraj 22 tisoč v letu 2027.
 
 ## Primerjava
 
+Dopolnitev 4. 12. 2026: gospodinjsko poglavje zazakon.si je nasprotni primer izgubi pridržkov.
+Njegove statične račune beremo skupaj z izrecnimi pogoji o odločitvi Vlade, trajanju, upravičenih
+živilih in prenosu DDV. Dodanih je 14 podprtih vrstic; preostanek strani še ni presojen
+([obseg](supporters-material.md)). To ne omogoča ocene celotne strani ali strani v kampanji.
+
+**English update.** ZaZakon's household chapter is a counterexample to lost qualifications:
+its static savings scenarios retain explicit conditions. The 14 added rows are supported under
+those conditions; the rest of the site remains unassessed.
+
 | | zagovorniki | nasprotniki |
 | --- | --- | --- |
 | zajeti viri | skupna stran koalicije, vprašanja NSi, SDS, gospodarske organizacije; pozneje 4za.si (SDS), pismo ZDS, GZS in Gospodarski krog | dve skupni strani, ZSSS, SVIZ, Svoboda, SD, CNVOS, Danes je nov dan; pozneje kalkulator ZSSS, zakonzabogate.si, Pergam, Levica |

@@ -14,7 +14,11 @@ the research had lacked. Captured:
   2026 referendums), which first could not be reached from
   this network and was captured on 1 December 2026.
 
-Every factual claim in the campaign pages was checked against the evidence register: 184 claim rows (21 of them from GZS and the Gospodarski krog, added on 2 December 2026).
+The previously reviewed campaign pages account for 184 claim rows (21 from GZS and the Gospodarski krog).
+On 4 December, 14 supported rows were added from ZaZakon's household chapter, bringing the register to
+198 rows. That chapter explicitly conditions the energy cut on a government decision and the food
+savings on eligible products and full pass-through. Its static tables match those assumptions; the
+other chapters, stories and interactive calculators have not yet been assessed.
 From 4za.si only the section on the act is assessed. Two rows from its consultative-referendum section
 were removed after review. Its claim that public-network health workers may not work for private
 providers was changed from supported to partly after review v4, and to contradicted after review v5:
@@ -157,7 +161,32 @@ Lastni sklepi na podlagi [`supporters-claims.csv`](supporters-claims.csv):
   »Avstrija in Nemčija imata kapico« (Gospodarski krog) sta »podprto«; »med redkimi državami brez meje«
   (dvakrat), »okoli 5 % pri vseh štirih sosedah« in nemški prenos »okoli 70 %« (dvakrat) so »deloma«.
 
-## Česa ne vemo
+## ZaZakon: gospodinjstva (4. 12. 2026)
+
+Zajeta sta vstopni HTML (`zazakon-home-20261204`) in aplikacijski paket (`zazakon-app-20261204`),
+oba v zasebnem korpusu. Paket v objektu `yt` in pogojih uporabe kot upravljavca navaja Društvo Nova smer
+(preverjeno dejstvo o navedbi strani, ne neodvisna preverba upravljavca). Pogoji ne dovoljujejo proste
+ponovne objave. Vsebine ne pripisujemo koalicijski strani zaslovenijo.si.
+
+Pregledan je samo podatkovni blok `sn`, poglavje `/poglavje/gospodinjstva`, ukrepa `1-1` in `1-2`:
+besedilo, številčna primera, pogoji in statične tabele. Ekstrakcijo je pripravil ločen agent;
+glavni agent je prebral celotno poglavje in preveril vsako dodano vrstico. Kratki navedki so strojno
+preverjeni v zajetem paketu. Presoje so lastni analitični sklepi v `supporters-claims.csv`.
+
+Vseh 14 vrstic je podprtih **ob pogojih, ki jih poglavje samo navede**. Ukrep za energijo opiše kot
+možnost Vlade za največ devet mesecev in izračun veže na nespremenjeno osnovno ceno. Izračun za hrano
+omeji na upravičene izdelke in popoln prenos DDV v maloprodajne cene. Besedilo o tem, da morajo trgovci
+znižanje prenesti, beremo v razdelku pogojev za prihranek, ne kot dokaz zakonske obveznosti trgovcev.
+Zato teh vrstic ne enačimo s prejšnjimi neomejenimi obljubami prihrankov. To je nasprotni primer
+splošnemu opažanju, da se v kampanji pridržki izgubijo; ne spremeni ocen prejšnjih virov.
+
+`analysis/zazakon-household-check.mjs` brez izvajanja kode izdajatelja prebere zajeti podatkovni blok,
+preveri njegov hash ter ponovi račune obeh tabel prihrankov in končni ceni v tabelah davčnih osnov.
+Vse vrstice se ujemajo z navedenimi predpostavkami; izpeljava ostane v `data/local/`.
+To ne potrjuje dejanskega prenosa v cene, začetka uporabe ali doseženih prihrankov. Interaktivni
+kalkulatorji, drugi razdelki, zgodbe in uvodne kartice niso zajeti v tej presoji.
+
+## Preostale omejitve
 
 - Kdo upravlja stran 4za.si, je zdaj delno znano. Obvestilo o političnem oglaševanju kot naročnika navaja
   SDS (`camp-4za-preglednost`). Obvestilo pa govori o referendumih 11. oktobra 2026 in kampanji od 11. 9. do
