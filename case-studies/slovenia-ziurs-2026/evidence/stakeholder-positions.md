@@ -54,6 +54,12 @@ rather than cap contributions; Slovenia's total taxes and contributions are belo
 Eurostat (39.1 % against 40.7 % of GDP in 2025), as he says, though his own figures differ. This is not a
 survey of the profession.
 
+Four further RTV articles requested by the owner on 4 December add 52 atomic records:
+15 supported, seven partly and 30 not addressed. Two other requested articles, on rents
+and retirement, were already reviewed. New leads concern price-monitoring proposals and
+reported beneficiary counts; neither positive nor negative act-specific economic forecasts
+are treated as established outcomes. Repeated media attribution does not verify a primary estimate.
+
 Stanje: 30. 11. 2026, dopolnjeno 2. in 3. 12. 2026 (komentar na LinkedInu, kolumna v Delu, ekonomista o DDV, pravnik o pokojninskih ukrepih, izjave politikov in sindikatov po STA, soočenje v Delu, kolumna nekdanjega predsednika GZS; 4. 12. 2026 razlagalni članek 24ur.com). Register je [`stakeholder-positions.csv`](stakeholder-positions.csv), ena
 vrstica na par dokument–ukrep, z lokatorjem in oznako, ali so številke in navedki preverjeni ob
 sliki strani (64 od 67 vrstic). Viri so priloge spisa EPA 15-X in gradiva Državnega sveta. Večina
@@ -347,3 +353,25 @@ ministrstvo za finance, Fiskalni svet, ZZZS ter ekonomiste. Presojenih je 65 trd
 [`commentary-claims.csv`](commentary-claims.csv): 51 podprtih, 4 deloma, 10 ni obravnavano, nobena v nasprotju;
 računi v zgledih so preverjeni z zakonskimi parametri iz registra. Nov podatek ZZZS o regresnih zahtevkih je v
 [`government-objections.md`](government-objections.md) (»Obseg zahtevkov«).
+
+## Šest povezav RTV: nadaljevanje 4. 12. 2026
+
+Članka `802022` o najemninah in `801963` o upokojevanju sta bila že zajeta in pregledana:
+prvi v `distribution.md` in `commentary-claims.csv`, drugi v `fiscal-estimates.md`, tukaj
+pri Strbanu ter v `zujf-precedent.md`. Zgodovinska trditev prvega je zdaj preverjena tudi
+z zajeto serijo SURS. Zajemov in presoj ne podvajamo.
+
+Štirje novi celotni zajemi ostajajo zasebni. `commentary-claims.csv` dodaja 52 atomskih
+zapisov: 15 podprtih, sedem deloma, 30 ni obravnavano, nobenega v nasprotju. To ni ocena
+verodostojnosti člankov ali govorcev; napovedi in podatki brez primarnega vira niso ovrženi.
+
+| vir | nova sled in presoja | kaj ostaja odprto |
+| --- | --- | --- |
+| `news-rtv-802222-jansa` (7 zapisov) | Janša izrecno prizna manj denarja državi; smer je skladna s fiskalnimi ocenami. Napoved poznejše večje blaginje, konkurenčnosti in denarja za javne storitve je ločena hipoteza. | Velikost in rok učinkov ter javnofinančno kritje; izvirna objava na Facebooku ni zajeta. Ne enačimo začetne razbremenitve z dokazanimi poznejšimi prihodki. |
+| `news-rtv-802225-cigler-kralj` (7 zapisov) | Poročani predlog začasnega prikaza prejšnje in nove cene ter spremljanja cen in količin po poreklu sta novi izvedbeni sledi. Pogojno nižje cene izboljšajo dostopnost; to ne dokazuje prenosa DDV. | Izvirno sporočilo ministrstva, pravni instrument, podatki in metoda vrednotenja. Primerjava dveh cen sama ne identificira vzročnega davčnega učinka. |
+| `news-rtv-802236-delodajalci` (10 zapisov) | Podpora organizacij je že zajeta; pričakovanja razvojnega preboja ostajajo hipoteze. Cvar odpre zgodovino zahtev OZS in trditve o posledicah regresov. | Zgodovinske izdaje zahtev, konkretni primeri ogroženih podjetij in delovnih mest. Volilni pozivi, normativna stališča in osebni incident niso presojeni kot trditve o zakonu. |
+| `news-rtv-802196-konkurencnost` (28 zapisov) | Ločene so poročane točne glave SURS, sektorski deleži in ministrski podatki o osnovni oziroma celotni bruto plači. Ocene ZZZS so preverjene ob sliki že zajete tabele; ponovljena ocena ZPIZ ni neodvisna potrditev. Tajnikarjeva razlaga stroška delodajalca je ločena od statične neto plače in končne incidence. | Primarni odgovori SURS in ministrstva, model Razvojnik ter izračun ZPIZ. Izraz davek na kapital ne določi jasno davka na premoženje, dohodek ali posebnega vira zavarovanja. Pozitivne in negativne napovedi konkurenčnosti oziroma dostopa do storitev ostajajo nepreverjene. |
+
+Lokatorji, kratki navedki, vrsta in omejitve posamezne trditve so v registru. Arhivski seznam
+`rtv-archive-review.csv` zdaj povezuje vseh šest člankov z opravljenim pregledom. Ocene hipotez
+raziskave se niso spremenile.

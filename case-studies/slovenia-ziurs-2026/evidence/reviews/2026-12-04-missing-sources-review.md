@@ -35,3 +35,28 @@ vrednosti; to potrjuje rekonstrukcijo, ne delovanja brskalnika. Pregled najemneg
 napake v izbiri obdobij ali računanju razmerij; ne ocenjuje davčnega prenosa ali vseh posameznih pogodb.
 Zneski FS in njihovi lokatorji so zapisani v registru v `fiscal-estimates.md`, zato jih tu ne podvajamo.
 Ni bilo pregleda zasebnih videov, potrjevanja posameznikove upravičenosti ali ocene celotne blaginje.
+
+## Nadaljnji pregled štirih novih člankov RTV
+
+Ločen kontekst je prebral vse štiri zajete članke in osnutke zapisov. Sprejeti popravki:
+
+- Pogojna trditev, da nižje cene izboljšajo dostopnost hrane, je podprta; ne pripisujemo ji
+  dodatne trditve o že doseženem prenosu DDV. Poziv, naj vsi členi verige prispevajo, ni
+  dejanska trditev in je izločen iz štetja.
+- Ponovljeni medijski pripis ocene ZPIZ ni preveritev izvirne ocene. Zapis ostane »ni
+  obravnavano«, medtem ko so številke ZZZS preverjene ob sliki primarnega zajetega vira.
+- Tajnikarjevo poudarjanje stroškov delodajalca ni kategorično zanikanje statičnega dviga
+  neto plače. Končna incidenca ostaja ločena. Nejasnega davka na kapital ne razlagamo
+  samodejno kot zanikanje vseh davkov na kapitalske dohodke.
+- Natančno poročano število SURS ni izpeljivo iz že zajetega intervala. Po istem merilu sta
+  dve starejši vrstici ZSSS o točnem deležu in komplementu zoženi na »deloma«; splošna
+  ugotovitev o koncentraciji koristi je podprta. S tem se izognemo strožji presoji novega vira.
+- Janševa napoved več denarja za javne storitve ni samo trditev o delnem povratnem učinku
+  rasti; vključuje nezagotovljeno prihodnjo raven financiranja in razporeditev. Zato ostaja
+  nepreverjena, ločena od njegove izrecne navedbe začetnega izpada prihodkov.
+- Osebni incident in čisti normativni pozivi so zunaj štetja. Vrste trditev so ločene;
+  glavni pregled je popravil tudi poškodovano decimalno oznako v osnutkovni opombi.
+
+Vseh 52 novih navedkov je preverjenih ob zajetem HTML in omejenih na največ 15 besed;
+števila presoj izhajajo iz vrstic registra. Starejša zahtevana članka o najemninah in
+upokojevanju sta že pregledana in nista ponovno šteta. To ni pregled celotne kampanje.

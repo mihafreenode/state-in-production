@@ -65,7 +65,7 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
 
 ## Status (from 30 November 2026, last updated 4 December 2026)
 
-- 397 sources captured, plus two unavailable-source records (4 December 2026; 285 on 30 November) (127 at the first layer; 171 public): the complete National Assembly file (EPA 15-X), Official Gazette
+- 401 sources captured, plus two unavailable-source records (4 December 2026; 285 on 30 November) (127 at the first layer; 171 public): the complete National Assembly file (EPA 15-X), Official Gazette
   items (including the official consolidated ZPIZ-2 and ZPIZ-2O), the Constitutional Court decision, Fiscal Council analyses. `sources/README.md`
   lists what is still missing.
 - The adopted text is indexed article by article in `evidence/`. Its README lists five
@@ -378,3 +378,17 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   unavailable Sodra HTML and Eurostat 2019 follow-up, ZaZakon audiovisual review, referendum
   outcome after 6 December and later fiscal/IMF releases. Next: owner's six RTV links;
   802022 and 801963 already captured and analysed, four others require review.
+- Owner's six RTV links completed on 4 December: four new private captures, two existing
+  reviews linked without duplication. Added 52 commentary records (15 supported, 7 partly,
+  30 not addressed, none contradicted); commentary total 201. Full bodies and exact quotations
+  checked; fresh review corrected conditional affordability, repeated ZPIZ attribution,
+  interpretation of incidence and ambiguous capital taxation. Two legacy ZSSS exact-share
+  rows narrowed to partly under the same evidence standard; campaign summary regenerated.
+  New leads: original ministry price-monitoring proposal and implementing instrument,
+  exact SURS/ministry beneficiary tables, Razvojnik model, ZPIZ calculation and OZS historical
+  demands. These are reported leads, not verified primary data. No hypothesis verdict changed.
+  Corpus: 403 records, 401 captures, 171 public/230 private; 400 present matching, one
+  pre-existing private file absent, two unavailable rows. Privacy scan unchanged known false
+  positive; all 52 new quotes exact and at most 15 words; diff and derivation checks pass.
+  Earlier batch's 31 tests, pin check and public-export REUSE 1103/1103 passed. No tool or
+  dependency changed in the RTV follow-up. Future-event and primary-source gaps above remain.

@@ -16,6 +16,8 @@ the method applied to the supporters ([`supporters-material.md`](supporters-mate
 KSJS's site could not be reached; its position, like Pergam's, is in the RTV chats.
 
 The claims were checked against the evidence register: 380 claim rows (Pergam added on 1 December 2026).
+On 4 December two precise ZSSS beneficiary-share claims were narrowed to partly supported:
+their underlying June observation is uncaptured, despite evidence for the broad concentration of relief.
 
 Descriptions of what the act does are mostly accurate, and most Fiscal Council citations are exact.
 Qualifications are lost mainly in the fiscal headline and on who gains:
@@ -136,6 +138,12 @@ imenovanih posameznikov (predsednik uprave banke, predsednik DZ) niso izluščen
   pri 10.000 EUR bruto 221 EUR na mesec ali 3.465 EUR na leto.
 
 ## Popravljene presoje
+
+Dopolnitev 4. 12. ob pregledu novih poročanih števil SURS: dve vrstici kalkulatorja ZSSS
+o natančnem deležu 1,6 % in njegovem komplementu 98,4 % sta zoženi na »deloma«.
+Koncentracija neposredne koristi nad pragom je podprta, natančna junijska porazdelitev in
+imenovalec pa nista zajeta. Oktobrski interval in število oseb v scenariju ZZZS nista
+neodvisna potrditev te junijske meritve. Isto merilo velja za novi članek MMC.
 
 - »Delodajalci lahko brez navedbe razloga odslovijo«: agent je označil kot v nasprotju z registrom.
   Popravljeno v »deloma«, enako kot zrcalna trditev zagovornikov, da se starejši »sami odločijo«.
