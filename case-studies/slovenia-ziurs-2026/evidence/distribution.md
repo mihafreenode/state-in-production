@@ -46,12 +46,14 @@ For the other measures we can say who is eligible, not how much each household g
   lower base also means lower rights;
 - the full pension while working reaches those meeting the full retirement conditions who keep
   working;
-- the tax changes reach the lump-sum self-employed and landlords;
+- the tax changes reach the lump-sum self-employed and landlords; a housing researcher quoted by MMC
+  (4 December 2026) expects the lower rental tax first to raise landlords' net income, with tenants
+  gaining only if supply grows, and notes that the act sets no minimum lease for the 5 % rate;
 - the long-term care change reaches all pensioners.
 
 How the cost is financed, which decides who ultimately pays, is not known.
 
-Stanje: 30. 11. 2026, dopolnjeno 2. 12. 2026 (DDV na energente, tuji dokazi o prenosu) in 3. 12. 2026 (ekonomista za MMC, ravni cen hrane in stopnje DDV pri sosedah). Izračun: [`../analysis/food-vat-distribution.mjs`](../analysis/food-vat-distribution.mjs)
+Stanje: 30. 11. 2026, dopolnjeno 2. 12. 2026 (DDV na energente, tuji dokazi o prenosu) 3. 12. 2026 (ekonomista za MMC, ravni cen hrane in stopnje DDV pri sosedah) in 4. 12. 2026 (najemnine po mnenju stroke). Izračun: [`../analysis/food-vat-distribution.mjs`](../analysis/food-vat-distribution.mjs)
 → [`../data/derived/food-vat-distribution.csv`](../data/derived/food-vat-distribution.csv). Vir: SURS (SiStat
 0878715S, `surs-0878715s`); izpeljava je naša.
 
@@ -210,9 +212,20 @@ večja kot pri hrani. Indeksi so scenarij, ne izmerjena incidenca.
 | razvojna kapica | zavezanci za prispevke po ZPSV z osnovo nad 7.500 EUR; med zaposlenimi oktobra 2025 1,34–1,37 % | korist je izključno v vrhu porazdelitve plač; kapica seže pod mejo pravic in lahko zniža tudi pokojninsko osnovo, odvisno od zavarovalne zgodovine ([`cap-study.md`](cap-study.md)) |
 | polna pokojnina ob delu | kdor izpolni pogoje po tretjem ali četrtem odstavku 27. člena ZPIZ-2 (62 let in 40 let pokojninske dobe, ali 40 let pokojninske dobe brez dokupa in starost, ki je v letih 2026 in 2027 60 let in nato postopno narašča; `ul-2025-90-zpiz2o`, str. 10202–10203, preverjeno ob sliki strani) in dela naprej | porazdelitve po dohodku nismo našli; Fiskalni svet ocenjuje strošek na 257 mio EUR |
 | prenehanje pogodbe po samem zakonu | delavci s pogodbo o zaposlitvi ob izpolnitvi pogojev | prizadene starejše delavce, ki delodajalcu ne predlagajo nadaljevanja ali jim ta ne ugodi |
-| normiranci in najem | samostojni podjetniki z normiranimi odhodki, najemodajalci | porazdelitve po dohodku nismo našli |
+| normiranci in najem | samostojni podjetniki z normiranimi odhodki, najemodajalci | porazdelitve po dohodku nismo našli; pri najemu je po strokovnjaku Urbanističnega inštituta (MMC, 4. 12. 2026) prvi učinek višji neto prihodek najemodajalca, najemniki bi imeli korist le posredno, če se ponudba poveča (spodaj) |
 | znižana osnova (145.a ZPIZ-2) | samozaposleni in kmetje s prihodki do minimalne plače | korist je pri nižjih prihodkih; nižja osnova pomeni tudi nižje pravice |
 | ukinitev prispevka za DO od pokojnin | vsi uživalci pokojnin | prispevek je bil 1 % od pokojnine (po obrazložitvi predloga; `change-manifest.csv`, vrstica 22), zato je korist v evrih sorazmerna pokojnini, kot delež pokojnine pa enaka za vse; porazdelitve pokojnin po višini nismo zajeli |
+
+**Najemnine po mnenju stroke (4. 12. 2026).** Boštjan Kerbler, vodja raziskav na področju stanovanj na
+Urbanističnem inštitutu RS, za MMC (`news-rtv-802022-najemnine-kratkorocno`, zasebni korpus; strokovno mnenje,
+kot ga poroča članek): nižji davek najemnin samodejno ne zniža, prvi učinek je višji neto prihodek najemodajalca;
+najemniki bi imeli korist le posredno, če se zaradi davka poveča ponudba dolgoročnega najema; zakon za 5-odstotno
+stopnjo najkrajšega trajanja najema ne določa (to potrjuje sprejeto besedilo, `change-manifest.csv`, vrstica 4);
+začasna odprava omejitev kratkoročnega oddajanja (vrstici 42 in 45) lahko na turističnih območjih deluje v
+nasprotni smeri. Njegova navedba, da je bila stopnja leta 2022 znižana s 27,5 na 15 % in od 2023 zvišana na 25 %,
+najemnine pa so rasle, je za register izhodišče, ne preverjeno dejstvo (spremembe ZDoh-2 in podatki o najemninah
+niso zajeti). Dve nepremičninski posrednici za TV Slovenija prav tako ne pričakujeta hitrega znižanja najemnin.
+Trditve so v [`commentary-claims.csv`](commentary-claims.csv).
 
 ## Kdo plača
 
