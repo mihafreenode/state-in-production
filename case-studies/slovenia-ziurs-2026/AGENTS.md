@@ -339,3 +339,26 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   Thirteen arithmetic groups rerun without validating unknown inputs. Prior 24ur attribution notes
   now point to the direct review, with verdicts unchanged. Remaining: chapter 3, stories, home
   cards and interactive calculators; dated FURS/ZZZS contribution schedules. No hypothesis verdict changed.
+- Remaining ZaZakon text review completed on 4 December: 89 new records (20 chapter3,
+  13 calculators,56 home/story/source-note records); total163 ZaZakon (130supported,
+  14partly,4contradicted,15not-addressed),347 supporters overall (213/79/5/50).
+  All eight chapters,15 homecards,six story texts,source notes and both calculator
+  implementations reviewed statically. FURS establishes dated contribution inputs;
+  one earlier side-occupation baseline recoded supported. Q-145A and combined-relief
+  implementation stay open. ZPZR-A already replaced the five-year re-entry bar in March,
+  subject to its article5 saving clause; ZIURS late2026 registration assessed separately.
+  Fresh adversarial review narrowed two ambiguous rental headlines and aligned the
+  long-term-rental verdict with GZS; see evidence/reviews/2026-12-04-zazakon-review.md.
+  Offline checks cover chapter/story tables,calculator boundaries/input parsing,
+  contribution components and ten statutory modals. No hypothesis verdict changed.
+  Six separately captured MP4s remain unreviewed; story texts are not transcripts.
+  Browser execution and privacy/network assurances not audited. Corpus now384 (165public,
+  219private); all available bytes verified. Next: audiovisual review where supported,
+  Delo calculator,SURS rental evidence,national LT/PL ceiling sources,ZZZS primary recovery
+  breakdown and2027 plan. DVK result only after6December; later fiscal/IMF sources when issued.
+  Validation:31 shared tests passed;163 ZaZakon quotations matched the captured bundle
+  (at most15words each) and locators were unique; all arithmetic checks passed with the
+  documented discrepancies retained. Pin unchanged; REUSE1091/1091. Source verification:
+  384rows,383present matching,one pre-existing non-public file absent,zero problems.
+  Privacy scan:165public sources,one known statutory-text false positive; no new public
+  source bytes in this increment. Evidence commit c6b9d7b pushed; no publication blocker.

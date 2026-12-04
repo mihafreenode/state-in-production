@@ -28,12 +28,14 @@
 > 24ur; razlika med besedilom in tabelo ostaja zabeležena in nepojasnjena
 > ([register](evidence/government-objections.md)). Objavljeni dnevni red za 16. 12. napoveduje
 > pripravo finančnega načrta 2027, ne njegovega sprejema ([sled](evidence/participants-objections.md)).
-> Iz zazakon.si je preverjeno gospodinjsko poglavje: 14 podprtih vrstic ob izrecnih pogojih.
-> Dodani sta najemno in pokojninsko poglavje: 24 vrstic, od tega 22 podprtih, ena deloma in ena
-> v nasprotju (odstotki namesto odstotnih točk). Turizem in dodatno delo dodata 11 podprtih zapisov;
-> računi in zakonski roki so preverjeni. Zdravstvo doda deset zapisov (devet podprtih, eden ni
-> obravnavano): pravilni hipotetični računi ne dokazujejo krajših čakalnih dob. Kmetijstvo doda 15 zapisov (deset podprtih, trije deloma, dva ni obravnavano); prispevna izhodišča ostajajo nepotrjena. Poglavje 3, zgodbe, uvodne kartice ter interaktivni
-> kalkulatorji še niso presojeni.
+> Pri ZaZakon so zdaj pregledana vsa zajeta poglavja, uvodne kartice, besedila zgodb in koda obeh
+> kalkulatorjev: 163 zapisov (130 podprtih, 14 deloma, štirje v nasprotju, 15 ni obravnavano).
+> FURS potrdi datirana prispevna izhodišča; nejasnost nove osnove `Q-145A` ostaja. Zabeleženi so
+> napačen pripis odprave petletne omejitve, zamenjave odstotkov in odstotnih točk ter predolg
+> energetski scenarij. Pravilni računi ne dokazujejo upravičenosti ali dejanskih učinkov.
+> [Sveži pregled](evidence/reviews/2026-12-04-zazakon-review.md) je zožil dve dvoumni najemni oznaki
+> in uskladil zrcalno presojo dolgoročnega oddajanja. Šest videoposnetkov je zajetih lokalno,
+> vsebinsko še niso pregledani; pregled kode ni preizkus brskalnika ali zasebnosti.
 > Nadaljnja preverba regresnih podatkov je zabeležena v registru; primarna razčlenitev ostaja odprta.
 
 ## Za kaj gre
@@ -97,7 +99,7 @@ politične odločitve. Celotna naloga je shranjena dobesedno:
 | [Strukturna celovitost besedila](evidence/structural-integrity.md) | strojno preverjeni sklici in navodila za spremembe drugih zakonov; potrjene redakcijske napake (sklic v 41. členu, 4. člen ZPZR, 56. člen ZDOsk-1, 88. člen ZZDej) in neusklajeni sklici v ZZDej in ZPIZ-2 |
 | [Domači precedens za 119.a člen ZDR-1](evidence/zujf-precedent.md) | ZUJF (2012) in ZUPPJS17 (2016) sta pogodbo ob izpolnitvi pogojev za pokojnino prav tako končala po zakonu, a z izrecno odpravnino; odločba U-I-146/12 (6 : 3) in ločena mnenja; U-I-16/21 (2021) je razveljavila odpoved brez utemeljenega razloga zaradi izpolnjenih pogojev za pokojnino in jo ločila od prenehanja po zakonu |
 | [Mednarodne ocene](evidence/international-assessments.md) | OECD, Evropska komisija, IMF, Banka Slovenije in ministrstvo za finance o fiskalnih tveganjih; Komisija ZIURS ocenjuje na okoli 1,2 % BDP; javne ocene IMF po ZIURS iskanje ni našlo |
-| Gradivo kampanj: [zagovorniki](evidence/supporters-material.md), [nasprotniki](evidence/opponents-material.md), [referendumski klepeti](evidence/campaign-chats.md), [razprava v DZ 2. 12. 2026](evidence/dz-debate.md), [primerjava](evidence/campaign-claims.md) | trditve obeh strani, preverjene po istih pravilih: 258 vrstic zagovornikov, 380 nasprotnikov, 880 iz klepetov, 309 iz razprave v DZ (4 v nasprotju: 2 koalicije in Vlade, 2 opozicije), 41 iz sklepnega soočenja na TV (2 v nasprotju, oba zagovornikov) |
+| Gradivo kampanj: [zagovorniki](evidence/supporters-material.md), [nasprotniki](evidence/opponents-material.md), [referendumski klepeti](evidence/campaign-chats.md), [razprava v DZ 2. 12. 2026](evidence/dz-debate.md), [primerjava](evidence/campaign-claims.md) | trditve obeh strani, preverjene po istih pravilih: 347 vrstic zagovornikov, 380 nasprotnikov, 880 iz klepetov, 309 iz razprave v DZ (4 v nasprotju: 2 koalicije in Vlade, 2 opozicije), 41 iz sklepnega soočenja na TV (2 v nasprotju, oba zagovornikov) |
 | [Zbrani viri](sources/README.md) | 384 virov (165 javnih), med njimi celoten zakonodajni spis Državnega zbora, sejna zapisa odbora in seje DZ ter zakoni, ki jih ZIURS spreminja |
 
 Popis pove, kaj v zakonu piše. Učinke ocenjujejo ločeni dokumenti; vsak navede, na čem temelji in česa ne ve.
@@ -133,11 +135,12 @@ included.
 On 4 December the ZZZS annual report's recovery section was checked: it does not isolate the
 employer work-injury figures reported by 24ur, and its prose and table totals differ. Both limitations
 are recorded. The agenda for 16 December announces preparation of the 2027 financial plan, not its
-adoption. ZaZakon's household chapter adds 14 supported rows under its explicit conditions;
-the rental and pension chapters add 24 more (22 supported, one partly, one contradicted for confusing
-percentages with percentage points). Tourism and additional work add 11 supported records;
-their numeric scenarios and employment deadlines were checked. Healthcare adds ten records
-(nine supported, one not addressed): correct hypothetical arithmetic does not establish shorter
-waiting times. Farming adds 15 records (ten supported, three partly, two not addressed); contribution baselines remain unverified. Chapter 3, stories,
-home cards and interactive calculators remain unassessed.
+adoption. All captured ZaZakon chapters, home cards, story texts and both calculators' code are
+now reviewed: 163 records (130 supported, 14 partly, four contradicted, 15 not addressed).
+Dated FURS inputs are verified; the proposed contribution base remains legally ambiguous.
+The review records a wrong attribution of the five-year restriction's removal, percentage-point
+errors and an overlong energy scenario. Fresh review narrowed ambiguous rental headlines and
+aligned equivalent long-term-letting claims. Arithmetic does not establish actual effects or
+individual eligibility. Six videos are captured locally but unreviewed; browser execution and
+privacy assurances were not tested. No research-hypothesis verdict changed.
 The recovery-claim follow-up is recorded in the evidence register; primary data remain missing.
