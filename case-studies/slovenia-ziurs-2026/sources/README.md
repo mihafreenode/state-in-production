@@ -7,7 +7,7 @@ natančno to, kar je vrnil strežnik, in se ne urejajo.
 Captured primary sources. Each has a row in `manifest.csv`. Files under `files/` are the
 bytes the server returned and are never edited.
 
-**Stanje 4. 12. 2026.** 384 virov. Ta stran jih razvršča po tem, kako jih imenuje izdajatelj, in ne
+**Stanje 4. 12. 2026.** 399 zapisov virov: 397 zajemov in dva neuspešna pridobivanja. Ta stran jih razvršča po tem, kako jih imenuje izdajatelj, in ne
 povzema, kaj pravijo; to je v registru dokazov ([`../evidence/`](../evidence/)). (Prva različica te
 strani je opisovala stanje ob prvem zajemu, ko vsebina še ni bila prebrana; posodobljeno po neodvisnem
 pregledu Gemini, P2-6.)
@@ -15,7 +15,7 @@ pregledu Gemini, P2-6.)
 ## Javni in zasebni korpus
 
 V repozitoriju (`files/`) so samo viri, za katere je pravica do nadaljnje objave
-ugotovljena z razumno gotovostjo: 165 od 384 (4. 12. 2026). Preostalih 219 (med njimi stališča tretjih
+ugotovljena z razumno gotovostjo: 171 od 397 zajetih (4. 12. 2026). Preostalih 226 (med njimi stališča tretjih
 oseb v spisu DZ, gradiva in strani Državnega sveta, druge spletne strani, neuradna prečiščena besedila iz
 PISRS, Nomotehnične smernice, koalicijska pogodba, novinarska poročila, gradiva Ministrstva za finance in
 Banke Slovenije, dokumenti IMF, delovni dokument CESifo, analiza hrvaške Porezne uprave, gradiva strank in
@@ -174,3 +174,15 @@ Nadaljevanje 4. 12.: zajetih je šest ločenih videoposnetkov zgodb ZaZakon
 (`zazakon-video-*-20261204`); vsi ostanejo lokalno. Besedila zgodb niso prepisi posnetkov;
 avdiovizualna vsebina še ni pregledana. Zajeta sta tudi navodilo SPOT o ustanovitvi d.o.o.
 in pogoji uporabe (`spot-doo-capital-20261204`, `terms-spot-use`), oba lokalno.
+
+Naslednji zajemi 4. 12.: Delo (članek in namerno vdelani kalkulator), njegovi pogoji uporabe,
+SURS-ova mesečna serija CPI z najemninami in metodologija, nacionalni metapodatki Eurostata
+ter pregled iz leta 2016, uradni prispevni pojasnili Sodra in ZUS, pogoji ponovne uporabe ZUS,
+pojasnilo GOV.SI o osnovi prispevka od pokojnin ter oktobrska in decembrska objava Fiskalnega
+sveta. To je 13 novih zajemov. Pogoji Dela so pregledani: celotni zajemi ostajajo lokalno,
+zdaj v razredu 4; brief evidence entries are attributed analytical citations, not a reuse licence.
+
+Dva dodatna zapisa imata prazno pot in sha256, ker datoteka ni bila pridobljena: HTML Sodra
+(403; običajni brskalnik ga prikaže, shranjevanje HTML pa ni uspelo) in Eurostatov nadaljnji
+pregled iz leta 2019 (502). PDF Sodra je ločeno zajet prek običajnega prenosa v brskalniku.
+Neuspešni povezavi nista dokaz vsebine in ne štejeta med 397 zajemov.
