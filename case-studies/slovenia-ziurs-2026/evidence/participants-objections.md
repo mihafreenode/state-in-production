@@ -5,6 +5,7 @@
 | zapis | vrsta | vir in mesto | kaj dokazuje in česa ne |
 | --- | --- | --- | --- |
 | `ZZZS-PLAN-2027-AGENDA` | preverjeno dejstvo o objavljeni napovedi | `zzzs-assembly-20261216-agenda`, naslov in predlog dnevnega reda, točki 2 in 5 | ZZZS za 16. 12. 2026 navaja sejo s poročilom o obveznem zavarovanju za dolgotrajno oskrbo in pripravo finančnega načrta za leto 2027. To je napoved, ne dokaz izvedene seje ali sprejetega načrta. Na zajeti strani ni finančnih prilog, ki bi ovrednotile učinek 31. člena ZIURS. |
+| `ZZZS-PLAN-2027-BOARD` | preverjeno dejstvo o objavljenem dnevnem redu | `zzzs-board-20261203-agenda`, predlog dnevnega reda, točki 3 in 8 | Stran seje upravnega odbora za 3. 12. navaja pripravo splošnega dogovora za 2027 in prerazporeditev finančnega načrta za 2026. Nobena od teh točk sama ni finančni načrt ZZZS za 2027; na zajeti strani ni njegovega besedila ali sklepa o sprejemu. |
 
 Naslednji korak je preveriti objavljena gradiva in sklepe te seje. `Q-DOSK-KRITJE` in odprte
 odvisnosti ostajajo odprti; dnevni red jih ne razreši. Iskanje je zajelo seznam sej in povezano
@@ -13,6 +14,8 @@ stran te seje, ne vseh dokumentov ZZZS.
 **English update.** The captured agenda lists long-term-care insurance and preparation of the
 2027 financial plan for a meeting scheduled on 16 December. It establishes a planned discussion,
 not an adopted plan or costed coverage; the funding and article 31 questions remain open.
+The 3 December board agenda concerns the 2027 general agreement and reallocation of the 2026
+financial plan; neither establishes adoption of the 2027 financial plan.
 
 **English abstract.** The Health Insurance Institute (ZZZS) opposed the bill's measures that weaken
 solidarity in social insurance and proposed amendments. Its Pension Institute counterpart's

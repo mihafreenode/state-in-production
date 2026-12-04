@@ -178,6 +178,12 @@ To preverjanje zajema navedeni razdelek letnega poročila, ne vseh evidenc ZZZS.
 ne beleži hude malomarnosti, ostaja pripisana poročanju 24ur; odsotnost razčlenitve v letnem
 poročilu sama tega ne dokazuje.
 
+**Dodatni vir — `ZZZS-REG-2025-COHORT` (navedba institucije v novinarskem poročilu).**
+[Igor Dernovšek, Dnevnik](https://www.dnevnik.si/novice/slovenija/delodajalci-bi-placevali-precej-nizje-odskodnine-za-poskodbe-pri-delu-2845173/)
+po podatkih ZZZS razlikuje zahtevke, vložene v letu 2025, od izterjav istega leta iz vseh odprtih
+zadev, tudi starejših (`news-dnevnik-20261204-regres`, razdelek o finančnih posledicah).
+Lasten sklep: razmerje teh zneskov zato ni stopnja izterjave iste skupine zahtevkov.
+
 Stavek, ki ga je Vlada označila za jezikovno neustreznega, je v spremenjeni obliki ostal
 (str. 15, slika). Ali to vpliva na razlago, je pravno vprašanje (`Q-NAMENOMA`).
 
