@@ -180,7 +180,7 @@ SURS-ova mesečna serija CPI z najemninami in metodologija, nacionalni metapodat
 ter pregled iz leta 2016, uradni prispevni pojasnili Sodra in ZUS, pogoji ponovne uporabe ZUS,
 pojasnilo GOV.SI o osnovi prispevka od pokojnin ter oktobrska in decembrska objava Fiskalnega
 sveta. To je 13 novih zajemov. Pogoji Dela so pregledani: celotni zajemi ostajajo lokalno,
-zdaj v razredu 4; brief evidence entries are attributed analytical citations, not a reuse licence.
+zdaj v razredu 4; kratki pripisani analitični zapisi v registru ne pomenijo dovoljenja za ponovno objavo virov.
 
 Dva dodatna zapisa imata prazno pot in sha256, ker datoteka ni bila pridobljena: HTML Sodra
 (403; običajni brskalnik ga prikaže, shranjevanje HTML pa ni uspelo) in Eurostatov nadaljnji

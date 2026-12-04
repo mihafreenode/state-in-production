@@ -362,3 +362,19 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   384rows,383present matching,one pre-existing non-public file absent,zero problems.
   Privacy scan:165public sources,one known statutory-text false positive; no new public
   source bytes in this increment. Evidence commit c6b9d7b pushed; no publication blocker.
+- Missing-source batch completed on 4 December: 13 new captures and two unavailable-source
+  records; 397 captures (171 public), 399 manifest rows. National LT/PL nominal ceilings
+  recorded without changing the harmonised wage comparison. Delo adds 30 commentary records
+  (18 supported, 7 partly, 2 contradicted, 3 not addressed): eligibility and arithmetic separated.
+  SURS rent series supports four historical temporal claims; no tax-causality inference.
+  October/December FS records distinguish baseline, ZIURS scenarios and cash execution;
+  reported attribution of the 4.5% forecast to FS remains unconfirmed. Fresh review recorded
+  in evidence/reviews/2026-12-04-missing-sources-review.md; no hypothesis verdict changed.
+  Validation: 31 shared tests, Delo 704 boundary/8 parser/9 fractional cases, rent derivation,
+  pin and diff checks passed; public-export REUSE 1103/1103. Source verification: 396 present
+  matching, one pre-existing private file absent, two unavailable records, zero problems.
+  Privacy: 171 public captures, one known statutory-text false positive. Commits a240d6f,
+  f095626 and 54e687f pushed. Still open: primary ZZZS recovery breakdown/2027 plan,
+  unavailable Sodra HTML and Eurostat 2019 follow-up, ZaZakon audiovisual review, referendum
+  outcome after 6 December and later fiscal/IMF releases. Next: owner's six RTV links;
+  802022 and 801963 already captured and analysed, four others require review.

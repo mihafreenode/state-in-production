@@ -37,6 +37,13 @@
 > in uskladil zrcalno presojo dolgoročnega oddajanja. Šest videoposnetkov je zajetih lokalno,
 > vsebinsko še niso pregledani; pregled kode ni preizkus brskalnika ali zasebnosti.
 > Nadaljnja preverba regresnih podatkov je zabeležena v registru; primarna razčlenitev ostaja odprta.
+>
+> Nadaljnji zajemi 4. 12. zapirajo vrzeli pri Delovem kalkulatorju, SURS-ovem indeksu najemnin
+> ter nominalnih prispevnih mejah Litve in Poljske. [Delo](evidence/delo-calculator.md):
+> 30 zapisov, dve napačni preverbi upravičenosti. [Najemnine](evidence/distribution.md):
+> štiri zgodovinske trditve zdaj podprte, vzročni učinek davka še ni ugotovljen.
+> [Oktobrska in decembrska objava FS](evidence/fiscal-estimates.md) ne potrdita spornega
+> pripisa napovedi 4,5 % BDP. Ocene hipotez ostajajo nespremenjene.
 
 ## Za kaj gre
 
