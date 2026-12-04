@@ -38,8 +38,10 @@ country. The Commission's MISSOC tables (January 2026) confirm the same 18 and s
 six of the 18 leave health insurance uncapped (Croatia, Czechia, France, Lithuania, Poland, Slovakia), Sweden
 caps only the employee pension contribution, and Spain funds health care from taxes. On Eurostat's 2025 average
 wage the main ceiling of 16 members ranges from 0.64 times (the Netherlands' national insurance base) to 8.3
-times (Slovakia), with a median of 1.84; Lithuania and Poland state theirs only as statutory multiples of a
-national average wage (5 and 2.5) and are shown apart. On the same measure the ZIURS cap would be 2.31 times
+times (Slovakia), with a median of 1.84; MISSOC states Lithuania's and Poland's ceilings only as statutory multiples of a
+national average wage (5 and 2.5), shown apart. National sources captured on 4 December additionally establish
+2026 annual ceilings of EUR 138,729 for Lithuanian social insurance and PLN 282,600 for Polish pension and
+disability insurance. These nominal amounts do not change the harmonised wage comparison. On the same measure the ZIURS cap would be 2.31 times
 Slovenia's average wage, above 10 of those 16 ceilings, and unlike the six members above it would cap health
 contributions too. Against the SURS mean gross wage the cap is about three times the average, so the
 ratios compare countries only on one common measure; they also run high by about a year's wage growth,
@@ -262,7 +264,7 @@ leta 2025 (Eurostat, `eurostat-earn-nt-net-grs-aw100-2025`, samska oseba brez ot
   Slovaška).
 - Glavna meja (pokojninska, kjer jih je več) znaša pri 16 državah, kjer jo je mogoče deliti z isto Eurostatovo
   plačo, od 0,64-kratnika (Nizozemska, osnova nacionalnih zavarovanj) do 8,3-kratnika (Slovaška) letne povprečne
-  plače, mediana 16 držav je 1,84. Litva (5) in Poljska (2,5) navajata mejo le kot zakonski večkratnik nacionalne
+  plače, mediana 16 držav je 1,84. Za Litvo (5) in Poljsko (2,5) MISSOC navaja mejo le kot zakonski večkratnik nacionalne
   povprečne plače, zato sta prikazani posebej in nista v mediani. Kapica ZIURS (7.500 EUR na mesec) je po isti
   meri 2,31-kratnik slovenske povprečne plače; 10 od 16 glavnih mej je nižjih. Nizke so meje na Nizozemskem
   (0,64), na Malti (0,88), v Franciji (1,08, le del stopnje), na Švedskem (1,24, le prispevek delojemalca), v
@@ -302,6 +304,18 @@ predlog sam pove ali pokaže:
 
 Ali so v teh državah omejene tudi pravice iz zavarovanj in kako je meja povezana z njimi, predlog ne
 pove.
+
+## Nacionalni nominalni meji: dopolnitev 4. 12. 2026
+
+| zapis | vrsta | vir in natančni lokator | kaj dokazuje | omejitev |
+| --- | --- | --- | --- | --- |
+| LT-VSD-2026 | verified fact | `lt-sodra-contributions-2026-pdf`, str. 1, razdelek o letni meji VSD; preverjeno ob sliki strani | Sodra navaja letno mejo 138.729 EUR, 60 povprečnih plač po 2.312,15 EUR; velja za prispevke VSD zavarovanca in zavarovalca. | Ne gre samodejno za vse dajatve. Neomejenost zdravstvenega prispevka izhaja iz zgornje primerjave MISSOC, ne iz izrecne trditve tega PDF. |
+| PL-PENSION-2026 | verified fact | `pl-zus-contributions-2026`, opombi [1] in [4], HTML vrstici 14567 in 14575 | ZUS navaja največjo letno osnovo za pokojninsko in invalidsko zavarovanje 282.600 PLN v letu 2026; opomba [1] navaja predvideno povprečno mesečno plačo 9.420 PLN. | Stran predvsem pojasnjuje prispevke oseb, ki opravljajo dejavnost. Vseh tam navedenih stopenj ne prenašamo na zaposlene; meja ni meja vseh prispevkov. |
+
+Lasten analitični sklep: nacionalna vira zapirata vrzel pri nominalnih zneskih, ne pa sama po sebi
+pri razmerju do iste Eurostatove plače. Primerjava zgoraj ostaja izračun iz MISSOC in Eurostata;
+zneska v PLN ne obravnavamo kot EUR in zakonskih večkratnikov ne dodajamo mediani primerljivih držav.
+Celotna zajema ostajata zasebna zaradi neurejenih pravic ponovne objave.
 
 ## Sklep o H4
 
