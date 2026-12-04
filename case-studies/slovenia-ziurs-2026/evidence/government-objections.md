@@ -121,6 +121,12 @@ sprememba nastala zaradi Vlade; obrazložitve se nanjo ne sklicujejo.
     morebitno poslabšanje položaja za tiste, ki imajo sicer nižjo osnovo«. Vlade ne navaja. Vlada je
     na str. 28 za isti kategoriji navedla 398,15 in 761,67 eura (`P-VLADA-145A-ZNESKI`); opis
     kategorij je v obeh besedilih skoraj enak.
+  - **Dopolnitev 4. 12., `FURS-KMET-LETO` (preverjeno dejstvo iz vira):** novembrska tabela
+    FURS (`furs-kd-2026-11`, list 2026, A1, F5:G5 in F9:G9) za prehodno kategorijo po
+    407. členu navaja prvi par v stolpcu 2025, drugi par v stolpcu 2026.
+    **Naš analitični sklep:** različni leti pojasnita številčno razliko med mnenjem in
+    obrazložitvijo. Ne dokazujeta prevzemanja besedila ali univerzalne osnove vseh kmetov.
+    Sled izračuna in omejitve so v `supporters-material.md`, primarna prispevna izhodišča.
   - **Naš sklep (analitični sklep, `P-145A-KMETJE-ODZIV`):** amandma z besedo »največ« naslavlja isto
     težavo, na katero je opozorila Vlada. Ali je obrazložitev povzeta po mnenju Vlade ali po skupnem
     viru, iz besedil ni mogoče ugotoviti. Popravek 1. 12. 2026: prej je bila to ena trditev z

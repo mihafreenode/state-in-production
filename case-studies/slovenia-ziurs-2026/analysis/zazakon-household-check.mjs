@@ -1,9 +1,9 @@
 /**
- * Check captured ZaZakon static tables in reviewed chapters (all except sole traders).
+ * Check captured ZaZakon static tables in all eight chapters.
  * Run from this case study: node analysis/zazakon-household-check.mjs
  * Source: zazakon-app-20261204; legal parameters: change-manifest.csv arts 25,26,40,58.
  * Risk addressed: displayed annual savings can hide rounding or duration errors.
- * Limited to the named sn chapters; does not test interactive calculators,
+ * Covers sn chapters and the named story tables; does not test interactive calculators,
  * actual price pass-through, eligibility outside listed goods, or future implementation.
  * Source-derived output stays local. Node version: data/derived/tool-versions.txt.
  */
@@ -128,10 +128,10 @@ for (const [i,row] of farm.measures[0].tables[0].rows.entries()) {
 }
 const low = farm.measures[1].tables[0].rows.map(r=>amount(r[1].replace('približno ','')));
 farmCheck('5-2','difference',[low[2],low[3]],[low[0]-low[1],(low[0]-low[1])*12],
-  'Arithmetic only; neither contribution baseline nor Q-145A interpretation verified');
+  'Arithmetic only; see separate contributions check; farmer universality and Q-145A unresolved');
 const side = farm.measures[2].tables[0].rows.map(r=>amount(r[1]));
 farmCheck('5-3','multiples',side.slice(1),[12,24,60].map(n=>round(side[0]*n)),
-  'Arithmetic only; monthly baseline unverified; constant amounts assumed');
+  'Arithmetic only; FURS guide p17 supplies side-occupation baseline; constant amounts assumed');
 const income=150000,oldExpenses=Math.min(income*.8,48000),newExpenses=Math.min(income*.8,120000);
 const oldBase=income-oldExpenses,newBase=income-newExpenses;
 const oldTax=Math.min(oldBase,72000)*.2+Math.max(0,oldBase-72000)*.35,newTax=newBase*.2;
@@ -141,4 +141,62 @@ farm.measures[3].tables[0].rows.forEach((row,i)=>farmCheck('5-4',i,row.slice(1).
 farmCheck('5-4','saving',[amount(farm.measures[3].figures[0].value)],[oldTax-newTax],'Same conditional tax scenario');
 assert.equal(farmChecks.length,13);
 writeFileSync('data/local/zazakon-farm-check.json',JSON.stringify(farmChecks,null,2)+'\n');
-console.log(`Checked ${farmChecks.length} farming arithmetic groups; contribution baselines remain unverified.`);
+console.log(`Checked ${farmChecks.length} farming arithmetic groups; contribution scope checked separately.`);
+
+const traders=chapters.find(c=>c.slug==='podjetnistvo'),traderChecks=[];
+function expense(revenue,bands){let last=0,total=0;for(const [limit,rate]of bands){total+=Math.max(0,Math.min(revenue,limit)-last)*rate;last=limit;}return round(total);}
+function traderTax(revenue,full,proposed){
+  const bands=proposed?(full?[[100000,.8],[120000,.7],[150000,.4]]:[[50000,.8],[70000,.7]])
+    :(full?[[60000,.8]]:[[12500,.8],[30000,.4]]);
+  const costs=expense(revenue,bands),base=round(revenue-costs),threshold=full?72000:33000;
+  const tax=round(proposed?base*.2:Math.min(base,threshold)*.2+Math.max(0,base-threshold)*.35);
+  return {costs,base,tax};
+}
+for(const [i,row]of traders.measures[1].tables[2].rows.entries()){
+  const [income,...shown]=row.map(amount),old=traderTax(income,true,false),next=traderTax(income,true,true);
+  const expected=[old.tax,next.tax,round(old.tax-next.tax)];assert.deepEqual(shown,expected);
+  traderChecks.push({measure:'3-2',row:i,income,expected});
+}
+for(const [i,row]of traders.measures[2].tables[1].rows.entries()){
+  const [income,...shown]=row.map(amount),next=traderTax(income,false,true),expected=[next.costs,next.base,next.tax];
+  assert.deepEqual(shown,expected);traderChecks.push({measure:'3-3',row:i,income,expected});
+}
+const sideAt70={old:traderTax(70000,false,false).tax,next:traderTax(70000,false,true).tax};
+assert.deepEqual(sideAt70,{old:13600,next:3200});
+const reductionAt100=(traderTax(100000,true,false).tax-traderTax(100000,true,true).tax)/traderTax(100000,true,false).tax*100;
+assert.equal(Math.round(reductionAt100*10)/10,61.5);
+const spAmount=s=>amount(s.replaceAll('EUR','').replace('približno ','').replace('−','-'));
+const micro=traders.measures[0].tables.map(t=>t.rows.map(r=>spAmount(r[1])));
+assert.equal(round(micro[0][1]+micro[0][2]),micro[0][3]);
+assert.equal(round(micro[1][1]+micro[1][2]),micro[1][3]);
+assert.equal(round(micro[0][3]-micro[1][3]),micro[2][0]);
+assert.equal(round(micro[2][0]*12),micro[2][1]);
+const sideRows=traders.measures[3].tables[0].rows.map(r=>r.slice(1).map(amount));
+for(let col=0;col<2;col++)assert.equal(round(sideRows.slice(0,4).reduce((s,r)=>s+r[col],0)),sideRows[4][col]);
+const sideSavings=traders.measures[3].tables[1].rows.map(r=>amount(r[1]));
+assert.deepEqual(sideSavings.slice(1),[12,24,60].map(n=>round(sideSavings[0]*n)));
+writeFileSync('data/local/zazakon-trader-check.json',JSON.stringify({traderChecks,sideAt70,reductionAt100,micro,sideRows,sideSavings,
+  limits:'Arithmetic of displayed inputs only; micro-contribution legal base and component rounding are reviewed separately.'},null,2)+'\n');
+console.log(`Checked ${traderChecks.length} trader tax rows and the displayed contribution arithmetic; legal-input limits remain separate.`);
+
+// JSON-only extraction of two story tables: no evaluation of application code.
+function storyRows(marker) {
+  const region=source.slice(source.indexOf(marker));
+  const raw=region.match(/rows:(\[\[.*?\]\])/)[1];
+  return JSON.parse(raw);
+}
+const energyStory=storyRows('const ut={title:').map(row=>row.map(amount));
+assert.equal(energyStory.length,5);
+for(const [bill,monthly,annual] of energyStory)assert.deepEqual([monthly,annual],[round(bill*.1),round(bill*.1*12)]);
+const rentStory=storyRows('qt={title:').map(row=>row.slice(1).map(amount));
+assert.equal(rentStory.length,5);
+const monthlyRent=rentStory[0][0],annualRent=monthlyRent*12;
+const rentTaxes=[.25,.05].map(rate=>round(annualRent*.9*rate));
+assert.deepEqual(rentStory,[[monthlyRent,monthlyRent],[annualRent,annualRent],[25,5],rentTaxes,rentTaxes.map(t=>annualRent-t)]);
+const storyOutput={energyStory,rentStory,rentalAnnualDifference:round(rentTaxes[0]-rentTaxes[1]),
+ rentalMonthlyDifference:round((rentTaxes[0]-rentTaxes[1])/12),
+ homeExamples:{pension:round(900*.01*12),foodMonthly:Math.round(500*4.5/109.5),foodAnnual:Math.round(500*4.5/109.5*12),
+ rentalTax:[.25,.15].map(rate=>round(600*12*.9*rate)),farmInputs:Math.round(1000*4.5/109.5)},
+ limit:'Twelve-month energy arithmetic is not the statutory maximum nine-month duration; rent example is landlord tax saving, not negotiated rent reduction.'};
+writeFileSync('data/local/zazakon-story-check.json',JSON.stringify(storyOutput,null,2)+'\n');
+console.log('Checked both story tables and home-card arithmetic; legal duration and incidence remain separate.');

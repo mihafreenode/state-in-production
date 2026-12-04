@@ -5,7 +5,7 @@ the same method and rules ([`supporters-material.md`](supporters-material.md),
 [`opponents-material.md`](opponents-material.md)). The counts by verdict are in
 [`../data/derived/campaign-claims-summary.csv`](../data/derived/campaign-claims-summary.csv).
 
-On the reviewed campaign pages two of the supporters' claims and four of the opponents' are contradicted. That
+On the reviewed campaign pages five of the supporters' claim records and four of the opponents' are contradicted. That
 number is too small to judge either side; what matters is where qualifications are lost.
 
 The pattern is similar on both sides:
@@ -64,6 +64,9 @@ Fiskalnem svetu; vsaka opomba navaja rast na skoraj 22 tisoč v letu 2027.
 
 ## Primerjava
 
+Spodnje dopolnitve kažejo zaporedje pregleda; njihove navedbe o preostalem delu so zgodovinske.
+Zadnje stanje je v dopolnitvi »Zaključek besedilnega pregleda«.
+
 Dopolnitev 4. 12. 2026: gospodinjsko poglavje zazakon.si je nasprotni primer izgubi pridržkov.
 Njegove statične račune beremo skupaj z izrecnimi pogoji o odločitvi Vlade, trajanju, upravičenih
 živilih in prenosu DDV. Dodanih je 14 podprtih vrstic; obseg poznejših dopolnitev je naveden spodaj
@@ -104,6 +107,26 @@ nejasnost osnove in razlike med enkratnim trajanjem ter intervalom 24 mesecev.
 unverified. Partial verdicts preserve the base ambiguity and the distinction between a one-time
 24-month duration and a 24-month interval. Chapter 3, stories, home cards and calculators remain unassessed.
 
+### Zaključek besedilnega pregleda ZaZakon, 4. 12. 2026
+
+Preostala besedila in oba kalkulatorja dodajo 89 zapisov, skupaj 163 ZaZakon in 347 zagovornikov.
+ZaZakon: 130 podprtih, 14 deloma, štirje v nasprotju, 15 ni obravnavano; skupaj zagovorniki:
+213 podprtih, 79 deloma, pet v nasprotju, 50 ni obravnavano. Štetje je iz izpeljane tabele.
+Dva nova davčna naslova zamenjata odstotke in odstotne točke; petletni pogoj ponovnega vstopa
+je spremenil že ZPZR-A marca, ob ohranjenem prehodnem pridržku. Dve širši najemni oznaki sta
+dvoumni in zato deloma, ne v nasprotju. Zrcalna presoja dolgoročnega oddajanja je usklajena
+z GZS. FURS omogoči popravek ene starejše nepreverjene prispevne osnove v podprto.
+Pravilni pogojni računi ne potrjujejo vedenjskih učinkov. Šest ločeno zajetih videoposnetkov
+ni vsebinsko pregledanih; pregled kode ne potrdi delovanja brskalnika ali zasebnosti.
+[Podrobnosti](supporters-material.md), [adversarni pregled](reviews/2026-12-04-zazakon-review.md).
+
+**English update.** The remaining text and calculator review adds 89 records: 163 ZaZakon,
+347 supporters overall. Two further tax headlines confuse percentages and percentage points;
+the five-year re-entry assertion overlooks the March amendment, qualified by its saving clause.
+Two ambiguous rental headlines remain partly supported, and equivalent long-term-letting
+claims receive the same verdict. Dated FURS evidence supports a previously unverified baseline.
+The six videos remain unreviewed. Record counts do not measure distinct arguments or credibility.
+
 | | zagovorniki | nasprotniki |
 | --- | --- | --- |
 | zajeti viri | skupna stran koalicije, vprašanja NSi, SDS, gospodarske organizacije; pozneje 4za.si (SDS), pismo ZDS, GZS in Gospodarski krog | dve skupni strani, ZSSS, SVIZ, Svoboda, SD, CNVOS, Danes je nov dan; pozneje kalkulator ZSSS, zakonzabogate.si, Pergam, Levica |
@@ -112,7 +135,7 @@ unverified. Partial verdicts preserve the base ambiguity and the distinction bet
 | kapica | strošek 50 do 60 mio EUR; zadrži razvojni kader | koristi le bogatim; zdravniki nič |
 | starejši delavci | »se sami odločijo« | »prisilno upokojevanje«, »brez navedbe razloga« |
 | DDV na hrano | izračuni s popolnim prenosom v cene | dvom o prenosu v cene |
-| v nasprotju z registrom (iz `campaign-claims-summary.csv`) | 1 | 4 |
+| v nasprotju z registrom (iz `campaign-claims-summary.csv`) | 5 | 4 |
 
 Število trditev v nasprotju je za presojo strani premajhno; pomembnejše je, kje se pridržki izgubijo.
 

@@ -27,9 +27,13 @@ the adopted text. Healthcare adds ten records (nine supported, one not addressed
 register to 243 rows. Its five capacity examples are arithmetically correct hypothetical scenarios;
 shorter waiting times remain unestablished. The eight-hour limit may be averaged over six months.
 Farming adds 15 records (ten supported, three partly, two not addressed), bringing the register to
-258 rows. Its conditional farm-tax example checks out; contribution amounts remain unverified,
-and the 24-month wording fails to distinguish a one-time duration from an interval. Chapter 3,
-stories, home cards and interactive calculators are unassessed.
+258 rows at that stage. Its conditional farm-tax example checks out, while the 24-month wording
+fails to distinguish a one-time duration from an interval. The completed text review below adds
+89 records and verifies dated contribution inputs: 163 ZaZakon records and 347 supporters'
+records overall (213 supported, 79 partly, five contradicted, 50 not addressed). The side-occupation
+baseline is recoded as supported. All eight chapters, home cards, story texts and calculator code
+are assessed; browser execution, privacy assurances and separately captured videos remain outside
+the completed review. The counts measure records, not independent claims or credibility.
 From 4za.si only the section on the act is assessed. Two rows from its consultative-referendum section
 were removed after review. Its claim that public-network health workers may not work for private
 providers was changed from supported to partly after review v4, and to contradicted after review v5:
@@ -316,6 +320,123 @@ zapiše zasebno. Preverjanje odštevanja prispevkov ni preverjanje njihovih izho
 Tri prejšnje pripisane trditve 24ur so zdaj povezane tudi z neposrednim pregledom ZaZakon; njihove ocene
 se ne spremenijo. Ocene raziskovalnih hipotez ostajajo enake. Nepregledano ostaja poglavje 3 ter
 zgodbe, uvodne kartice in interaktivni kalkulatorji.
+
+## ZaZakon: preostala besedila, kalkulatorja in primarna prispevna izhodišča (4. 12. 2026)
+
+Dodano je 89 zapisov: 20 iz poglavja 3 (16 podprtih, trije deloma, eden v nasprotju),
+13 iz kalkulatorjev (12 podprtih, eden ni obravnavano) in 56 iz preostalih besedil
+(35 podprtih, sedem deloma, dva v nasprotju, 12 ni obravnavano). Ob eni popravljeni
+starejši presoji je skupaj 163 zapisov ZaZakon: 130 podprtih, 14 deloma, štirje v nasprotju,
+15 ni obravnavano. Vir štetja je `data/derived/campaign-claims-summary.csv`.
+Odzivi na sveži pregled so v [zapisu pregleda](reviews/2026-12-04-zazakon-review.md).
+
+Pregled zajetega aplikacijskega besedila zdaj obsega vseh osem poglavij, uvodne kartice,
+besedila vseh šestih zgodb, pojasnila virov in oba kalkulatorja. To je pregled zajetega
+besedila in kode, ne izvedbe v brskalniku. Anketa ne prikazuje javnih rezultatov; v zasebni
+administrativni del nismo vstopali. Pogoji uporabe niso dokaz dejanskega ravnanja strežnika.
+Ločeno zajeti videoposnetki niso pregledani in besedila zgodb niso njihovi prepisi.
+
+### Primarna izhodišča in njihove meje
+
+Vsaka vrstica spodaj je zapis dokaznega registra. Podatki FURS so datirani primeri za
+določeno zavarovalno kategorijo, ne enoten prispevek vseh podjetnikov ali kmetov. Celotni
+zajemi in izpeljane tabele ostajajo lokalno; javna sta izvirna analiza in postopek ponovitve
+`analysis/zazakon-contributions-check.mjs`. Zneski iz vodnika so preverjeni na slikah strani.
+
+| zapis | vrsta | vir in točno mesto | kaj potrjuje | meja |
+| --- | --- | --- | --- | --- |
+| FURS-SZ-2026 | preverjeno dejstvo iz vira | `furs-sz-2026-11`, List1, E4, E8, E10, E23 | najnižja osnova 1.521,62 EUR, PIZ 370,51 EUR, OZP 39,36 EUR, skupaj 651,04 EUR | november 2026, samozaposleni; ne vsak kmet ali osebni obračun |
+| FURS-ZACETNIK | preverjeno dejstvo iz vira | `furs-beginners-2026-03`, str. 13, besedilo, tabela in opomba 10 | prvo leto 50-odstotna oprostitev PIZ; februarski primer 463,60 EUR, OZP od marca višji | preostale obveznosti niso prepolovljene; trajanje olajšave ni trajanje nove osnove |
+| FURS-ZACETNIK-RACUN | modelni rezultat | prejšnji vrstici; `analysis/zazakon-contributions-check.mjs` | ob ohranjeni polovici zaokroženega PIZ znaša primer 465,79 EUR; potrdi ga februarski primer s spremembo OZP | en cent nad 465,78 na strani; to ni dokaz pomembnega ekonomskega odstopanja |
+| FURS-POSTRANSKI | preverjeno dejstvo iz vira | `furs-beginners-2026-03`, str. 17, odstavki o prispevkih in DO | PIZ od aprila 52,05 EUR, zdravstvena prispevka 13,63 in 40,90 EUR, DO 6,43 EUR | postranski poklic; ne avtomatično vsaka dopolnilna dejavnost na kmetiji |
+| FURS-KMET-LETO | preverjeno dejstvo iz vira | `furs-kd-2026-11`, list 2026, A1, F5:G5 in F9:G9 | za prehodno kategorijo po 407. členu ZPIZ-2 sta osnovi 2025 398,15 in 761,67 EUR; 2026 461,85 in 883,54 EUR | ni razpored vseh prispevkov vseh kmetov |
+| MINPLACA-2026 | preverjeno dejstvo iz vira | `gov-minimum-wage-2026`, razdelek z zneskom za 2026 | mesečna minimalna plača 1.481,88 EUR | bruto znesek; ne rešitev besedila 145.a člena |
+| MINPLACA-2026-LETNO | modelni rezultat | prejšnja vrstica; `analysis/zazakon-contributions-check.mjs` | dvanajstkratnik 17.782,56 EUR | pogojni letni prag; ne individualna upravičenost |
+| SPOT-KAPITAL | preverjeno dejstvo iz uradnega pojasnila | `spot-doo-capital-20261204`, uvodni odstavek | najmanjši osnovni kapital d.o.o. je 7.500 EUR in je na voljo za poslovanje družbe | kapital ni registracijska taksa; pojasnilo ni sam zakonski člen |
+
+Primarni vir tako omogoča podprto presojo zneska DO v poglavju o kmetijstvu **za postranski
+poklic**. Prejšnja oznaka »ni obravnavano« je popravljena z razlogom v isti vrstici registra.
+Pri širšem kmečkem primeru ostaja »deloma«: znesek za samozaposlene ne dokazuje univerzalne
+kmečke osnove. Novembrska tabela obenem pojasni, zakaj sta Vlada in obrazložitev amandmaja
+navajali različna para osnov: ujemata se z različnima letoma. To je naš analitični sklep,
+ne dokaz, od kod je kateri avtor podatke prevzel (`government-objections.md`).
+
+Pogojni račun pri 45 % **mesečne** minimalne plače reproducira približek novega prispevka.
+Zaokroževanje posameznih sestavin da pred začetniško olajšavo 307,44 EUR, združena stopnja
+307,43 EUR; po ohranjeni polovici PIZ prvi postopek da 226,25 EUR. Pravilnost takšnega
+scenarija ne odpravi `Q-145A`: zakon uporablja letno minimalno plačo. Prav tako ne potrdi
+praktičnega hkratnega uveljavljanja obeh olajšav. Register loči računsko ponovitev prikazanih
+zneskov od pravilnosti pravne osnove in sedanjega centnega izhodišča.
+
+### Podjetništvo in kalkulatorja
+
+Statične davčne tabele poglavja 3 se ujemajo s prikazanimi predpostavkami. Prihodkovni pragovi
+za upravičenost niso davčne osnove in drsnik kalkulatorja ni zakonski prag. Priznani odhodki
+se računajo po posameznih razponih; kmetije imajo drugo pravilo. Poglavje in kalkulator
+izrecno predpostavljata upravičenost v obeh režimih, zato primer sam ne potrdi osebne pravice.
+
+Navedba, da ZIURS odpravlja petletno prepoved ponovnega vstopa, ima napačno časovno izhodišče:
+ZPZR-A je že marca spremenil 6. člen ZPZR in odstranil ta splošni pogoj (`ul-2026-32-zpzr-a`,
+2. člen, str. 1; začetek veljavnosti in uporaba v 6. členu, str. 3, preverjeno na slikah).
+Ohranjen je pridržek 5. člena za že opravljene priglasitve. Ta ni podlaga za splošno trditev,
+da petletna omejitev še čaka na ZIURS. Druga trditev istega ukrepa, dodatna možnost priglasitve
+za leto 2026, se presoja posebej po 49. členu ZIURS. Prejšnji splošni navedbi drugih
+zagovornikov o odpravi omejitev ostajata vezani na druga pravila 48. člena ZDoh-2; nista
+samodejno preoznačeni kot trditvi o petletni prepovedi.
+
+`analysis/zazakon-calculator-check.mjs` preveri neodvisno rekonstrukcijo davčnega računa
+ob mejah razponov in centnih odmikov ter obdelavo vnosa. Ne izvaja kode izdajatelja.
+Razcep prihranka na spremembo stopnje in spremembo odhodkov je računovodski razcep z
+izrecnim vrstnim redom, ne identifikacija dveh neodvisnih vzročnih učinkov.
+
+Gospodinjski kalkulator kombinira devet mesecev energentov z dvanajstimi meseci drugih
+postavk. Posebna stran obe obdobji pojasni; vdelana domača različica posebej navede le
+energetsko obdobje. Izpisane sestavine in skupna vsota se lahko zaradi zaokroževanja
+razlikujejo za cent. Statični pregled pokaže tudi, da gospodinjska koda poleg atributa
+`min=0` nima lastnega varovala pred negativnim vnosom; rekonstrukcija negativne vrednosti
+prenese v rezultat. To omejuje preizkus na končne nenegativne vhodne vrednosti. Trditve,
+da vnosi nikamor ne odhajajo, s tem pregledom ni mogoče potrditi; za to bi bil potreben
+pregled omrežnega vedenja in vseh naloženih skriptov.
+
+### Uvodne kartice in zgodbe
+
+Dve dodatni uvodni davčni oznaki zamenjata odstotke in odstotne točke, čeprav spremljajoče
+besedilo razliko pojasni. Dve drugi oznaki govorita širše o nižji najemnini in imata nejasen
+imenovalec: lahko pomenita grobo zaokrožen pogojni prihranek, ne pa nujno napačne davčne stopnje.
+Ti sta po adversarnem pregledu označeni »deloma«, ne »v nasprotju«. Presojamo jih posebej.
+To ne pomeni, da je vsaka ponovitev nov neodvisen argument: statistika šteje zapise z mesti
+pojavljanja, ne merila verodostojnosti ene ali druge strani.
+
+Goranova zgodba izrecno računa dvanajst mesecev električnega prihranka. Množenje je pravilno,
+vendar ta čas presega največ devet mesecev v 40. členu. Zato sta aritmetika in pravni obseg
+ločena zapisa. Zgodba o najemu pravilno opozarja, da nižja najemnina ni zagotovljena; njen
+opis dolgoročnosti pa ni določen najkrajši najemni rok v zakonu. Prikazani davčni prihranek
+je najemodajalčev, ne avtomatično najemnikov. Opis dolgoročnega oddajanja ne pravi izrecno,
+da je to edini upravičeni najem; po zrcalnem merilu že podprte navedbe GZS je podprt z
+omejitvijo, da zakon ne določi najkrajšega roka. Obe tabeli ponovi gospodinjski skript.
+
+Pomanjkanje delovne sile ima oporo v že zajetem UMAR. Velikost skupine zdravih upokojencev,
+pripravljenih na polno zaposlitev, in učinki ukrepa na zaposlovanje, migracije, podjetništvo
+ali življenjski standard ostajajo ločene nepreverjene empirične trditve oziroma hipoteze.
+Zgodbe niso dokaz osebnih zavarovalnih podatkov. Normativni argumenti o zaslužnosti ali
+pravici do izbire niso označeni kot napačna dejstva.
+
+Deset prikazanih zakonskih izvlečkov se po normalizaciji presledkov ujema z besedilno plastjo
+sprejetega zakona; ujemajo se tudi začetne strani (`analysis/zazakon-modal-check.mjs`).
+To je omejena preverba prepisa, ne pravna presoja ali preizkus delovanja povezav.
+Ocene H1–H10 ostajajo nespremenjene. Pregled ne potrjuje neto koristi, prihodnje izvedbe
+ali dejanskega prenosa davčnih sprememb v cene.
+
+**English update.** All eight captured chapters, home cards, six story texts, source notes
+and both calculators have now been reviewed statically. FURS supplies dated contribution
+baselines, exposing a one-cent startup discrepancy while leaving the proposed base's legal
+ambiguity unresolved. The five-year re-entry assertion overlooks the March ZPZR-A amendment,
+subject to its saving clause. Two further tax headlines confuse percentages and percentage
+points; two broader rental headlines remain only partly supported because their denominator
+is ambiguous. A story's twelve-month energy scenario exceeds the act's nine-month maximum.
+Correct arithmetic is separated from eligibility, incidence and unmeasured behavioural
+effects. Copied statutory excerpts match the adopted text after whitespace normalization.
+The six separately captured videos remain unreviewed. No research-hypothesis verdict changes.
 
 ## Preostale omejitve pregleda
 
