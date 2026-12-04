@@ -26,7 +26,10 @@ to 233 rows. Their 13 numeric table rows match the stated scenarios; the employm
 the adopted text. Healthcare adds ten records (nine supported, one not addressed), bringing the
 register to 243 rows. Its five capacity examples are arithmetically correct hypothetical scenarios;
 shorter waiting times remain unestablished. The eight-hour limit may be averaged over six months.
-Chapters 3 and 5, stories, home cards and interactive calculators are unassessed.
+Farming adds 15 records (ten supported, three partly, two not addressed), bringing the register to
+258 rows. Its conditional farm-tax example checks out; contribution amounts remain unverified,
+and the 24-month wording fails to distinguish a one-time duration from an interval. Chapter 3,
+stories, home cards and interactive calculators are unassessed.
 From 4za.si only the section on the act is assessed. Two rows from its consultative-referendum section
 were removed after review. Its claim that public-network health workers may not work for private
 providers was changed from supported to partly after review v4, and to contradicted after review v5:
@@ -277,6 +280,42 @@ ter 47. člen na strani 18; pravila so preverjena na slikah strani.
 
 Ocene hipotez raziskave ostajajo enake. Nepregledana sta poglavji 3 in 5 ter zgodbe,
 uvodne kartice in interaktivni kalkulatorji.
+
+## ZaZakon: kmetijstvo (nadaljevanje 4. 12. 2026)
+
+Pregledan je podatkovni blok `sn` za `/poglavje/kmetijstvo`, vsi štirje ukrepi s pogoji in tabelami.
+Petnajst zapisov (deset podprtih, trije deloma, dva ni obravnavano) pomeni skupaj 74 zapisov
+ZaZakon in 258 vrstic zagovornikov. V opombah so ločene pravne razlage, modelni rezultati in
+hipoteza o osebnem pokojninskem učinku; ponovitve so združene z navedenimi mesti.
+
+- Scenarij cene semen in upravičenih gnojil izrecno predpostavlja nespremenjene cene brez DDV
+  in kupca brez pravice do odbitka. Šest tabelnih primerov se ujema; to ni napoved cen.
+  Razmejitev sadik med prilogama in natančna razvrstitev izdelkov ostajata omejitvi registra.
+- Pri nižji prispevni osnovi ostaja `Q-145A`: sprejeto besedilo govori o **letni** minimalni
+  plači, obrazložitev pa uporablja mesečni znesek. Spletni opis te razlike ne pojasni.
+  Razlika med navedenima mesečnima prispevkoma in njena letna ekstrapolacija sta računsko pravilni,
+  vendar izhodiščna prispevka nista potrjena s primarnim virom in nista univerzalna za kmete.
+- Pogoj »enkrat v obdobju 24 mesecev« ni isto kot zakonsko »samo enkrat za obdobje 24 mesecev«
+  (21. člen, slika strani 9). Zato je opis deloma podprt: trajanje pravice ni jasno ločeno
+  od intervala, v katerem bi jo kdo lahko ponovno uveljavljal. Zakon tu tudi ne določi postopka
+  vloge, ki ga opis predpostavlja. Ne sklepamo, da vir izrecno obljublja ponavljajočo se pravico.
+- Opozorilo o preteklem datumu začetka uporabe je podprto za dan zajema. Opozorilo o možnem
+  nižjem pokojninskem izračunu ostaja hipoteza: osebnih učinkov, najnižjih osnov in zavarovalnih
+  zgodovin nismo modelirali. To bi lahko preveril ZPIZ za določene primere.
+- Odprava prispevka za postranski poklic je podprta, izhodiščni mesečni znesek pa ni potrjen
+  z datiranim primarnim razporedom FURS ali ZZZS za ustrezno kategorijo. Večletni računi so
+  pravilni le kot množenje stalne predpostavke, ne kot napoved brez prihodnjih uskladitev.
+- Kmečki normirani odhodki uporabljajo lastno pravilo, ne progresivnih razredov samostojnih
+  podjetnikov. Zajeti ZDoh-2, 59(3), vozlišče `358726709`, potrjuje sedanjo kapico; ZPZR, 7(2),
+  vozlišči `486867788–789`, potrjuje davčno lestvico na upravičenega člana. Novi 59(3) je preverjen
+  na sliki strani 5 sprejetega zakona. Primer enega člana se računsko ujema in izrecno predpostavlja
+  upravičenost v obeh režimih. Naslov zato ne postane obljuba enakega prihranka za vse kmetije.
+
+Skript `analysis/zazakon-household-check.mjs` preveri 13 skupin aritmetičnih primerjav in rezultate
+zapiše zasebno. Preverjanje odštevanja prispevkov ni preverjanje njihovih izhodiščnih zneskov.
+Tri prejšnje pripisane trditve 24ur so zdaj povezane tudi z neposrednim pregledom ZaZakon; njihove ocene
+se ne spremenijo. Ocene raziskovalnih hipotez ostajajo enake. Nepregledano ostaja poglavje 3 ter
+zgodbe, uvodne kartice in interaktivni kalkulatorji.
 
 ## Preostale omejitve pregleda
 

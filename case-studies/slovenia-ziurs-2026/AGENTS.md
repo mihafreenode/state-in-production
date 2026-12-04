@@ -332,3 +332,10 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   Consent deadlines and contract provisions were checked against adopted-text page images;
   the weekly limit expressly retains six-month averaging in the register. No hypothesis verdict
   changed. Remaining ZaZakon chapters: 3 and 5, plus stories, home cards and interactive calculators.
+- Farming detail review on 4 December: chapter 5 adds 15 records (ten supported, three partly,
+  two not addressed; 74 ZaZakon, 258 supporters total). Farm-specific expense/tax rules and the
+  conditional tax example are checked. Contribution baselines remain unverified; Q-145A stays
+  open, and the site's once-within-24-months wording differs from the statute's once-for-24-months.
+  Thirteen arithmetic groups rerun without validating unknown inputs. Prior 24ur attribution notes
+  now point to the direct review, with verdicts unchanged. Remaining: chapter 3, stories, home
+  cards and interactive calculators; dated FURS/ZZZS contribution schedules. No hypothesis verdict changed.

@@ -1,5 +1,5 @@
 /**
- * Check captured ZaZakon household, pension, rental, tourism, additional-income and health tables.
+ * Check captured ZaZakon static tables in reviewed chapters (all except sole traders).
  * Run from this case study: node analysis/zazakon-household-check.mjs
  * Source: zazakon-app-20261204; legal parameters: change-manifest.csv arts 25,26,40,58.
  * Risk addressed: displayed annual savings can hide rounding or duration errors.
@@ -115,3 +115,30 @@ const healthChecks = health.tables[0].rows.map((row,i) => {
 assert.equal(healthChecks.length,5);
 writeFileSync('data/local/zazakon-health-check.json',JSON.stringify(healthChecks,null,2)+'\n');
 console.log(`Checked ${healthChecks.length} hypothetical healthcare-capacity rows; all match stated assumptions.`);
+
+const farm = chapters.find(c => c.slug === 'kmetijstvo');
+const farmChecks = [];
+function farmCheck(measure,row,shown,expected,basis) {
+  assert.deepEqual(shown,expected);
+  farmChecks.push({measure,row,shown,expected,basis});
+}
+for (const [i,row] of farm.measures[0].tables[0].rows.entries()) {
+  const [base,...shown] = row.map(amount);
+  farmCheck('5-1',i,shown,[round(base*105/109.5),round(base*4.5/109.5)],'Fixed pretax price; no input-VAT deduction');
+}
+const low = farm.measures[1].tables[0].rows.map(r=>amount(r[1].replace('približno ','')));
+farmCheck('5-2','difference',[low[2],low[3]],[low[0]-low[1],(low[0]-low[1])*12],
+  'Arithmetic only; neither contribution baseline nor Q-145A interpretation verified');
+const side = farm.measures[2].tables[0].rows.map(r=>amount(r[1]));
+farmCheck('5-3','multiples',side.slice(1),[12,24,60].map(n=>round(side[0]*n)),
+  'Arithmetic only; monthly baseline unverified; constant amounts assumed');
+const income=150000,oldExpenses=Math.min(income*.8,48000),newExpenses=Math.min(income*.8,120000);
+const oldBase=income-oldExpenses,newBase=income-newExpenses;
+const oldTax=Math.min(oldBase,72000)*.2+Math.max(0,oldBase-72000)*.35,newTax=newBase*.2;
+const expectedFarm=[[income,income],[oldExpenses,newExpenses],[oldBase,newBase],[oldTax,newTax]];
+farm.measures[3].tables[0].rows.forEach((row,i)=>farmCheck('5-4',i,row.slice(1).map(amount),expectedFarm[i],
+  'One eligible insured farm member; eligibility under both regimes assumed; ZDoh-2 59(3), ZPZR 7(2)'));
+farmCheck('5-4','saving',[amount(farm.measures[3].figures[0].value)],[oldTax-newTax],'Same conditional tax scenario');
+assert.equal(farmChecks.length,13);
+writeFileSync('data/local/zazakon-farm-check.json',JSON.stringify(farmChecks,null,2)+'\n');
+console.log(`Checked ${farmChecks.length} farming arithmetic groups; contribution baselines remain unverified.`);

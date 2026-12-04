@@ -96,6 +96,14 @@ Correct hypothetical examination counts do not establish shorter waiting times. 
 the act, with six-month averaging retained for the weekly limit. Chapters 3 and 5, stories, home cards
 and calculators remain unassessed.
 
+Kmetijstvo doda 15 zapisov (deset podprtih, trije deloma, dva ni obravnavano), skupaj 74 za ZaZakon.
+Pogojni davčni primer se ujema, prispevna izhodišča pa ostajajo nepotrjena. Oznaka deloma ohrani
+nejasnost osnove in razlike med enkratnim trajanjem ter intervalom 24 mesecev.
+**English update.** Farming adds 15 records (ten supported, three partly, two not addressed;
+74 ZaZakon total). The conditional farm-tax calculation holds; contribution baselines remain
+unverified. Partial verdicts preserve the base ambiguity and the distinction between a one-time
+24-month duration and a 24-month interval. Chapter 3, stories, home cards and calculators remain unassessed.
+
 | | zagovorniki | nasprotniki |
 | --- | --- | --- |
 | zajeti viri | skupna stran koalicije, vprašanja NSi, SDS, gospodarske organizacije; pozneje 4za.si (SDS), pismo ZDS, GZS in Gospodarski krog | dve skupni strani, ZSSS, SVIZ, Svoboda, SD, CNVOS, Danes je nov dan; pozneje kalkulator ZSSS, zakonzabogate.si, Pergam, Levica |
