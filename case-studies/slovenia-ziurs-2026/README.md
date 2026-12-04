@@ -110,7 +110,7 @@ politične odločitve. Celotna naloga je shranjena dobesedno:
 | [Domači precedens za 119.a člen ZDR-1](evidence/zujf-precedent.md) | ZUJF (2012) in ZUPPJS17 (2016) sta pogodbo ob izpolnitvi pogojev za pokojnino prav tako končala po zakonu, a z izrecno odpravnino; odločba U-I-146/12 (6 : 3) in ločena mnenja; U-I-16/21 (2021) je razveljavila odpoved brez utemeljenega razloga zaradi izpolnjenih pogojev za pokojnino in jo ločila od prenehanja po zakonu |
 | [Mednarodne ocene](evidence/international-assessments.md) | OECD, Evropska komisija, IMF, Banka Slovenije in ministrstvo za finance o fiskalnih tveganjih; Komisija ZIURS ocenjuje na okoli 1,2 % BDP; javne ocene IMF po ZIURS iskanje ni našlo |
 | Gradivo kampanj: [zagovorniki](evidence/supporters-material.md), [nasprotniki](evidence/opponents-material.md), [referendumski klepeti](evidence/campaign-chats.md), [razprava v DZ 2. 12. 2026](evidence/dz-debate.md), [primerjava](evidence/campaign-claims.md) | trditve obeh strani, preverjene po istih pravilih: 347 vrstic zagovornikov, 380 nasprotnikov, 880 iz klepetov, 309 iz razprave v DZ (4 v nasprotju: 2 koalicije in Vlade, 2 opozicije), 41 iz sklepnega soočenja na TV (2 v nasprotju, oba zagovornikov) |
-| [Zbrani viri](sources/README.md) | 401 zajet vir (171 javnih), še dva neuspešna pridobivanja, med njimi celoten zakonodajni spis Državnega zbora, sejna zapisa odbora in seje DZ ter zakoni, ki jih ZIURS spreminja |
+| [Zbrani viri](sources/README.md) | 414 zajetih virov (171 javnih), še dva neuspešna pridobivanja, med njimi celoten zakonodajni spis Državnega zbora, sejna zapisa odbora in seje DZ ter zakoni, ki jih ZIURS spreminja |
 
 Popis pove, kaj v zakonu piše. Učinke ocenjujejo ločeni dokumenti; vsak navede, na čem temelji in česa ne ve.
 
@@ -138,7 +138,7 @@ voters and for future governments. Ten starting hypotheses are tested, not assum
 (the first three by Codex and Gemini, the fourth to seventh by Codex only, each with a response table). A report, an executive summary, an essay, a
 change manifest of all 63 articles, a dependency analysis, fiscal estimates, a study of the
 contribution cap, a hypothesis review and claim-by-claim checks of both referendum campaigns
-are published; 401 sources are captured; two further retrievals are recorded as unavailable. None of it is legal advice, and no lawyer or
+are published; 414 sources are captured; two further retrievals are recorded as unavailable. None of it is legal advice, and no lawyer or
 economist has reviewed it. The referendum is on 6 December 2026; its result is not yet
 included.
 
@@ -154,3 +154,15 @@ aligned equivalent long-term-letting claims. Arithmetic does not establish actua
 individual eligibility. Six videos are captured locally but unreviewed; browser execution and
 privacy assurances were not tested. No research-hypothesis verdict changed.
 The recovery-claim follow-up is recorded in the evidence register; primary data remain missing.
+
+Primary-source follow-up adds 47 detail records: 22 on ZPIZ's original-bill response,
+16 on [Razvojnik's cap model](evidence/razvojnik-cap-model.md), five on the ministry's
+monitoring proposal and four on OZS's historical demands. Eleven commentary records
+were updated; four verdicts changed with explicit limits. The 52-record RTV subset
+now has 17 supported, nine partly and 26 not addressed claims. The cap calculation
+reproduces published results but identifies a VAT-base inconsistency; its diagnostic
+is not a corrected forecast. The ministry confirms a proposal, not an enacted duty.
+ZPIZ's original-bill estimate does not validate later adopted-law scenarios, and OZS's
+retrospective does not replace the original historical editions. Exact beneficiary
+tables, the later ZPIZ analysis and narrower ZZZS recovery data remain missing.
+No hypothesis verdict changed.

@@ -392,3 +392,23 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   positive; all 52 new quotes exact and at most 15 words; diff and derivation checks pass.
   Earlier batch's 31 tests, pin check and public-export REUSE 1103/1103 passed. No tool or
   dependency changed in the RTV follow-up. Future-event and primary-source gaps above remain.
+- Primary-source follow-up: 13 captures including terms; corpus 416 records, 414 captures
+  (171 public, 243 private), two unavailable rows. Added 47 detail records: 22 ZPIZ,
+  16 Razvojnik, five ministry, four OZS. Updated 11 commentary rows; four narrowly
+  recoded. RTV subset: 17 supported, nine partly, 26 not addressed. No hypothesis changed.
+  Model results reproduce, but VAT feedback uses an inconsistent spending base and
+  revenue weights; diagnostic only, not a corrected forecast. Original-bill ZPIZ response
+  does not validate adopted-law scenarios. Ministry monitoring remains a proposal;
+  OZS 2019 is retrospective. Fresh adversarial review retained these limits.
+  Validation: 31 shared tests, offline model assertions, pin and diff checks passed;
+  public-only REUSE 1105/1105. Sources: 413 present matching, one pre-existing private
+  file absent, zero problems. Privacy: 171 public captures, one known statutory-text
+  false positive; all new captures private. Commits 6944003 and 3c05f1a pushed.
+  Next: exact SURS/ministry beneficiary tables; subsequent ZPIZ analysis requested on
+  7 May; ZZZS narrow recovery data and adopted 2027 plan; original OZS 2012/2014 demands;
+  binding monitoring instrument and evaluation design. Targeted searches did not obtain
+  these documents, which is not evidence of absence. Other ZPIZ archive attachments are
+  inventoried, not all substantively reviewed. Six ZaZakon videos, Sodra HTML/Eurostat
+  2019 retries, the referendum outcome after 6 December and later fiscal/IMF releases
+  remain open. No publication blocker for completed work; this increment does not close
+  every outstanding lead.
