@@ -46,7 +46,7 @@ base for future rights. It describes the base for the self-employed and farmers 
 wage, which matches the amendment rationale but not the adopted text. These are the new government's
 claims, not findings.
 
-Stanje: 30. 11. 2026, dopolnjeno 1., 2. in 3. 12. 2026 (U-I-16/21 pri `Q-119A-MOD`). Vse spodaj je zapisano v [zapisu preiskave](../model/government-inquiry.json),
+Stanje: 30. 11. 2026, dopolnjeno 1., 2., 3. in 4. 12. 2026 (U-I-16/21 pri `Q-119A-MOD`; obseg regresnih zahtevkov). Vse spodaj je zapisano v [zapisu preiskave](../model/government-inquiry.json),
 tudi dopolnitev o regresnih zahtevkih (U-I-181/16, 191. člen ZPIZ-2, analitični sklep `P-REGRES-RAZLIKA`,
 odprto vprašanje `Q-REGRES-USTAVA`), dodana v model 2. 12. 2026 po neodvisnem pregledu v6 (Codex N5),
 ki ga preveri orodje semantic-core (stroga slovenska jezikovna politika); izrisan dokument
@@ -147,6 +147,16 @@ Vlade, ki kaže na drugo objavo. Na sprejeto besedilo to ne vpliva; mogoča napa
 zapisana prej, je s tem ovržena.
 
 ### Regresni zahtevek ZZVZZ
+
+**Obseg zahtevkov (dodano 4. 12. 2026).** Vlada je v mnenju navedla, da so bili v letih 2022–2025 iz regresnih
+postopkov proti delodajalcem in fizičnim osebam izterjani zneski med 2.018.436 in 2.843.983 EUR letno
+(`change-manifest.csv`, vrstica 37). Po poročanju 24ur.com (`news-24ur-2026-12-04-interventni-razlaga`, zasebni
+korpus; navedba ZZZS, kot jo poroča članek, podatek ZZZS ni zajet) je ZZZS lani od delodajalcev zaradi poškodb pri
+delu zahteval dobrih 4,6 mio EUR in izterjal dobrih 1,6 mio EUR, koliko zahtevkov je bilo povezanih s hudo
+malomarnostjo, pa ne beleži. Obseg obeh podatkov ni enak (vsi regresi proti delodajalcem in fizičnim osebam
+proti zahtevkom zaradi poškodb pri delu), zato ju ne usklajujemo. Lasten sklep: ker ZZZS ne beleži stopnje krivde,
+iz zajetih podatkov ni mogoče oceniti, koliko bi omejitev na namen in hudo malomarnost ter zgornja meja ZZZS
+odvzela; odgovor lahko da le ZZZS iz posameznih zadev.
 
 Stavek, ki ga je Vlada označila za jezikovno neustreznega, je v spremenjeni obliki ostal
 (str. 15, slika). Ali to vpliva na razlago, je pravno vprašanje (`Q-NAMENOMA`).

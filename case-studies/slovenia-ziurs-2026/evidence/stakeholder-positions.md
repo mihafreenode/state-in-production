@@ -54,7 +54,7 @@ rather than cap contributions; Slovenia's total taxes and contributions are belo
 Eurostat (39.1 % against 40.7 % of GDP in 2025), as he says, though his own figures differ. This is not a
 survey of the profession.
 
-Stanje: 30. 11. 2026, dopolnjeno 2. in 3. 12. 2026 (komentar na LinkedInu, kolumna v Delu, ekonomista o DDV, pravnik o pokojninskih ukrepih, izjave politikov in sindikatov po STA, soočenje v Delu, kolumna nekdanjega predsednika GZS). Register je [`stakeholder-positions.csv`](stakeholder-positions.csv), ena
+Stanje: 30. 11. 2026, dopolnjeno 2. in 3. 12. 2026 (komentar na LinkedInu, kolumna v Delu, ekonomista o DDV, pravnik o pokojninskih ukrepih, izjave politikov in sindikatov po STA, soočenje v Delu, kolumna nekdanjega predsednika GZS; 4. 12. 2026 razlagalni članek 24ur.com). Register je [`stakeholder-positions.csv`](stakeholder-positions.csv), ena
 vrstica na par dokument–ukrep, z lokatorjem in oznako, ali so številke in navedki preverjeni ob
 sliki strani (64 od 67 vrstic). Viri so priloge spisa EPA 15-X in gradiva Državnega sveta. Večina
 jih je v zasebnem korpusu, ker pravica do objave ni ugotovljena (`sources/rights.csv`). Register
@@ -339,3 +339,11 @@ zakonu (deset zakonov) je v [`commentary-claims.csv`](commentary-claims.csv) »p
 vprašanja, ne trditve; register zanje kaže le, da predlog poslancev ocene posledic ni potreboval
 ([`timeline.md`](timeline.md)) in da je sedem členov zahtevnih za izvedbo ([`change-manifest.md`](change-manifest.md)).
 Je eno mnenje, ki se razlikuje od stališča GZS, ne pregled stroke.
+
+**Razlagalni članek 24ur.com (4. 12. 2026).** Članek Natalije Švab (`news-24ur-2026-12-04-interventni-razlaga`,
+zasebni korpus) razloži ukrepe na zgledih (serviser koles in znižana osnova, normiranec in dohodnina, regresni
+zahtevki, polna pokojnina ob delu, DDV na hrano, najem mlademu najemniku, kapica pri vodji razvoja) in navaja
+ministrstvo za finance, Fiskalni svet, ZZZS ter ekonomiste. Presojenih je 65 trditev v
+[`commentary-claims.csv`](commentary-claims.csv): 51 podprtih, 4 deloma, 10 ni obravnavano, nobena v nasprotju;
+računi v zgledih so preverjeni z zakonskimi parametri iz registra. Nov podatek ZZZS o regresnih zahtevkih je v
+[`government-objections.md`](government-objections.md) (»Obseg zahtevkov«).
