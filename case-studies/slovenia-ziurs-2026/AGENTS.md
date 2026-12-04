@@ -65,7 +65,7 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
 
 ## Status (from 30 November 2026, last updated 4 December 2026)
 
-- 368 sources captured (4 December 2026; 285 on 30 November) (127 at the first layer; 165 public): the complete National Assembly file (EPA 15-X), Official Gazette
+- 371 sources captured (4 December 2026; 285 on 30 November) (127 at the first layer; 165 public): the complete National Assembly file (EPA 15-X), Official Gazette
   items (including the official consolidated ZPIZ-2 and ZPIZ-2O), the Constitutional Court decision, Fiscal Council analyses. `sources/README.md`
   lists what is still missing.
 - The adopted text is indexed article by article in `evidence/`. Its README lists five
@@ -305,3 +305,16 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   review leads are in `data/local/zazakon-review-notes.md` and `zazakon-claims-draft.csv`;
   these are unjudged drafts, not evidence verdicts. The initial DNS errors were sandbox-related:
   captures succeeded outside it. No hypothesis verdict changed.
+- Further on 4 December: captured Dnevnik's recovery report and reuse terms, and the 3 December
+  ZZZS board agenda. The further recovery evidence is `ZZZS-REG-2025-COHORT` in the government
+  objections register; preserve its source qualification and analytical limit.
+  The detailed secondary-source note stays in `data/local/zzzs-recovery-cohorts-note.md`; the public
+  entry is brief and attributed. The board agenda is not an adopted 2027 financial plan.
+  ZaZakon's rental and pension chapters are now reviewed (24 further rows, 22 supported, one partly,
+  one contradicted; total supporters 222). The title confuses percent and percentage points; one
+  rental saving has a rounding error. Arithmetic is reproducible with the expanded
+  `analysis/zazakon-household-check.mjs`. Remaining ZaZakon work: chapters 3, 5–8, stories, home cards
+  and interactive calculators. Use the private extraction only as a draft, check all wording and
+  conditions again. No hypothesis verdict changed. Next external sources: ZZZS primary recovery
+  breakdown and 2027 plan, Delo calculator, SURS rents, national LT/PL contribution ceilings;
+  DVK result only after the 6 December referendum.
