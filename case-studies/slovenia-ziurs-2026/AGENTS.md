@@ -326,3 +326,9 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   Employment continuation is conditional, with constitutionality and transitional cases outside
   the table's scope. See `evidence/supporters-material.md`. Remaining chapters: 3, 5 and 6,
   plus stories, home cards and interactive calculators. No hypothesis verdict changed.
+- Healthcare detail review on 4 December: chapter 6 adds ten records, nine supported and one
+  not addressed (59 ZaZakon, 243 supporters total). Five hypothetical examination-capacity rows
+  reproduce their assumptions; shorter waiting times are a separately unestablished hypothesis.
+  Consent deadlines and contract provisions were checked against adopted-text page images;
+  the weekly limit expressly retains six-month averaging in the register. No hypothesis verdict
+  changed. Remaining ZaZakon chapters: 3 and 5, plus stories, home cards and interactive calculators.

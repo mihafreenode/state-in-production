@@ -88,6 +88,14 @@ interaktivni kalkulatorji ostajajo nepresojeni.
 Gross-revenue scenarios do not forecast bookings; contribution exemption and continued employment
 retain their conditions. Chapters 3, 5 and 6, stories, home cards and interactive calculators remain unassessed.
 
+Naslednja dopolnitev: zdravstveno poglavje doda deset zapisov (devet podprtih, eden ni obravnavano),
+skupaj 59 za ZaZakon. Pravilni hipotetični računi dodatnih pregledov ne potrjujejo krajših čakalnih dob;
+pravila soglasij so preverjena z zakonom. Preostaneta poglavji 3 in 5 ter zgodbe, uvodne kartice in kalkulatorji.
+**English update.** Healthcare adds ten records (nine supported, one not addressed; 59 ZaZakon total).
+Correct hypothetical examination counts do not establish shorter waiting times. Consent rules match
+the act, with six-month averaging retained for the weekly limit. Chapters 3 and 5, stories, home cards
+and calculators remain unassessed.
+
 | | zagovorniki | nasprotniki |
 | --- | --- | --- |
 | zajeti viri | skupna stran koalicije, vprašanja NSi, SDS, gospodarske organizacije; pozneje 4za.si (SDS), pismo ZDS, GZS in Gospodarski krog | dve skupni strani, ZSSS, SVIZ, Svoboda, SD, CNVOS, Danes je nov dan; pozneje kalkulator ZSSS, zakonzabogate.si, Pergam, Levica |

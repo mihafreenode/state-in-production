@@ -23,7 +23,10 @@ contradicted), for 222 rows overall. The rental heading confuses a percentage re
 percentage-point change, and one annual saving rounds incorrectly; the other scenarios retain
 their conditions. Tourism and additional work then added 11 supported records, bringing the register
 to 233 rows. Their 13 numeric table rows match the stated scenarios; the employment deadlines match
-the adopted text. Chapters 3, 5 and 6, stories, home cards and interactive calculators are unassessed.
+the adopted text. Healthcare adds ten records (nine supported, one not addressed), bringing the
+register to 243 rows. Its five capacity examples are arithmetically correct hypothetical scenarios;
+shorter waiting times remain unestablished. The eight-hour limit may be averaged over six months.
+Chapters 3 and 5, stories, home cards and interactive calculators are unassessed.
 From 4za.si only the section on the act is assessed. Two rows from its consultative-referendum section
 were removed after review. Its claim that public-network health workers may not work for private
 providers was changed from supported to partly after review v4, and to contradicted after review v5:
@@ -245,6 +248,35 @@ Razširjeni `analysis/zazakon-household-check.mjs` preveri vseh 13 številčnih 
 izpeljava ostane zasebna. Izrazi podprto pomenijo skladnost konkretnega opisa ali pogojnega računa
 z navedenimi dokazi, ne podpore zakonu. Ocene hipotez ostajajo enake. Nepregledana ostajajo poglavja
 3, 5 in 6, zgodbe, uvodne kartice in interaktivni kalkulatorji.
+
+## ZaZakon: zdravstvo (nadaljevanje 4. 12. 2026)
+
+Pregledan je podatkovni blok `sn` za `/poglavje/zdravstvo`, oba ukrepa s pogoji in tabelami.
+Deset novih zapisov (devet podprtih, eden ni obravnavano) pomeni skupaj 59 zapisov ZaZakon
+in 243 vrstic zagovornikov. Ponovitve so združene z navedenimi mesti v registru.
+Pravna podlaga je sprejeto besedilo `dz-15x-2839512cd88e-1`, 33. in 34. člen na straneh 12–15
+ter 47. člen na strani 18; pravila so preverjena na slikah strani.
+
+- Rok odločanja o pisni vlogi, učinek molka in najdaljše trajanje soglasja ustrezajo novemu
+  53.b členu ZZDej. To ne potrjuje dejanskega ravnanja zavodov. Pogoji za izdajo in preklic ostajajo.
+- Povzetek omejitve dodatnega dela je podprt po enakem merilu kot primerljivi vrstici Verbiča
+  in 24ur: osem ur tedensko se lahko upošteva kot povprečje šestih mesecev, v obseg pa se šteje
+  tudi dopolnilno delovno razmerje. Ne beremo ga kot absolutne omejitve vsakega posameznega tedna;
+  vir izrecno pridržuje druge zakonske pogoje, naš zapis pa navede možnost povprečenja.
+- Pet vrstic ponazoritve zmogljivosti se računsko ujema s predpostavkama petih dodatnih pregledov
+  na zdravnika na teden in 48 tednov. Skript `analysis/zazakon-household-check.mjs` račun ponovi;
+  izpeljava ostane zasebna. Vir sam opozarja, da ne gre za napoved dejanskih pregledov ali čakalnih dob.
+- Naslov o možnosti krajših čakalnih dob je posebej zapisana hipoteza z oznako »ni obravnavano«.
+  Pravilna aritmetika ne dokazuje dodatnih neto zmogljivosti, sodelovanja zdravnikov, financiranja
+  ali krajših vrst. Preverbo bi omogočili podatki izvajalcev o dejavnosti, razporeditvi osebja,
+  financiranju in čakalnih seznamih. Ne gre za ovrženo trditev niti za obljubo, ki bi jo vir
+  predstavljal kot napoved.
+- Splošni navedbi o podjemnih pogodbah in podaljšanju upravnih rokov sta podprti v ozkem
+  pravnem pomenu. Ne dokazujeta neomejenega sklepanja pogodb ali izmerjenega zmanjšanja
+  administrativnih stroškov. Pogoji novega 53.c člena in obseg 47. člena ostajajo v opombah.
+
+Ocene hipotez raziskave ostajajo enake. Nepregledana sta poglavji 3 in 5 ter zgodbe,
+uvodne kartice in interaktivni kalkulatorji.
 
 ## Preostale omejitve pregleda
 

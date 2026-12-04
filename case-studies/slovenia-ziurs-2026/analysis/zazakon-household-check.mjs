@@ -1,5 +1,5 @@
 /**
- * Check captured ZaZakon household, pension, rental, tourism and additional-income tables.
+ * Check captured ZaZakon household, pension, rental, tourism, additional-income and health tables.
  * Run from this case study: node analysis/zazakon-household-check.mjs
  * Source: zazakon-app-20261204; legal parameters: change-manifest.csv arts 25,26,40,58.
  * Risk addressed: displayed annual savings can hide rounding or duration errors.
@@ -103,3 +103,15 @@ for (const [i,row] of extra.tables[0].rows.entries()) {
 assert.equal(extraChecks.length,13);
 writeFileSync('data/local/zazakon-tourism-income-check.json',JSON.stringify(extraChecks,null,2)+'\n');
 console.log(`Checked ${extraChecks.length} tourism/additional-income rows; all match stated assumptions.`);
+
+// Assumed extra examinations do not establish net capacity or shorter waiting times.
+const health = chapters.find(c => c.slug === 'zdravstvo').measures.find(m => m.id === '6-1');
+const healthChecks = health.tables[0].rows.map((row,i) => {
+  const [doctors,...shown] = row.map(amount);
+  const expected = [doctors*5,doctors*5*48];
+  assert.deepEqual(shown,expected);
+  return {measure:'6-1',table:0,row:i,doctors,expected};
+});
+assert.equal(healthChecks.length,5);
+writeFileSync('data/local/zazakon-health-check.json',JSON.stringify(healthChecks,null,2)+'\n');
+console.log(`Checked ${healthChecks.length} hypothetical healthcare-capacity rows; all match stated assumptions.`);
