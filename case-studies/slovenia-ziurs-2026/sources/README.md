@@ -7,7 +7,7 @@ natančno to, kar je vrnil strežnik, in se ne urejajo.
 Captured primary sources. Each has a row in `manifest.csv`. Files under `files/` are the
 bytes the server returned and are never edited.
 
-**Stanje 4. 12. 2026.** 371 virov. Ta stran jih razvršča po tem, kako jih imenuje izdajatelj, in ne
+**Stanje 4. 12. 2026.** 376 virov. Ta stran jih razvršča po tem, kako jih imenuje izdajatelj, in ne
 povzema, kaj pravijo; to je v registru dokazov ([`../evidence/`](../evidence/)). (Prva različica te
 strani je opisovala stanje ob prvem zajemu, ko vsebina še ni bila prebrana; posodobljeno po neodvisnem
 pregledu Gemini, P2-6.)
@@ -15,7 +15,7 @@ pregledu Gemini, P2-6.)
 ## Javni in zasebni korpus
 
 V repozitoriju (`files/`) so samo viri, za katere je pravica do nadaljnje objave
-ugotovljena z razumno gotovostjo: 165 od 371 (4. 12. 2026). Preostalih 206 (med njimi stališča tretjih
+ugotovljena z razumno gotovostjo: 165 od 376 (4. 12. 2026). Preostalih 211 (med njimi stališča tretjih
 oseb v spisu DZ, gradiva in strani Državnega sveta, druge spletne strani, neuradna prečiščena besedila iz
 PISRS, Nomotehnične smernice, koalicijska pogodba, novinarska poročila, gradiva Ministrstva za finance in
 Banke Slovenije, dokumenti IMF, delovni dokument CESifo, analiza hrvaške Porezne uprave, gradiva strank in
@@ -139,6 +139,13 @@ Vrstice manifesta se ne spreminjajo. Napake v naslovih zato popravljamo tukaj:
 | `usrs-u-i-181-16-pritrdilno-pavcnik` | `document_date` 2018-11-15 je datum odločbe | mnenje nosi datum 30. 11. 2018 (glava str. 1, preverjeno ob sliki; neodvisni pregled v6, Codex N6) |
 
 ## Česa še ni
+
+Dopolnitev 4. 12.: zajeti so priročnik FURS za začetnike (41. izdaja, marec 2026), novembrska
+razporeda prispevkov za samozaposlene in posebno prehodno skupino kmetov, kolofon FURS ter
+stran ministrstva o minimalni plači. Celotni zajemi ostajajo zasebni; ugotovitve sodijo v register.
+Razpored posebne skupine kmetov ni razpored vseh kmetov. / Added on 4 December: the FURS beginner
+guide, November contribution schedules for the self-employed and a specific transitional farmer
+category, the FURS colophon and the ministry minimum-wage page. Complete captures remain private.
 
 Glede na seznam v raziskovalni nalogi, 3. poglavje. Nič od tega še ni bilo iskano do konca;
 »ni zajeto« ne pomeni »ne obstaja«.
