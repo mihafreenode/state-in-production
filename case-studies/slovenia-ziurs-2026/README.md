@@ -2,7 +2,7 @@
 
 **Slovenija, ZIURS 2026.** Prva študija primera projekta [State in Production](../../README.md).
 
-> **Stanje 3. 12. 2026: delo v teku, po sedmih krogih neodvisnega pregleda.** Rezultati so
+> **Stanje 4. 12. 2026: delo v teku, po sedmih krogih neodvisnega pregleda.** Rezultati so
 > šli skozi sedem krogov pregleda (prvi trije Codex in Gemini, četrti do sedmi le Codex), vsakemu sledi tabela odzivov:
 > [v1](../../docs/reviews/ziurs-research-v1/response.md), [v2](../../docs/reviews/ziurs-research-v2/response.md),
 > [v3](../../docs/reviews/ziurs-research-v3/response.md), [v4](../../docs/reviews/ziurs-research-v4/response.md), [v5](../../docs/reviews/ziurs-research-v5/response.md), [v6](../../docs/reviews/ziurs-research-v6/response.md), [v7](../../docs/reviews/ziurs-research-v7/response.md). Rezultati obsegajo popis sprememb, analizo
@@ -23,6 +23,12 @@
 > `86e6ad5`) je našel devet novih napak brez P1, večinoma v primerjavi zgornjih mej v EU; vse so popravljene,
 > ocene hipotez se niso spremenile. Referendum bo 6. 12. 2026;
 > njegov izid še ni vključen.
+>
+> Dopolnitev 4. 12.: letno poročilo ZZZS ne razčleni ožjih zneskov regresnih zahtevkov iz poročanja
+> 24ur; razlika med besedilom in tabelo ostaja zabeležena in nepojasnjena
+> ([register](evidence/government-objections.md)). Objavljeni dnevni red za 16. 12. napoveduje
+> pripravo finančnega načrta 2027, ne njegovega sprejema ([sled](evidence/participants-objections.md)).
+> Zazakon.si je zajet; pregled trditev in kalkulatorjev še ni končan in ni vštet v presoje kampanj.
 
 ## Za kaj gre
 
@@ -86,7 +92,7 @@ politične odločitve. Celotna naloga je shranjena dobesedno:
 | [Domači precedens za 119.a člen ZDR-1](evidence/zujf-precedent.md) | ZUJF (2012) in ZUPPJS17 (2016) sta pogodbo ob izpolnitvi pogojev za pokojnino prav tako končala po zakonu, a z izrecno odpravnino; odločba U-I-146/12 (6 : 3) in ločena mnenja; U-I-16/21 (2021) je razveljavila odpoved brez utemeljenega razloga zaradi izpolnjenih pogojev za pokojnino in jo ločila od prenehanja po zakonu |
 | [Mednarodne ocene](evidence/international-assessments.md) | OECD, Evropska komisija, IMF, Banka Slovenije in ministrstvo za finance o fiskalnih tveganjih; Komisija ZIURS ocenjuje na okoli 1,2 % BDP; javne ocene IMF po ZIURS iskanje ni našlo |
 | Gradivo kampanj: [zagovorniki](evidence/supporters-material.md), [nasprotniki](evidence/opponents-material.md), [referendumski klepeti](evidence/campaign-chats.md), [razprava v DZ 2. 12. 2026](evidence/dz-debate.md), [primerjava](evidence/campaign-claims.md) | trditve obeh strani, preverjene po istih pravilih: 184 vrstic zagovornikov, 380 nasprotnikov, 880 iz klepetov, 309 iz razprave v DZ (4 v nasprotju: 2 koalicije in Vlade, 2 opozicije), 41 iz sklepnega soočenja na TV (2 v nasprotju, oba zagovornikov) |
-| [Zbrani viri](sources/README.md) | 363 virov (165 javnih), med njimi celoten zakonodajni spis Državnega zbora, sejna zapisa odbora in seje DZ ter zakoni, ki jih ZIURS spreminja |
+| [Zbrani viri](sources/README.md) | 368 virov (165 javnih), med njimi celoten zakonodajni spis Državnega zbora, sejna zapisa odbora in seje DZ ter zakoni, ki jih ZIURS spreminja |
 
 Popis pove, kaj v zakonu piše. Učinke ocenjujejo ločeni dokumenti; vsak navede, na čem temelji in česa ne ve.
 
@@ -110,10 +116,15 @@ that must keep running: what the act really changes, whether its parts belong to
 what was genuinely urgent, and what the manner of its adoption means for scrutiny, for
 voters and for future governments. Ten starting hypotheses are tested, not assumed.
 
-**Status, 3 December 2026: work in progress after seven rounds of independent review**
+**Status, 4 December 2026: work in progress after seven rounds of independent review**
 (the first three by Codex and Gemini, the fourth to seventh by Codex only, each with a response table). A report, an executive summary, an essay, a
 change manifest of all 63 articles, a dependency analysis, fiscal estimates, a study of the
 contribution cap, a hypothesis review and claim-by-claim checks of both referendum campaigns
-are published; 363 sources are captured. None of it is legal advice, and no lawyer or
+are published; 368 sources are captured. None of it is legal advice, and no lawyer or
 economist has reviewed it. The referendum is on 6 December 2026; its result is not yet
 included.
+
+On 4 December the ZZZS annual report's recovery section was checked: it does not isolate the
+employer work-injury figures reported by 24ur, and its prose and table totals differ. Both limitations
+are recorded. The agenda for 16 December announces preparation of the 2027 financial plan, not its
+adoption. ZaZakon is captured but its claims and calculators are not yet included in campaign verdicts.

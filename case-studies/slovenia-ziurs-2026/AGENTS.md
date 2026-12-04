@@ -63,9 +63,9 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/governme
 node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/participants-inquiry.json --as markdown > ../case-studies/slovenia-ziurs-2026/data/derived/participants-inquiry.md
 ```
 
-## Status (from 30 November 2026, last updated 3 December 2026)
+## Status (from 30 November 2026, last updated 4 December 2026)
 
-- 363 sources captured (4 December 2026; 285 on 30 November) (127 at the first layer; 165 public): the complete National Assembly file (EPA 15-X), Official Gazette
+- 368 sources captured (4 December 2026; 285 on 30 November) (127 at the first layer; 165 public): the complete National Assembly file (EPA 15-X), Official Gazette
   items (including the official consolidated ZPIZ-2 and ZPIZ-2O), the Constitutional Court decision, Fiscal Council analyses. `sources/README.md`
   lists what is still missing.
 - The adopted text is indexed article by article in `evidence/`. Its README lists five
@@ -290,3 +290,13 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   `Q-PRAG-PRIMERJAVA` is open because an analyst conclusion cannot close a question. The same treatment
   was given to `P-145A-KMETJE-ODZIV` (government inquiry) on 1 December 2026. See `../../docs/semantic-core-findings.md`.
 - The referendum on the act is called for 6 December 2026.
+- Follow-up on 4 December: the ZZZS annual report's recovery section (printed pages 77–78,
+  checked against page images) does not isolate the employer work-injury figures reported by 24ur;
+  its prose and Table 46 give different totals, recorded without reconciliation in
+  `evidence/government-objections.md`. The captured agenda schedules discussion of long-term-care
+  insurance and preparation of the 2027 financial plan for 16 December; it is not an adopted plan
+  (`evidence/participants-objections.md`). Next: the meeting materials and decisions, and the
+  narrower recovery data from ZZZS. ZaZakon's HTML and application bundle are now captured locally,
+  including its terms and its self-identification as Drustvo Nova smer. Claim and calculator review
+  is pending; capture alone adds no campaign verdict. The initial DNS errors were sandbox-related:
+  captures succeeded outside it. No hypothesis verdict changed.
