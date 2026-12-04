@@ -1,9 +1,9 @@
 /**
- * Check captured ZaZakon household, pension and rental tables without executing publisher code.
+ * Check captured ZaZakon household, pension, rental, tourism and additional-income tables.
  * Run from this case study: node analysis/zazakon-household-check.mjs
  * Source: zazakon-app-20261204; legal parameters: change-manifest.csv arts 25,26,40,58.
  * Risk addressed: displayed annual savings can hide rounding or duration errors.
- * Limited to sn's household, pension and rental chapters; does not test interactive calculators,
+ * Limited to the named sn chapters; does not test interactive calculators,
  * actual price pass-through, eligibility outside listed goods, or future implementation.
  * Source-derived output stays local. Node version: data/derived/tool-versions.txt.
  */
@@ -78,3 +78,28 @@ assert.equal(discrepancies.length, 1, 'Expected exactly the recorded source roun
 assert.deepEqual(discrepancies[0], {measure:'4-1',table:1,row:8,shown:[1217.28,3392],expected:[1217.28,3393]});
 writeFileSync('data/local/zazakon-rent-pension-check.json', JSON.stringify({reviewed, discrepancies}, null, 2)+'\n');
 console.log(`Checked ${reviewed.length} pension/rental rows; one recorded annual-saving rounding discrepancy.`);
+
+// Tourism is gross revenue at assumed occupancy, not a profit or booking forecast.
+// Additional income is an already determined contribution base, not necessarily gross pay.
+const extraChecks = [];
+const tourism = chapters.find(c => c.slug === 'turizem').measures[0];
+for (const [i,row] of tourism.tables[0].rows.entries()) {
+  const [nights,shown] = row.map(amount);
+  assert.equal(shown, nights * 80);
+  extraChecks.push({measure:'7-1',table:0,row:i,expected:nights*80});
+}
+const tourismComparison = [60*80,150*80,(150-60)*80];
+tourism.tables[1].rows.forEach((row,i) => {
+  assert.equal(amount(row[1]),tourismComparison[i]);
+  extraChecks.push({measure:'7-1',table:1,row:i,expected:tourismComparison[i]});
+});
+const extra = chapters.find(c => c.slug === 'dodatno-delo').measures.find(m => m.id === '8-1');
+for (const [i,row] of extra.tables[0].rows.entries()) {
+  const [base,...shown] = row.map(amount);
+  const expected = [round(base*.01),round(base*.01*12)];
+  assert.deepEqual(shown,expected);
+  extraChecks.push({measure:'8-1',table:0,row:i,expected});
+}
+assert.equal(extraChecks.length,13);
+writeFileSync('data/local/zazakon-tourism-income-check.json',JSON.stringify(extraChecks,null,2)+'\n');
+console.log(`Checked ${extraChecks.length} tourism/additional-income rows; all match stated assumptions.`);

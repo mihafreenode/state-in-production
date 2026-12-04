@@ -21,7 +21,9 @@ savings on eligible products and full pass-through. Its static tables match thos
 rental and pension chapters were then checked, adding 24 rows (22 supported, one partly, one
 contradicted), for 222 rows overall. The rental heading confuses a percentage reduction with a
 percentage-point change, and one annual saving rounds incorrectly; the other scenarios retain
-their conditions. The remaining chapters, stories and interactive calculators are unassessed.
+their conditions. Tourism and additional work then added 11 supported records, bringing the register
+to 233 rows. Their 13 numeric table rows match the stated scenarios; the employment deadlines match
+the adopted text. Chapters 3, 5 and 6, stories, home cards and interactive calculators are unassessed.
 From 4za.si only the section on the act is assessed. Two rows from its consultative-referendum section
 were removed after review. Its claim that public-network health workers may not work for private
 providers was changed from supported to partly after review v4, and to contradicted after review v5:
@@ -218,6 +220,31 @@ Glavni agent je preveril vse dodane vrstice, posebej obe sporni, ter neodvisno p
 Razširjeni `analysis/zazakon-household-check.mjs` preveri tudi pokojninske in najemne tabele ter
 v zasebni izpeljavi zabeleži razliko; ne izvaja kode izdajatelja in ne spreminja vira. Nič od tega
 ne meri celotne blaginje ali kritja javnofinančnega izpada; ocene hipotez ostajajo enake.
+
+## ZaZakon: turizem in dodatno delo (nadaljevanje 4. 12. 2026)
+
+Pregledana sta podatkovna bloka `sn` za `/poglavje/turizem` in `/poglavje/dodatno-delo`, vključno
+s pogoji in tabelami; ponovitve so združene z navedenimi mesti v registru. Dodanih je 11 podprtih
+vrstic, skupaj za ZaZakon 49 in za zagovornike 233. Pravne navedbe so pravne razlage, računi pa
+modelni rezultati, kot je označeno v opombah vrstic. Sprejeto besedilo (`dz-15x-2839512cd88e-1`,
+strani 10, 11 in 18) je preverjeno tudi na slikah strani.
+
+- Turistični primeri računajo bruto prihodke iz predpostavljene cene in zasedenosti, ne dobička
+  ali dosežene rasti rezervacij. Primerjava dveh zasedenosti ne ugotavlja, katera omejitev bi veljala
+  za posameznega ponudnika. Opustitev časovne omejitve po 45. členu velja za leto 2027;
+  iz tega ne sledi opustitev drugih pogojev dejavnosti ali ugoden skupni učinek na stanovanjski trg.
+- Pri dodatnem dohodku je pogoj oprostitve že plačan prispevek po skupni stopnji 2 % za posamezni
+  mesec (23. člen). Tabela uporablja osnovo prispevka, ne nujno bruto honorarja; letni račun
+  predpostavlja izpolnjen pogoj v vseh mesecih. To ni splošna oprostitev vseh upokojencev.
+- Postopek nadaljevanja zaposlitve je opisan skupaj s prenehanjem po samem zakonu. Rok za pisni
+  predlog, rok odgovora in učinek molka ustrezajo novemu 119.a členu. Rok za sodno varstvo teče
+  od pisnega odgovora delodajalca, ne od izpolnitve pogojev za pokojnino. Splošna tabela ne določa
+  prehodnega roka po 56. členu in ne rešuje ustavnopravnih vprašanj v `zujf-precedent.md`.
+
+Razširjeni `analysis/zazakon-household-check.mjs` preveri vseh 13 številčnih vrstic teh dveh poglavij;
+izpeljava ostane zasebna. Izrazi podprto pomenijo skladnost konkretnega opisa ali pogojnega računa
+z navedenimi dokazi, ne podpore zakonu. Ocene hipotez ostajajo enake. Nepregledana ostajajo poglavja
+3, 5 in 6, zgodbe, uvodne kartice in interaktivni kalkulatorji.
 
 ## Preostale omejitve pregleda
 

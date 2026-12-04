@@ -30,7 +30,9 @@
 > pripravo finančnega načrta 2027, ne njegovega sprejema ([sled](evidence/participants-objections.md)).
 > Iz zazakon.si je preverjeno gospodinjsko poglavje: 14 podprtih vrstic ob izrecnih pogojih.
 > Dodani sta najemno in pokojninsko poglavje: 24 vrstic, od tega 22 podprtih, ena deloma in ena
-> v nasprotju (odstotki namesto odstotnih točk); ostala poglavja in interaktivni kalkulatorji še niso presojeni.
+> v nasprotju (odstotki namesto odstotnih točk). Turizem in dodatno delo dodata 11 podprtih zapisov;
+> računi in zakonski roki so preverjeni. Poglavja 3, 5 in 6, zgodbe, uvodne kartice ter interaktivni
+> kalkulatorji še niso presojeni.
 > Nadaljnja preverba regresnih podatkov je zabeležena v registru; primarna razčlenitev ostaja odprta.
 
 ## Za kaj gre
@@ -94,7 +96,7 @@ politične odločitve. Celotna naloga je shranjena dobesedno:
 | [Strukturna celovitost besedila](evidence/structural-integrity.md) | strojno preverjeni sklici in navodila za spremembe drugih zakonov; potrjene redakcijske napake (sklic v 41. členu, 4. člen ZPZR, 56. člen ZDOsk-1, 88. člen ZZDej) in neusklajeni sklici v ZZDej in ZPIZ-2 |
 | [Domači precedens za 119.a člen ZDR-1](evidence/zujf-precedent.md) | ZUJF (2012) in ZUPPJS17 (2016) sta pogodbo ob izpolnitvi pogojev za pokojnino prav tako končala po zakonu, a z izrecno odpravnino; odločba U-I-146/12 (6 : 3) in ločena mnenja; U-I-16/21 (2021) je razveljavila odpoved brez utemeljenega razloga zaradi izpolnjenih pogojev za pokojnino in jo ločila od prenehanja po zakonu |
 | [Mednarodne ocene](evidence/international-assessments.md) | OECD, Evropska komisija, IMF, Banka Slovenije in ministrstvo za finance o fiskalnih tveganjih; Komisija ZIURS ocenjuje na okoli 1,2 % BDP; javne ocene IMF po ZIURS iskanje ni našlo |
-| Gradivo kampanj: [zagovorniki](evidence/supporters-material.md), [nasprotniki](evidence/opponents-material.md), [referendumski klepeti](evidence/campaign-chats.md), [razprava v DZ 2. 12. 2026](evidence/dz-debate.md), [primerjava](evidence/campaign-claims.md) | trditve obeh strani, preverjene po istih pravilih: 222 vrstic zagovornikov, 380 nasprotnikov, 880 iz klepetov, 309 iz razprave v DZ (4 v nasprotju: 2 koalicije in Vlade, 2 opozicije), 41 iz sklepnega soočenja na TV (2 v nasprotju, oba zagovornikov) |
+| Gradivo kampanj: [zagovorniki](evidence/supporters-material.md), [nasprotniki](evidence/opponents-material.md), [referendumski klepeti](evidence/campaign-chats.md), [razprava v DZ 2. 12. 2026](evidence/dz-debate.md), [primerjava](evidence/campaign-claims.md) | trditve obeh strani, preverjene po istih pravilih: 233 vrstic zagovornikov, 380 nasprotnikov, 880 iz klepetov, 309 iz razprave v DZ (4 v nasprotju: 2 koalicije in Vlade, 2 opozicije), 41 iz sklepnega soočenja na TV (2 v nasprotju, oba zagovornikov) |
 | [Zbrani viri](sources/README.md) | 371 virov (165 javnih), med njimi celoten zakonodajni spis Državnega zbora, sejna zapisa odbora in seje DZ ter zakoni, ki jih ZIURS spreminja |
 
 Popis pove, kaj v zakonu piše. Učinke ocenjujejo ločeni dokumenti; vsak navede, na čem temelji in česa ne ve.
@@ -132,5 +134,7 @@ employer work-injury figures reported by 24ur, and its prose and table totals di
 are recorded. The agenda for 16 December announces preparation of the 2027 financial plan, not its
 adoption. ZaZakon's household chapter adds 14 supported rows under its explicit conditions;
 the rental and pension chapters add 24 more (22 supported, one partly, one contradicted for confusing
-percentages with percentage points). The remaining chapters and interactive calculators are unassessed.
+percentages with percentage points). Tourism and additional work add 11 supported records;
+their numeric scenarios and employment deadlines were checked. Chapters 3, 5 and 6, stories,
+home cards and interactive calculators remain unassessed.
 The recovery-claim follow-up is recorded in the evidence register; primary data remain missing.

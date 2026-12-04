@@ -318,3 +318,11 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   conditions again. No hypothesis verdict changed. Next external sources: ZZZS primary recovery
   breakdown and 2027 plan, Delo calculator, SURS rents, national LT/PL contribution ceilings;
   DVK result only after the 6 December referendum.
+- Further detail review on 4 December: ZaZakon chapters 7 and 8 add 11 supported records
+  (49 ZaZakon, 233 supporters total). Thirteen numeric rows reproduce the stated assumptions;
+  adopted-text page images confirm articles 23, 24 and 45, including the judicial deadline's
+  written-response trigger. Gross tourism revenue is not profit or forecast bookings;
+  the additional-income table uses contribution bases with the combined-payment condition.
+  Employment continuation is conditional, with constitutionality and transitional cases outside
+  the table's scope. See `evidence/supporters-material.md`. Remaining chapters: 3, 5 and 6,
+  plus stories, home cards and interactive calculators. No hypothesis verdict changed.

@@ -66,19 +66,27 @@ Fiskalnem svetu; vsaka opomba navaja rast na skoraj 22 tisoč v letu 2027.
 
 Dopolnitev 4. 12. 2026: gospodinjsko poglavje zazakon.si je nasprotni primer izgubi pridržkov.
 Njegove statične račune beremo skupaj z izrecnimi pogoji o odločitvi Vlade, trajanju, upravičenih
-živilih in prenosu DDV. Dodanih je 14 podprtih vrstic; preostanek strani še ni presojen
+živilih in prenosu DDV. Dodanih je 14 podprtih vrstic; obseg poznejših dopolnitev je naveden spodaj
 ([obseg](supporters-material.md)). To ne omogoča ocene celotne strani ali strani v kampanji.
 
 **English update.** ZaZakon's household chapter is a counterexample to lost qualifications:
 its static savings scenarios retain explicit conditions. The 14 added rows are supported under
-those conditions; the rest of the site remains unassessed.
+those conditions; subsequent additions are described below.
 
 Nadaljevanje: najemno in pokojninsko poglavje dodata 24 vrstic (22 podprtih, ena deloma, ena v
 nasprotju). Nova trditev v nasprotju je naslov o 20-odstotnem znižanju davka, ki zamenja odstotke
-z odstotnimi točkami; preostanek strani, razen teh in gospodinjskega poglavja, ostaja nepresojen.
+z odstotnimi točkami. To še ni pregled celotne strani.
 **English update.** The rental and pension chapters add 24 rows: 22 supported, one partly and one
 contradicted. The contradicted heading confuses percentages with percentage points; a small
 rounding error explains the partly supported numerical row. This remains a partial site review.
+
+Nadaljevanje: turizem in dodatno delo dodata 11 podprtih zapisov. Pogojni bruto prihodki niso
+napoved rezervacij; oprostitev prispevka in nadaljevanje zaposlitve ohranita zakonske pogoje.
+Pregledanih je skupaj 49 zapisov ZaZakon. Poglavja 3, 5 in 6, zgodbe, uvodne kartice in
+interaktivni kalkulatorji ostajajo nepresojeni.
+**English update.** Tourism and additional work add 11 supported records (49 ZaZakon records total).
+Gross-revenue scenarios do not forecast bookings; contribution exemption and continued employment
+retain their conditions. Chapters 3, 5 and 6, stories, home cards and interactive calculators remain unassessed.
 
 | | zagovorniki | nasprotniki |
 | --- | --- | --- |
