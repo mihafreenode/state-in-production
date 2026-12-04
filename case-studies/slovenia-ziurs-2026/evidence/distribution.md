@@ -222,9 +222,11 @@ kot ga poroča članek): nižji davek najemnin samodejno ne zniža, prvi učinek
 najemniki bi imeli korist le posredno, če se zaradi davka poveča ponudba dolgoročnega najema; zakon za 5-odstotno
 stopnjo najkrajšega trajanja najema ne določa (to potrjuje sprejeto besedilo, `change-manifest.csv`, vrstica 4);
 začasna odprava omejitev kratkoročnega oddajanja (vrstici 42 in 45) lahko na turističnih območjih deluje v
-nasprotni smeri. Njegova navedba, da je bila stopnja leta 2022 znižana s 27,5 na 15 % in od 2023 zvišana na 25 %,
-najemnine pa so rasle, je za register izhodišče, ne preverjeno dejstvo (spremembe ZDoh-2 in podatki o najemninah
-niso zajeti). Dve nepremičninski posrednici za TV Slovenija prav tako ne pričakujeta hitrega znižanja najemnin.
+nasprotni smeri. Njegovo navedbo o stopnjah potrjujeta zajeti spremembi ZDoh-2: ZDoh-2Z (Uradni list RS, št.
+39/2022, str. 2042, 26. in 30. člen) je stopnjo v 135.č členu znižal s 27,5 na 15 % za davčna leta od 1. 1. 2022,
+ZDoh-2AA (št. 158/2022, str. 13169 in 13171, 14. in 21. člen) jo je zvišal na 25 % od 1. 1. 2023 (preverjeno ob
+slikah strani; `ul-2022-39-zdoh2z`, `ul-2022-158-zdoh2aa`). Da so najemnine v tem času rasle, register ne more
+presoditi, ker podatki o najemninah niso zajeti; enoletno obdobje je po Kerblerju tudi prekratko za oceno učinkov. Dve nepremičninski posrednici za TV Slovenija prav tako ne pričakujeta hitrega znižanja najemnin.
 Trditve so v [`commentary-claims.csv`](commentary-claims.csv).
 
 ## Kdo plača

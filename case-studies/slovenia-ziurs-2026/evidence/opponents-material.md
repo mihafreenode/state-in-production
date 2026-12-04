@@ -159,3 +159,6 @@ imenovanih posameznikov (predsednik uprave banke, predsednik DZ) niso izluščen
   trgovcev navedla znižanje za ves znesek in da uprava ugotavlja znižanje »ne v znesku nižjega DDV«) in dve
   trditvi, da je Ustavno sodišče prisilno upokojevanje že razglasilo za neustavno (U-I-16/21 je razveljavila
   odpoved brez utemeljenega razloga, prenehanje po zakonu pa izrecno ločila).
+- Ko sta bili 4. 12. 2026 zajeti spremembi ZDoh-2 iz leta 2022 (`ul-2022-39-zdoh2z`, `ul-2022-158-zdoh2aa`), je
+  trditev, da je bila leta 2022 stopnja 15 % in so najemnine zrasle za 12,5 %, iz »ni obravnavano« popravljena v
+  »deloma«: stopnja drži, porast najemnin v registru ni.

@@ -117,6 +117,10 @@ Lastni sklepi na podlagi [`campaign-chats-claims.csv`](campaign-chats-claims.csv
   meja plačila, zato »deloma«, tudi na straneh kampanje), omejitve kratkotrajnega najema (ZGos-1, 22. člen),
   obseg dohodka iz oddajanja premoženja (ZDoh-2, 75. in 76. člen) in plačnik prispevka za poškodbo pri
   delu (ZZVZZ, 47. in 49. člen).
+- Ko sta bili 4. 12. 2026 zajeti spremembi ZDoh-2 iz leta 2022 (`ul-2022-39-zdoh2z`, `ul-2022-158-zdoh2aa`), je
+  trditev, da je bil davek na najemnine že leta 2022 znižan na 15 % in so najemnine rasle, iz »ni obravnavano«
+  popravljena v »deloma«; trditvi o učinkih (najemnine se niso znižale, zvišanje jih je dvignilo) ostajata »ni
+  obravnavano«, ker podatki o najemninah niso zajeti.
 
 ## Slepi pregled vzorca (1. 12. 2026)
 
