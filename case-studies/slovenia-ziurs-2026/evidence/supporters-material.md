@@ -18,7 +18,10 @@ The previously reviewed campaign pages account for 184 claim rows (21 from GZS a
 On 4 December, 14 supported rows were added from ZaZakon's household chapter, bringing the register to
 198 rows. That chapter explicitly conditions the energy cut on a government decision and the food
 savings on eligible products and full pass-through. Its static tables match those assumptions; the
-other chapters, stories and interactive calculators have not yet been assessed.
+rental and pension chapters were then checked, adding 24 rows (22 supported, one partly, one
+contradicted), for 222 rows overall. The rental heading confuses a percentage reduction with a
+percentage-point change, and one annual saving rounds incorrectly; the other scenarios retain
+their conditions. The remaining chapters, stories and interactive calculators are unassessed.
 From 4za.si only the section on the act is assessed. Two rows from its consultative-referendum section
 were removed after review. Its claim that public-network health workers may not work for private
 providers was changed from supported to partly after review v4, and to contradicted after review v5:
@@ -186,7 +189,37 @@ Vse vrstice se ujemajo z navedenimi predpostavkami; izpeljava ostane v `data/loc
 To ne potrjuje dejanskega prenosa v cene, začetka uporabe ali doseženih prihrankov. Interaktivni
 kalkulatorji, drugi razdelki, zgodbe in uvodne kartice niso zajeti v tej presoji.
 
-## Preostale omejitve
+## ZaZakon: najem in pokojnine (nadaljevanje 4. 12. 2026)
+
+Pregledana sta celotna podatkovna bloka `sn` za `/poglavje/stanovanja` in `/poglavje/upokojenci`,
+vključno z naslovi, alinejami o upravičencih, opombami in pogoji; ponovitve iste trditve so združene
+z naštetimi mesti v `supporters-claims.csv`. Dodanih je 24 vrstic (22 podprtih, ena deloma, ena v
+nasprotju), skupaj za ZaZakon 38, ne pregled celotnega spletišča.
+
+- Naslov ukrepa 4-1 govori o »20 % manj davka pri najemu«. To ni pravilna velikost spremembe:
+  pri isti osnovi je prehod s 25 na 5 % zmanjšanje davka za 80 %, sprememba stopnje pa za
+  20 odstotnih točk. Naslov je zato v nasprotju; pravilna stopnja v besedilu je presojena ločeno.
+- Pri nespremenjenem neto prihodku lastnika je nova najemnina `R × (1 − 0,25 × 0,9) / (1 − t × 0,9)`,
+  kjer je `t` nova stopnja. Predpostavka normiranih stroškov je potrjena v zajetem ZDoh-2, 77(1),
+  vozlišče `358726898`; odstavek 2 dopušča dejanske stroške, zato izračun ni univerzalen.
+  Uporabljeni stopnji potrjuje 4. člen ZIURS (`change-manifest.csv`). Pri letnem prihranku vrstice
+  z najemnino 1.500 EUR je tabela zaokrožena napačno; ostale številke te vrstice so pravilne,
+  zato je vrstica deloma podprta. Natančen izračun in odstopanje ponovi skript.
+- Pogoji izrecno ločijo nižji davek lastnika od morebitne nižje najemnine. Pravilni pogojni scenarij
+  ni empirična napoved, da bodo lastniki najemnine znižali. To se ne tepe z omejitvami v
+  `distribution.md`.
+- Osnutek ločenega agenta je splošno trditev o polni pokojnini ocenil »deloma«. Glavni pregled jo
+  je spremenil v »podprto«: vir zahteva pogoje za starostno pokojnino in vse zakonske pogoje,
+  ne obljublja vsem upokojitve pri 60 letih. Zrcalna presoja je podprta trditev o uvedbi polne
+  pokojnine, ne prejšnja delna trditev o univerzalnem pragu 60 let. Izključitve novega 115.a
+  ostanejo v opombi; tabela ne ugotavlja upravičenosti konkretnega prejemnika.
+
+Glavni agent je preveril vse dodane vrstice, posebej obe sporni, ter neodvisno ponovil aritmetiko.
+Razširjeni `analysis/zazakon-household-check.mjs` preveri tudi pokojninske in najemne tabele ter
+v zasebni izpeljavi zabeleži razliko; ne izvaja kode izdajatelja in ne spreminja vira. Nič od tega
+ne meri celotne blaginje ali kritja javnofinančnega izpada; ocene hipotez ostajajo enake.
+
+## Preostale omejitve pregleda
 
 - Kdo upravlja stran 4za.si, je zdaj delno znano. Obvestilo o političnem oglaševanju kot naročnika navaja
   SDS (`camp-4za-preglednost`). Obvestilo pa govori o referendumih 11. oktobra 2026 in kampanji od 11. 9. do

@@ -5,7 +5,7 @@ the same method and rules ([`supporters-material.md`](supporters-material.md),
 [`opponents-material.md`](opponents-material.md)). The counts by verdict are in
 [`../data/derived/campaign-claims-summary.csv`](../data/derived/campaign-claims-summary.csv).
 
-On the campaign pages one of the supporters' claims and four of the opponents' are contradicted. That
+On the reviewed campaign pages two of the supporters' claims and four of the opponents' are contradicted. That
 number is too small to judge either side; what matters is where qualifications are lost.
 
 The pattern is similar on both sides:
@@ -72,6 +72,13 @@ Njegove statične račune beremo skupaj z izrecnimi pogoji o odločitvi Vlade, t
 **English update.** ZaZakon's household chapter is a counterexample to lost qualifications:
 its static savings scenarios retain explicit conditions. The 14 added rows are supported under
 those conditions; the rest of the site remains unassessed.
+
+Nadaljevanje: najemno in pokojninsko poglavje dodata 24 vrstic (22 podprtih, ena deloma, ena v
+nasprotju). Nova trditev v nasprotju je naslov o 20-odstotnem znižanju davka, ki zamenja odstotke
+z odstotnimi točkami; preostanek strani, razen teh in gospodinjskega poglavja, ostaja nepresojen.
+**English update.** The rental and pension chapters add 24 rows: 22 supported, one partly and one
+contradicted. The contradicted heading confuses percentages with percentage points; a small
+rounding error explains the partly supported numerical row. This remains a partial site review.
 
 | | zagovorniki | nasprotniki |
 | --- | --- | --- |
