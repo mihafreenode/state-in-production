@@ -65,7 +65,7 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
 
 ## Status (from 30 November 2026, last updated 3 December 2026)
 
-- 360 sources captured (4 December 2026; 285 on 30 November) (127 at the first layer; 163 public): the complete National Assembly file (EPA 15-X), Official Gazette
+- 362 sources captured (4 December 2026; 285 on 30 November) (127 at the first layer; 165 public): the complete National Assembly file (EPA 15-X), Official Gazette
   items (including the official consolidated ZPIZ-2 and ZPIZ-2O), the Constitutional Court decision, Fiscal Council analyses. `sources/README.md`
   lists what is still missing.
 - The adopted text is indexed article by article in `evidence/`. Its README lists five
@@ -276,7 +276,9 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   An MMC explainer of 4 December 2026 on rents and short-term letting (Kerbler, Urban Planning Institute) was
   captured: the lower rental tax first raises landlords' net income, the act sets no minimum lease for the 5 %
   rate, and the short-term letting suspension can work the other way (`evidence/distribution.md`; 4 claim rows in
-  `evidence/commentary-claims.csv`; the 2022 rate history stays a lead, not verified).
+  `evidence/commentary-claims.csv`). The 2022 rate history was then verified from the captured amending acts
+  (ZDoh-2Z, Uradni list RS 39/2022: 27.5 % to 15 % from 2022; ZDoh-2AA, 158/2022: 25 % from 2023; page images) and
+  six claim rows on both sides were recoded or annotated; rent trends remain outside the register.
 - semantic-core re-pinned to 655e82e (PR #3) on 1 December 2026. `P-PRAG-SPREMENJEN` in
   `model/participants-inquiry.json` is now an analyst conclusion (`analyses`, answer qualified
   `ANALYST_INFERENCE`), corrected to say the two thresholds govern different payments;
