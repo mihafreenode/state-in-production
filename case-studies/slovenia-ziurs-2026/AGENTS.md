@@ -297,6 +297,11 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   insurance and preparation of the 2027 financial plan for 16 December; it is not an adopted plan
   (`evidence/participants-objections.md`). Next: the meeting materials and decisions, and the
   narrower recovery data from ZZZS. ZaZakon's HTML and application bundle are now captured locally,
-  including its terms and its self-identification as Drustvo Nova smer. Claim and calculator review
-  is pending; capture alone adds no campaign verdict. The initial DNS errors were sandbox-related:
+  including its terms and its self-identification as Drustvo Nova smer. Its household chapter now
+  adds 14 supported claim rows (198 supporters' rows total): government option and duration,
+  eligible foods and full pass-through are explicit. Both static savings tables were recomputed
+  (`analysis/zazakon-household-check.mjs`, source-derived output stays local). Other chapters,
+  stories and interactive calculators remain unassessed. Private extraction candidates and
+  review leads are in `data/local/zazakon-review-notes.md` and `zazakon-claims-draft.csv`;
+  these are unjudged drafts, not evidence verdicts. The initial DNS errors were sandbox-related:
   captures succeeded outside it. No hypothesis verdict changed.
