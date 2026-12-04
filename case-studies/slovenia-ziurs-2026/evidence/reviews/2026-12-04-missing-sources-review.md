@@ -60,3 +60,24 @@ Ločen kontekst je prebral vse štiri zajete članke in osnutke zapisov. Sprejet
 Vseh 52 novih navedkov je preverjenih ob zajetem HTML in omejenih na največ 15 besed;
 števila presoj izhajajo iz vrstic registra. Starejša zahtevana članka o najemninah in
 upokojevanju sta že pregledana in nista ponovno šteta. To ni pregled celotne kampanje.
+
+## Nadaljnja preverba primarnih virov: Razvojnik, ZPIZ in ministrstvo
+
+Ločeni pregled je prebral Razvojnikov zajeti HTML, preglednico in izbrane slike primerjalnega PDF,
+sliki 2. in 7. strani odziva ZPIZ ter primarno objavo ministrstva o DDV. Skript
+`analysis/razvojnik-cap-check.mjs` je ponovno uspešno izvedel; gre za neodvisno rekonstrukcijo
+iz shranjenih vhodov, ne izvajanje izdajateljevih formul ali potrditev vseh njihovih predpostavk.
+
+| vprašanje | ugotovitev in odziv |
+| --- | --- |
+| Razvojnik: dodatni DDV | Celice `Pomožni!AD14–AD18` domačo porabo množijo s stopnjama DDV, ne izločijo pa DDV iz bruto porabe. Alternativni račun v skriptu je diagnostika te predpostavke, ne popravljena napoved: tudi uteži izhajajo iz deležev prihodkov DDV, kalibracijska razmerja pa ostanejo nespremenjena. |
+| Razvojnik: upravičenci in poznejša leta | Število je modelni rezultat za 2027, ne neposredno opažanje SURS. Domnevna zgornja meja temelji na predpostavki o rasti najvišjih plač, ni dokazana statistična meja. Model poznejše izgube povečuje, ne prišteva pa novih prehodov čez nominalni prag. Podprto je avtorstvo objavljene modelne ocene, ne njena napovedna točnost. |
+| Razvojnik: OZP in primerljivost | Izračun izrecno predpostavlja prenehanje OZP nad kapico. Ponovitev računa ne potrdi te pravne predpostavke. Neposredni učinek brez dodatnega DDV in rezultat z dodatnim DDV ostaneta ločena; primerjava s FS ni uskladitev metod. |
+| ZPIZ: različica predloga | Odziv sveta pred sprejetjem zakona navaja 640 mio EUR, vključno s 70 mio za prenos prispevkov upokojencev za DO na ZPIZ. Odštevanje te postavke da 570 mio, vendar ni nova primarna ocena sprejetega zakona: spremenil se je tudi ukrep znižane osnove. Celotne poznejše projekcije zato ni dopustno potrditi samo z ujemanjem seštevka. |
+| ZPIZ: pripis kapice | Primarni odziv potrdi avtorstvo ocene 150 mio EUR letnega izpada pokojninske blagajne. Presoja navedka se lahko spremeni v podprto z omejitvijo na predlog in avtorstvo; ne potrjuje izračuna ali nove projekcije sprejetega besedila. |
+| Ministrstvo: spremljanje DDV | Primarni HTML izrecno govori o podpori predlogu začasnega prikaza prejšnje in nove cene ter o spremljanju cen in količin po poreklu. Potrjuje predlog, ne sprejete obveznosti, izvedbe ali načrta, ki bi sam identificiral vzročni učinek davka. |
+| OZS: retrospektivna zgodovina | Delna presoja na podlagi organizacijine retrospektive iz 2019 mora ostati tako označena. Ne pomeni, da je izvirna izdaja zahtev iz 2014 zajeta ali da je preverjena vsaka podrobnost njenega besedila. |
+
+Pregled ne nasprotuje omejeni potrditvi pripisov Razvojniku in ZPIZ. Številčni rezultati in natančni
+lokatorji ostanejo v pripadajočih evidenčnih zapisih; nobena od teh potrditev ne dokazuje dejanskega
+vedenja, fiskalnega izida ali splošne pravilnosti modela. V tem koraku ni bilo spremembe ocen H1–H10.

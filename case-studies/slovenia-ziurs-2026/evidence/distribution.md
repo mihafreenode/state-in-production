@@ -2,6 +2,9 @@
 
 **English abstract.** A first distributional reading of the main measures (assignment, section 8),
 limited to what data allow.
+The ministry's original 4 December statement now confirms the reported proposal for temporary
+old/new price displays and monitoring by origin. It does not establish an enacted obligation,
+implementation or a causal evaluation of VAT pass-through.
 
 Lower VAT on food, and the lower VAT on energy that the act allows the Government to apply for up to
 nine months (scenario added on 2 December 2026), can be put in a scenario by income. Using SURS household
@@ -288,6 +291,19 @@ rebalans proračuna, če bo zakon potrjen, in kot vire prihrankov omenila nadzor
 zamik investicij v zdravstvu in bolniške odsotnosti, brez ovrednotenja po ukrepih
 ([`fiscal-estimates.md`](fiscal-estimates.md)). Zato končne porazdelitve ni mogoče oceniti. To je jedro hipoteze H9: neposredna korist posameznika ne pove, kaj
 bo ostalo, ko bo strošek pokrit.
+
+## Primarni predlog spremljanja cen (4. 12. 2026)
+
+| zapis | vrsta | vir in lokator | kaj izkazuje | omejitev |
+| --- | --- | --- | --- | --- |
+| FOOD-MON-01 | verified fact | `gov-food-vat-monitoring-20261204`, HTML vrstica 419 | Ministrstvo podpira začasni prikaz prejšnje in nove cene. | Predlog, ne že sprejeta obveznost trgovcev. |
+| FOOD-MON-02 | verified fact | isti vir, vrstica 419, drugi del | Napoveduje spremljanje cen in količin po poreklu. | Ni objavljen podatkovni niz, izvedbeni protokol ali dokaz izvajanja. |
+| FOOD-MON-03 | own analytical conclusion | isti lokator; primerjava z zgornjimi študijami prenosa DDV | Primerjava cen omogoča opis spremembe. | Sama ne loči davčnega učinka od drugih cenovnih dejavnikov. |
+| FOOD-MON-04 | legal interpretation | isti vir, vrstica 418; `change-manifest.csv`, 25.–26. člen | Navedeni nabor hrane ustreza prenosu na posebno nižjo stopnjo. | Veljajo zakonske razmejitve; ni znižanje za vsa živila. |
+| FOOD-MON-05 | legal interpretation | isti vir, vrstica 421; `change-manifest.csv`, 25.–26. člen | Razbremenitev kmetijskih vložkov ima zakonsko podlago za semena, sadike in navedena gnojila. | Splošna oznaka vhodnega materiala ne zajame vseh kmetijskih nakupov. |
+
+Izvirno sporočilo zdaj potrdi medijski pripis ministrstvu. Ne potrdi napovedane prehranske
+varnosti ali dejanskega prenosa. Druge pomoči, omenjene v sporočilu, niso prištete strošku ZIURS.
 
 ## Česa ne vemo
 

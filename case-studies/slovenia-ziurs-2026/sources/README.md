@@ -7,7 +7,7 @@ natančno to, kar je vrnil strežnik, in se ne urejajo.
 Captured primary sources. Each has a row in `manifest.csv`. Files under `files/` are the
 bytes the server returned and are never edited.
 
-**Stanje 4. 12. 2026.** 403 zapisi virov: 401 zajem in dva neuspešna pridobivanja. Ta stran jih razvršča po tem, kako jih imenuje izdajatelj, in ne
+**Stanje 4. 12. 2026.** 416 zapisov virov: 414 zajemov in dva neuspešna pridobivanja. Ta stran jih razvršča po tem, kako jih imenuje izdajatelj, in ne
 povzema, kaj pravijo; to je v registru dokazov ([`../evidence/`](../evidence/)). (Prva različica te
 strani je opisovala stanje ob prvem zajemu, ko vsebina še ni bila prebrana; posodobljeno po neodvisnem
 pregledu Gemini, P2-6.)
@@ -15,7 +15,7 @@ pregledu Gemini, P2-6.)
 ## Javni in zasebni korpus
 
 V repozitoriju (`files/`) so samo viri, za katere je pravica do nadaljnje objave
-ugotovljena z razumno gotovostjo: 171 od 401 zajetega (4. 12. 2026). Preostalih 230 (med njimi stališča tretjih
+ugotovljena z razumno gotovostjo: 171 od 414 zajetih (4. 12. 2026). Preostalih 243 (med njimi stališča tretjih
 oseb v spisu DZ, gradiva in strani Državnega sveta, druge spletne strani, neuradna prečiščena besedila iz
 PISRS, Nomotehnične smernice, koalicijska pogodba, novinarska poročila, gradiva Ministrstva za finance in
 Banke Slovenije, dokumenti IMF, delovni dokument CESifo, analiza hrvaške Porezne uprave, gradiva strank in
@@ -191,3 +191,11 @@ Nadaljnja zahteva lastnika: od šestih povezav RTV sta bila članka 802022 in 80
 in pregledana. Na novo so zajeti 802222, 802225, 802236 in 802196; celotne datoteke ostanejo
 zasebne po obstoječem pravilu RTV in zajetih pogojih. Register in `rtv-archive-review.csv`
 povezujeta vseh šest s presojo. Skupni korpus je s tem 401 zajem in dva neuspešna zapisa.
+
+Primarna dopolnitev 4. 12. dodaja 13 zajemov: Razvojnikovo primerjavo kapice, PDF,
+stran modela in preglednico; arhiv gradiv Sveta ZPIZ za 7. maj; zahteve OZS 2019,
+kazalo zahtev in majsko številko Obrtnika podjetnika; objavo ministrstva o spremljanju
+DDV ter štiri strani pogojev oziroma pravnih obvestil. Vsi ostanejo lokalni.
+Datum knjižice `ozs-demands-2019`, ki v nespremenjenem manifestu ni vpisan, je po
+kolofonu maj 2019. Arhiv ZPIZ vsebuje več dokumentov; pregled odziva ZPIZ ne pomeni
+vsebinskega pregleda vseh prilog. Korpus ima zdaj 414 zajemov in dva neuspešna zapisa.

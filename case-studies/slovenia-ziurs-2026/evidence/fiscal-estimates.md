@@ -35,14 +35,14 @@ estimates and how much other model assumptions has not been decomposed. MMC (3 D
 ZPIZ's own scenarios for the pension fund alone: EUR 60–240 million for the full pension while working,
 45–180 million for the reduced base and 150 million for the cap. Their maxima add up to the 570 million
 the campaigns attribute to ZPIZ; in our reading they are not directly comparable with the estimates above,
-which cover all contributions or all public finances. All figures are model results of their
+which cover all contributions or all public finances. A newly captured primary ZPIZ response prepared for the May council meeting estimates EUR 640 million for the original bill: 240 million for pensions, 150 million for the cap, 180 million for the reduced base and 70 million for transferring long-term-care payments to ZPIZ. The adopted act changed the last mechanism and the reduced-base rules. This draft response does not establish the later reported take-up ranges or a EUR 570 million adopted-act estimate. All figures are model results of their
 authors, not facts. The table lines them up
 but does not reconcile them. The Council's October current-policy baseline projects a 2027
 general-government deficit of 3.4 % of GDP and explicitly excludes ZIURS. Its December bulletin
 instead monitors 2026 state-budget execution. Neither document establishes the attribution to the
 Council of the Commission's 4.5 % forecast; the campaign attribution remains unconfirmed.
 
-Stanje: 1. 12. 2026, dopolnjeno 2. 12. 2026 (izjava predsednika Fiskalnega sveta, rebalans), 3. 12. 2026 (scenariji ZPIZ) in 4. 12. 2026 (oktobrska projekcija FS in decembrska realizacija). Ocene ukrepov so v [`fiscal-estimates.csv`](fiscal-estimates.csv) z virom in
+Stanje: 1. 12. 2026, dopolnjeno 2. 12. 2026 (izjava predsednika Fiskalnega sveta, rebalans), 3. 12. 2026 (scenariji ZPIZ) in 4. 12. 2026 (oktobrska projekcija FS, decembrska realizacija in primarni majski odziv ZPIZ). Ocene ukrepov so v [`fiscal-estimates.csv`](fiscal-estimates.csv) z virom in
 stranjo. Vse so preverjene ob slikah strani. Primerjavo izračuna [`tools/fiscal-compare.mjs`](../tools/fiscal-compare.mjs)
 v [`data/derived/fiscal-comparison.csv`](../data/derived/fiscal-comparison.csv).
 
@@ -301,7 +301,7 @@ Lastni sklepi:
 ## ZPIZ o učinku na pokojninsko blagajno (navedbe v MMC, 3. 12. 2026)
 
 MMC RTV SLO je objavil izračune ZPIZ (`news-rtv-801963-upokojevanje`, zasebni korpus; navedbe ZPIZ, kot jih
-poroča članek, ne zajet dokument ZPIZ):
+poroča članek; primarni izračun teh poznejših scenarijev še ni zajet, zgodnejši odziv na predlog pa je opisan spodaj):
 - polna pokojnina ob delu: 60, 120, 180 ali 240 mio EUR več odhodkov letno, če ostane zaposlenih in prejema
   polno pokojnino 25, 50, 75 ali 100 % upravičencev; del bi pokrili prispevki tistih, ki ostanejo (članek:
   50 do 100 mio EUR);
@@ -316,8 +316,37 @@ delu (240 mio EUR) je blizu ocene Fiskalnega sveta (257 mio EUR, ki jo svet sam 
 oceni ZPIZ); za znižano osnovo je največji scenarij ZPIZ (180 mio EUR za pokojninsko blagajno) višji od ocene
 Fiskalnega sveta za vse prispevke (132 mio EUR za okoli 26 tisoč oseb), kar je odvisno od deleža
 upravičencev, ki ga scenarij predpostavi. Največji scenariji (240 + 180 + 150) dajo skupaj 570 mio EUR, kar je
-znesek, ki ga kampanji pripisujeta ZPIZ; dokument ZPIZ sam ni zajet. Razlik ne usklajujemo.
+znesek, ki ga kampanji pripisujeta ZPIZ. Zdaj zajeti primarni odziv na prvotni predlog potrjuje tri posamezne zneske, ne pa tega seštevka kot ocene sprejetega zakona ali poznejših scenarijskih razponov. Razlik ne usklajujemo.
 
+## Primarni odziv ZPIZ na prvotni predlog (zajet 4. 12. 2026)
+
+**Provenienca.** Vir `zpiz-council-20260507-bundle`, uradni sveženj gradiv za četrto sejo Sveta ZPIZ,
+član arhiva `2_7_0 Predlog Zakona o interventnih ukrepih za razvoj Slovenije - odziv ZPIZ-a SZ.docx.pdf`
+(v nadaljevanju **član 2_7_0**), SHA256
+`5c88a4f7ed27647e68289e731911c0b87c4efb4491052aa70b2f824f604d7690`.
+Vseh deset strani je pregledanih ob slikah. Gradivo ostaja v zasebnem korpusu; spodaj so naši kratki
+analitični povzetki, ne prepis. Avtor so strokovne službe ZPIZ, naslovnik Svet zavoda. To ni zapisnik
+potrditve izračunov na svetu in ni analiza sprejetega besedila z dne 11. maja.
+
+| zapis | vrsta | mesto v članu 2_7_0 | kaj vir pokaže in meja sklepa |
+| --- | --- | --- | --- |
+| `ZPIZ-B01` | preverjeno dejstvo | str. 1 in 10 | Glava navaja 5. 5. 2025, številko dokumenta 9000-8/2026; vidni podpisni čas je 6. 5. 2026 ob 07:43:52 +02:00. Leto v glavi je verjetno napaka, vendar ga ne popravljamo. Preverjen je videz podpisa, ne veljavnost certifikata. |
+| `ZPIZ-B02` | modelni rezultat | str. 2, finančna ocena: dvojni status | Približno 240 mio EUR dodatnih odhodkov letno za prehod obstoječih prejemnikov 40/20 % in delne oziroma povečane delne pokojnine na 100 %. Podlaga so načrtovana sredstva finančnega načrta 2026; ni samostojne projekcije vseh prihodnjih upravičencev. |
+| `ZPIZ-B03` | modelni rezultat | str. 2, socialna kapica | Približno 150 mio EUR manj prispevkov letno za pokojninsko blagajno. Primarna potrditev navedene ocene za predlog, ne izmerjen rezultat ali strošek vseh blagajn. |
+| `ZPIZ-B04` | modelni rezultat | str. 2, prispevki s.p. in kmetov | Približno 180 mio EUR manj prispevkov letno pri osnovi 45 % minimalne plače. Poznejša dodatka »največ« in enkrat za 24 mesecev spreminjata obseg; številke ni dovoljeno samodejno prenesti na sprejeti zakon. |
+| `ZPIZ-B05` | modelni rezultat | str. 2, prenos prispevkov za DO | Približno 70 mio EUR dodatnih odhodkov ZPIZ zaradi prenosa plačila prispevka upokojencev na zavod. Sprejeti 22. člen plačilo ukine, ne prenese na ZPIZ; ta postavka ne opisuje sprejetega mehanizma. |
+| `ZPIZ-B06` | modelni rezultat | str. 2, skupaj | Vir sam navaja približno 640 mio EUR letnega poslabšanja pokojninske blagajne. Odšteti DO in preostanek imenovati potrjena ocena sprejetega zakona bi prezrlo tudi spremembo znižane osnove in nepreverjene predpostavke. |
+
+Vabilo v istem arhivu (`0_1_Vabilo za 4. sejo, 7.5.2026.pdf`, str. 1, preverjeno ob sliki) je datirano
+4. maja 2026 in napoveduje sejo 7. maja; skupaj s podpisnim časom podpira umestitev odziva pred sprejetje
+zakona. Priloženi predlog (`2_2 predlog Zakona o interventnih ukrepih za razvoj Slovenije.pdf`) je po
+SHA256 identičen že zajetemu `dz-15x-232cf9f433bc-1`; odziv ni identičen nobenemu dosedanjemu viru.
+
+**Meja finančnega dokaza.** Dokument ne vsebuje pozneje poročanih razponov glede deleža upravičencev,
+celotnega modela ali poznejše ocene po sprejetih amandmajih. Ocene so približne in zadevajo pokojninsko
+blagajno. Politične navedbe 570 mio EUR zato zahtevajo navedbo različice, postavk in obdobja; nova
+najdba sama ni razlog za njihovo splošno spremembo v »podprto«. Tehnična opozorila iz istega odziva
+so posebej v [`participants-objections.md`](participants-objections.md#strokovne-službe-zpiz-odziv-pred-sejo-7-maja).
 ## Česar nobena ocena ne zajame
 
 - prihranka države kot delodajalca pri kapici;
@@ -332,7 +361,7 @@ znesek, ki ga kampanji pripisujeta ZPIZ; dokument ZPIZ sam ni zajet. Razlik ne u
 | vprašanje | kdo ali kaj odgovori |
 | --- | --- |
 | Kako so predlagatelji izračunali 55,7 mio EUR za kapico? | predlagatelji; izračun ni v spisu |
-| Kakšni sta oceni ZPIZ in ZZZS, na kateri se sklicuje Fiskalni svet? | ZPIZ, ZZZS (odgovor Fiskalnemu svetu po ZFisP-1) |
+| Kakšna sta poznejša izračuna ZPIZ in ZZZS, na katera se sklicuje Fiskalni svet, ter kako se razlikujeta od odziva ZPIZ na prvotni predlog? | ZPIZ, ZZZS (odgovor Fiskalnemu svetu po ZFisP-1); primarni majski odziv je zdaj zajet, poznejši scenariji niso |
 | Kako je Ministrstvo za finance prišlo do statične ocene 848 mio EUR, ki jo navaja novica z dne 2. 11. 2026, in na kateri dokument IMF se opira navedba o 0,85 % BDP? | Ministrstvo za finance |
 | Zakaj osnutek proračunskega načrta za 2027 ne vsebuje učinkov ZIURS, in kako bi se projekcije spremenile, če bi bil zakon na referendumu potrjen? | Ministrstvo za finance |
 | Katere ukrepe bo vlada sprejela, da bi deloma nadomestila izpad ZIURS, kot je napovedala Komisiji? | Ministrstvo za finance |

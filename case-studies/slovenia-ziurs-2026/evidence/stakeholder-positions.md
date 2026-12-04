@@ -55,7 +55,7 @@ Eurostat (39.1 % against 40.7 % of GDP in 2025), as he says, though his own figu
 survey of the profession.
 
 Four further RTV articles requested by the owner on 4 December add 52 atomic records:
-15 supported, seven partly and 30 not addressed. Two other requested articles, on rents
+17 supported, nine partly and 26 not addressed after the primary-source follow-up. Two other requested articles, on rents
 and retirement, were already reviewed. New leads concern price-monitoring proposals and
 reported beneficiary counts; neither positive nor negative act-specific economic forecasts
 are treated as established outcomes. Repeated media attribution does not verify a primary estimate.
@@ -362,16 +362,33 @@ pri Strbanu ter v `zujf-precedent.md`. Zgodovinska trditev prvega je zdaj prever
 z zajeto serijo SURS. Zajemov in presoj ne podvajamo.
 
 Štirje novi celotni zajemi ostajajo zasebni. `commentary-claims.csv` dodaja 52 atomskih
-zapisov: 15 podprtih, sedem deloma, 30 ni obravnavano, nobenega v nasprotju. To ni ocena
+zapisov: 17 podprtih, devet deloma, 26 ni obravnavano po dopolnitvi s primarnimi viri, nobenega v nasprotju. To ni ocena
 verodostojnosti člankov ali govorcev; napovedi in podatki brez primarnega vira niso ovrženi.
 
 | vir | nova sled in presoja | kaj ostaja odprto |
 | --- | --- | --- |
 | `news-rtv-802222-jansa` (7 zapisov) | Janša izrecno prizna manj denarja državi; smer je skladna s fiskalnimi ocenami. Napoved poznejše večje blaginje, konkurenčnosti in denarja za javne storitve je ločena hipoteza. | Velikost in rok učinkov ter javnofinančno kritje; izvirna objava na Facebooku ni zajeta. Ne enačimo začetne razbremenitve z dokazanimi poznejšimi prihodki. |
-| `news-rtv-802225-cigler-kralj` (7 zapisov) | Poročani predlog začasnega prikaza prejšnje in nove cene ter spremljanja cen in količin po poreklu sta novi izvedbeni sledi. Pogojno nižje cene izboljšajo dostopnost; to ne dokazuje prenosa DDV. | Izvirno sporočilo ministrstva, pravni instrument, podatki in metoda vrednotenja. Primerjava dveh cen sama ne identificira vzročnega davčnega učinka. |
+| `news-rtv-802225-cigler-kralj` (7 zapisov) | Poročani predlog začasnega prikaza prejšnje in nove cene ter spremljanja cen in količin po poreklu sta novi izvedbeni sledi. Pogojno nižje cene izboljšajo dostopnost; to ne dokazuje prenosa DDV. | Izvirno sporočilo je zdaj zajeto (FOOD-MON-01–05); odprti so pravni instrument, podatki in metoda vrednotenja. Primerjava dveh cen sama ne identificira vzročnega davčnega učinka. |
 | `news-rtv-802236-delodajalci` (10 zapisov) | Podpora organizacij je že zajeta; pričakovanja razvojnega preboja ostajajo hipoteze. Cvar odpre zgodovino zahtev OZS in trditve o posledicah regresov. | Zgodovinske izdaje zahtev, konkretni primeri ogroženih podjetij in delovnih mest. Volilni pozivi, normativna stališča in osebni incident niso presojeni kot trditve o zakonu. |
-| `news-rtv-802196-konkurencnost` (28 zapisov) | Ločene so poročane točne glave SURS, sektorski deleži in ministrski podatki o osnovni oziroma celotni bruto plači. Ocene ZZZS so preverjene ob sliki že zajete tabele; ponovljena ocena ZPIZ ni neodvisna potrditev. Tajnikarjeva razlaga stroška delodajalca je ločena od statične neto plače in končne incidence. | Primarni odgovori SURS in ministrstva, model Razvojnik ter izračun ZPIZ. Izraz davek na kapital ne določi jasno davka na premoženje, dohodek ali posebnega vira zavarovanja. Pozitivne in negativne napovedi konkurenčnosti oziroma dostopa do storitev ostajajo nepreverjene. |
+| `news-rtv-802196-konkurencnost` (28 zapisov) | Ločene so poročane točne glave SURS, sektorski deleži in ministrski podatki o osnovni oziroma celotni bruto plači. Ocene ZZZS so preverjene ob sliki že zajete tabele; primarni odziv ZPIZ zdaj potrdi izvor kapične ocene za prvotni predlog, ne poznejših scenarijev. Tajnikarjeva razlaga stroška delodajalca je ločena od statične neto plače in končne incidence. | Primarni odgovori SURS in ministrstva ter poznejši izračun ZPIZ ostajajo odprti; model Razvojnik je zdaj zajet in rekonstruiran (razvojnik-cap-model.md). Izraz davek na kapital ne določi jasno davka na premoženje, dohodek ali posebnega vira zavarovanja. Pozitivne in negativne napovedi konkurenčnosti oziroma dostopa do storitev ostajajo nepreverjene. |
 
 Lokatorji, kratki navedki, vrsta in omejitve posamezne trditve so v registru. Arhivski seznam
 `rtv-archive-review.csv` zdaj povezuje vseh šest člankov z opravljenim pregledom. Ocene hipotez
 raziskave se niso spremenile.
+
+## Primarna zgodovinska sled OZS
+
+Zajeta publikacija OZS iz maja 2019 dopolni Cvarjevo zgodovinsko navedbo, ne nadomesti
+pregleda prvotnih izdaj zahtev.
+
+| zapis | vrsta | vir in lokator | kaj izkazuje | omejitev |
+| --- | --- | --- | --- | --- |
+| OZS-HIST-01 | verified fact | `ozs-demands-2019`, PDF str. 4, tiskana str. 6, I. Trg dela | OZS zahtevo polne pokojnine ob nadaljevanju dejavnosti označi z letom 2014. | Retrospektivna navedba izdajatelja; izvirna izdaja 2014 še ni zajeta. Slika strani preverjena. |
+| OZS-HIST-02 | verified fact | isti vir, PDF str. 13, tiskana str. 15, uvod | Letnice v oklepajih izrecno pomenijo leto, od katerega obstaja zahteva. | Razlaga lastne kronologije, ne neodvisna revizija zgodovine. Slika strani preverjena. |
+| OZS-HIST-03 | open question | isti vir, navedeni strani; `ozs-demands-index-20261204`, razdelki letnih zahtev | Začetek zahteve kapice leta 2012 in neprekinjena tridesetletna zbirka ostajata nepreverjena. | Letnica 2012 na tiskani str. 6 pripada regresnim zahtevkom, ne kapici. Sedanji indeks ne vsebuje celotne zgodnje serije. |
+| OZS-HIST-04 | verified fact | `ozs-demands-magazine-201905`, PDF str. 6, tiskana str. 4, uvod | Lastna revija OZS zbirke zahtev retrospektivno datira od leta 1991. | Podpira dolgo zgodovino, ne preveri vsake letne izdaje. Slika strani preverjena. |
+
+**English update.** OZS's own 2019 publication dates its full-pension demand to 2014 and
+explains its retrospective year labels. The original 2014 edition, first cap demand and
+complete thirty-year series remain uncaptured; this narrows rather than closes the historical gap.
+Its May 2019 magazine dates the series to 1991; the annual sequence remains unverified.

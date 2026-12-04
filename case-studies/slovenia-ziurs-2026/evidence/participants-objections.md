@@ -51,11 +51,13 @@ care, without details, and that the budget would be revised if the act stands; t
 the shortfall will be covered. Our own conclusion: lower contribution
 revenue makes the condition for postponing the co-payment under article 150 ZDOsk-1 harder to meet.
 
-All three measures the ZPIZ council opposed are in the act. No ZPIZ analysis and no IER
-calculation of the kind the council requested appears among the file's attachments; it may exist
-outside the file.
+All three measures the ZPIZ council opposed are in the act. A newly captured ten-page response by
+ZPIZ professional services, visibly signed on 6 May 2026, supplies original-bill estimates and technical
+objections before the council meeting. It is not the subsequent scenario analysis requested on 7 May.
+That later ZPIZ analysis and the requested IER calculation remain unlocated. The original response
+also predates amendments to the reduced contribution base and pensioners' long-term-care payments.
 
-Stanje: 1. 12. 2026, dopolnjeno 2. 12. 2026. Vse spodaj je v [zapisu preiskave](../model/participants-inquiry.json)
+Stanje: 1. 12. 2026, dopolnjeno 2. in 4. 12. 2026 (primarni odziv strokovnih služb ZPIZ). Prvotni pregled je v [zapisu preiskave](../model/participants-inquiry.json)
 (semantic-core, stroga slovenska politika); izrisan dokument je
 [`data/derived/participants-inquiry.md`](../data/derived/participants-inquiry.md). Viri:
 - mnenje ZZZS z dne 6. 5. 2026 (`dz-15x-81b0572696ad-1`, preglednica `-2`);
@@ -207,13 +209,46 @@ scenariji in pozval ministrstvo, da izračun pripravi Inštitut za ekonomska raz
 (`P-ZPIZ-ANALIZA`).
 
 V seznamu prilog spisa takega dokumenta ni (`P-NI-ANALIZE-V-SPISU`). To je izpeljano iz
-iskanja po naslovih in avtorjih, zato analiza lahko obstaja zunaj spisa (`Q-ANALIZA-ZPIZ`).
+iskanja po naslovih in avtorjih. Zdaj zajeti odziv strokovnih služb pred sejo je ločen dokument (spodaj), ne dokaz nastanka naknadno zahtevane scenarijske analize; ta lahko obstaja zunaj spisa (`Q-ANALIZA-ZPIZ`).
 
+## Strokovne službe ZPIZ: odziv pred sejo 7. maja
+
+Spodnji zapisi so naši povzetki vira `zpiz-council-20260507-bundle`, člana **2_7_0**
+(`2_7_0 Predlog Zakona o interventnih ukrepih za razvoj Slovenije - odziv ZPIZ-a SZ.docx.pdf`),
+SHA256 `5c88a4f7ed27647e68289e731911c0b87c4efb4491052aa70b2f824f604d7690`.
+Vseh deset strani je preverjenih ob slikah. Provenienca, razhajanje datuma v glavi in vidnega podpisnega
+časa ter finančni zapisi `ZPIZ-B01`–`B06` so v [`fiscal-estimates.md`](fiscal-estimates.md#primarni-odziv-zpiz-na-prvotni-predlog-zajet-4-12-2026).
+Avtor so strokovne službe, ne Svet zavoda; institucionalnih glasov ne združujemo. Vse pripombe zadevajo
+**prvotni predlog**. Ali so poznejši amandmaji posamezno težavo odpravili, je ločeno preverjanje; kjer je
+že znana sprememba, je omejitev navedena v tabeli.
+
+| zapis | vrsta | mesto v članu 2_7_0 | ugotovitev oziroma stališče in meja sklepa |
+| --- | --- | --- | --- |
+| `ZPIZ-B07` | pravna razlaga | str. 3, k 14. členu | ZPIZ opozarja na neusklajene zavarovalne osnove in bere kapico po ZPSV kot izključitev prispevka za DO. To se ujema z ZPS, razlikuje od ZZZS; izvajanje ni s tem razrešeno. |
+| `ZPIZ-B08` | strokovno mnenje | str. 3, možnosti a/b in prostovoljno zavarovanje | Predlaga vezavo na najvišjo osnovo samozaposlenih ali 10.000 EUR tam, kjer ni druge meje; opozarja na izgubo možnosti višjega prostovoljnega plačevanja. Ni trditev o enakem znižanju pokojnine vseh prizadetih. |
+| `ZPIZ-B09` | empirična ugotovitev | str. 4, odstavek o porazdelitvi osnov | ZPIZ poroča o približno 1,1 % zavarovancev nad pragom in njihovih povprečnih letnih osnovah 138.515,03 EUR (2022), 133.822,74 EUR (2023), 132.967,55 EUR (2024). To niso oktobrske plače zaposlenih SURS; leta, osnova in imenovalec se razlikujejo. Surovih podatkov ni. |
+| `ZPIZ-B10` | pravna razlaga | str. 4–5, k 15./16. členu | Zahteva jasnejši obseg delne pokojnine in presojo povezave z ugodnejšim vrednotenjem dobe ob odpravi izplačil 40/20 %. Ne dokazuje, da je vsaka težava ostala po amandmajih. |
+| `ZPIZ-B11` | strokovno mnenje | str. 5, k 18. členu | Predlaga ohranitev omejitev ob daljši neaktivnosti oziroma bolniški odsotnosti in neplačanih prispevkih določenih zavarovancev. Sled praga v sprejetem zakonu je ločeno obravnavana zgoraj. |
+| `ZPIZ-B12` | pravna razlaga | str. 5–6, k 19./20. členu | Opozarja na aktivne zavarovance, opredelitev pogojev in znižanj starosti, začetek izplačevanja ter uskladitev ponovnega vstopa pri predčasnih, družinskih in vdovskih pokojninah. Gre za pripombe na predlog, ne seznam potrjenih napak sprejetega zakona. |
+| `ZPIZ-B13` | pravna razlaga | str. 6–7, k 21. členu | Merilo letnega dohodka ne pove leta primerjave; predlaga povprečni mesečni dohodek preteklega leta. Sprejeto besedilo uporablja prihodek, zato pojmov ni dovoljeno izenačiti. |
+| `ZPIZ-B14` | pravna razlaga | str. 7, ZZVZZ 52(2) | Brez izrecnega odstopa ostaja zdravstvena najmanjša osnova 60 % povprečne plače, kljub širokemu besedilu novega 145.a člena. Opozorilo omejuje zanesljivost prispevnih simulacij, ni končno izvedbeno pravilo. |
+| `ZPIZ-B15` | pravna razlaga | str. 7, letna/mesečna plača | Izvirno formulacijo letne minimalne plače s preračunom na mesec označi za nejasno in predlaga preprost delež mesečno določene minimalne plače. To podpira sled zgodnje težave, ne razreši `Q-145A` po poznejši odstranitvi preračuna. |
+| `ZPIZ-B16` | pravna razlaga | str. 7, individualna osnova | Prvotni predlog razume kot znižanje spodnje meje, ob nadaljnji odmeri individualne osnove od dobička po drugih odstavkih 145. člena. Poznejši »največ« lahko to razlago spremeni. |
+| `ZPIZ-B17` | modelni rezultat | str. 7–8, kmetje z ožjim obsegom pravic | Primer za eno kategorijo: 71,59 EUR prispevka od osnove 461,85 EUR bi nadomestilo 103,36 EUR od 666,85 EUR. Druga navedena kategorija plačuje 136,95 EUR od 883,54 EUR. Poznejši »največ« je bil namenjen preprečitvi poslabšanja; povečanje ni dokaz učinka sprejetega zakona. |
+| `ZPIZ-B18` | pravna razlaga | str. 8, prostovoljno vključeni kmetje | Za zajem prostovoljno zavarovanih kmetov vidi potrebo po spremembi 149(1)/(3) ZPIZ-2. To je opozorilo o povezavi pravil, ne samostojna rešitev njihovega razmerja. |
+| `ZPIZ-B19` | hipoteza | str. 8–9, sistemski učinki | Opozarja na dolgoročni izpad, prilagajanje dohodkov pragu, premike v samozaposlitev in nižje pravice. Nobena vedenjska elastičnost ali osebni izračun pokojnine ni priložen. |
+| `ZPIZ-B20` | strokovno mnenje | str. 9, k 24. členu | Predlaga opredelitev pogojev, postopek ugotavljanja in obvestitev delavca. Poznejši postopek je posebej popisan v registru sprememb; predlog ni dokaz končnega besedila. |
+| `ZPIZ-B21` | pravna razlaga | str. 9–10, k 48./50. členu | Loči datum izplačila pri davčnem odtegljaju od zavarovalnega obdobja pri samostojnem obračunu in zahteva temu primeren začetek uporabe. Navedeni julijski datum pripada prvotnemu predlogu. |
+| `ZPIZ-B22` | pravna razlaga | str. 10, k 49. členu | Predlaga sklic na 100 % že uveljavljene pokojnine in opozarja na poznejšo odmero pri prejemnikih delne pokojnine. To je opozorilo o prehodu, ne potrjen individualni izid. |
+
+Sveženj vsebuje tudi izjave drugih avtorjev, časopisne prispevke in delovni zvezek prejemnikov za marec.
+Njihova prisotnost ne pomeni, da so stališča ZPIZ ali poznejša zahtevana analiza. Pregled tukaj zajema
+celotni odziv strokovnih služb, ne celotnega vsebinskega preverjanja vseh drugih prilog.
 ## Odprta vprašanja
 
 | | vprašanje | kdo lahko odgovori |
 | --- | --- | --- |
-| `Q-ANALIZA-ZPIZ` | Ali sta analiza ZPIZ in izračun IER nastala in kdaj? | ZPIZ, ministrstvo za delo, IER |
+| `Q-ANALIZA-ZPIZ` | Ali sta po sklepu 7. maja nastala zahtevana scenarijska analiza ZPIZ in izračun IER? Odziv strokovnih služb pred sejo je zdaj zajet. | ZPIZ, ministrstvo za delo, IER |
 | `Q-DOSK-KRITJE` | Kako je pokrit izpad pri dolgotrajni oskrbi? (Da je bil pred glasovanjem obravnavan, kaže sejni zapis.) | ministrstvo za finance, ZZZS |
 | `Q-PRAG-PRIMERJAVA` | Je prag po 115.a krajši od praga po 40.a in sta ureditvi za to primerjavo primerljivi, ker urejata različni izplačili? | ZPIZ ali ministrstvo za delo (pravna presoja) |
 

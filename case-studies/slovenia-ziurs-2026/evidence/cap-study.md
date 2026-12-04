@@ -51,6 +51,10 @@ the EU; its employer rate (16.6 %) is below their mean.
 
 This study was revised after an adversarial review (`reviews/2026-11-30-adversarial-review.md`),
 which found a classification bug and two overstated conclusions.
+The 4 December follow-up reconstructs Razvojnik's cap scenario and records a VAT-base
+inconsistency and unverified assumptions in `razvojnik-cap-model.md`; it does not validate
+forecasts of skilled-worker migration. ZPIZ's newly captured original-bill response also
+excludes long-term-care contributions from its reading of the cap, leaving the conflict with ZZZS open.
 
 Stanje: 30. 11. 2026, popravljeno po adversarialnem pregledu; dopolnjeno 2. in 3. 12. 2026. Vir porazdelitev: SURS (SiStat 0711359S
 in 0782584S, `surs-0711359s`, `surs-0782584s`). Izpeljava je naša:
@@ -318,6 +322,13 @@ zneska v PLN ne obravnavamo kot EUR in zakonskih večkratnikov ne dodajamo media
 Celotna zajema ostajata zasebna zaradi neurejenih pravic ponovne objave.
 
 ## Sklep o H4
+
+Dopolnitev 4. 12.: zajeta in neodvisno rekonstruirana Razvojnikova ocena je v
+[`razvojnik-cap-model.md`](razvojnik-cap-model.md). Razlikuje modelske upravičence za prihodnje
+leto od opaženih zaposlenih, neposredni izpad od povratnega DDV ter identificira neskladje
+davčne osnove v DDV-modulu. To ne nadomesti harmonizirane primerjave zgoraj ali potrdi
+napovedi selitev kadrov. Primarni odziv ZPIZ (`participants-objections.md`, ZPIZ-B07) prav
+tako izključuje DO iz dosega kapice po ZPSV; konflikt z razlago ZZZS ostaja odprt.
 
 Lastni analitični sklep: podatki podpirajo H4 za tipičnega inženirja in razvijalca, ki je krepko
 pod pragom. Ne podpirajo pa trditve o tem, kdo je večina upravičencev, ker števil po poklicih ni.
