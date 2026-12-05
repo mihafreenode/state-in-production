@@ -177,6 +177,8 @@ svojega pristopa, ki se razlikuje od sodiščevega ([Ustavno sodišče](../evide
   spremembah in spremljanje učinkov so prenosljivi. Država pa ni program: zakona ni mogoče preizkusiti
   na delu ljudi in razveljavitev ne povrne prenehanih zaposlitev.
 
+Primarna preverba Eurostata kaže hkrati zaostanek digitalnih veščin in nizko skupno hudo prikrajšanost, ob šibkejši relativni sliki starejših. OECD opozori, da povezave zaupanja in zaznav upravljanja niso vzročni dokaz. Davčna predvidljivost tudi po U-I-158/24 ne pomeni nespremenljivosti pravil. Te ugotovitve dopolnjujejo merila presoje; ne merijo učinka ZIURS ([primarne preverbe](../evidence/digital-deprivation-primary.md), [zaupanje](../evidence/trust-primary-check.md), [davčni prehodi](../evidence/tax-alternatives-constitutional.md)).
+
 ## Česa ne vemo
 
 Ne vemo, koliko ljudi v posameznem poklicu bi kapica dejansko zajela, kako bi se odzvali podjetja in

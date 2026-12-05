@@ -1,5 +1,23 @@
 # ZZZS: sprejeti proračunski okvir in še odprto kritje izpada
 
+## Dopolnitev: napovedani zamik plačil ob koncu 2026
+
+Primarna vira ZZZS z dne 11. 11. 2026: **L** = `zzzs-liquidity-2026-release` (sha256 `e1512ef072ef820de9dd84c4e731175bdd2f56b6078d4a5fcb6f9045aa1a8cea`), **N** = `zzzs-payment-dynamics-2026-notice` (`d8544f6c7433f257bf225714168be361788be71ea4dab9f64ad089e096213550`). Celotni telesi HTML prebrani; izvirnika ostaneta lokalna. Namen je ločiti obstoječo likvidnostno težavo, obseg obveznosti in prihodnji učinek ZIURS.
+
+| ID | Vrsta | Lokator | Ugotovitev | Meja |
+|---|---|---|---|---|
+| ZLI01 | verified fact | L, uvodni odstavek pod datumom | ZZZS poroča o soglasju upravnega odbora k začasni prilagoditvi dinamike zapadlih plačil. | Dokaz objavljenega sklepa/napovedi, ne poznejše realizacije plačil. |
+| ZLI02 | verified fact | L, uvodni odstavek, zadnja poved | Obvestilo izrecno omeji zadržane obveznosti na OZZ; za OZDO navaja odsotnost likvidnostnih težav. | Stanje po navedbi ZZZS na datum objave, ne trajna vzdržnost OZDO. |
+| ZLI03 | empirical finding | L, odstavek o stanju 30. 9. 2026 | ZZZS navaja primanjkljaj OZZ 153.819.314 EUR in dolg EZR 156 mio EUR. | Saldo prihodkov/odhodkov in stanje dolga sta različni količini; prvi se sklada z ZEX, drugi ni tu revidiran. |
+| ZLI04 | model result | L, odstavek o aktualni finančni projekciji | Predvideni skupni zamik v 2027 je do 185 mio EUR; približno 85 % se nanaša na izvajalce zdravstvenih storitev. | Projekcija zgornjega obsega, ne dodatni strošek ZIURS ali že realiziran zamik. |
+| ZLI05 | verified fact | N, drugi in tretji odstavek telesa | Napovedan začetek prilagoditve je predvidoma 21. decembra; zadržane zapadle obveznosti naj bi se poravnavale po starosti do 30. decembra, preostanek v začetku januarja z novim likvidnostnim posojilom EZR. | Napoved prihodnjih dejanj; ne dokaz, da so bila izvedena. |
+| ZLI06 | verified fact | L, Akontacije izvajalcem zdravstvenih storitev | Posebej obravnavane akontacije za 21. in 31. december skupaj znašajo 145 mio EUR; tretji del naj bi bil zamaknjen v celoti, drugi delno ali v celoti. | Znesek akontacij ni dodatnih 145 mio poleg projekcije 185 mio. |
+| ZLI07 | verified fact | L, Začasna prilagoditev dinamike plačevanja; N, pred zaključkom | ZZZS poudarja, da ne spreminja obsega pogodbenih obveznosti, temveč datum plačila. | Zamik lahko vpliva na partnerje; tu ni merjen učinek na opravljene storitve. |
+| ZLI08 | verified fact | L, Likvidnostne težave so posledica sistemskih finančnih pritiskov | ZZZS poroča o znižanju proračunskega transferja s 520 na 420 mio EUR po oktobrskem rebalansu in drugih sistemskih pritiskih. | Pripis pojasnil ZZZS, ne neodvisna razčlenitev vzrokov ali pregled vseh postavk rebalansa. |
+| ZLI09 | own analytical conclusion | ZLI01–08 in čas uporabe ZIURS | Pri primerjavi scenarijev je treba ločiti obstoječe pritiske OZZ od dodatnega učinka ZIURS. Zamik plačila ne odpravi obveznosti. | Ni dovoljeno vseh težav pripisati ZIURS ali teh obveznosti samodejno pokriti iz OZDO. |
+
+**English update.** ZZZS's November release projects payment deferrals of up to EUR 185 million, explicitly limited to health insurance rather than long-term-care insurance. Its operational notice changes payment timing, not contractual amounts. These are announcements, not observed December/January execution, and identify baseline pressures distinct from ZIURS effects.
+
 **Stanje: 5. 12. 2026.** Nadaljevanje vprašanja `Q-DOSK-KRITJE` v
 [`participants-objections.md`](participants-objections.md). Namen je ločiti
 sprejeti zakon o izvrševanju proračunov od finančnega načrta ZZZS in od dokaza,

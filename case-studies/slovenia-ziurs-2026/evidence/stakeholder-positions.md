@@ -91,6 +91,9 @@ povzema z lastnimi besedami in kratkimi navedki.
 **Podpora.**
 - **Slovenski tehnološki forum** podpira kapico kot »korak v pravo smer« in pričakuje nadaljnjo
   razbremenitev plač.
+  Izvirna novembrska izjava dodatno zahteva širšo razbremenitev, poenostavitve in nadomestne prihodke;
+  podpora smeri ni potrditev zadostnosti paketa. Njegova anketa in navedbe o uporabi drugih olajšav
+  imajo izrecne podatkovne omejitve ([STF01–08](stf-tax-alternatives.md)).
 - **Interesna skupina delodajalcev Državnega sveta** podpira zakon v celoti
   (`ds-2026-25izr-stalisce-isdelodajalcev`).
 - **Zdravniške organizacije** podpirajo odpravo delov ZZDej-N in daljša prehodna obdobja. Koordinacija

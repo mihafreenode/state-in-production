@@ -649,6 +649,14 @@ Predlog, ki izhaja iz te študije, je politično nevtralen in velja za vse vlade
    fiskalno presojo (9. in 14. poglavje).
 10. **Kakšna merila za vse vlade?** Okvir iz 14. poglavja, uporabljen simetrično.
 
+### Dodatna primarna preverba razvojnih meril in prehodov (5. december)
+
+Eurostat potrdi zastoj osnovnih digitalnih veščin, vendar popravi objavljeni rang Slovenije na 25. mesto. Hkrati potrdi nizko skupno hudo materialno prikrajšanost in šibkejšo relativno sliko starejših. To sta različni razvojni razsežnosti; niti ena ne meri učinka ZIURS. Kazalnik prikrajšanosti zahteva pomanjkanje vsaj sedmih postavk in ne pomeni, da vsi drugi zmorejo vse osnovne potrebe ([DDP01–09](../evidence/digital-deprivation-primary.md)).
+
+U-I-158/24 in pritrdilno mnenje ločita dopustnost davčne spremembe od njenih administrativnih bremen. OECD-jeva primerjava normiranih režimov zahteva prehode in evalvacijo, ne dokazuje učinkovitosti konkretnega režima. STF podpira razbremenitev, a tudi širši paket in nadomestno financiranje. Ciljna rezidentska spodbuda je relevantna alternativa, vendar nizke posredno poročane uporabe ni mogoče razložiti brez izvirnih podatkov in primerjalne populacije ([TAXC/OECDPT](../evidence/tax-alternatives-constitutional.md), [STF](../evidence/stf-tax-alternatives.md)).
+
+ZZZS-jeva napoved zamika plačil se nanaša na OZZ in obstoječe pritiske, ne na že nastali strošek ZIURS. Ohranjene obveznosti bodo zahtevale plačilo pozneje. OECD-jeva anketa zaupanja pred zakonom opisuje težave, vendar sama opozori na nevzročnost povezav. Lastni sklep: skrb za prehod in spremljanje ostane utemeljena, univerzalno poslabšanje ali dokaz vzročnega učinka zakona pa iz teh virov ne sledi ([ZLI](../evidence/zzzs-budget-followup.md), [TRP](../evidence/trust-primary-check.md)).
+
 ## 16. Omejitve in kritični pregled
 
 Neodvisni adversarialni pregled je našel tri resne napake. Vse so popravljene in zapisane z

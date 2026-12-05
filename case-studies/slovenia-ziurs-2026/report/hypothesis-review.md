@@ -72,6 +72,8 @@ preboja ni, je odvisno od merila za »preboj«, ki ga nismo določili; dokazov o
 
 **Dopolnitev 5. decembra (H1/H2).** Lastni sklep: stanovanjske potrebe podpirajo možnost, da je stanovanjska dostopnost pomembno dopolnilo davčnim ukrepom. Občinske ocene so heterogene, načrtovani projekti niso dokončanja in registrska nenaseljenost ni takoj uporabna ponudba. To ne izmeri učinka ZIURS ali dokaže nekoherentnosti paketa ([stanovanjske potrebe](../evidence/housing-needs-primary.md), [stanovanjski primarni viri](../evidence/oecd-housing-primary.md)).
 
+**Nadaljnja primarna preverba (H1/H9).** Eurostat potrdi zastoj osnovnih digitalnih veščin in hkrati nizko skupno hudo materialno prikrajšanost. Rang veščin za 2025 je 25., ne 26.; relativni socialni položaj starejših je šibkejši od skupnega. Lastni sklep: razvojna presoja mora obravnavati veščine in ohranjanje dobrih socialnih izidov; nobena serija ne identificira učinka ZIURS ([DDP01–09](../evidence/digital-deprivation-primary.md)).
+
 ## H2: posamezni ukrepi imajo lahko koristi, kombinacija pa ni koherentna razvojna strategija
 
 **Za.**
@@ -159,6 +161,8 @@ Potrditev je skoraj aritmetična in ne preizkusi cilja predlagateljev, ki meri p
 porazdelitve; o tem cilju brez števil upravičencev ni mogoče odločiti.
 
 **Dopolnitev 5. decembra (nasprotna evidenca H4).** Preverjeni pogojni izračun najvišje dohodninske stopnje potrdi, da je lahko mejna obremenitev dela visoka; podatki FURS potrjujejo koncentracijo dohodnine pri višjih dohodkih. To krepi razlog za preizkus razbremenitve, ne dokazuje pa sestave upravičencev kapice, odziva selitev ali samofinanciranja. Dohodninski razredi niso poklici ali premoženjske skupine ([LP01–06](../evidence/linkedin-primary-calculations.md), [IT01–12](../evidence/income-tax-primary.md)).
+
+**Nadaljnja primarna preverba (H4).** U-I-158/24 potrdi ustavno dopustnost presojane ciljne olajšave za nove rezidente, ne njene gospodarske učinkovitosti. STF podpira smer omejevanja prispevkov, a zahteva širše reforme in nadomestne vire. Njegova anketa ne zapre poklicne sestave; navedbe o nizki uporabi drugih spodbud ostanejo posredno poročane brez izvirnih odgovorov FURS. To razširi nabor primerjav, ne dokaže superiornosti alternative ([TAXC01–13](../evidence/tax-alternatives-constitutional.md), [STF01–08](../evidence/stf-tax-alternatives.md)).
 
 ## H5: zakon je po strukturi bolj podoben političnemu programu kot zaključeni sistemski reformi
 
@@ -276,6 +280,8 @@ spremljanje. Analogija s testiranjem in umikom ima omejeno veljavo.
 
 **Dopolnitev 5. decembra (H6/H7).** Junijska U-I-79/25 potrdi ustavnost namenske uporabe koncesijskih presežkov, vendar 37. točka dopušča tudi druge utemeljene ureditve: iz odločbe ne sledi avtomatična protiustavnost ali nujnost razveljavitve. Zahteva spremljanja iz 35. točke je pravna opora spremljanju, ne predpisan evalvacijski protokol. Pridobljena računovodska pravila omogočajo preverjanje razmejevanja, ne razkrivajo dejanskih marž ali reinvestiranja izvajalcev ([odločba](../evidence/healthcare-surplus-judgment.md), [računovodstvo](../evidence/healthcare-accounting-primary.md)).
 
+**Nadaljnja primarna preverba (H7).** OECD-jeva primerjava normiranih režimov podpira enostavnost, premišljene prehode in spremljanje uporabe, vendar izrecno ne meri dejanske učinkovitosti. Starmanovo pritrdilno mnenje poudarja administrativna bremena; večina dopušča utemeljeno spremembo režima zaradi javnega interesa. To podpira skrbno uvajanje, ne zahteve po nespremenljivosti ([TAXC/OECDPT](../evidence/tax-alternatives-constitutional.md)).
+
 ## H8: toleriranje obsežne omnibusne interventne zakonodaje lahko ustvari neželene precedense
 
 **Za.** UMAR ugotavlja, da se minimalni standardi sodelovanja javnosti pogosto ne spoštujejo
@@ -336,6 +342,8 @@ odločijo pa o njej.
 
 **Dopolnitev 5. decembra (H9).** Izvrševanje OZDO v januarju–septembru kaže presežek 194,63 mio EUR, letni načrt pa primanjkljaj 59,67 mio EUR. Vmesni presežek podpira možnost začasnega blažilnika, ni dokaz prosto razpoložljivega denarja ali trajnega kritja. OZZ je ločena blagajna; njenega salda ne pobotamo samodejno z OZDO. Sprejeti ZIPRS2728 predvideva do 380 mio EUR za določene zdravstvene stroške v 2027, ne izrecnega nadomestila izpada DO zaradi ZIURS. Potrebni ostajajo sprejeti finančni načrt, soglasje, obveznosti in konkreten vir kritja. Iz odsotnosti trajnega vira v ZIURS ne sledi, da financiranja nikjer ni ([ZBF/ZEX](../evidence/zzzs-budget-followup.md)).
 
+**Nadaljnja primarna preverba (H9).** ZZZS je novembra napovedal do 185 mio EUR zamaknjenih plačil OZZ v 2027, ob izrecni navedbi, da OZDO takrat nima likvidnostnih težav. Akontacije v višini 145 mio EUR so del te zgodbe, ne dodaten izpad. Gre za napoved časa plačila ob nespremenjenih pogodbenih obveznostih; realizacija še ni opazovana. Obstoječih pritiskov ne pripišemo ZIURS, odsotnosti sedanjih težav OZDO pa ne enačimo s trajnim kritjem ([ZLI01–09](../evidence/zzzs-budget-followup.md)).
+
 ## H10: stabilnost institucij, predvidljivost in kakovost upravljanja sprememb so samostojni razvojni dejavniki
 
 **Za.** UMAR ugotavlja, da se institucionalna konkurenčnost slabša in da podjetja kot ključno
@@ -351,6 +359,8 @@ ki jih predlaga izvršilna oblast ([`international-assessments.md`](../evidence/
 **Negotovost.** Lastni sklep: podprto kot strokovna ocena; vzročnost ni dokazana.
 
 **Dopolnitev 5. decembra (H10).** IMD potrdi slabo relativno uvrstitev in anketni rang privlačnosti tujih visoko usposobljenih kadrov; to ni tok migracij. AHK potrdi rast objavljenega deleža podjetij, ki razmišljajo o selitvi regionalnega sedeža ali dela dejavnosti. Prvotno poročilo 2025 vsebuje isto vprašanje, vendar ujemanje podjetij in imenovalci postavk ostanejo neznani. Obe anketi AHK (2025 in 2026) predhodita sprejetju ZIURS. Nasprotna evidenca: AHK 2025 med prednostmi navaja tudi na splošno stabilno okolje. Opisna potrditev težav zato ne spremeni H10 v vzročni dokaz ([IMD-10](../evidence/imd-primary-check.md), [AHK-08–11](../evidence/ahk-investment-primary.md)).
+
+**Nadaljnja primarna preverba (H10).** OECD-jeva anketa potrdi nizko zaupanje in poslabšanje pri lokalni oblasti; zaupanje vladi je stabilno, sodiščem pa nekoliko višje. Anketa je iz 2025, pred ZIURS. Avtorji izrecno zavrnejo avtomatično vzročno branje regresij. Razvojnikova močnejša razlaga o izključno slabem izvajanju zato ostane interpretacija. H10 je opisno in strokovno podprta, samostojni vzročni razvojni učinek ostaja nedokazan ([TRP01–07](../evidence/trust-primary-check.md)).
 
 ## Kaj manjka za trdnejše sklepe
 

@@ -120,3 +120,18 @@ problemov. Pin nespremenjen; pregled osebnih podatkov: 184 javnih virov, isti tr
 generični zakonski izrazi, ne osebni naslovi. Orodja in računske metode niso spremenjeni.
 
 Zaključna preverba te dopolnitve: relativne povezave v spremenjenih Markdown datotekah razrešene; diff brez napak; javni izolirani izvoz REUSE 3.3 uspešen, 1147/1147 datotek. Zasebni viri niso montirani v preverjevalnik.
+
+## Nadaljnji primarni viri: davčni prehodi, likvidnost in razvojna merila
+
+5. december: pregled v svežem kontekstu (isti ločeni pregledovalec, brez urejanja datotek) je pregledal TAXC/STF ter nato DDP/TRP/OECDPT in računsko skripto. Potrjenih številčnih napak ni našel; naslednje omejitve so vključene:
+
+- STF loči posredno navedene odgovore FURS od ministrskega registra; anketa ne vzpostavi reprezentativne poklicne sestave.
+- U-I-158/24 presoja izpodbijani režim, ne vseh poznejših sprememb ZPZR.
+- OECD trust pomeni visoko ali zmerno visoko zaupanje; nespremenjena vlada in rast zaupanja sodiščem ostaneta nasprotna evidenca.
+- Digitalne veščine imajo omejitev 16–74 let in so približek iz aktivnosti; ta opredelitev je naknadno pridobljena neposredno pri Eurostatu.
+- Izračunani rangi so lastni analitični sklepi, vsi selektorji eksplicitni; starejši imajo slabši relativni rang, vendar ostanejo pod povprečno prikrajšanostjo EU.
+- OECD opozarja tudi na preširoke posebne režime in spodbude za prehod v standardni sistem. Odsotnost številčne ocene ne ovrže kvalitativnega argumenta o administrativnih bremenih.
+
+Naknadni neposredni preverbi IKT in zgodovine SMSD ter dveh tabel Eurobarometra je opravil glavni raziskovalec, ne ločeni pregledovalec. Kategorije H1–H10 niso spremenjene. Izračun ponovljen z identičnimi bajti; 31 testov orodij uspešnih, pin nespremenjen.
+
+Zaključna preverba: 533 manifestnih vrstic, 525 prisotnih pravilnih datotek, ena stara zasebna odsotna, nič drugih hash-problemov. Pregled 193 javnih virov najde iste tri generične zakonske izraze, ne zasebnih naslovov. REUSE 3.3: 1162/1162; 169 relativnih povezav razrešenih. Avtorski diff je čist; izvirni HTML vsebuje izdajateljev whitespace, ki zaradi nespremenljivosti zajema ni popravljen.

@@ -222,3 +222,5 @@ iz današnjega odziva; hash ni zamenjan. Preverba najde 496 prisotnih pravilnih
 datotek in eno predhodno zasebno odsotno, brez drugih problemov.
 
 Dopolnitev 5. 12.: ahk-investment-survey-2025-pdf je HTML kljub končnici; pravilni PDF je ahk-investment-survey-2025-document. Razširjeni imd-wcy-slovenia-extended-2026 potrdi rang 3.2.23. Zajeta digitalna profila sta druga publikacija, ne nadomestilo WCY. Vseh šest novih zajemov ostane zasebnih po obstoječih pravilih AHK/IMD in zajetih pogojih. Manifest in odzivi niso popravljeni.
+
+Nadaljnja dopolnitev 5. 12.: TAXC/OECDPT/STF/ZLI/DDP/TRP dodajo ciljne primarne preverbe, 23 zajemov in štiri zgodovinske neuspešne poizvedbe. OECD Trust in Eurobarometer ostaneta zasebna zaradi omejitev celotnih zajemov; sodna besedila in Eurostatovi podatki/definicije so javni. Eurobarometer je originalna priloga z gostovanja EU NEIGHBOURS east; OECD HTML in IMF priročnik sta zavrnila prenos. Ministrski DOCX je zajet, vendar števila iz njegovega XML niso vizualno potrjena. Stari odsotni DS zajem ostane nespremenjen.
