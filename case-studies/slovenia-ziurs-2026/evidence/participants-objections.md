@@ -54,7 +54,7 @@ revenue makes the condition for postponing the co-payment under article 150 ZDOs
 All three measures the ZPIZ council opposed are in the act. A newly captured ten-page response by
 ZPIZ professional services, visibly signed on 6 May 2026, supplies original-bill estimates and technical
 objections before the council meeting. It is not the subsequent scenario analysis requested on 7 May.
-That later ZPIZ analysis and the requested IER calculation remain unlocated. The original response
+That later ZPIZ analysis and the requested IER calculation remain unlocated. The bundle also includes three DDPSV declarations dated 2019 and 2021, concerning dual status, PKP 7 dismissal and the earlier EUR 6,000 cap proposal. They establish historical expert arguments, not DDPSV assessment of either version of ZIURS or ZPIZ endorsement of those arguments. Their fiscal, employment and foreign-system claims are not treated as verified 2026 effects. The original response
 also predates amendments to the reduced contribution base and pensioners' long-term-care payments.
 
 Stanje: 1. 12. 2026, dopolnjeno 2. in 4. 12. 2026 (primarni odziv strokovnih služb ZPIZ). Prvotni pregled je v [zapisu preiskave](../model/participants-inquiry.json)
@@ -244,7 +244,60 @@ Avtor so strokovne službe, ne Svet zavoda; institucionalnih glasov ne združuje
 Sveženj vsebuje tudi izjave drugih avtorjev, časopisne prispevke in delovni zvezek prejemnikov za marec.
 Njihova prisotnost ne pomeni, da so stališča ZPIZ ali poznejša zahtevana analiza. Pregled tukaj zajema
 celotni odziv strokovnih služb, ne celotnega vsebinskega preverjanja vseh drugih prilog.
+## DDPSV: zgodovinske izjave v svežnju za sejo 2026
+
+**Obseg in provenienca (pregled 5. 12. 2026).** Trije člani vira `zpiz-council-20260507-bundle`
+so starejše izjave Društva za delovno pravo in socialno varnost (DDPSV). Niso odzivi na prvotni
+predlog ZIURS iz aprila 2026, še manj presoja sprejetega besedila z dne 11. maja. Njihova vključitev
+v sveženj tudi ni dokaz, da je ZPIZ prevzel vse argumente. Spodaj so kratki izvirni povzetki;
+izjave in izpeljane slike ostanejo zasebne. Pregledanih je vseh dvanajst strani, vključno z datumi,
+opombami in številkami. Strani pomenijo zaporedje strani PDF, tudi kjer tiskane številke ni.
+
+| oznaka člana | natančno ime v arhivu | datum in predmet (preverjeno ob sliki) | SHA256 |
+| --- | --- | --- | --- |
+| `2_4` | `2_4 izjava DDPSV-dvojni status.pdf` | 28. 5. 2019, str. 2; razprava o tedanjem dvojnem statusu | `641a30cfb75d76d2cf86c58d0aea1e72d0bcc5511ec60bcf39ee11676936cd38` |
+| `2_5` | `2_5 izjava DDPSV-odpoved pz ob izpolnjevanju pogojev za upokojitev.pdf` | 22. 3. 2021, str. 4; odpoved po ZIUPOPDVE oziroma PKP 7, predmet na str. 1 | `2111da1d229439e4adfd5a1914ec138153692ca1db7d71192909f3075592068b` |
+| `2_6` | `2_6 izjava-DDPSV_socialna kapica.pdf` | 23. 4. 2021, str. 6; predlog ZDeb z mejo 6.000 EUR bruto, predmet na str. 1 | `cd15e42a61b6095b0468f192b9c3fdb31e0d68536ec19ba78daf64e1ead349e6` |
+
+Vsak spodnji zapis se sklicuje na isti arhivski vir in člana iz zgornje tabele. Pripisani argumenti
+ne dobijo statusa pravnomočne presoje, vedenjske napovedi pa ne statusa izmerjenih učinkov. Sorodni
+argumenti ZPIZ so že popisani zgoraj; novi zapisi ohranjajo njihovega drugega avtorja in starejši kontekst.
+
+| zapis | vrsta | član in mesto | kaj izjava izkazuje in česa ne |
+| --- | --- | --- | --- |
+| `DDPSV-H01` | pravna razlaga | `2_4`, str. 1, odstavek o zavarovalnem tveganju | Društvo problematizira pravno naravo pokojnine ob nespremenjeni aktivnosti in dohodku: ali je nastalo tveganje izpada dohodka. To je razlaga socialnega zavarovanja iz 2019, ne ugotovitev nezakonitosti poznejše ureditve. |
+| `DDPSV-H02` | strokovno mnenje | `2_4`, str. 1, naslednji odstavek | Izplačilo aktivnemu zavarovancu obravnava kot ukrep zaposlovalne politike in predlaga proračunsko financiranje namesto bremena aktivnih zavarovancev. Gre za predlog razmejitve plačnika, ne veljavno pravilo ali ovrednoten izpad. |
+| `DDPSV-H03` | hipoteza | `2_4`, str. 1, zadnji odstavek | Dodaten pokojninski dohodek bi lahko starejšim omogočil nižjo ceno dela oziroma proizvodov in neenak konkurenčni položaj mladih. Izjava ne vsebuje podatkov ali ocene učinka; splošnega izrivanja mladih iz nje ne sklepamo. |
+| `DDPSV-H04` | pravna razlaga | `2_4`, str. 2, odstavek o lastninskem varstvu | Društvo loči varstvo socialne pravice kot premoženja od stroge ekvivalence med prispevki in pokojnino, ker prispevki krijejo več tveganj. Ne dokazuje, da je vsako razlikovanje med zavarovanci ustavno dopustno. |
+| `DDPSV-H05` | pravna razlaga | `2_4`, str. 2, odstavek o mednarodnih normah in primerjavi | Loči ponovno delo že upokojene osebe od spodbude zavarovancu, ki ostaja aktiven; po stališču društva mednarodne norme ne zagotavljajo pravice do obravnavanega dvojnega statusa. Primerjava ni sistematičen pregled tujih ureditev in ne pomeni prepovedi takega statusa. |
+| `DDPSV-H06` | strokovno mnenje | `2_5`, str. 2, prvi vsebinski odstavek | DDPSV kritizira trajno delovnopravno spremembo v interventnem protiepidemijskem zakonu brez potrebnega socialnega dialoga. To je zgodovinski očitek postopku PKP 7, ne dokaz postopkovnih dejstev pri ZIURS. |
+| `DDPSV-H07` | pravna razlaga | `2_5`, str. 2, Konvencija MOD in socialna listina | Odpovedi na pobudo delodajalca brez utemeljenega razloga nasprotuje na podlagi mednarodnih standardov. Poznejša odločba U-I-16/21 je posebej zajeta v `zujf-precedent.md`; to ni neodvisna odločitev sodišča in se ne prenese samodejno na prenehanje po samem zakonu. |
+| `DDPSV-H08` | pravna razlaga | `2_5`, str. 2–3, jasnost in veljavne določbe ZDR-1 | Opozarja na nejasen sklic na upokojitvene pogoje in konflikt z nespremenjenimi zahtevami po utemeljitvi odpovedi ter enaki obravnavi. Gre za presojo konkretnih določb PKP 7; enak konflikt pri ZIURS zahteva novo primerjavo. |
+| `DDPSV-H09` | strokovno mnenje | `2_5`, str. 3, spodbude za daljše delo | Društvo vidi napetost med odpovedjo ob izpolnitvi pogojev in pokojninskimi spodbudami za ostajanje v delu. To je opozorilo o skladnosti ciljev, ne ocena zaposlitvenih ali fiskalnih posledic. |
+| `DDPSV-H10` | pravna razlaga | `2_5`, str. 3, diskriminacija | Meni, da starostno razlikovanje ni ustrezno upravičeno in da je ukrep lahko neprimeren tudi za legitimne cilje zaposlovanja mladih ali javne mase plač. Ohranjen je pogojni pravni argument; ustavna presoja sprejetega 119.a ostaja odprta. |
+| `DDPSV-H11` | pravna razlaga | `2_6`, str. 1–2, postopek in matično delovno telo | Pri ZDeb opozarja, da združevanje sistemskih sprememb lahko obide vsebinsko pristojna telesa in socialne partnerje. Pripisani očitek ni dokaz, da se je to zgodilo pri ZIURS; predmeta in zakonodajna postopka sta različna. |
+| `DDPSV-H12` | pravna razlaga | `2_6`, str. 3, prvi odstavek | Iz ustavne obveznosti delovanja socialnega zavarovanja izvaja obveznost države nadomestiti izpad. To ni dokaz zakonske višine transferja, sprejetega kritja ali konkretnega proračunskega ukrepa za ZIURS. |
+| `DDPSV-H13` | hipoteza | `2_6`, str. 3, drugi odstavek | Ker davki niso namenski, opozarja, da sredstva morda ne bi bila nadomeščena, kar bi ogrozilo vzdržnost in dostopnost storitev. Pogojno tveganje ni izmerjen učinek ali dokaz nujnega zmanjšanja pravic. |
+| `DDPSV-H14` | strokovno mnenje | `2_6`, str. 3–4, prispevna in dajatvena stran | Zagovarja uskladitev omejitve prispevkov s pravicami po vejah zavarovanja. To je normativni predlog sistemske zasnove, ne dokaz, da ZIURS sam določa vse take omejitve; povezave s pravicami so ločeno preverjene v `cap-study.md`. |
+| `DDPSV-H15` | strokovno mnenje | `2_6`, str. 4, opomba 11 | Kot alternativo predlaga prerazporeditev pokojninskega prispevnega bremena med delavca in delodajalca ob enaki skupni stopnji. Ne vsebuje modela plačnega prilagajanja ali dokaza končne incidence; predlog ni uveden ukrep. |
+| `DDPSV-H16` | empirična ugotovitev | `2_6`, str. 5, primerjalni odstavek in opomba 12 | Društvo navaja različen obseg kapic po državah in vejah ter se opira na tedanji MISSOC. Njegovega seznama držav brez kapice, med njimi Francije in Švedske, ne prenašamo v 2026: sedanji zajeti pregled zazna omejitve po posameznih vejah oziroma vrsti dajatve (`cap-study.md`). Brez zgodovinske tabele ne presojamo pravilnosti seznama za 2021. |
+
+**Lasten analitični sklep.** Gradiva dokumentirajo starejšo argumentacijo o solidarnosti, plačniku,
+razmerju prispevkov in pravic ter skladnosti trajnih sprememb z interventnim zakonodajanjem. Ne dodajajo
+novih izračunov stroškov ZIURS. Podobnost argumentov ni dokaz vpliva na amandmaje. Tedanje stopnje,
+pragovi in opis prava niso nadomestilo za že zajeto primerjavo predloga in sprejetega zakona.
 ## Odprta vprašanja
+
+### Sled poznejše analize, 5. december
+
+| ID | Vrsta | Vir in lokator | Ugotovitev in meja |
+| --- | --- | --- | --- |
+| ZPIZ-FOLLOW-01 | verified fact | `zpiz-council-20260616-invitation`, Dnevni red, točke 1–5 | Objavljeni dnevni red naslednje seje vključuje potrditev zapisnika 4. seje in točko Razno; zahtevane scenarijske analize ne poimenuje. Ne dokazuje, da ni bila izdelana ali omenjena pod Razno. |
+| ZPIZ-FOLLOW-02 | open question | `zpiz-council-20260616-release`, celotno glavno besedilo; povezavi iz `zpiz-council-news-index-20261205` in `zpiz-council-news-index-june-20261205` | Sporočilo po seji ne priloži ali opiše zahtevane analize. To omejeno preverjanje ne zapre `Q-ANALIZA-ZPIZ`; odgovor lahko da ZPIZ z analizo, zapisnikom oziroma odgovorom Fiskalnemu svetu. |
+
+**English update.** The next council meeting's published agenda and release do not
+identify the requested scenario analysis. This bounded search does not establish that
+the analysis was never prepared or discussed.
 
 | | vprašanje | kdo lahko odgovori |
 | --- | --- | --- |

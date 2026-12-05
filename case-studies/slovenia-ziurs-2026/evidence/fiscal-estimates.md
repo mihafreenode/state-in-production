@@ -358,6 +358,12 @@ so posebej v [`participants-objections.md`](participants-objections.md#strokovne
 
 ## Odprto
 
+Marčevska preglednica prejemnikov v istem arhivu je zdaj pregledana posebej:
+[`zpiz-pension-recipients.md`](zpiz-pension-recipients.md). Uskladitev števila oseb
+ne reproducira letne ocene iz finančnega načrta in ne razširi njenega dosega na
+sprejeti zakon. **English update:** the March recipient workbook is checked separately;
+its snapshot cannot validate the annual estimate or the adopted-law scenarios.
+
 | vprašanje | kdo ali kaj odgovori |
 | --- | --- |
 | Kako so predlagatelji izračunali 55,7 mio EUR za kapico? | predlagatelji; izračun ni v spisu |
