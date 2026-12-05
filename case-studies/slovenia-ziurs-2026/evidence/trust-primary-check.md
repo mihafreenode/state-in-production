@@ -13,10 +13,10 @@ Namen: preprečiti, da bi korelacije postale dokaz H10 ali učinka ZIURS. **O** 
 | TRP03 | verified fact | O, PDF 167 / tisk 165, tabela vzorca | Slovenski vzorec šteje 2.021 oseb; Ipsos, spletno, 11. september–17. november 2025. | Pred sprejetjem ZIURS; ne sme se razlagati kot odziv nanj. |
 | TRP04 | verified fact | O, PDF 167 in 169 / tisk 165 in 167, Regression analysis | Regresija obravnava povezave zaznav upravljanja in zaupanja. Avtorji izrecno opozorijo, da statistična značilnost ne dokazuje vzročnosti in da je povezava verjetno vzajemna. | Neodvisni razvojni učinek institucij s tem ni identificiran. |
 | TRP05 | own analytical conclusion | R, uvod, Pravila so zapisana dobro, Kako smo računali?; TRP04 | Članek iz razlik in korelacij premočno izključi druge razlage ter loči dobra formalna pravila od slabega izvajanja. Lastna metodološka opomba pravilno prizna nevzročnost korelacije. | Razlika med trdimi in anketnimi kazalniki sama ni izolirana primerjava zakona in njegove izvedbe. |
-| TRP06 | open question | R, Viri / Kako smo računali? | Eurobarometrovo povprečje in lastni indeks ter Spearmanovi koeficienti še niso reproducirani iz vseh osnovnih opazovanj. | Neposredni strani nista ponudili berljivih tabel; naknadno pridobljena izvirna priloga prek EU NEIGHBOURS east omogoča ciljno preverbo spodaj. Celotni indeks in korelacije še niso reproducirani. |
+| TRP06 | open question | R, Viri / Kako smo računali? | Prvotna vrzel: Eurobarometrovo povprečje, lastni indeks in Spearmanovi koeficienti. EU del je zaprt s spodnjo ponovitvijo; preostali obseg ostane odprt. | Neposredni strani nista ponudili berljivih tabel; naknadno pridobljena izvirna priloga prek EU NEIGHBOURS east omogoča ciljno preverbo spodaj. Naknadno sta indeks in EU korelacijska primerjava reproducirana spodaj (TRP10–15); OECD primerjava in povprečja trdih/anketnih rangov IMD ostanejo nepreverjeni. |
 | TRP07 | own analytical conclusion | TRP01–05, H10 | Nov primarni vir okrepi opis institucionalnega nezaupanja in potrebo po spremljanju, hkrati omeji vzročno razlago. | Ocena H10 ostaja strokovno podprta, vzročno nedokazana; ne postane dokaz za ali proti glasovanju o ZIURS. |
 
-To je ciljna preverba tabele, vzorca in metodološke omejitve; ni pregled celotne publikacije, vseh enajstih rangov ali ločenih političnih skupin.
+OECD preverba je omejena na navedeno tabelo, vzorec in metodološko omejitev; ne zajame celotne publikacije, vseh enajstih rangov ali ločenih političnih skupin. Naknadna Eurobarometer/IMD preverba je opisana spodaj.
 
 ## Eurobarometer: pridobljena podatkovna priloga
 
@@ -26,3 +26,18 @@ Vir **E** = `eu-eurobarometer-105-annex-mirror`, Evropska komisija, *Standard Eu
 |---|---|---|---|---|
 | TRP08 | empirical finding | E, PDF 73 / tisk 71, QA6.3, SI/EU27 | K zaupanju pravosodju se nagiba 39 % v Sloveniji in 58 % v EU. | Potrjena navedba R; drugačno vprašanje od OECD, vrednosti se ne spajajo v trend. |
 | TRP09 | empirical finding | E, PDF 124 / tisk 122, QA12.1, SI/EU27 | Evropskemu parlamentu se nagiba zaupati 43 % v Sloveniji in 55 % v EU. | Potrjena navedba R; ne presoja vzrokov ali učinkovitosti institucije. |
+
+## Ponovitev indeksa in EU korelacij
+
+`node analysis/trust-index-check.mjs` (Node 24.19.0, Poppler 26.09.0-0) preveri hasha E in `imd-wcy-booklet-2026`, razčleni izvirni tabeli ter lokalno shrani `data/local/trust-index-check.json`. Indeks je neutežena sredina zaokroženih deležev QA6.1–14; primerjava EU je sredina objavljenih EU27 postavk, ne neutežena sredina držav. Za Spearmana se uporabijo povprečni rangi pri vezanih vrednostih. Vsi uporabljeni Eurobarometrovi tabelni listi so pregledani ob slikah: PDF 69–95 po lihih straneh ter 124, 126, 128, 130. IMD-jeva skupna lestvica je na pregledanih PDF/tiskanih straneh 66–67. Celotne izpeljane tabele ostanejo lokalne po pravilih virov.
+
+| ID | Vrsta | Lokator | Ugotovitev | Meja |
+|---|---|---|---|---|
+| TRP10 | own analytical conclusion | E, QA6.1–14; skripta, slovenia/eu/sloveniaRank | Sredini 47,9286 in 57,7143 ter 24. mesto SI od 27 reproducirajo zaokroženi indeks članka. | Lastni indeks, ne uradni kazalnik Eurobarometra ali meritev kakovosti izvajanja pravil. |
+| TRP11 | own analytical conclusion | E, QA6.1–14 in QA12.1–4; skripta, all18BelowEU | SI je pod objavljenim EU27 deležem pri vseh osemnajstih postavkah. | V indeksu je samo štirinajst postavk QA6; odsotnost intervalov preprečuje sklep o značilnosti vsake razlike. |
+| TRP12 | verified fact | IMD booklet, str. 67 | Belgija je na svetovni lestvici na 32. mestu. | Trditev članka, da Belgija ni vključena, je napačna. |
+| TRP13 | own analytical conclusion | IMD, str. 66–67; skripta, imd.missingEU/sloveniaEUrank | Med članicami EU manjka samo Malta; SI je 20. od 26 vključenih, ne 19. od 25. | Popravek imenovalca in relativnega ranga, ne sprememba svetovnega ranga SI. |
+| TRP14 | own analytical conclusion | E QA6.3/4/10 + IMD; skripta, imd.allAvailable | Spearman za 26 držav: pravosodje −0,848931, policija −0,848444, vlada −0,648307. | Opisna povezava s kompozitnim rangom; vzročnost, smer povezave in morebitno prekrivanje meril niso identificirani. |
+| TRP15 | own analytical conclusion | isti viri; skripta, imd.articleExclusion | Rekonstrukcija z izločitvijo Belgije ponovi vrednosti članka po zaokrožitvi: −0,85, −0,85 in −0,64. Vključitev Belgije ohrani močni povezavi in šibkejšo povezavo z vlado. | To ni dokaz dejanske avtorjeve implementacije. Napaka izbora ne odpravi opisnega vzorca; ne dokazuje pa močnejše teze o izključnem vzroku nezaupanja. |
+
+Kritična omejitev: indeks ni delež ljudi, ki na splošno zaupajo institucijam, temveč povprečje ločenih deležev. Negativni predznak korelacije izhaja iz tega, da nižji IMD rang pomeni boljšo uvrstitev. IMD vsebuje tudi anketne komponente, zato primerjava ni čista neodvisna meritev institucij proti gospodarskemu izidu. Skripta preveri tudi hash Eurostatovega vira imen držav; izrecni preslikavi Czechia/Slovakia v IMD poimenovanji sta objavljeni v kodi.

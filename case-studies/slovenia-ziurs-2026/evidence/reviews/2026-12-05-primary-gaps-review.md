@@ -135,3 +135,26 @@ Zaključna preverba te dopolnitve: relativne povezave v spremenjenih Markdown da
 Naknadni neposredni preverbi IKT in zgodovine SMSD ter dveh tabel Eurobarometra je opravil glavni raziskovalec, ne ločeni pregledovalec. Kategorije H1–H10 niso spremenjene. Izračun ponovljen z identičnimi bajti; 31 testov orodij uspešnih, pin nespremenjen.
 
 Zaključna preverba: 533 manifestnih vrstic, 525 prisotnih pravilnih datotek, ena stara zasebna odsotna, nič drugih hash-problemov. Pregled 193 javnih virov najde iste tri generične zakonske izraze, ne zasebnih naslovov. REUSE 3.3: 1162/1162; 169 relativnih povezav razrešenih. Avtorski diff je čist; izvirni HTML vsebuje izdajateljev whitespace, ki zaradi nespremenljivosti zajema ni popravljen.
+
+## Zaprtje indeksa zaupanja in ponovni pregled arhiva
+
+Razširjena preverba vseh osemnajstih Eurobarometrovih tabel in IMD lestvice zapre EU del TRP06. Šest zapisov TRP10–15 potrdi aritmetiko indeksa in razkrije napačno izločitev Belgije. Ločeni pregledovalec je preveril skripto in zahteval preverbo hasha vira imen držav ter izrecni varovali za popolnost povezovanja; vključeno. Rekonstrukcija brez Belgije ni dokaz avtorjeve dejanske implementacije. Povprečje deležev ni delež ljudi s splošnim zaupanjem, IMD pa vsebuje anketne komponente. Kategorija H10 ostaja enaka.
+
+| ID | Vrsta | Vir / lokator | Preverba | Meja |
+|---|---|---|---|---|
+| RAR-LATE01 | verified fact | `news-rtv-arhiv-20261205-later`, href povezave v referendumsko rubriko | Poznejši zajem prve arhivske strani vsebuje dvajset povezav na članke; vsi ID so že v manifestu. | Ni nova vsebinska preverba vseh člankov in ni dokaz odsotnosti sprememb telesa člankov. |
+| OZS-RETRY01 | open question | `ozs-demands-2014-original-unavailable` | Prvotni URL knjižice, najden v bibliografiji, vrne 404; vrzel izvirnika 2014 ostane. | Nova sled ni pridobljen dokument. Ciljno iskanje ni našlo izvirnih odgovorov FURS ali ločene analize ZPIZ. |
+
+Izračun ponovljen z identičnimi bajti. Preverba virov: 535 vrstic, 526 prisotnih pravilnih datotek, ena stara zasebna odsotna, nič drugih problemov. Javni viri se v tem koraku niso spremenili.
+
+Ponovitev RAR-LATE01 iz mape študije (Node 24.19.0, brez omrežja):
+
+```javascript
+const fs = require("node:fs");
+const html = fs.readFileSync("sources/local/news-rtv-arhiv-20261205-later.html", "utf8");
+const manifest = fs.readFileSync("sources/manifest.csv", "utf8");
+const ids = [...new Set([...html.matchAll(/href="[^"?#]*\/referendum-o-intervencijskem-zakonu\/[^"?#]*\/(\d{6})"/g)].map(m => m[1]))];
+console.log({ count: ids.length, missing: ids.filter(id => !manifest.includes("/" + id)) });
+```
+
+Končni javni izvoz REUSE 3.3: 1163/1163 datotek; povezave in avtorski diff brez napak.

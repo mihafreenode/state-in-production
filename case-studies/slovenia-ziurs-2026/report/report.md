@@ -657,6 +657,8 @@ U-I-158/24 in pritrdilno mnenje ločita dopustnost davčne spremembe od njenih a
 
 ZZZS-jeva napoved zamika plačil se nanaša na OZZ in obstoječe pritiske, ne na že nastali strošek ZIURS. Ohranjene obveznosti bodo zahtevale plačilo pozneje. OECD-jeva anketa zaupanja pred zakonom opisuje težave, vendar sama opozori na nevzročnost povezav. Lastni sklep: skrb za prehod in spremljanje ostane utemeljena, univerzalno poslabšanje ali dokaz vzročnega učinka zakona pa iz teh virov ne sledi ([ZLI](../evidence/zzzs-budget-followup.md), [TRP](../evidence/trust-primary-check.md)).
 
+Ponovitev Eurobarometrovega indeksa potrdi objavljeni sredini in relativni položaj. Pri povezavi z IMD je treba vključiti Belgijo: to popravi slovenski EU rang na 20. od 26, korelacije pa ostanejo podobne. Preverjena aritmetika ne spremeni korelacije v dokaz vzroka ([TRP10–15](../evidence/trust-primary-check.md)).
+
 ## 16. Omejitve in kritični pregled
 
 Neodvisni adversarialni pregled je našel tri resne napake. Vse so popravljene in zapisane z

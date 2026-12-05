@@ -362,6 +362,8 @@ ki jih predlaga izvršilna oblast ([`international-assessments.md`](../evidence/
 
 **Nadaljnja primarna preverba (H10).** OECD-jeva anketa potrdi nizko zaupanje in poslabšanje pri lokalni oblasti; zaupanje vladi je stabilno, sodiščem pa nekoliko višje. Anketa je iz 2025, pred ZIURS. Avtorji izrecno zavrnejo avtomatično vzročno branje regresij. Razvojnikova močnejša razlaga o izključno slabem izvajanju zato ostane interpretacija. H10 je opisno in strokovno podprta, samostojni vzročni razvojni učinek ostaja nedokazan ([TRP01–07](../evidence/trust-primary-check.md)).
 
+**Ponovitev indeksa (H10).** Razvojnikov indeks zaupanja in EU korelacije so zdaj reproducirani. Primarni IMD popravi izbor: Belgija je vključena, Slovenija je 20. od 26 članic, ne 19. od 25. Vključitev Belgije skoraj ne spremeni korelacij. To okrepi opisno podlago, ohrani pa omejitev vzročnosti ([TRP10–15](../evidence/trust-primary-check.md)).
+
 ## Kaj manjka za trdnejše sklepe
 
 - Celoten volilni program SDS in akcijski načrt skupne liste NSi, SLS in FOKUS 2026–2030 (H5): na straneh
