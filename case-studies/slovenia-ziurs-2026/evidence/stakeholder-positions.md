@@ -392,3 +392,43 @@ pregleda prvotnih izdaj zahtev.
 explains its retrospective year labels. The original 2014 edition, first cap demand and
 complete thirty-year series remain uncaptured; this narrows rather than closes the historical gap.
 Its May 2019 magazine dates the series to 1991; the annual sequence remains unverified.
+
+## Nadaljnji pregled arhiva MMC, 5. december
+
+Pregled naslovnice in prvih dveh strani arhiva (`news-rtv-arhiv-20261205`,
+`news-rtv-arhiv-20261205-page1`, `news-rtv-arhiv-20261205-page2`) je dosegel že
+popisane članke z 2. decembra. Zajetih je dvanajst prej nezajetih člankov in nova
+različica članka 802222. Članek 802043 je že imel ločen pregled; zdaj je povezan
+tudi v indeksu, brez podvojenih trditev. Pregled ne trdi, da so ponovno prebrane
+vse stare različice vseh člankov ali njihove video priloge.
+
+`commentary-claims.csv` dodaja 101 zapis (28 podprtih, 24 deloma, eden v nasprotju,
+48 ni obravnavano); skupaj ima 302 zapisa. Štetje, kratke dobesedne navedke in
+aritmetiko preveri `analysis/rtv-20261205-check.mjs`. Datum v ID pomeni zajem,
+ne prve objave: dvanajst novih člankov je iz obdobja 2.–4. decembra. Članek o
+molku 802202 je bil posodobljen 5. decembra ob 00:00:05; 802222 je dodal koalicijski
+razdelek 4. decembra ob 13:58:36. Starih sedem Janševih trditev ni ponovno štetih.
+
+| Članek | Obseg pregleda in meja |
+| --- | --- |
+| 802095, javno zdravstvo | Pravila dodatnega dela, odgovornega nosilca in presežkov; napovedi čakalnih dob ločene od dovoljenj. Za sodni odločbi, podatke o zahtevnosti obravnav leta 2023 ter kadrovske in tarifne podatke ostajajo primarne vrzeli. |
+| 802253, nevladne organizacije | Fiskalni scenarij in predvideni porazdelitveni učinki ločeni od političnih vrednotenj. |
+| 802256, sindikati | Posamezne napovedi nižjih subvencij oziroma storitev niso potrjene s splošno oceno prihodkovnega izpada. |
+| 802271, opozicija | Pravna odsotnost zagotovljenega prenosa davčnega znižanja v cene je ločena od trditve, da cene ne morejo pasti. |
+| 802222, nova različica | Koalicijske izjave in meja enoletne vezanosti na referendum; nespremenjeni uvod ostane v prejšnjem pregledu. |
+| 802178 in 802165 | Fiskalna nevtralnost, pogojni pokojninski primer, kapica in najemnine; izračun ni napoved osebnega izida. |
+| 802151 | Ponovljena navedba o odsotnosti vabljenih organizacij je v nasprotju s poročilom odbora; omejitev razprave ni njena splošna prepoved. |
+| 802051 | Napovedi posledic proračunskih rezov; imenovane primerljive proračunske postavke niso predložene. |
+| 802048 | Že izvedene spremembe računov dolgotrajne oskrbe so ločene od še neuveljavljenega ZIURS; ohranitev pravice ni dokaz enake dejanske storitve. |
+| 802002 | Kučanovo stališče je pripisano; izvirna objava na X in očitek napačnega sklepa nista neodvisno preverjena. |
+| 802202 in 802104 | Objavi o molku in predčasnem glasovanju sta preverjeni z zajetima obvestiloma DVK in obvestilom ministrstva; to ni izid referenduma. |
+
+**English update.** The 5 December archive check adds 101 records across twelve newly
+captured articles and one updated article. Publication dates remain distinct from capture
+dates. The unchanged Janša opening and the previously reviewed VAT article are not counted
+twice. Primary DVK and ministry notices support the early-voting and silence records.
+Legal permissions, conditional arithmetic, attributed plans and uncertain outcomes remain
+separate. No research-hypothesis verdict changes.
+
+Poskus izvirnega dokumenta OZS 2014 je 5. decembra vrnil HTTP 404
+(`ozs-demands-2014-unavailable`); to ni dokaz, da dokument drugje ne obstaja.

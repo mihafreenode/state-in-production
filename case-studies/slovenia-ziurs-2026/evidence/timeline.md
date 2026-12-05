@@ -292,7 +292,31 @@ Gibanja Svoboda, SD in Levice. Neposrednega uradnega akta, ki bi to povezal, nis
 zaporedju dokumentov. Ministri, ki so jo zastopali v DZ, so našteti v spremnem dopisu k mnenju
 (`dz-15x-59cf07104085-1`).
 
-## Odprto
+## Predčasno glasovanje: primarni podatki, pregled 5. decembra
+
+Vir številk je Državna volilna komisija (DVK), ne napoved izida referenduma.
+Lokatorji HTML spodaj štejejo odstavke glavnega besedila pod naslovom, brez datuma.
+Podatki o udeležbi ne povedo, kako so udeleženci glasovali; volilni imenik ima navedeni
+presečni datum in ni tu razglašen za končno ugotovljeno število upravičencev.
+
+| ID | Vrsta | Vir in lokator | Kaj dokazuje | Meja |
+| --- | --- | --- | --- | --- |
+| VOTE-EARLY-01 | empirical finding | `dvk-early-voting-day2-20261203`, odst. 1 | DVK po podatkih okrajnih komisij objavi 25.445 udeležencev drugega dne in 45.145 skupaj v prvih dveh dneh; 1,50 % in 2,66 %. | Predčasna udeležba, ne oddani glasovi za ali proti. |
+| VOTE-EARLY-02 | empirical finding | `dvk-early-voting-day3-20261204`, odst. 1 | Tretji dan 21.603 oziroma 1,27 %; skupaj 66.748 oziroma 3,93 %. | Objava 4. decembra; brez sklepanja o končni udeležbi. |
+| VOTE-EARLY-03 | empirical finding | isti vir, odst. 2 | Za oktober DVK navede po dnevih 21.277, 28.710 in 25.412; odstotki 1,25 %, 1,69 % in 1,49 %. | Ločena referenduma in obdobji, ne ista populacija dejanskih glasovalcev. |
+| VOTE-EARLY-04 | empirical finding | isti vir, odst. 3 | Za referendum o pomoči pri prostovoljnem končanju življenja navede 9.308, 13.125 in 13.297 udeležencev po dnevih. | Zgodovinska primerjava iz DVK; ne vzročna razlaga razlik. |
+| VOTE-EARLY-05 | verified fact | `dvk-early-voting-day2-20261203`, odst. 4–5; vir tretjega dne, odst. 4 | DVK napove redno glasovanje 6. decembra od 7. do 19. ure; navede 99 predčasnih, 2.985 rednih in 88 omnia volišč; tretja objava še 30 v tujini. | Organizacijsko obvestilo, ne dokaz dejanskega odprtja vseh volišč. |
+| VOTE-EARLY-06 | empirical finding | `dvk-early-voting-day3-20261204`, odst. 5 | DVK pripiše ministrstvu 1.697.623 upravičencev na dan 20. novembra: 1.581.258 s stalnim prebivališčem v Sloveniji in 116.365 v tujini. | Zajet primarni objavni kanal DVK; osnovni izvleček ministrstva ni zajet. |
+| VOTE-SILENCE-01 | verified fact | `gov-referendum-silence-20261204`, uvod in prvi odstavek po njem | Ministrstvo napove molk od polnoči med 4. in 5. decembrom do 6. decembra ob 19. uri. | Institucionalno obvestilo o režimu, ne odločba o posamezni kršitvi. |
+| VOTE-SILENCE-02 | legal interpretation | isti vir, razdelek Obravnava domnevnih kršitev volilnega molka | Ministrstvo pod kampanjo uvršča oglaševanje in propagando z namenom vplivanja na referendumsko odločitev; našteje medije, plakate, oglase, pozive in shode. | Pripisana razlaga; ni ugotovitev, da je vsaka omemba referenduma prepovedana. |
+
+**English update.** DVK's captured notices establish reported early turnout, including
+66,748 participants across three days (3.93%), and the dated electorate used in its
+notice. These are not referendum results or forecasts. The ministry's captured notice
+confirms the announced campaign-silence interval and its interpretation of campaign
+activity; it does not adjudicate individual conduct.
+
+## Odprta postopkovna vprašanja
 
 | vprašanje | kdo ali kaj odgovori |
 | --- | --- |
