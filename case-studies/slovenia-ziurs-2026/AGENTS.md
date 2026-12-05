@@ -65,7 +65,7 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
 
 ## Status (from 30 November 2026, last updated 5 December 2026)
 
-- 457 sources captured, plus three unavailable-source records (5 December 2026; 285 on 30 November) (127 at the first layer; 173 public): the complete National Assembly file (EPA 15-X), Official Gazette
+- 462 sources captured, plus three unavailable-source records (5 December 2026; 285 on 30 November) (127 at the first layer; 175 public): the complete National Assembly file (EPA 15-X), Official Gazette
   items (including the official consolidated ZPIZ-2 and ZPIZ-2O), the Constitutional Court decision, Fiscal Council analyses. `sources/README.md`
   lists what is still missing.
 - The adopted text is indexed article by article in `evidence/`. Its README lists five
@@ -443,3 +443,8 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   source and the expenditure-series denominator. Earlier Razvojnik simulator and
   household net-payer articles remain candidates. No full annual-archive or EU27
   payroll-formula validation claimed; December 6 outcomes remain future observations.
+
+
+- Further primary follow-up on 5 December: original U-I-79/25 decision of 18 June captured, with 24 detail records in evidence/healthcare-surplus-judgment.md. RTV802095 June holding now supported: current 101-row refresh totals 29 supported, 24 partly, one contradicted, 47 not addressed (earlier totals above are historical). Paragraph37 preserves other justified arrangements; no finding that repeal is automatically unconstitutional. Metadata summary conflates subjects; use dated operative text. Refresh us-u-i-106-26-20261205 is the existing July referendum decision, not a separate surplus judgment; capture-title correction recorded in the evidence.
+- Requested Delo Breznik/Panic article fully read from returned embedded article body: 25 commentary records, plus seven primary MVI records. 2025 figures2534/3611 are reported total/extrapolation, not a confidence interval. New2026 PDF table4098 conflicts with prose4362; both page images checked, clarification remains with MVI. No causal effect of ZIURS inferred. Original housing2025 survey, ZZZS access figures and precarity-definition allegation remain open; teacher-source identification is closed but latest total is unresolved.
+- Current corpus465 records/462 captures,175 public/287 private;461 present matching, one pre-existing private file absent, three unavailable records. Other primary leads above remain open; this is a bounded increment, not closure of the complete research agenda.

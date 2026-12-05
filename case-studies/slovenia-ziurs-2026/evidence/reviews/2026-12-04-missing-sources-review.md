@@ -151,6 +151,40 @@ odmere pokojnine in omejen obseg dohodninskih podatkov ostanejo izrecni. Ta preg
 državnih davčnih modelov, slikovnih grafov ali izvirnih statističnih serij; nova sprememba
 presoj zaradi njega ni potrebna.
 
+Pregled `healthcare-surplus-judgment.md` je primerjal izrek, točke 10–41 in označene dele
+ločenih mnenj z izvornim HTML junijske odločbe U-I-79/25. Obseg koncesijskih zdravstvenih
+storitev brez lekarniške dejavnosti, datum, razlikovanje delnih odločb ter omejitev točke 37
+so pravilno ohranjeni. Pričakovanja večine o vlaganjih in dostopnosti niso predstavljena kot
+izmerjeni izidi. Omejena potrditev RTV-jeve navedbe ne potrjuje ustavnosti ali protiustavnosti
+poznejše odprave omejitve.
+
+Pred vključitvijo je bila zahtevana vsebinska dopolnitev prikaza nasprotnih razlogov:
+Starmanovo odklonilno mnenje (pridružitev Kek), razdelka III in VI, posebej problematizira
+predvidljivost različne razlage dobička družbe in podjetnikovega dohodka ter predlaga predhodno
+vprašanje SEU. Izrecno dopušča isti izrek po drugačni evropskopravni poti. Tega ni dopustno
+skrčiti na Čeferinov ugovor o precedensu ali opisati kot dokaz dejansko nezakonitega izvajanja.
+Zaželen je tudi kratek pripis Šugman Stubbs, uvod in sklep: podpora izreku ob metodološkem
+nesoglasju in poudarek več možnih ustavno skladnih ureditev. To dopolnjuje, ne spreminja
+veljavnega izreka. Končni odziv in atomske dopolnitve sodijo v register odločbe.
+
+Dopolnitvi US79-J23–J24 sta dodali Starmanovo alternativno evropskopravno pot in pritrdilno
+mnenje Šugman Stubbs. Opozorilo glede predvidljivosti razlage v Starmanovem razdelku III
+ostaja dodatna omejitev pri uporabi večinske razlage konkretnih primerov, ne sprememba izreka.
+
+Pregled `delo-breznik-panic.md` je prebral izvirno polje članka v `__NEXT_DATA__` in primerjal
+slike MVI 2025, stran 12, ter MVI 2026, strani 10–11. Avtorjema je pravilno pripisano mnenje,
+ne stališče uredništva; vdelani drugi članki niso prevzeti kot njune trditve. Skeptične omembe
+nižjih cen niso preobrnjene v njuno obljubo znižanja. Vzročni zaključki o krizi in razkroju
+ostajajo napovedi, hrvaška primerjava pa ne dokazuje slovenskega cenovnega izida.
+
+Slike potrjujejo razliko med poročanim obsegom in ekstrapolacijo ter vključitev oseb brez
+ustrezne izobrazbe, ne le prostih delovnih mest. Tabela 2026 res navaja 4.098, naslednja stran
+pa 4.362 in povečanje za 751 glede na 3.611. Register pravilno ohranja to notranje neskladje
+kot odprto vprašanje za MVI; ni podlage za izbiro ene številke kot popravljene ocene.
+Različna odzivnost in zajem udeležencev ostajata zapisana. V pregledanih zapisih ni bil potreben
+materialen popravek. To je preverba navedenih odstavkov, metodologije in agregatov, ne celotnih
+ministrskih poročil, mikropodatkov ali vseh izvirnih virov komentarja.
+
 To je omejen agentski pregled pred vključitvijo; preglednica zgoraj dokumentira zahtevane
 popravke, njihovo končno besedilo in presoje pa vsebuje register. Ni pregled izvirnih govorov,
 oddaj ali celotne kampanje in ne spreminja ocen H1–H10.
