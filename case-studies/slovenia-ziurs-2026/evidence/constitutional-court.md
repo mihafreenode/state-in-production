@@ -219,3 +219,8 @@ pomeni za vprašanja naloge:
 | V kolikšnem obsegu bi zavrnitev ZIURS na referendumu vezala DZ po 25. členu ZRLI? | sodišče tega ni presojalo (64. točka); stroka je razdeljena, večinsko meni, da vezanost velja (Kaučič, 1. 12. 2026); odgovor bi dala šele poznejša presoja zakona, sprejetega po zavrnitvi |
 | Ali je 25. člen ZRLI skladen z ustavo po spremembi 90. člena leta 2013? | Kaučič meni, da ni; da je ustava leta 2013 vezanost črtala, je preverjeno; Ustavno sodišče skladnosti 25. člena ZRLI ni presojalo |
 | Kako je US obravnavalo združevanje vsebin v prejšnjih zadevah (U-I-371/22, U-I-109/24, U-I-106/25)? | odločbe, ki jih navaja ta odločba; zajem |
+
+
+## Dopolnitev: junijska presoja presežkov
+
+[Podrobni register U-I-79/25 z dne 18. junija 2026](healthcare-surplus-judgment.md) loči izrek, razloge in ločena mnenja ter popravi oceno junijske navedbe RTV. / The June judgment detail register separates the holding from policy effects and preserves the room for other justified arrangements.
