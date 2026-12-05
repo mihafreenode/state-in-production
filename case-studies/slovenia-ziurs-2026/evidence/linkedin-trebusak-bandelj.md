@@ -1,0 +1,51 @@
+# Trebušak / Bandelj: konkurenčnost in razvojna kapica
+
+**English abstract.** The requested LinkedIn article is directly referendum-related.
+It republishes Bandelj's arguments in an SBC context. Its fiscal-cost attribution is
+consistent with the existing Razvojnik scenario review; this does not validate revenue
+recovery, salary responses or migration effects. Comparative statistics need their
+original datasets and definitions. The author's disclosed institutional links are
+relevant provenance, not grounds to reject his claims.
+
+## Obseg in izvor
+
+Prebran je celoten članek Gregorja Trebušaka, objavljen 4. decembra 2026:
+[Vsi semaforji utripajo](https://www.linkedin.com/pulse/vsi-semaforji-utripajo-%C4%8De-tega-ne-bomo-spremenili-se-nam-trebusak-mve7f/).
+Vir `linkedin-trebusak-semaforji-20261205`, sha256
+`b7a7fd777e6f522939933dccd66bca10066410afaab5fac7865c1dd9a536fe3b`,
+je primarni dokaz objavljenih stališč, ne primarni statistični vir. Metapodatka
+`datePublished` in `dateModified` navajata 4. december; datum zajema je 5. december.
+Uvod umešča prispevek v SBC in Uspešno Slovenijo. Komentarji bralcev niso pregledani.
+Celotni HTML in pogoji uporabe ostanejo lokalni.
+
+Lokatorji spodaj štejejo vsebinske odstavke znotraj `article-content-blocks`,
+brez naslovov: P1 je uvod o SBC, P2 uvodni povzetek, P3 začne razpravo o referendumu,
+P13 je predstavitev sogovornika. Vsak zapis ima eno vrsto. Števila so pripisana
+trditvam v viru; ne predstavljajo novih preverjenih statističnih ugotovitev.
+
+| ID | Vrsta | Lokator v navedenem viru | Kaj izkazuje / meja in nadaljnje preverjanje |
+| --- | --- | --- | --- |
+| LI-B01 | odprto vprašanje | P2, povprečne plače | Približevanje treh držav zahteva primerljivo časovno vrsto, obdobje, bruto/neto in nominalno/PPS opredelitev. Članek jih ne določi; preveriti pri Eurostatu in nacionalnih statistikah. |
+| LI-B02 | odprto vprašanje | P2, zagonska podjetja | Delež 80 % nima navedene populacije, obdobja ali izvirne raziskave. Ločiti ustanovitev pravne osebe od selitve ekipe, dejavnosti in davčne osnove; izvor lahko pojasnita SBC oziroma govorec. |
+| LI-B03 | odprto vprašanje | P3, IMD | Navedeni rang 49/70 in padec za 11 mest od 2022 še nista preverjena proti izvirnim tabelam IMD. Sprememba ranga ob spremenjenem naboru držav sama ne meri absolutnega nazadovanja. |
+| LI-B04 | strokovno mnenje | P3–P4, pravna država | Sogovornik sodne postopke, birokracijo in davke obravnava kot ključne ovire. To ni razčlenitev vzročnih prispevkov k rangu; trajanje postopkov potrebuje kategorije in sodno statistiko. |
+| LI-B05 | odprto vprašanje | P5, Belektron | Izjava o tretjini zaposlenih na področju skladnosti ni neodvisno preverjen kadrovski podatek. Tudi potrjena bi opisovala konkretno regulirano dejavnost, ne vseh podjetij. |
+| LI-B06 | hipoteza | P5, umetna inteligenca | Predlog poenostavitve z AI nima ocene prihrankov ali preverjanja pravne odgovornosti. Ne enačiti možnosti avtomatizacije z odpravo obveznosti. |
+| LI-B07 | odprto vprašanje | P6, dodatni strošek dela | Primer 33 od dodatnih 100 opisuje mejno breme na strošek delodajalca, ne povprečne obdavčitve celotne plače. Za natančen račun določiti leto, prispevke, olajšave in najvišji dohodninski razred; svetovni rang zahteva primerljivo zbirko. |
+| LI-B08 | hipoteza | P7, zaposleni nad pragom | Podvojitev števila v dveh letih je izrecna Bandljeva napoved. Začetnih približno 12 tisoč ni v tem pregledu potrjenih. Ločiti nominalno rast plač, preoblikovanje prejemkov, migracije in novo dodano vrednost. |
+| LI-B09 | lastni analitični sklep | P7, dohodnina | Omemba 50 % ne določa povprečne obdavčitve celotne plače; besedilo govori o najvišjem razredu. Ne sklepati, da vsak upravičenec kapice vso plačo obdavči po tej stopnji. Pravna primerjava: `change-manifest.csv`, vrstica 14, ter že zajeti davčni model. |
+| LI-B10 | odprto vprašanje | P8, Avstrija in Švica | Razlika neto plač 20–50 % ob istem bruto potrebuje višino plače, gospodinjstvo, letne prejemke, lokalne davke in zavarovanja. Razvojnikova primerjava EU ne zajema Švice; ni potrditev celotne trditve. |
+| LI-B11 | strokovno mnenje | P9–P10, primerna obremenitev | Nižji prag kapice in najvišja zaželena obremenitev sta normativna predloga. Trditev o izgubi ob vsakem podjetju v tujini ne upošteva možnih domačih povezav; ni ocenjena neto bilanca. |
+| LI-B12 | lastni analitični sklep | P11, fiskalni izpad; `razvojnik-cap-model.md`, razdelek Število oseb in primerjava s Fiskalnim svetom | Pripis približno 160 milijonov Razvojniku je skladen z rekonstruiranim neposrednim modelskim izpadom 161,1 milijona pred povratnim DDV. Ne gre za izmerjeni izpad ali celoten strošek ZIURS; veljajo tam zapisane predpostavke in omejitve. |
+| LI-B13 | hipoteza | P11, zapolnitev vrzeli | Prihodnja povrnitev prihodkov je napoved brez prikazane dinamične identifikacije. Rekonstrukcija statičnega modela je ne potrdi. Potrebna je ločena ocena odzivov z negotovostjo in primerjalnim scenarijem. |
+| LI-B14 | odprto vprašanje | P11, državna poraba | Rast prek 60 % v šestih letih zahteva začetno/končno leto, sektor država ali proračun in nominalno/realno osnovo. Iz nominalne rasti brez te razčlenitve ne sledi neracionalnost; preveriti SURS/Eurostat/MF. |
+| LI-B15 | preverjeno dejstvo | P12 in P13, razkritja v članku | Članek razkrije lastniške povezave, navedbo zaposlenih nad pragom, soustanoviteljstvo Razvojnika in članstvo v upravnem odboru SBC. Potrjena je objava razkritij, ne neodvisna revizija premoženja ali zaposlenih. Interes ne odloči resničnosti vsebinskih trditev. |
+| LI-B16 | strokovno mnenje | P12, delo upokojencev | Podpora polni pokojnini ob delu je vrednostno stališče. Iz njega ne sledi fiskalna nevtralnost ali pravna presoja; stroški so ločeno obravnavani v `fiscal-estimates.md` in `zpiz-pension-recipients.md`. |
+
+## Nadaljevanje
+
+Prednost imajo izvirne tabele IMD, statistični izvor deleža zagonskih podjetij in
+primerljiva časovna vrsta javnih izdatkov. Te vrzeli ostajajo odprte; pregled članka
+ne pomeni njihove razrešitve. Za kapico se uporablja obstoječa reprodukcija,
+ne nova ocena, zgrajena iz navedb v intervjuju. Nobena presoja H1–H10 se s tem
+pregledom ne spremeni.
