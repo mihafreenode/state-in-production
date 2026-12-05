@@ -7,7 +7,7 @@ natančno to, kar je vrnil strežnik, in se ne urejajo.
 Captured primary sources. Each has a row in `manifest.csv`. Files under `files/` are the
 bytes the server returned and are never edited.
 
-**Stanje 5. 12. 2026.** 483 zapisov virov: 480 zajemov in tri neuspešna pridobivanja. Ta stran jih razvršča po tem, kako jih imenuje izdajatelj, in ne
+**Stanje 5. 12. 2026.** 500 zapisov virov: 497 zajemov in tri neuspešna pridobivanja. Ta stran jih razvršča po tem, kako jih imenuje izdajatelj, in ne
 povzema, kaj pravijo; to je v registru dokazov ([`../evidence/`](../evidence/)). (Prva različica te
 strani je opisovala stanje ob prvem zajemu, ko vsebina še ni bila prebrana; posodobljeno po neodvisnem
 pregledu Gemini, P2-6.)
@@ -15,7 +15,7 @@ pregledu Gemini, P2-6.)
 ## Javni in zasebni korpus
 
 V repozitoriju (`files/`) so samo viri, za katere je pravica do nadaljnje objave
-ugotovljena z razumno gotovostjo: 179 od 480 zajetih (5. 12. 2026). Preostalih 301 (med njimi stališča tretjih
+ugotovljena z razumno gotovostjo: 184 od 497 zajetih (5. 12. 2026). Preostalih 313 (med njimi stališča tretjih
 oseb v spisu DZ, gradiva in strani Državnega sveta, druge spletne strani, neuradna prečiščena besedila iz
 PISRS, Nomotehnične smernice, koalicijska pogodba, novinarska poročila, gradiva Ministrstva za finance in
 Banke Slovenije, dokumenti IMF, delovni dokument CESifo, analiza hrvaške Porezne uprave, gradiva strank in
@@ -208,3 +208,15 @@ pravilni dokument je ločeni `ahk-investment-survey-2026-pdf`. Izvorni zajemi
 in manifest se ne popravljajo. Stanovanjska anketa MSP, CReAM, IMD, AHK,
 MF/FURS in startup poročilo so zasebni; novi uradni predpisi ter Eurostatov
 pregled so javni. Pregled posameznih tabel ni pregled celotnih publikacij.
+
+Nadaljevanje 5. 12. zajema Eurostatove izdatke in izobrazbo, SPOT, izvrševanje
+obeh blagajn ZZZS, OECD WP 1810, ministrski predlog o dostopnosti zdravstva,
+Renerjevo predstavitev, objavo SURS o stanovanjih ter uradno pojasnilo INR.
+Različici DOCX in PDF ministrskega predloga nista datirani po stanju kazala:
+PDF podnožje določa 28. 10. 2026; nepreverjeni datum DOCX v manifestu je
+pojasnjen v ZAR13. OECD WP nima preverjene odprte licence in ostane zaseben.
+
+Ponovni poskus pridobitve starega zasebnega `ds-2026-izredna-25-veto` vrne
+drugačne bajte od manifestnega hasha. Starega zajema zato ni mogoče obnoviti
+iz današnjega odziva; hash ni zamenjan. Preverba najde 496 prisotnih pravilnih
+datotek in eno predhodno zasebno odsotno, brez drugih problemov.

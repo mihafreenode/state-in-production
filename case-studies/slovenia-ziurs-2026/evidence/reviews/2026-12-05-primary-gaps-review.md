@@ -47,3 +47,52 @@ of housing-deficit rates. Both fixes were inspected and the revised offline PDF 
 passed with the documented Poppler on PATH. AHK's alternative-destination question must remain separate
 from its relocation-consideration question. Both arithmetic scripts passed their checks;
 this does not establish publication rights or resolve the remaining source limitations.
+
+## Nadaljnji integracijski pregled
+
+To je pregled istega izvajalca po vključitvi dodatnih zapisov, **ne nov neodvisni
+pregled**. Nadaljnji sveži agentski pregled ni bil na voljo zaradi omejitve niti.
+Preverjene so bile meje naslednjih sklepov:
+
+- ZIPRS in devetmesečni presežek DO nista dokaz nadomestila izpada ZIURS;
+  ločeni blagajni se ne pobotata. Ponovljenih je šest bilančnih identitet.
+- Računovodski pravilnik ni dokaz dejanskih marž. Izvirna določba in novela
+  imata ločena časovna in institucionalna področja.
+- Ministrski predlog potrdi datirane številke ZZZS, a vključuje dodatne ambulante.
+  Ob sliki PDF 2 so preverjeni datum, števila, vključitev ambulant in starostni
+  obseg ginekologije. Metapodatek datuma DOCX je izrecno popravljen v ZAR13.
+- Število slovenskih startupov v bazi ni imenovalec vseh podjetij slovenskih
+  ustanoviteljev po svetu; deleža 80 % ni mogoče ne potrditi ne ovreči s to bazo.
+- Pogojni mejni neto ni povprečna davčna obremenitev. Nominalna rast izdatkov
+  ni dokaz neučinkovitosti; avtorjevo nenavedeno obdobje ni naknadno izmišljeno.
+- OECD PDF 23 je ponovno vizualno preverjen: časi so v slovenskem odstavku.
+  Popravljena sta starejši zapis in angleški povzetek. Leto in sodna populacija
+  nista ugotovljena. Renerjev PDF 10/13 je vizualno preverjen; račun ponovi
+  eksplicitne predpostavke, ne izvedljivosti ali neto proračunskega prihranka.
+- Eurostatova neposredna ponovitev pokaže napačno kodo v poročilu, hkrati pa
+  potrdi slovenske številke. Manjkajoča Malta prepreči popoln rang EU27.
+- Standardni rentni račun je označen kot izbrana konvencija; neuspešna ponovitev
+  ni dokaz o avtorjevi neznani formuli. Omejitev INR je vplačilna omejitev,
+  ne zgornja meja donosa ali vrednosti računa. Vsi trije konkretni scenariji
+  presežejo opisano skupno omejitev vplačil.
+
+Skupni testi orodij: 31 uspešnih. Pin nespremenjen. Preverba zajemov je brez
+hash-razlik pri prisotnih datotekah; ena prejšnja zasebna datoteka ostaja odsotna.
+Zasebne izpeljave niso vključene v javni izvoz za REUSE. Pregled osebnih podatkov
+pri javnih virih označi tri generične zakonske izraze o naslovu prebivališča,
+ne dejanskih zasebnih naslovov. Beli prostor v nespremenljivih HTML zajemih se
+ohrani; pregled razlik za izvirne datoteke raziskave je ločen.
+
+**English update.** The integration review preserves fund, population, temporal
+and modelling boundaries and corrects the earlier OECD attribution. Direct
+Eurostat replication confirms the Slovenian attainment values while identifying
+a dataset-code mismatch. The INR check distinguishes deposit limits from account
+values. This is a same-agent integration check, not an additional independent audit.
+
+Zaključna preverba javnega izvoza: REUSE 3.3 uspešno, 1147/1147 datotek z
+licenčnimi in avtorskimi oznakami, brez napak. To ni pravna odobritev vsebine.
+Končni manifest: 500 vrstic, 496 prisotnih pravilnih datotek, ena predhodna
+zasebna odsotna, tri zgodovinsko neuspešna pridobivanja. ZZZS, migracijski,
+Renerjev in dopolnilni scenarijski izhodi so ob ponovljenih zagonih bajtno enaki;
+prejšnji dve primarni PDF preverbi in LinkedIn račun sta prav tako ponovljena.
+Pregled razlik izvirnih raziskovalnih datotek in preverba pina sta uspešna.

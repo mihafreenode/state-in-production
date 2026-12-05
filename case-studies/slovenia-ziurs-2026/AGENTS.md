@@ -65,7 +65,7 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
 
 ## Status (from 30 November 2026, last updated 5 December 2026)
 
-- 462 sources captured, plus three unavailable-source records (5 December 2026; 285 on 30 November) (127 at the first layer; 175 public): the complete National Assembly file (EPA 15-X), Official Gazette
+- 497 sources captured, plus three unavailable-source records (5 December 2026; 285 on 30 November) (127 at the first layer; 184 public): the complete National Assembly file (EPA 15-X), Official Gazette
   items (including the official consolidated ZPIZ-2 and ZPIZ-2O), the Constitutional Court decision, Fiscal Council analyses. `sources/README.md`
   lists what is still missing.
 - The adopted text is indexed article by article in `evidence/`. Its README lists five
@@ -464,3 +464,37 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
  neuspešna pridobivanja. Preverba31 testov in pin uspešna. Še odprto: posamični
  IMD68, AHKprimerljivostlet, občinske metode, mikrodistribucije in vzroki;
  proračunski, računovodski in startup vir se pregledujejo v naslednjem koraku.
+
+- Nadaljevanje 5. decembra: proračunski, računovodski in startup pregled so končani
+  v omejenem obsegu svojih zapisov. Dodani so zzzs-budget-followup (tudi ločena
+  realizacija OZZ/OZDO), healthcare-accounting-primary, zzzs-access-recovery-primary,
+  startup-primary-scope, linkedin-primary-calculations in oecd-housing-primary.
+  Ministrski predlog zapre izvor in datum zdravniških številk, ne imenovalca ali
+  odsotnosti vsake oskrbe. U-I-79/25 računovodska pravila so pridobljena; dejanski
+  stroški in presežki posameznih izvajalcev ostajajo neizmerjeni.
+- Neposredni Eurostat ponovi slovensko izobrazbeno vrstico in odkrije napačno
+  navedbo kode v CReAM. Širša primerjava zajame 26 članic; Malta manjka.
+  OECD sodni časi so umeščeni v Slovenijo, ne mednarodno povprečje; leto in sodna
+  populacija ostajata neznana. SURS potrdi zgornjo mejo registrske nenaseljenosti,
+  Renerjev prvotni PDF pa izvor ocene in scenarija, ne aktivabilnosti fonda.
+- Izračuni preverijo pogojni mejni neto, nominalne izdatke, salde blagajn,
+  izobrazbene razlike in stanovanjski scenarij. Razvojnikova navedena dokončanja
+  in fond ne dajo 1,5 %; standardni rentni konvenciji ne ponovita objavljenih
+  naložbenih zneskov, vplačila pa presežejo opisano omejitev INR. To niso
+  nadomestne napovedi ali celovita validacija modelov.
+- Preostale ciljne vrzeli: ločena analiza scenarijev ZPIZ po zahtevi 7. maja;
+  sprejeti finančni načrt ZZZS 2027, soglasje in konkretno nadomestilo izpada;
+  delodajalska kohorta regresov; IMD vrstica 3.2.23; svetovni imenovalec startupov;
+  prvotni knjižici OZS 2012/2014; AHK primerljivost let in imenovalci postavk;
+  metode stanovanjskih ocen in mikropodatki; MVI notranji razkorak 2026;
+  pravna razrešitev Q-145A in prihodnja realizacija. Iskanje po objavah in
+  dostopnih indeksih teh vrzeli ni zaprlo; ponavljanje istih iskanj ni dokaz.
+  Za številčne notranje razlike so potrebni izvorni podatki ali pojasnila
+  izdajateljev, ne odločitev lastnika. Nihče ni bil kontaktiran.
+- Širši letni arhiv Razvojnika, celotne državne formule EU27 in vsebinsko poslušanje
+  šestih kampanjskih videov niso potrjeni kot opravljeni; niso podlaga novih sklepov.
+  Referendumski izid 6. decembra je še prihodnja informacija. Končni raziskovalni
+  izdelki ostajajo delovno gradivo, pripravljeno za nadaljnjo neodvisno presojo.
+- Trenutni korpus: 500 zapisov, 497 zajemov, 184 javnih in 313 zasebnih;
+  496 prisotnih hash-preverjenih datotek, ena stara zasebna odsotna, tri zgodovinsko
+  neuspešna pridobivanja. Stari DS URL vrne spremenjeno vsebino; hash ni zamenjan.

@@ -15,6 +15,12 @@ Each file states its sources and the kind of each claim. The table below lists t
 
 | datoteka | vsebina | vrsta trditev |
 | --- | --- | --- |
+| [zzzs-budget-followup.md](zzzs-budget-followup.md) | Sprejeti proračunski okvir in ločeno izvrševanje OZZ/OZDO; kritje ZIURS ostaja odprto. | dejstva, pravna razlaga, izračuni, odprta vprašanja |
+| [zzzs-access-recovery-primary.md](zzzs-access-recovery-primary.md) | Datirane skupine brez izbranega zdravnika; meje agregatov regresnih prihodkov. | empirične ugotovitve, odprta vprašanja |
+| [healthcare-accounting-primary.md](healthcare-accounting-primary.md) | Pravila razmejevanja prihodkov in odhodkov ter sprememba 2026. | dejstva, pravna razlaga |
+| [startup-primary-scope.md](startup-primary-scope.md) | Obseg startup baze in zakaj ne razreši deleža ustanavljanja v tujini. | dejstva, analitični sklepi, odprta vprašanja |
+| [linkedin-primary-calculations.md](linkedin-primary-calculations.md) | Pogojni mejni neto in nominalna rast izdatkov. | modelni rezultat, empirične ugotovitve |
+| [oecd-housing-primary.md](oecd-housing-primary.md) | Popravek pripisa sodnih časov; Renerjeva ocena, scenarij in SURS definicije. | empirične ugotovitve, mnenje, model, odprta vprašanja |
 | [`housing-needs-primary.md`](housing-needs-primary.md) | Primarna občinska anketa, potrebe proti načrtom, notranja neskladja | empirične ugotovitve, modelni izid in analitične omejitve |
 | [`migrant-education-primary.md`](migrant-education-primary.md) | CReAM: država rojstva, starost, izobrazba in obseg držav | definicije, empirične ugotovitve in odprta vprašanja |
 | [`imd-primary-check.md`](imd-primary-check.md) | IMD skupni rang in ločeni anketni kazalnik | preverjeni rangi in odprt posamični rang |
