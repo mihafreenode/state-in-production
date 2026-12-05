@@ -1,7 +1,9 @@
 # ZIURS na kratko: kaj zakon spreminja in kaj nas uči o spreminjanju države
 
-Povzetek raziskave (rezultat B), 30. 11. 2026, dopolnjen 1. in 2. 12. 2026. Podrobnosti in viri so v
+Povzetek raziskave (rezultat B), 30. 11. 2026, dopolnjen do 5. 12. 2026. Delovno gradivo. Podrobnosti in viri so v
 [raziskovalnem poročilu](report.md).
+
+Primarna preverba 5. decembra potrjuje več številčnih navedb o poslovnem okolju, vendar ankete ne merijo učinka ZIURS. Stanovanjske potrebe so pomemben del razvojne diagnoze, ocene praznega fonda pa niso ponudba takoj uporabnih stanovanj. Podatki o obremenitvi višjih dohodkov podpirajo preizkus razbremenitve, ne dokazujejo samofinanciranja kapice. Vmesni presežek dolgotrajne oskrbe lahko začasno blaži izpad; trajno kritje še ni izkazano. Junijska zdravstvena odločba dopušča tudi druge utemeljene ureditve, zato sama ne odloči o ustavnosti odprave omejitve presežkov. [Posodobljeni pregled hipotez](hypothesis-review.md) ohranja dosedanje kategorije ocen in izrecno dodaja nasprotno evidenco.
 
 **English abstract.** A plain-language summary of the research for readers without a legal, economic or
 technical background:

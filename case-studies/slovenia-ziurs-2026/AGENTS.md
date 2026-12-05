@@ -498,3 +498,5 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
 - Trenutni korpus: 500 zapisov, 497 zajemov, 184 javnih in 313 zasebnih;
   496 prisotnih hash-preverjenih datotek, ena stara zasebna odsotna, tri zgodovinsko
   neuspešna pridobivanja. Stari DS URL vrne spremenjeno vsebino; hash ni zamenjan.
+
+- Nadaljevanje primarne preverbe 5. decembra: šest dodatnih zasebnih zajemov; 506 manifestnih vrstic, 503 zajemi (184 javnih / 319 zasebnih), 502 datoteki prisotni in hash-pravilni, ena predhodna zasebna odsotna, tri zgodovinsko neuspešna pridobivanja. IMD-10 zapre objavljeni rang 3.2.23; pokritost odgovorov ostane odprta. AHK-08–11 pridobijo vzorec, termin in besedilo vprašanja 2025, ne panela ali imenovalcev postavk. Šest novih atomskih zapisov. Poročilo, povzetek in pregled hipotez vključujejo primarne stanovanjske, fiskalne, zdravstvene in poslovne ugotovitve; kategorije hipotez nespremenjene. Stare navedbe o splošni TLS nedostopnosti Uradnega lista niso več trenutna ovira. Preostale ciljne vrzeli zgoraj ostanejo, razen pridobljenega ranga IMD.

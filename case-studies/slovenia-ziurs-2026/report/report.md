@@ -1,10 +1,26 @@
 # Država ni development branch: ZIURS in upravljanje sprememb v delujočem sistemu
 
-Raziskovalno poročilo (rezultat A), različica 1, 30. 11. 2026, dopolnjena 1., 2. in 3. 12. 2026.
+Raziskovalno poročilo (rezultat A), različica 1, 30. 11. 2026, dopolnjena do 5. 12. 2026. Delovno gradivo.
+
+## Kaj spremeni primarna preverba 5. decembra
+
+Novi primarni podatki izboljšajo diagnozo, ne identificirajo učinka še neuveljavljenega ZIURS. IMD potrdi objavljeni rang privlačnosti tujih visoko usposobljenih kadrov, AHK pa prvotno vprašanje o razmišljanju o selitvi in primerjavo objavljenih deležev. Prvo je anketna presoja, drugo namera, ne izmerjen odhod. AHK 2025 med prednostmi navaja tudi stabilno okolje; ista podjetja med letoma niso potrjena. Eurostatova izobrazbena primerjava meri prebivalstvo po državi rojstva, ne državljanstva, novih priselitev ali učinka davkov ([IMD](../evidence/imd-primary-check.md), [AHK](../evidence/ahk-investment-primary.md), [izobrazba](../evidence/migrant-education-primary.md)).
+
+Stanovanjski viri podpirajo možnost, da dostopnost stanovanj omejuje učinek kadrovskih davčnih spodbud. Vendar občinske ocene potreb uporabljajo različne metode, načrtovani projekti niso dokončana stanovanja, registrsko nenaseljena stanovanja pa niso v celoti razpoložljiva ponudba. Renerjev scenarij pomeni bruto izognjeno gradnjo, ne neto proračunskega prihranka. Razvojnikove stanovanjske in naložbene številke imajo dokumentirane računske oziroma metodološke vrzeli; niso preverjena enakovredna alternativa ZIURS ([potrebe](../evidence/housing-needs-primary.md), [stanovanjski viri](../evidence/oecd-housing-primary.md), [izračuni](../evidence/razvojnik-housing-migration.md), [fiskalne alternative](../evidence/razvojnik-fiscal-alternatives.md)).
+
+Pogojni izračun najvišje dohodninske stopnje in podatki FURS potrjujejo visoko mejno obremenitev ter koncentracijo dohodnine. To je pomembna nasprotna evidenca poenostavljeni zavrnitvi razbremenitve, vendar ne določi poklicev upravičencev kapice, migracijske elastičnosti ali samofinanciranja ([izračun](../evidence/linkedin-primary-calculations.md), [FURS](../evidence/income-tax-primary.md)).
+
+Pri dolgotrajni oskrbi vmesni presežek OZDO podpira možnost začasnega blažilnika; letni načrt hkrati predvideva primanjkljaj. Blagajni OZZ in OZDO sta ločeni. Sprejeti ZIPRS2728 in namenski zdravstveni transfer nista sama dokaz nadomestila izpada DO zaradi ZIURS. Potrebni ostajajo sprejeti finančni načrt, soglasje, pregled obveznosti in konkreten vir kritja. Ne trdimo, da financiranja nikjer ni ([proračun in izvrševanje](../evidence/zzzs-budget-followup.md)).
+
+Junijska U-I-79/25 potrjuje ustavnost namenske uporabe koncesijskih presežkov, vendar dopušča tudi druge utemeljene ureditve. Ne dokazuje, da je odprava pravila avtomatično protiustavna ali zahtevana. Računovodska pravila niso meritev dejanskih marž ali reinvestiranja, številke ljudi brez izbranega zdravnika pa ne pomenijo odsotnosti vsake oskrbe ([odločba](../evidence/healthcare-surplus-judgment.md), [računovodstvo](../evidence/healthcare-accounting-primary.md), [dostopnost](../evidence/zzzs-access-recovery-primary.md)).
+
+To so kvalificirane dopolnitve argumentov za in proti, ne nove vzročne ugotovitve. Kategorije H1–H10 ostanejo nespremenjene; [pregled hipotez](hypothesis-review.md) pokaže, katere negotovosti so zožene in katere ostajajo.
 
 **English abstract.** Slovenia's Act on Intervention Measures for the Development of Slovenia (ZIURS) was
 adopted on 11 May 2026, 31 days after it was filed as a bill by a group of MPs while the outgoing
 government acted in a caretaker capacity. A referendum is called for 6 December 2026.
+
+The 5 December primary-source update confirms the IMD indicator rank and narrows AHK survey-comparability gaps. Housing, tax, health-accounting and fund-execution records strengthen the diagnosis while preserving population and causal limits. A temporary long-term-care surplus is not evidence of permanent replacement funding; the health judgment allows other justified arrangements. These additions do not change the hypothesis verdict categories.
 
 What the act does: 63 articles amend ten acts and add three temporary measures. Their main content is
 a cap on the base for social contributions, a full pension for those who keep working after

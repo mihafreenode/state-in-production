@@ -14,7 +14,7 @@ for now by a surplus carried into 2027, with no lasting source (H9); under H6, t
 and ZPIZ recovery claims against employers (U-I-181/16; article 191 of ZPIZ-2 unchanged); the ESS's
 official summary of 17 April (H8); an energy VAT distribution scenario and mixed foreign evidence on
 VAT pass-through, which leaves full pass-through as the reference assumption (H9). On 3 December 2026 decision
-U-I-16/21 was added to the open legal questions on article 119.a. No verdict category changed.
+U-I-16/21 was added to the open legal questions on article 119.a. The 5 December primary-source review adds survey comparability, housing, tax, health and fund-execution evidence, with explicit contrary evidence. No verdict category changed.
 
 | | verdict |
 | --- | --- |
@@ -38,7 +38,7 @@ Several findings favour the proposers:
 - the Constitutional Court accepts that the choice of legislative technique is within the
   legislature's discretion.
 
-Stanje: 30. 11. 2026, dopolnjeno 1. 12. 2026 z ugotovitvami registra z istega dne (napake v sklicih,
+Stanje: dopolnjeno tudi 5. 12. 2026 s spodaj označenimi primarnimi preveritvami; začetna različica 30. 11. 2026, dopolnjeno 1. 12. 2026 z ugotovitvami registra z istega dne (napake v sklicih,
 precedens ZUJF, ESS, izpad pri dolgotrajni oskrbi, ločena mnenja U-I-106/26) in 2. 12. 2026 (programi
 koalicijskih strank za H5, primerjava z interventnimi zakoni za H8, uradni povzetek ESS, kritje izpada pri
 dolgotrajni oskrbi, scenarij za DDV na energente) ter 3. 12. 2026 (U-I-16/21 med odprtimi pravnimi vprašanji); kategorije ocen hipotez se niso spremenile. Ta pregled je sinteza. Vsaka trditev se sklicuje na dokument v `evidence/`, kjer
@@ -69,6 +69,8 @@ Pregled je narejen po adversarialnem pregledu ugotovitev
 neodločena. Preverjeno je ožje: modelirani učinki na BDP so majhni in zelo negotovi. Ali to pomeni, da
 preboja ni, je odvisno od merila za »preboj«, ki ga nismo določili; dokazov o dejanskih učinkih še ni.
 (Prva različica je H1 označila kot podprto; neodvisni pregled Codex, R2.)
+
+**Dopolnitev 5. decembra (H1/H2).** Lastni sklep: stanovanjske potrebe podpirajo možnost, da je stanovanjska dostopnost pomembno dopolnilo davčnim ukrepom. Občinske ocene so heterogene, načrtovani projekti niso dokončanja in registrska nenaseljenost ni takoj uporabna ponudba. To ne izmeri učinka ZIURS ali dokaže nekoherentnosti paketa ([stanovanjske potrebe](../evidence/housing-needs-primary.md), [stanovanjski primarni viri](../evidence/oecd-housing-primary.md)).
 
 ## H2: posamezni ukrepi imajo lahko koristi, kombinacija pa ni koherentna razvojna strategija
 
@@ -127,7 +129,10 @@ redko sam financira. Lastni sklep: H3 je neodločena. Podprto je le, da ukrepi v
 samofinancirani; o sorazmernosti bi odločila primerjava koristi in stroškov z alternativami pri enakem
 strošku, ki je nismo naredili. (Prva različica je H3 označila kot podprto; neodvisni pregled Codex, R2.)
 
+**Dopolnitev 5. decembra (H3).** Razvojnikovi fiskalni scenariji so dodatna alternativa za obravnavo, vendar dokumentirane notranje razlike v saldu in med besedilom ter tabelo preprečujejo, da bi jih šteli za preverjeno primerjavo pri enakem strošku. Lastni sklep: obstoj alternativnega scenarija še ne zapre vprašanja sorazmernosti ([preverba scenarijev](../evidence/razvojnik-fiscal-alternatives.md)).
+
 ## H4: razvojna kapica slabo cilja tipične inženirske in raziskovalne kadre
+
 
 **Za.** Oktobra 2025 je nad 7.500 EUR zaslužilo 1,34–1,37 % zaposlenih. Pri inženirjih strojništva,
 elektrotehnike in elektronike, razvijalcih programske opreme in sistemskih analitikih je prag med
@@ -152,6 +157,8 @@ elektrotehnike in elektronike, razvijalcih programske opreme in sistemskih anali
 Lastni sklep: hipoteza je podprta za tipičnega inženirja, ne za najbolje plačane v teh poklicih.
 Potrditev je skoraj aritmetična in ne preizkusi cilja predlagateljev, ki meri prav na rep
 porazdelitve; o tem cilju brez števil upravičencev ni mogoče odločiti.
+
+**Dopolnitev 5. decembra (nasprotna evidenca H4).** Preverjeni pogojni izračun najvišje dohodninske stopnje potrdi, da je lahko mejna obremenitev dela visoka; podatki FURS potrjujejo koncentracijo dohodnine pri višjih dohodkih. To krepi razlog za preizkus razbremenitve, ne dokazuje pa sestave upravičencev kapice, odziva selitev ali samofinanciranja. Dohodninski razredi niso poklici ali premoženjske skupine ([LP01–06](../evidence/linkedin-primary-calculations.md), [IT01–12](../evidence/income-tax-primary.md)).
 
 ## H5: zakon je po strukturi bolj podoben političnemu programu kot zaključeni sistemski reformi
 
@@ -267,6 +274,8 @@ jasnim pripisovanjem učinkov. Nujne spremembe naj bodo majhne in naknadno pregl
 **Negotovost.** Lastni sklep: podprto za načela, ki zadevajo granularnost odločanja, nujnost in
 spremljanje. Analogija s testiranjem in umikom ima omejeno veljavo.
 
+**Dopolnitev 5. decembra (H6/H7).** Junijska U-I-79/25 potrdi ustavnost namenske uporabe koncesijskih presežkov, vendar 37. točka dopušča tudi druge utemeljene ureditve: iz odločbe ne sledi avtomatična protiustavnost ali nujnost razveljavitve. Zahteva spremljanja iz 35. točke je pravna opora spremljanju, ne predpisan evalvacijski protokol. Pridobljena računovodska pravila omogočajo preverjanje razmejevanja, ne razkrivajo dejanskih marž ali reinvestiranja izvajalcev ([odločba](../evidence/healthcare-surplus-judgment.md), [računovodstvo](../evidence/healthcare-accounting-primary.md)).
+
 ## H8: toleriranje obsežne omnibusne interventne zakonodaje lahko ustvari neželene precedense
 
 **Za.** UMAR ugotavlja, da se minimalni standardi sodelovanja javnosti pogosto ne spoštujejo
@@ -318,13 +327,14 @@ zato primerjava ne meri širine.
   danes je tako lahko povezana z doplačili uporabnikov oskrbe pozneje (`Q-DOSK-KRITJE` ostaja odprt za čas
   po porabi presežka; [`participants-objections.md`](../evidence/participants-objections.md)).
 
-**Proti.** Večja gospodarska dinamika lahko dolgoročno izboljša javne storitve. Modeli Fiskalnega
-sveta kažejo pozitiven, a majhen učinek na BDP.
+**Proti.** Večja gospodarska dinamika lahko dolgoročno izboljša javne storitve. Nekateri modeli Fiskalnega sveta kažejo pozitiven, a majhen učinek na BDP; SVAR ob prilagajanju izdatkov kaže padec (H1).
 
 **Negotovost.** Hipoteza je konceptualna. Porazdelitev je analizirana le kot scenarija za DDV na hrano in
 na energente ([`distribution.md`](../evidence/distribution.md)); obe kažeta v evrih več za bogatejše, glede
 na porabo več za revnejše. Oba predpostavljata popoln prenos v cene; tuji dokazi o prenosu so neenotni. Celovite analize po gospodinjstvih ni. Lastni sklep: dokazi ponazarjajo napetost med osebno koristjo in javnimi viri, ne
 odločijo pa o njej.
+
+**Dopolnitev 5. decembra (H9).** Izvrševanje OZDO v januarju–septembru kaže presežek 194,63 mio EUR, letni načrt pa primanjkljaj 59,67 mio EUR. Vmesni presežek podpira možnost začasnega blažilnika, ni dokaz prosto razpoložljivega denarja ali trajnega kritja. OZZ je ločena blagajna; njenega salda ne pobotamo samodejno z OZDO. Sprejeti ZIPRS2728 predvideva do 380 mio EUR za določene zdravstvene stroške v 2027, ne izrecnega nadomestila izpada DO zaradi ZIURS. Potrebni ostajajo sprejeti finančni načrt, soglasje, obveznosti in konkreten vir kritja. Iz odsotnosti trajnega vira v ZIURS ne sledi, da financiranja nikjer ni ([ZBF/ZEX](../evidence/zzzs-budget-followup.md)).
 
 ## H10: stabilnost institucij, predvidljivost in kakovost upravljanja sprememb so samostojni razvojni dejavniki
 
@@ -340,19 +350,17 @@ ki jih predlaga izvršilna oblast ([`international-assessments.md`](../evidence/
 
 **Negotovost.** Lastni sklep: podprto kot strokovna ocena; vzročnost ni dokazana.
 
+**Dopolnitev 5. decembra (H10).** IMD potrdi slabo relativno uvrstitev in anketni rang privlačnosti tujih visoko usposobljenih kadrov; to ni tok migracij. AHK potrdi rast objavljenega deleža podjetij, ki razmišljajo o selitvi regionalnega sedeža ali dela dejavnosti. Prvotno poročilo 2025 vsebuje isto vprašanje, vendar ujemanje podjetij in imenovalci postavk ostanejo neznani. Obe anketi AHK (2025 in 2026) predhodita sprejetju ZIURS. Nasprotna evidenca: AHK 2025 med prednostmi navaja tudi na splošno stabilno okolje. Opisna potrditev težav zato ne spremeni H10 v vzročni dokaz ([IMD-10](../evidence/imd-primary-check.md), [AHK-08–11](../evidence/ahk-investment-primary.md)).
+
 ## Kaj manjka za trdnejše sklepe
 
 - Celoten volilni program SDS in akcijski načrt skupne liste NSi, SLS in FOKUS 2026–2030 (H5): na straneh
   strank nista več objavljena; SLS ločenega programa za 2026 nima, program FOKUS ukrepov ZIURS ne omenja.
-- Stališča ekonomistov so zajeta v štirih izjavah (Masten, Damijan, Mrak, Jaklič; po medijih) in pri Fiskalnem svetu;
-  pregleda stroke ni. Gradivo delodajalskih organizacij je zajeto (skupna izjava, pismo ZDS, stališča GZS
-  in Gospodarskega kroga).
+- Zajeta so dodatna strokovna in kampanjska stališča, vendar izbor ni reprezentativen pregled stroke; podrobne presoje so v registrih komentarjev.
 - Celovita analiza porazdelitve učinkov po gospodinjstvih; narejena sta scenarija za DDV na hrano in na energente, za
   druge ukrepe so potrebni mikropodatki (H9).
 - Primerjava z drugimi omnibus zakoni po širini (H6, H8): po postopku je ZIURS primerjan z 28 interventnimi
-  zakoni mandatov VI–X; koliko zakonov je vsak spreminjal, odprti podatki ne povedo. Besedila bi dal PISRS,
-  a izpeljave iz njega po politiki licenciranja ostanejo zasebne; Uradni list, ki bi bil javen vir, na tem
-  omrežju ne vzpostavi povezave TLS.
+  zakoni mandatov VI–X; koliko zakonov je vsak spreminjal, odprti podatki ne povedo. Primerjava širine po besedilih ni opravljena; prej navedena splošna ovira dostopa do Uradnega lista ne velja več, saj so bili pozneje pridobljeni uradni PDF.
 - Pravna presoja učinka napak v sklicih (H6) in prenosljivosti odločb U-I-146/12 in U-I-16/21 na 119.a ZDR-1.
 - Zapisnik ESS z 17. 4. 2026 (H8); objavljen je le uradni povzetek seje.
 - Kako bo izpad pri dolgotrajni oskrbi pokrit po porabi presežka in ali bo vlada odložila lastno udeležbo

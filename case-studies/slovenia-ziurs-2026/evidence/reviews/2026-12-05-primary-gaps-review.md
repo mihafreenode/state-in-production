@@ -96,3 +96,27 @@ zasebna odsotna, tri zgodovinsko neuspešna pridobivanja. ZZZS, migracijski,
 Renerjev in dopolnilni scenarijski izhodi so ob ponovljenih zagonih bajtno enaki;
 prejšnji dve primarni PDF preverbi in LinkedIn račun sta prav tako ponovljena.
 Pregled razlik izvirnih raziskovalnih datotek in preverba pina sta uspešna.
+
+## Ponovni pregled sinteze in hipotez
+
+Tveganje tega pregleda je izguba omejitev pri prenosu atomskih zapisov v poročilo.
+Sveži kontekst (`hypothesis_adversarial`) je pregledal povezave med decembrskimi
+registri in H1–H10 ter nato novi osnutek sinteze; ni neodvisno preverjal slik ali
+aritmetike. Kategorij ocen ni predlagal spreminjati. Popravki so vključeni:
+
+- H9 zdaj razlikuje modele s pozitivnim BDP od negativnega SVAR, začasni blažilnik
+  od trajnega vira in neznano razpoložljivost presežka od trditve, da ga ni mogoče uporabiti.
+- H10 izrecno datira obe anketi AHK, ne IMD; ohrani regionalni sedež ali del dejavnosti,
+  ne realiziranega odhoda. Nasprotna evidenca AHK o stabilnem okolju ostane vidna.
+- Stanovanjska povezava je lastni sklep, ne izmerjen učinek ZIURS. U-I-79/25 dopušča
+  druge utemeljene rešitve; računovodska pravila niso meritve dejanskih presežkov.
+- Pridobljeni IMD rang ne zapre vprašanja pokritosti odgovorov. AHK 2025 potrdi
+  vprašanje in okvir vzorca, ne panela ali imenovalcev postavk.
+
+Šest dodatnih zasebnih zajemov in šest novih atomskih zapisov; javni korpus virov
+se ni povečal. Preverba: 506 manifestnih vrstic, 502 prisotni hash-pravilni datoteki,
+ena predhodna zasebna odsotna, tri zgodovinsko neuspešna pridobivanja, nič drugih
+problemov. Pin nespremenjen; pregled osebnih podatkov: 184 javnih virov, isti trije
+generični zakonski izrazi, ne osebni naslovi. Orodja in računske metode niso spremenjeni.
+
+Zaključna preverba te dopolnitve: relativne povezave v spremenjenih Markdown datotekah razrešene; diff brez napak; javni izolirani izvoz REUSE 3.3 uspešen, 1147/1147 datotek. Zasebni viri niso montirani v preverjevalnik.
