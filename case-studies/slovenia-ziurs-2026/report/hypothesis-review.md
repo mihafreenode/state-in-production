@@ -133,6 +133,8 @@ strošku, ki je nismo naredili. (Prva različica je H3 označila kot podprto; ne
 
 **Dopolnitev 5. decembra (H3).** Razvojnikovi fiskalni scenariji so dodatna alternativa za obravnavo, vendar dokumentirane notranje razlike v saldu in med besedilom ter tabelo preprečujejo, da bi jih šteli za preverjeno primerjavo pri enakem strošku. Lastni sklep: obstoj alternativnega scenarija še ne zapre vprašanja sorazmernosti ([preverba scenarijev](../evidence/razvojnik-fiscal-alternatives.md)).
 
+**Dodatna nasprotna evidenca za H3.** Primarni Eurostat potrdi medletni nominalni padec dolga pred ZIURS. To omeji splošno pripoved o neprekinjenem slabšanju, ne ocene dodatnega izpada zaradi zakona. Tudi Razvojnikova aprilska podpora predlogu je pogojena z načrtom financiranja ([IR-ARC-01–07](../evidence/razvojnik-2026-review.md)).
+
 ## H4: razvojna kapica slabo cilja tipične inženirske in raziskovalne kadre
 
 
@@ -163,6 +165,8 @@ porazdelitve; o tem cilju brez števil upravičencev ni mogoče odločiti.
 **Dopolnitev 5. decembra (nasprotna evidenca H4).** Preverjeni pogojni izračun najvišje dohodninske stopnje potrdi, da je lahko mejna obremenitev dela visoka; podatki FURS potrjujejo koncentracijo dohodnine pri višjih dohodkih. To krepi razlog za preizkus razbremenitve, ne dokazuje pa sestave upravičencev kapice, odziva selitev ali samofinanciranja. Dohodninski razredi niso poklici ali premoženjske skupine ([LP01–06](../evidence/linkedin-primary-calculations.md), [IT01–12](../evidence/income-tax-primary.md)).
 
 **Nadaljnja primarna preverba (H4).** U-I-158/24 potrdi ustavno dopustnost presojane ciljne olajšave za nove rezidente, ne njene gospodarske učinkovitosti. STF podpira smer omejevanja prispevkov, a zahteva širše reforme in nadomestne vire. Njegova anketa ne zapre poklicne sestave; navedbe o nizki uporabi drugih spodbud ostanejo posredno poročane brez izvirnih odgovorov FURS. To razširi nabor primerjav, ne dokaže superiornosti alternative ([TAXC01–13](../evidence/tax-alternatives-constitutional.md), [STF01–08](../evidence/stf-tax-alternatives.md)).
+
+**Dodatna preverba H4.** SURS loči pozitivno skupno selitveno bilanco od izgube državljanov RS; pri doktorjih znanosti objavi več priselitev kot odselitev. Izobrazbene strukture in skupni tokovi pripadajo različnima letoma. Ti podatki ne izmerijo odziva na davke ali kapico. Razvojnikova plačna serija ima izrecno metodološko prekinitev; ni neprekinjen dokaz izgube spodbud. Kategorija H4 ostaja enaka ([MPH01–13](../evidence/migration-pay-households-review.md)).
 
 ## H5: zakon je po strukturi bolj podoben političnemu programu kot zaključeni sistemski reformi
 
@@ -344,6 +348,8 @@ odločijo pa o njej.
 
 **Nadaljnja primarna preverba (H9).** ZZZS je novembra napovedal do 185 mio EUR zamaknjenih plačil OZZ v 2027, ob izrecni navedbi, da OZDO takrat nima likvidnostnih težav. Akontacije v višini 145 mio EUR so del te zgodbe, ne dodaten izpad. Gre za napoved časa plačila ob nespremenjenih pogodbenih obveznostih; realizacija še ni opazovana. Obstoječih pritiskov ne pripišemo ZIURS, odsotnosti sedanjih težav OZDO pa ne enačimo s trajnim kritjem ([ZLI01–09](../evidence/zzzs-budget-followup.md)).
 
+**Dodatna preverba H9.** Neto fiskalni položaj gospodinjstva je odvisen od zajetih davkov, transferjev in storitev. Razvojnikov članek te omejitve večinoma ohrani, vendar spremembo deleža plačnikov napačno opiše kot vrednost storitev. Izvirni model še ni neposredno preverjen. Plačni percentili niso merilo celotnega premoženja. Nobena od teh primerjav ne nadomesti distribucijskega računa ZIURS ([MPH09–18](../evidence/migration-pay-households-review.md)).
+
 ## H10: stabilnost institucij, predvidljivost in kakovost upravljanja sprememb so samostojni razvojni dejavniki
 
 **Za.** UMAR ugotavlja, da se institucionalna konkurenčnost slabša in da podjetja kot ključno
@@ -378,3 +384,17 @@ ki jih predlaga izvršilna oblast ([`international-assessments.md`](../evidence/
 - Kako bo izpad pri dolgotrajni oskrbi pokrit po porabi presežka in ali bo vlada odložila lastno udeležbo
   (H9); odgovor bosta dala finančni načrt ZZZS za 2027 in sklep vlade po 150. členu ZDOsk-1.
 - Morebitne poznejše objave IMF (H3): naslednja sklepna izjava bo po misiji januarja 2027.
+
+**Dodatna metodološka preverba H10.** Povprečja IMD so reproducirana, vendar skupini
+ne predstavljata čiste primerjave formalnih pravil in njihovega izvajanja.
+OECD presek zajema 32 držav; razvrstitev treh opisnih korelacij se ujema s smerjo
+članka. Tudi ta širša preverba ne določi vzročnosti ([TRP16–21](../evidence/trust-primary-check.md)).
+
+**Pravna in scenarijska dopolnitev.** Obstoječa pravila že poznajo pogojno zdravljenje
+v tujini ter odpoved najema zaradi neplačila. Zato alternativna arhitektura zahteva
+preverbo dejanske uporabe, ne predpostavke odsotnosti prava. Ponovljena gospodinjska
+scenarija ostaneta ilustraciji, ne distribucijska ocena ZIURS
+([IR-ARC-13–22](../evidence/razvojnik-2026-review.md)). Kategorije H3, H4, H9 in H10
+ostanejo nespremenjene.
+
+**Primarna preverba diplomantov (H4, H10).** Razlika mesečnih median med diplomanti leto in pet let po zaključku izobraževanja primerja različni kohorti. Ne meri rasti istih ljudi. Poročilo vsebuje ločeno časovno primerjavo urnih median; obe ostajata opisni in ne identificirata učinka davkov ali ZIURS ([IR-ARC-23–26](../evidence/razvojnik-2026-review.md)). Kategoriji hipotez ostaneta nespremenjeni.

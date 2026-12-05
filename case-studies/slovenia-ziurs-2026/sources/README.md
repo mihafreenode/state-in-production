@@ -224,3 +224,13 @@ datotek in eno predhodno zasebno odsotno, brez drugih problemov.
 Dopolnitev 5. 12.: ahk-investment-survey-2025-pdf je HTML kljub končnici; pravilni PDF je ahk-investment-survey-2025-document. Razširjeni imd-wcy-slovenia-extended-2026 potrdi rang 3.2.23. Zajeta digitalna profila sta druga publikacija, ne nadomestilo WCY. Vseh šest novih zajemov ostane zasebnih po obstoječih pravilih AHK/IMD in zajetih pogojih. Manifest in odzivi niso popravljeni.
 
 Nadaljnja dopolnitev 5. 12.: TAXC/OECDPT/STF/ZLI/DDP/TRP dodajo ciljne primarne preverbe, 23 zajemov in štiri zgodovinske neuspešne poizvedbe. OECD Trust in Eurobarometer ostaneta zasebna zaradi omejitev celotnih zajemov; sodna besedila in Eurostatovi podatki/definicije so javni. Eurobarometer je originalna priloga z gostovanja EU NEIGHBOURS east; OECD HTML in IMF priročnik sta zavrnila prenos. Ministrski DOCX je zajet, vendar števila iz njegovega XML niso vizualno potrjena. Stari odsotni DS zajem ostane nespremenjen.
+
+Dopolnitev širšega pregleda 5. decembra: novo poglavje v
+`evidence/razvojnik-2026-review.md` pojasni obseg letnega API zajema. Zajeta so
+celotna telesa vrnjenih javnih objav, ne dokaz preverbe vseh trditev. Izvirni
+`glo-net-fiscal-1620.pdf` je dejansko HTML zaščitna stran in ne študija;
+manifestni hash in odziv ostaneta nespremenjena. Vsebina GLO je še nepridobljena.
+SURS in Eurostat dopolnijo javno statistično osnovo, PISRS SZ-1 in ZZZS pojasnilo
+pa ločita pravno možnost od avtomatične ali praktične dostopnosti postopka.
+
+Dodatno pridobljen `eu-eurograduate-2022-report`: izvirno poročilo za Komisijo, 2025, kopija na institucionalnem repozitoriju IHS. Imprint in strani 111–112 so vizualno preverjeni. Popravi interpretacijo kohortnih median; celotna datoteka ostane lokalna zaradi nepreverjenih pravic posameznih tujih elementov. Ni opravljena recenzija vseh strani poročila.

@@ -158,3 +158,17 @@ console.log({ count: ids.length, missing: ids.filter(id => !manifest.includes("/
 ```
 
 Končni javni izvoz REUSE 3.3: 1163/1163 datotek; povezave in avtorski diff brez napak.
+
+### Širši pregled arhiva in neodvisna kontrola
+
+MPH01–18 in IR-ARC-01–07 je neodvisni agent pregledal proti zajetim virom.
+Popravljene so bile štiri formulacije: deleži **sami** ne določijo neto toka;
+minimalna plača ima tudi spremembo obravnave dodatkov; opazovani dolg ni
+samodejno modelna osnova; gospodinjski članek ni več označen zgolj kot kandidat.
+Ni bila ugotovljena materialna številčna napaka. Ohranili smo pravilno označbo
+izobrazbenega leta v Razvojnikovem članku ter razliko med neto spremembo deleža
+in vrednostjo storitev. Pregled je agentski in omejen, ne zunanja strokovna recenzija.
+
+Drugi neodvisni agentski pregled je ponovil IMD in OECD izračune ter preveril TRP16–21 in IR-ARC-08–22. Vključene so zahteve po preverjenem Poppler orodju, označitvi lastnih opisnih izračunov, pogodbenih razlogih po 105.–106. členu SZ-1 ter javni mreži in času odobritve ZZZS. Po tem pregledu je bil dodatno pridobljen EUROGRADUATE: IR-ARC-23–26 ločijo kohortno in časovno primerjavo. Ta zadnji dodatek ni bil del drugega agentskega pregleda; primarne strani so vizualno preverjene.
+
+Preverbe širšega pregleda: 551 vrstic, 542 prisotnih pravilnih datotek, ena stara zasebna odsotna, nič drugih problemov. Trije izračuni (IMD, zaupanje, arhiv/scenarija) ponovljeni z identičnimi bajti. 31 testov uspešnih, pin nespremenjen. Pregled 196 javnih virov ima tri že pojasnjene zadetke zakonske besedne zveze o naslovu prebivališča, ne zasebnih naslovov. REUSE 3.3 javnega izvoza: 1169/1169 datotek.

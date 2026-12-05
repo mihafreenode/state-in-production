@@ -196,3 +196,7 @@ z vsaj delno prispevno mejo na 19; prejšnja celica MISSOC ne zajame delodajalsk
 The Belgian national-source supplement corrects the broad count to 19; historical
 OECD/MISSOC observations and the separate comparison of 16 ceiling-to-wage ratios remain
 unchanged. This is a targeted correction, not a new complete EU census or a hypothesis revision.
+
+**Širši pregled 5. decembra / Broader review update.** Ponovljena povprečja rangov IMD in primerjava OECD podprejo opis institucionalnih težav, ne njihovega vzroka. Primarne statistike selitev ločijo državljanstvo, izobrazbeno leto in dejanske tokove. EUROGRADUATE popravi razlago razlike med kohortami kot rasti plače istih diplomantov. Pravila že poznajo pogojno zdravljenje v tujini in odpoved najema zaradi neplačila; odprto ostaja izvajanje. Kategorije hipotez se ne spremenijo ([zaupanje](../evidence/trust-primary-check.md), [selitve](../evidence/migration-pay-households-review.md), [širši pregled](../evidence/razvojnik-2026-review.md)).
+
+Reproduced IMD rank averages and OECD comparisons support descriptive institutional concerns, not causality. Primary migration statistics require separate citizenship groups and reference years. EUROGRADUATE compares different cohorts rather than tracking the same graduates' monthly pay. Existing legal routes for cross-border healthcare and tenancy termination require implementation evidence. Hypothesis classifications remain unchanged.

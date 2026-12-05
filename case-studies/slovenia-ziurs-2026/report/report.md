@@ -684,3 +684,31 @@ z vsaj delno prispevno mejo na 19; prejšnja celica MISSOC ne zajame delodajalsk
 The Belgian national-source supplement corrects the broad count to 19; historical
 OECD/MISSOC observations and the separate comparison of 16 ceiling-to-wage ratios remain
 unchanged. This is a targeted correction, not a new complete EU census or a hypothesis revision.
+
+**Širši vsebinski pregled.** Primarne selitvene objave ločijo skupni prirast od izgube
+državljanov in pokažejo tudi nasprotni primer pri doktorjih znanosti. Ne identificirajo
+davčnega vzroka. Plačne serije imajo spremembo zajetja, gospodinjski neto fiskalni
+položaj pa ni celovito merilo koristi države; sprememba deleža neto plačnikov ni
+denarna vrednost storitev ([MPH01–18](../evidence/migration-pay-households-review.md)).
+Eurostat potrdi nominalni padec dolga pred sprejetjem ZIURS. To je pomembna omejitev
+splošne pripovedi o dolgu, ne ovržba dodatnega fiskalnega učinka zakona. Razvojnikova
+aprilska podpora predlogu zahteva sočasen načrt financiranja; septembrska objava
+simulatorja vodi do že preverjane različice ([IR-ARC-01–07](../evidence/razvojnik-2026-review.md)).
+
+**English update.** Additional source checks separate migration populations and years,
+qualify wage-series comparability, and correct the interpretation of net-payer shares.
+Eurostat confirms a nominal debt decline before the law. This improves the baseline,
+without identifying the law's incremental effects or changing hypothesis categories.
+
+**Nadaljnja metodološka in pravna preverba.** Reprodukcija IMD in OECD zapre opisne
+računske vrzeli, ohrani pa omejitev vzročnosti. Povprečji rangov nista ločeni meritvi
+kakovosti formalnih predpisov in njihove izvedbe ([TRP16–21](../evidence/trust-primary-check.md)).
+SZ-1 in ZZZS navodilo pokažeta že obstoječi pogojni pravni poti za odpoved zaradi
+neplačila in zdravljenje v tujini. Analiza upravljanja mora zato preverjati tudi
+izvedbo teh poti, ne predpostavljati, da vsaka težava zahteva novo pravico.
+Ilustrativna računa samozaposlitve in zdravstvenih plačil sta aritmetično ponovljena,
+a ne merita dejanske življenjske porazdelitve ([IR-ARC-13–22](../evidence/razvojnik-2026-review.md)).
+
+### Dopolnitev širšega pregleda: diplomanti
+
+Primarni EUROGRADUATE popravi interpretacijo razširjene trditve o počasni rasti plač diplomantov: mesečni mediani primerjata različni kohorti ob istem času, ne poteka plače istih ljudi. Ločena urna primerjava starejše kohorte je druga meritev. Te razlike ne zavračajo problema napredovanja, preprečijo pa uporabo opisnega razmerja kot dokaza davčnega vzroka ali učinka ZIURS ([IR-ARC-23–26](../evidence/razvojnik-2026-review.md)).
