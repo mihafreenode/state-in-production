@@ -30,7 +30,7 @@ so avtorjeve navedbe, ne novo izmerjeni rezultati tega pregleda.
 
 | ID | Vrsta | Trditev oziroma ugotovitev | Lokator, dokaz in meja |
 |---|---|---|---|
-| R01 | empirical finding | Navedena trajanja najemnih sporov niso ugotovljeno slovensko povprečje. | R, uvodna točka o 18 mesecih; »Strah lastnika: tveganja«, točka »Dolgi sodni postopki«. Telo izrecno pripiše 13,2 in 4,6 meseca OECD. Slovenski presežek opisuje kot možnost, ne izmerjen izid. |
+| R01 | empirical finding | OECD-jev delovni dokument številki 13,2 in 4,6 meseca umešča v razpravo o Sloveniji; aktualni čas izselitve ni neodvisno ugotovljen. | R, uvodna točka o 18 mesecih in »Dolgi sodni postopki«; `oecd-housing-primary.md`, OECD-H01–02. Popravek predhodne razlage: pripis založniku OECD ni povprečje držav OECD. Izvirno leto in sodna kategorija ostajata odprta; pritožba ni avtomatični dodatek vsakemu postopku. |
 | R02 | empirical finding | Deleži neprijavljenih najemov iz študentske ankete ne opisujejo samodejno vseh najemov. | R, »Siv trg in država brez podatkov«, prvi odstavek: ŠOS, 1.800 študentov, 2025; 50/30/20 %. Vprašalnik, izbira vzorca in uteži niso preverjeni. |
 | R03 | legal interpretation | Primerjava 4 % turističnega in 25 % dolgoročnega najema zahteva enako davčno osnovo. | R, »Davek: nižji ni nujno boljši«, prvi odstavek. Prva mera vključuje normirane odhodke, druga je navedena stopnja; ne vsebuje nujno vseh prispevkov, pogojev in odbitkov. Glej obstoječi register členov ZIURS za sprejeto ureditev, ne tega povzetka kot zakon. |
 | R04 | legal interpretation | Absolutna trditev o neplačilu in izselitvi ni tu potrjena. | R, »Strah lastnika: tveganja«, točki »Dolgi sodni postopki« in »Ozki razlogi za odpoved«. Ločiti je treba odpovedni razlog, opozorilo, sodno varstvo in izvršbo; potrebna je aktualna določba SZ-1, ne sklep iz dolžine postopka. |
@@ -41,12 +41,12 @@ so avtorjeve navedbe, ne novo izmerjeni rezultati tega pregleda.
 | H04 | empirical finding | Trditev o letnem dodatku 1,5 % fonda zahteva pojasnjen imenovalec. | H, isti razdelek, odstavek z 410 stanovanji na 1.000 prebivalcev in 5.087 dokončanji 2025; pozneje navaja 864.300 enot 2021. Obe navedbi sami ne razložita odstotka; dokončanja so tok, fond je zaloga, neto sprememba vključuje druge prehode. |
 | H05 | hypothesis | Stanovanjske omejitve naj bi vplivale na mobilnost, rodnost in konkurenčnost. | H, »Stanovanjski izzivi se razlivajo tudi na druga področja«, seznam področij. Gre za predlagane vzročne poti, ne za identificirane učinke ZIURS ali enega stanovanjskega ukrepa. |
 | E01 | empirical finding | Registrsko nenaseljena stanovanja niso enaka dejansko praznim in uporabnim. | E, »Fond, ki ga imamo, a ga ne uporabljamo«, prvi in tretji odstavek: 165.600 nenaseljenih 2021 proti oceni 90.000 praznih. Članek sam opozori na počitniško rabo, stanje in lokacijo. |
-| E02 | expert opinion | Ocena 90.000 praznih oziroma 20.000 v mestnih občinah ni popis razpoložljive ponudbe. | E, isti razdelek, tretji odstavek in vrstica vira: strokovne ocene prek Finance/Večer, med drugim poraba elektrike. Potrebni so izvirna metoda, prag porabe, leto, deduplikacija in pokritost; članek priznava neprimernost dela fonda. |
-| E03 | empirical finding | OECD približek 19 % združuje prazna in sekundarna/počitniška stanovanja. | E, isti razdelek, četrti odstavek in vrstica vira. Avtor pove, da so vrednosti približno odčitane iz grafa za 2022 oziroma zadnje leto; niso natančna primerljiva administrativna meritev vseh držav v istem letu. |
+| E02 | expert opinion | Ocena 90.000 praznih oziroma 20.000 v mestnih občinah ni popis razpoložljive ponudbe. | E, isti razdelek, tretji odstavek in vrstica vira. Renerjev prvotni prikaz za 90.000 je zdaj zajet; `oecd-housing-primary.md`, REN01–REN05. Izvor ocene in scenarijska aritmetika sta razjasnjena, ponovljiva metoda in aktivabilnost nista. Število 20.000 v mestnih občinah s tem še ni samostojno potrjeno. |
+| E03 | empirical finding | OECD približek 19 % združuje prazna in sekundarna/počitniška stanovanja. | E, isti razdelek, četrti odstavek in vrstica vira. Primarni WP 1810, slika 8, za Slovenijo določa leto 2021; `oecd-housing-primary.md`, OECD-H03–H04. Približen odčitek ni natančna administrativna meritev aktivabilnih stanovanj. |
 | E04 | legal interpretation | Opis omejitev kratkotrajnega najema zahteva ločitev veljavnosti, začetka uporabe in ZIURS. | E, »Kratkoročni najem: regulacija, ki se je ustavila«, prvi odstavek. Članek povezuje pravila 2025, identifikacijo 2026, omejitve 2027 in predlagani odlog; ne dokazuje, da so omejitve že dejansko veljale v celotnem opisanem obsegu. |
 | E05 | hypothesis | Aktivacija obstoječega fonda naj bi bila hitrejša in cenejša od novogradenj. | E, »Pogled Razvojnika«, prvi odstavek. Trditev je omejena na mnoge primere, ne ves fond; manjka ocena obnove, lokacijske ustreznosti in odziva lastnikov. |
 | S01 | empirical finding | Uvrstitev 68/70 pri privabljanju visoko usposobljenih ni število prihodov. | S, odstavek zIMD po povezavah na druge članke in pred naslovom o terciarni izobrazbi. `imd-primary-check.md`, IMD-07, potrdi anketno presojo privlačnosti poslovnega okolja; Q-IMD-68 ohrani rang 68/70 odprt. Ne gre za neposreden migracijski tok. |
-| S02 | empirical finding | Izobrazbena struktura priseljencev ne meri izobrazbe vseh novih prihodov v letu 2026. | S, »Delež terciarno izobraženih tujih državljanov je v Sloveniji bistveno nižji kot v povprečju EU«, prvi odstavek: 38,6 % domačini, 13,5 % tretje države. `migrant-education-primary.md`, ME01–ME14, potrdi vrednosti za prebivalce 25–64 let po državi rojstva leta 2025. Naslov o državljanstvu ne ohrani populacije vira; razlika je 25,1 odstotne točke, razvrstitev pa ni vseh držav EU. |
+| S02 | empirical finding | Izobrazbena struktura priseljencev ne meri izobrazbe vseh novih prihodov v letu 2026. | S, razdelek o terciarni izobrazbi; `migrant-education-primary.md`, ME01–ME19. Eurostat neposredno ponovi 38,6 % in 13,5 % za prebivalce zasebnih gospodinjstev 25–64 let po rojstvu, leto 2025. Razlika je 25,1 odstotne točke; širša preverba postavi Slovenijo najnižje med 26 članicami s podatkoma, Malta manjka. |
 | S03 | model result | Mejni klin pri petkratniku povprečne plače ni povprečna obdavčitev vseh visokih plač. | S, »Tretja najvišja obdavčitev visokih plač v celotni OECD«, drugi odstavek: tretje mesto in 67 centov. Potrebni so profil gospodinjstva, leto in imenovalec skupnega stroška dela; ne avtomatično dodatni evro bruto plače. |
 | S04 | hypothesis | Iz davčne razlike same ne sledi selitev podjetniške funkcije. | S, isti razdelek, odstavek o dodatnih 1.000 EUR neto in naslednji odstavki. Članek drugje našteva kariero, stanovanja, storitve in dovoljenja; njihova relativna teža ni empirično identificirana. |
 | S05 | hypothesis | Izjava, da po odhodu blagajna dobi nič, ni ocena neto fiskalnega učinka. | S, isti razdelek, odstavek »Slovenija je torej v absurdnem položaju«. Odvisno od davčnega rezidentstva, preostalih dejavnosti, nadomestne zaposlitve in izdatkov; bruto izgubljeni priliv ni neto družbeni strošek. |
@@ -90,17 +90,36 @@ potrebujeta izvirno dokumentacijo pri izvajalcu. Metodologijo življenjskega sce
 in selitvenih ilustracij lahko dodatno pojasni avtor. Nobena od teh navedb sama ne
 identificira davčne elastičnosti selitev ali učinka ZIURS na ponudbo najemnih stanovanj.
 
+## Dopolnilni računski preizkusi
+
+`analysis/razvojnik-scenario-check.mjs` bere hash-preverjena članka H in B ter
+primarno tabelo SPOT (`spot-employment-social-insurance-20261205`); deluje brez
+omrežja. Ne rekonstruira celotnega davčnega ali pokojninskega modela.
+
+| ID | Vrsta | Preizkus in rezultat | Lokator, predpostavke in meja |
+| --- | --- | --- | --- |
+| RC01 | own analytical conclusion | 5.087 dokončanj glede na v članku navedeni fond 864.300 pomeni približno 0,589 %, ne 1,5 %. | H, odstavek o 410 stanovanjih in poznejši podatek o fondu; skript `housing`. Imenovalec je fond 2021, števec dokončanja 2025: to ni samostojna ocena neto rasti fonda 2025. Navedena podatka ne reproducirata člankovega odstotka; pravilni imenovalec/definicija ostajata potrebna. |
+| RC02 | model result | Odštevanje 984.000 od 2.375.000 da objavljeni presežek 1.391.000 EUR. | B, »življenjski primer«; skript `lifetime`. Potrjena je zgolj aritmetika, ne model davkov, vrednotenje javnih storitev ali vzročni strošek izselitve. |
+| RC03 | model result | Če se oba pokojninska prispevka pri treh navedenih stalnih bruto plačah vplačujeta konec vsakega meseca štiri desetletja, 5,5 % efektivni letni donos da približno 0,606 / 1,052 / 3,273 milijona EUR. | B, metodološke alineje s plačami in »Zanimivo dejstvo«; SPOT, vrstica pokojninskega in invalidskega zavarovanja: delodajalec 8,85 %, delavec 15,50 %. Skript `investment.scenarios`. Brez stroškov, davka in inflacije; običajna renta, ne simulacija zakonskih omejitev INR. |
+| RC04 | own analytical conclusion | Ta določena razlaga ne reproducira objavljenih 0,530 / 0,930 / 2,9 milijona. Tudi nominalna letna stopnja z mesečnim obrestovanjem jih ne reproducira. | B, isti odstavek; skript primerja obe konvenciji. Neznani izbor prispevka, formula ali dodatne predpostavke preprečujejo ugotovitev, kaj je avtor dejansko računal. To je nereproduciran primer, ne dokaz, da nobena formula ne bi dala navedenega izida. |
+| RC05 | verified fact | Ministrstvo za finance ob uvedbi INR navaja največ 150.000 EUR skupnih vplačil ter letne omejitve. | `gov-inr-launch-20260305`, odstavek »INR lahko odpre fizična oseba«. Prvo leto 20.000 EUR, nato 5.000 EUR in dodatnih 5.000 EUR za slovenske izdajatelje. To je primarno uradno pojasnilo, ne popolna pravna presoja vseh izjem ali prihodnjih sprememb. Omejitev se nanaša na vplačila, ne vrednost računa po donosih. |
+| RC06 | own analytical conclusion | Vsak od treh scenarijev stalnega vplačevanja obeh pokojninskih prispevkov preseže skupno omejitev vplačil INR. | RC03 in RC05; skript `investment.scenarios.totalContributions` proti `lifetimeLimit`. Zato neomejene rente pod temi predpostavkami ni dovoljeno predstaviti kot neposredno izvedljivega INR po opisanih pravilih. Navadna naložba zunaj INR je drugačen davčni in pravni primer. |
+
 ## English abstract
 
 This bounded review reads six captured articles in full and registers five material
 claims per article. It distinguishes vacant-register entries from available housing,
 relocation intentions from actual flows, income from wealth, and income-tax shares
-from the total tax burden. Court-duration figures are described in the rental
-article's body as OECD averages, not measured Slovenian averages. Housing stock and
+from the total tax burden. The recovered OECD working paper places the court-duration
+figures in its Slovenian discussion; an earlier reading as a cross-country average
+has been corrected. The observation year and court population remain unidentified. Housing stock and
 annual construction need consistent denominators. Migration tax examples and lifetime
 balances are conditional illustrations, not observed net fiscal losses. The income
 article records a December correction to its pension-base comparison; its pension
 example remains conditional on the accrual rate. Underlying statistics, legal rules
 and full model scenarios have not been independently validated in this review.
+Follow-up calculations reproduce the lifetime subtraction, but the stated housing
+inputs do not yield 1.5%, and two explicit annuity conventions do not reproduce the
+published investment totals. These are bounded checks, not replacement forecasts.
 
 

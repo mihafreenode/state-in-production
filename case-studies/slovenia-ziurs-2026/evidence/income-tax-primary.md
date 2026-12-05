@@ -78,4 +78,3 @@ in its methodology; it cannot be substituted to disprove the FURS calculations.
 Tax-to-income ratios differ from tax-to-taxable-base rates. Neither table establishes
 wealth, fairness, migration effects, or the exact claim that fewer than 10 % pay half
 of income tax. The first bracket's occupational composition remains unverified.
-

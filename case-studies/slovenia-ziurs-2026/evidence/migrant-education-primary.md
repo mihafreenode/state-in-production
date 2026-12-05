@@ -58,7 +58,34 @@ To dopolnjuje S02; ne spreminja hipotez raziskave o učinkih ZIURS.
   izobrazbi, starosti in razlogu prihoda; za učinek davkov primerljiva vzročna študija.
   Iz tega pregleda ne izpeljujemo davčne elastičnosti, učinka kapice ali presoje IMD.
 
-## English abstract
+## Neposredna ponovitev iz Eurostata, 5. december 2026
+
+Naknadno sta zajeti dve zbirki. Prva preverja navedeni podatkovni izvor, druga
+omogoča neodvisno ponovitev izobrazbenega kazalnika. Prejšnja omejitev, da osnovni
+podatki še niso preverjeni, se s tem zoži; aprilska različica ni rekonstruirana.
+
+| ID | Vrsta | Ugotovitev | Natančni lokator in meja |
+| --- | --- | --- | --- |
+| ME15 | verified fact | Koda `lfsa_ergaedcob`, navedena pod tabelo poročila, označuje stopnje zaposlenosti po izobrazbi in rojstvu. | `eurostat-migrant-employment-definition-20261205`, JSON `label`, `extension.id`, dimenzije. To ni delež terciarno izobraženih v populaciji; navedena koda zato sama ne omogoča deklarirane ponovitve tabele. |
+| ME16 | empirical finding | Zbirka `edat_lfs_9912` neposredno objavlja slovenske deleže 38,6 %, 34,8 % in 13,5 %. | `eurostat-migrant-attainment-2025`, freq=A, unit=PC, sex=T, isced11=ED5-8, age=Y25-64, geo=SI, time=2025; c_birth=NAT/EU27_2020_FOR/NEU27_2020_FOR, indeksi 139/25/63. Vsi trije so brez pripete oznake zanesljivosti. Zbirka meri prebivalstvo v zasebnih gospodinjstvih. |
+| ME17 | own analytical conclusion | Primarne številke neodvisno ponovijo slovensko vrstico poročila, kljub napačni navedbi kode zbirke. | ME15–ME16; `analysis/migrant-attainment-check.mjs`, `slovenia` in `sloveniaEUBorn`. To ne dokazuje, katero datoteko so avtorji dejansko uporabili; njihova koda ali pojasnilo bi razrešila izvorno sled. |
+| ME18 | own analytical conclusion | Slovenija ima največjo negativno razliko med zunaj EU rojenimi in doma rojenimi med 26 članicami z obema podatkoma v zajemu. | Isti skript, `ordered`, `available`, `missing`; razlika −25,1 odstotne točke, Malta brez primerljive dvojice. S tem je primerjava širša od izbora poročila, vendar še ni popolna primerjava vseh članic ali test statistične značilnosti razlik. |
+| ME19 | verified fact | Zajeta različica podatkov je posodobljena 30. 10. 2026, poročilo pa navaja prenos 22. 4. 2026. | JSON `updated` v ME16 in ME10. Ujemanje slovenskih številk ne dokazuje nespremenjenosti vseh drugih opazovanj med različicama. |
+
+Skript bere hash-preverjeni JSON brez omrežja, izbira celice po dimenzijah,
+ohrani manjkajoče vrednosti in oznake ter računa razlike. Celoten izhod ostane
+v `data/local/migrant-attainment-check.json`. Pogoji interpretacije ostanejo:
+rojstvo ni državljanstvo, stanje ni migracijski tok in opisna razlika ni vzročni
+učinek davčne politike. ME12 ostane presoja obsega prvotnega poročila; ME18
+je nova, širša preverba, ne retroaktivna sprememba vzorca poročila.
+
+**English update.** Direct Eurostat attainment data reproduce all three Slovenian
+figures. The report's cited dataset code instead identifies employment rates.
+Slovenia has the most negative point-estimate gap among the 26 EU members with
+both observations in the captured vintage; Malta is missing. This is not a full
+27-country ranking, a significance test or evidence of tax-induced migration.
+
+## English abstract (report reading)
 
 The captured CReAM report confirms Slovenia's reported tertiary-attainment shares of
 38.6% for native-born residents and 13.5% for non-EU-born residents. Its population is

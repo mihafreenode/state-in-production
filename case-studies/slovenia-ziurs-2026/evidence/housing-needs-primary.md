@@ -86,4 +86,3 @@ all plans leaves a conditional 11,389-unit gap, not an already achieved reductio
 Regional totals reconcile, but the report contains a municipal-coverage inconsistency
 and an aggregate per-capita-rate mismatch. This closes the attribution question,
 not the precision of every local estimate or evidence of realised supply.
-
