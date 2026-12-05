@@ -149,4 +149,3 @@ Vir **EG** = `eu-eurograduate-2022-report`, *EUROGRADUATE 2022*, Evropska komisi
 | IR-ARC-26 | own analytical conclusion | EG, opombi slik 5.5.1–2; IR-ARC-23–25 | EG ni povprečje celotne EU27: graf vsebuje Norveško, manjkajo GR, IT, MT in RO, novejša norveška kohorta vsebuje le bachelor diplomante. Podatki ne identificirajo davčnega vzroka, migracijskega odziva ali učinka ZIURS. H4 in H10 ostaneta v dosedanji kategoriji. |
 
 **English update.** The primary graduate report confirms the quoted monthly medians but compares different graduation cohorts. It does not measure the same graduates' pay growth. A separate hourly comparison for the older cohort provides a different, more relevant temporal measure; neither identifies a tax-policy effect.
-

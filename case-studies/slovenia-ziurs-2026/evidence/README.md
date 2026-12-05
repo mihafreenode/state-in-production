@@ -136,3 +136,5 @@ Nadaljnja dopolnitev 5. decembra: `migration-pay-households-review.md` razmeji
 selitvene populacije, plačni prelom in gospodinjske fiskalne koncepte. Razširitev
 `razvojnik-2026-review.md` vsebuje letni API popis in ciljne vsebinske preverbe;
 `trust-primary-check.md` zdaj vključuje tudi IMD povprečja in OECD korelacije.
+
+Omejena primerjava širine ZUJF–ZIURS: [OMB01–04](timeline.md), ponovljiv izračun iz uvodnih seznamov zakonov; ne celoten zgodovinski popis.

@@ -1,0 +1,15 @@
+{
+  "rows": [
+    {
+      "source": "ul-2012-40-zujf",
+      "locator": "Article 1(1), PDF pages 1–2",
+      "enumeratedAmendmentTargets": 39
+    },
+    {
+      "source": "dz-15x-2839512cd88e-1",
+      "locator": "Article 1(1), PDF pages 1–2",
+      "enumeratedAmendmentTargets": 10
+    }
+  ],
+  "limits": "Counts enumerated act targets, not unique policy fields, operational dependencies or total derogations. ZUJF separately lists further permanent and temporary measures; ZIURS separately lists temporary measures. Not a complete historical comparison."
+}

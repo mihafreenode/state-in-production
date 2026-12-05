@@ -712,3 +712,7 @@ a ne merita dejanske življenjske porazdelitve ([IR-ARC-13–22](../evidence/raz
 ### Dopolnitev širšega pregleda: diplomanti
 
 Primarni EUROGRADUATE popravi interpretacijo razširjene trditve o počasni rasti plač diplomantov: mesečni mediani primerjata različni kohorti ob istem času, ne poteka plače istih ljudi. Ločena urna primerjava starejše kohorte je druga meritev. Te razlike ne zavračajo problema napredovanja, preprečijo pa uporabo opisnega razmerja kot dokaza davčnega vzroka ali učinka ZIURS ([IR-ARC-23–26](../evidence/razvojnik-2026-review.md)).
+
+### Širina in zgodovinski precedens
+
+Omejena primerjava prvih členov ZUJF in ZIURS pokaže 39 proti desetim navedenim noveliranim aktom. To je nasprotna evidenca trditvi o številčno neprecedenčni širini ZIURS. Ni meritev operativne zapletenosti: oba zakona določata tudi ločene ukrepe, število zakonov pa ne meri vsebinskih odvisnosti. Posebnost postopka in presoja referendumskega povezovanja ostaneta ločeni vprašanji ([OMB01–04](../evidence/timeline.md)).

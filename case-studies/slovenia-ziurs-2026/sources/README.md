@@ -234,3 +234,5 @@ SURS in Eurostat dopolnijo javno statistično osnovo, PISRS SZ-1 in ZZZS pojasni
 pa ločita pravno možnost od avtomatične ali praktične dostopnosti postopka.
 
 Dodatno pridobljen `eu-eurograduate-2022-report`: izvirno poročilo za Komisijo, 2025, kopija na institucionalnem repozitoriju IHS. Imprint in strani 111–112 so vizualno preverjeni. Popravi interpretacijo kohortnih median; celotna datoteka ostane lokalna zaradi nepreverjenih pravic posameznih tujih elementov. Ni opravljena recenzija vseh strani poročila.
+
+Poznejši poskus revijalne različice gospodinjske študije na Wiley (DOI 10.1111/kykl.70009) vrne HTTP 403; zapis `wiley-net-fiscal-2025-unavailable` ohrani neuspeh. Iskalni izvleček ni zajet polni vir in ni uporabljen za potrditev slovenskih številk.

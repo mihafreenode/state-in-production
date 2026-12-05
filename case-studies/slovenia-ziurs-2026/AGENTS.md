@@ -65,7 +65,7 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
 
 ## Status (from 30 November 2026, last updated 5 December 2026)
 
-- 497 sources captured, plus three unavailable-source records (5 December 2026; 285 on 30 November) (127 at the first layer; 184 public): the complete National Assembly file (EPA 15-X), Official Gazette
+- Current corpus: 543 captures and nine historical unavailable-source records (5 December 2026; 285 captures on 30 November), 196 public captures: the complete National Assembly file (EPA 15-X), Official Gazette
   items (including the official consolidated ZPIZ-2 and ZPIZ-2O), the Constitutional Court decision, Fiscal Council analyses. `sources/README.md`
   lists what is still missing.
 - The adopted text is indexed article by article in `evidence/`. Its README lists five
@@ -508,3 +508,5 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
 
 - Širši pregled 5. decembra: 551 manifestnih vrstic, 543 zajemi (196 javnih / 347 zasebnih), 542 prisotnih pravilnih datotek, ena stara zasebna odsotna, osem zgodovinskih neuspešnih poizvedb. Popis javnega letnega endpointa Razvojnika zaključen: 91 objav, telesa zajeta, izbrane relevantne trditve podrobno preverjene; to ni pregled vseh trditev arhiva. OECD presek in povprečja rangov IMD so zdaj reproducirani, stare oznake nedokončanosti teh opisnih računov so presežene. Dodani MPH01–18, IR-ARC-01–26 in TRP16–21; SURS/Eurostat, ZZZS, SZ-1 ter EUROGRADUATE dopolnijo primarno osnovo. Poročilo, povzetek in hipoteze posodobljeni, kategorije nespremenjene.
 - Meje širšega pregleda: objavljeni PDF plač ne vsebuje izvedbene kode za neodvisno reprodukcijo vseh državnih formul EU27; šest videov nima preverjenega vsebinskega prepisa; ministrski DOCX še brez vizualne potrditve; GLO izvirnik vrne zaščitno stran, ne dokumenta. Vzročni odzivi, mikropodatki in prihodnji uradni izidi ostanejo odprti. Popis arhiva in računi ne odpravijo teh omejitev.
+
+- Omejena dodatna preverba širine: OMB01–04 primerjajo primarna uvodna seznama ZUJF in ZIURS (39 proti desetim aktom); to je protiprimer številčni neprecedenčnosti, ne celotni popis ali mera kompleksnosti. Revijalni izvirnik gospodinjske študije na Wiley vrne 403. Sedaj 552 vrstic, 543 zajemi, 542 prisotnih pravilnih datotek, ena stara zasebna odsotna, devet zgodovinsko neuspešnih poizvedb; razdelitev javno/zasebno nespremenjena.

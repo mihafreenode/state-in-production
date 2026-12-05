@@ -323,3 +323,16 @@ activity; it does not adjudicate individual conduct.
 | Je ESS obravnavo onemogočil, kot pravijo predlagatelji? (Uradni povzetek ESS: umik točke po dogovoru članov zaradi vrzeli v pravilih; razprava o dnevnem redu ni povzeta.) | zapisnik izredne seje 17. 4. 2026 (ni objavljen na spletni strani ESS); ESS |
 | Ob kateri uri je odbor prejel mnenje Vlade? (Žig nosi le datum; metapodatki povedo le, kdaj sta nastali datoteki.) | evidenca prejema DZ, Vlada |
 | Ali so bili pri tretji obravnavi na isti seji izpolnjeni pogoji 138. člena PoDZ-1, in ali veljajo standardi ReNDej za predloge poslancev? (Roki Poslovnika so povzeti zgoraj.) | glasovanja in amandmaji v spisu DZ; ReNDej (`ul-2009-95-rendej`) |
+
+## Omejena primerjava širine: ZUJF in ZIURS (5. december)
+
+Tveganje te dopolnitve je zamenjava izjemnosti postopka z izjemnostjo števila posegov. Celoten zgodovinski popis širine ni opravljen, vendar že zajeti primarni vir omogoča preverljiv protiprimer. `node analysis/omnibus-scope-check.mjs` (Node 24.19.0, Poppler 26.09.0-0) preveri hasha, izlušči zaporedne številke navedenih zakonov in zapiše `data/derived/omnibus-scope-check.json`. Prvi dve strani obeh dokumentov sta preverjeni na slikah.
+
+| ID | Vrsta | Vir in lokator | Ugotovitev | Meja |
+|---|---|---|---|---|
+| OMB01 | verified fact | `ul-2012-40-zujf`, 1(1), PDF 1–2, UL 4227–4228; skript | ZUJF našteje 39 zakonov oziroma zakonodajnih aktov, katerih določbe spreminja in dopolnjuje. | Seznam vključuje tudi novelirni zakon, zato ni število enkratnih področij politike. |
+| OMB02 | verified fact | `dz-15x-2839512cd88e-1`, sprejeto besedilo, 1(1), PDF 1–2; skript | ZIURS našteje deset takih aktov. | To ni število vseh posledic, odstopov ali odvisnosti. |
+| OMB03 | legal interpretation | ista vira, ZUJF 1(2)–(3), ZIURS 1(2) | Oba zakona posebej določata tudi ukrepe zunaj seznama neposredno noveliranih aktov. | Štetje seznamov zato ni celovita mera širine. Vpis ukrepa še ne določi njegovega obsega ali zahtevnosti izvedbe. |
+| OMB04 | own analytical conclusion | OMB01–03; proceduralna primerjava zgoraj | ZIURS po tem ozkem merilu ni brez širšega zgodovinskega precedensa. Izjemnost kombinacije predlagatelja, postopka in referenduma ne pomeni izjemnosti surovega števila noveliranih aktov. | To ne utemelji ustavnosti ZIURS in ne ovrže posameznih nepravilnosti; okoliščine in pravila referenduma se razlikujejo. Ni lestvica vseh interventnih zakonov. |
+
+**English update.** A narrow primary-text comparison finds more enumerated amendment targets in ZUJF than in ZIURS. This is a counterexample to unprecedented numerical breadth, not a measure of operational complexity or a constitutional conclusion. The full historical breadth comparison remains unfinished.

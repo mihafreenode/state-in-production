@@ -398,3 +398,5 @@ scenarija ostaneta ilustraciji, ne distribucijska ocena ZIURS
 ostanejo nespremenjene.
 
 **Primarna preverba diplomantov (H4, H10).** Razlika mesečnih median med diplomanti leto in pet let po zaključku izobraževanja primerja različni kohorti. Ne meri rasti istih ljudi. Poročilo vsebuje ločeno časovno primerjavo urnih median; obe ostajata opisni in ne identificirata učinka davkov ali ZIURS ([IR-ARC-23–26](../evidence/razvojnik-2026-review.md)). Kategoriji hipotez ostaneta nespremenjeni.
+
+**Nasprotna evidenca o širini (H6, H8).** ZUJF v 1(1) našteje 39 noveliranih aktov, ZIURS deset. Oba imata še ločene ukrepe. To zavrne morebitno predpostavko, da je ZIURS brez širšega precedensa po golem številu posegov, ne razreši pa kakovosti, odvisnosti ali ustavnosti. Posebnost postopka ostane ločena ugotovitev; kategoriji hipotez ostaneta nespremenjeni ([OMB01–04](../evidence/timeline.md)). Celotna zgodovinska primerjava širine še ni opravljena.
