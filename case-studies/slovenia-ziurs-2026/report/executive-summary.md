@@ -117,10 +117,10 @@ Za kapico govorita dva argumenta:
 - raziskave o tujih nogometaših, izumiteljih in visoko plačanih priseljencih na Danskem kažejo, da se
   tujci močno odzivajo na davke na dohodek; za prispevke in za Slovenijo tega ne vemo.
 
-Zgornjo mejo prispevkov ima v neki obliki 18 od 27 članic EU, Slovenija je med devetimi brez nje (naša
+Zgornjo mejo prispevkov ima po belgijski dopolnitvi v neki obliki 19 od 27 članic EU, Slovenija je med osmimi brez ugotovljene meje (naša
 razvrstitev). Proti govori, da je odziv domačih strokovnjakov majhen in da kapica ni omejena na prišleke;
 kapica bi bila tudi višja od večine evropskih mej glede na povprečno plačo (po Eurostatovi meri 2,31-kratnik,
-mediana 16 držav 1,84) in bi za razliko od šestih članic z mejo omejila tudi zdravstveni prispevek
+mediana 16 držav v ohranjeni primerjavi MISSOC 1,84) in bi za razliko od šestih članic iz tega izhodišča omejila tudi zdravstveni prispevek
 ([`../evidence/cap-study.md`](../evidence/cap-study.md)).
 
 ## Kdo pridobi
@@ -186,3 +186,9 @@ OECD in Banka Slovenije, ki so ZIURS obravnavale, ga štejejo za ukrep, ki pove�
 IMF je iz januarja 2026, pred zakonom. OECD, Komisija in IMF priporočajo nižje davke na delo,
 financirane iz drugih virov. Raziskava ni pravno mnenje in ne pove, kako
 glasovati.
+
+**Dopolnitev 5. 12. 2026 / English update.** Belgijski primarni vir popravi število članic
+z vsaj delno prispevno mejo na 19; prejšnja celica MISSOC ne zajame delodajalske oprostitve.
+The Belgian national-source supplement corrects the broad count to 19; historical
+OECD/MISSOC observations and the separate comparison of 16 ceiling-to-wage ratios remain
+unchanged. This is a targeted correction, not a new complete EU census or a hypothesis revision.

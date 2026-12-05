@@ -366,8 +366,10 @@ Podrobno v [`../evidence/cap-study.md`](../evidence/cap-study.md). Oktobra 2025 
 Predlagatelji kapico primerjajo z Avstrijo, Nemčijo in Češko, kjer prispevne meje obstajajo; avstrijska
 se letno usklajuje z rastjo plač, kapica v ZIURS pa je nominalna (navedbe predloga, str. 20).
 Po podatkih OECD za leto 2025 (22 članic EU) ter TEDB in nacionalnih virih za leto 2026 (Bolgarija, Ciper,
-Hrvaška, Malta, Romunija) ima zgornjo mejo vsaj enega prispevka ali padajočo stopnjo 18 od 27 članic EU,
-9 pa nobene, med njimi Slovenija; razvrstitev je naša. Po tabelah MISSOC (2026) jih šest od 18 zdravstvenega
+Hrvaška, Malta, Romunija), dopolnjenih 5. decembra s primarnim belgijskim virom ONSS, ima zgornjo mejo
+vsaj enega prispevka ali padajočo stopnjo 19 od 27 članic EU, 8 pa nima ugotovljene meje, med njimi Slovenija.
+Belgijska oprostitev je delna in delodajalska; prejšnja posplošitev celice MISSOC je bila preširoka.
+Ločena primerjava izhodiščnih tabel MISSOC (januar 2026) ostane nespremenjena: šest od tamkajšnjih 18 zdravstvenega
 zavarovanja ne omeji, glavna meja 16 držav pa je od 0,64- do 8,3-kratnik Eurostatove povprečne plače (mediana
 1,84; Litva in Poljska le kot zakonski večkratnik); kapica ZIURS bi
 bila 2,31-kratnik po isti Eurostatovi meri (glede na povprečno plačo SURS okoli 3-kratnik) in bi omejila tudi
@@ -530,8 +532,8 @@ paket. Ta raziskava jih uporablja za način sprejemanja, ne za vsebino ukrepov.
   to velja po poenostavljenem izračunu šele nad okoli 8.167 EUR bruto, kapica pa seže nižje, zato lahko
   zniža tudi pravice, odvisno od zavarovalne zgodovine in nejasnega prenosa v ZPIZ-2;
 - tuji visoko plačani se odzivajo na davke;
-- zgornjo mejo prispevkov ima v neki obliki 18 od 27 članic EU, Slovenija je med devetimi brez nje (naša
-  razvrstitev iz podatkov OECD, TEDB in MISSOC);
+- zgornjo mejo prispevkov ima po belgijski dopolnitvi v neki obliki 19 od 27 članic EU, Slovenija je med osmimi brez ugotovljene meje (naša
+  razvrstitev iz podatkov OECD, TEDB in MISSOC z dopolnilom ONSS, 5. december);
 - starejši zapuščajo trg dela zgodaj (UMAR);
 - po navedbi predlagateljev je zakon nujen odziv na poslabšanje gospodarskega položaja, odhajanje
   podjetij in kadrov ter težave v zdravstvu (poročilo odbora, str. 4);
@@ -650,3 +652,9 @@ z odzivom (zadnji: [`../../../docs/reviews/ziurs-research-v6/response.md`](../..
 in kritični pregled ugotovitev z dne 1. 12. 2026
 ([`../evidence/reviews/2026-12-01-adversarial-review.md`](../evidence/reviews/2026-12-01-adversarial-review.md)).
 Pregleda pravnika in ekonomista še ni.
+
+**Dopolnitev 5. 12. 2026 / English update.** Belgijski primarni vir popravi število članic
+z vsaj delno prispevno mejo na 19; prejšnja celica MISSOC ne zajame delodajalske oprostitve.
+The Belgian national-source supplement corrects the broad count to 19; historical
+OECD/MISSOC observations and the separate comparison of 16 ceiling-to-wage ratios remain
+unchanged. This is a targeted correction, not a new complete EU census or a hypothesis revision.

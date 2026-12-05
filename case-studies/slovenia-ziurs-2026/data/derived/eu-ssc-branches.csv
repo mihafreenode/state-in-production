@@ -1,7 +1,8 @@
 # source: MISSOC comparative tables, 1 January 2026 (ec-missoc-2026-01-all-countries-en); Eurostat earn_nt_net 2025 (eurostat-earn-nt-net-grs-aw100-2025); Malta threshold from TEDB (ec-tedb-ssc-mt-428-comments-2026)
 # reading of the MISSOC text is ours; ratio = annual ceiling / annual gross average wage 2025 (2026 ceilings, so about one year's wage growth too high); statutory multiples use the national average wage
 # a branch not listed for a country is not stated in MISSOC, not uncapped
-# summary: countries with a ceiling on some contributions 18 of 27; none 9: BE DK EE FI HU IE PT RO SI
+# MISSOC source-table reading only: countries with a ceiling on some contributions 18 of 27; none 9: BE DK EE FI HU IE PT RO SI
+# limitation discovered 2026-12-05: Belgium's national ONSS instructions establish a basic-employer high-pay exemption from Q3 2025 omitted by this MISSOC reading; corrected baseline19/27 in eu-ssc-ceilings.csv; raw MISSOC observations and16-country ratios retained
 # summary: countries with a ceiling that leave health insurance uncapped: 6 (HR CZ FR LT PL SK)
 # summary: main ceiling as a multiple of Eurostat's average wage: min 0.64, median 1.84, max 8.30 (n=16); ZIURS cap 2.31; main ceilings below the ZIURS cap: 10 of 16
 # summary: stated only as a statutory multiple of the national average wage (not on the common measure): LT 5.00, PL 2.50

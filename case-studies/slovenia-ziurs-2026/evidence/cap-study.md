@@ -31,11 +31,15 @@ earners' location responds strongly to taxes for foreigners, with elasticities a
 higher, but weakly for domestic workers. The cap is not targeted at newcomers.
 
 Contribution ceilings are common in the EU. By our classification of OECD 2025 schedules (22 members)
-and of TEDB and national sources for 2026 (Bulgaria, Croatia, Cyprus, Malta, Romania), 18 of the 27
-members have a ceiling on at least one contribution or a rate that falls at high earnings and 9 have none,
-Slovenia among them. Claims of "at least 17" or "18 of 27" match this count; "19 of 27" does not, by one
-country. The Commission's MISSOC tables (January 2026) confirm the same 18 and show which branches are capped:
-six of the 18 leave health insurance uncapped (Croatia, Czechia, France, Lithuania, Poland, Slovakia), Sweden
+and of TEDB and national sources for 2026 (Bulgaria, Croatia, Cyprus, Malta, Romania), the source-table
+baseline counted 18 of 27. A Belgian ONSS source checked on 5 December corrects that baseline to **19 with
+some form of ceiling and 8 without one identified**, including Slovenia. Belgium exempts basic employer
+contributions on specified high quarterly wages from Q3 2025; employee and special contributions remain due.
+Thus "19 of 27" and "at least 17" are supported under this broad definition; an exact "18 of 27" needs correction.
+This is a Belgian correction to mixed-date sources, not a fresh December census of every EU system. The
+January 2026 MISSOC cell did not capture this exception despite its earlier start. Raw source observations
+are retained, with the conflict explicit. The unchanged MISSOC branch comparison shows that six of its 18
+leave health insurance uncapped (Croatia, Czechia, France, Lithuania, Poland, Slovakia), Sweden
 caps only the employee pension contribution, and Spain funds health care from taxes. On Eurostat's 2025 average
 wage the main ceiling of 16 members ranges from 0.64 times (the Netherlands' national insurance base) to 8.3
 times (Slovakia), with a median of 1.84; MISSOC states Lithuania's and Poland's ceilings only as statutory multiples of a
@@ -220,7 +224,8 @@ iz lestvic prispevkov razvrsti vsako državo ([`../data/derived/eu-ssc-ceilings.
   omejeni še neomejeno drugo lestvico), zato »meja« pomeni mejo vsaj enega prispevka, ne vseh (popravljeno po
   neodvisnem pregledu v7, Codex N1: prej le prva lestvica in podštevilo »polnih« mej, ki ga podatki ne
   utemeljijo);
-- nobene nima 8: Belgija, Danska, Estonija, Finska, Madžarska, Irska, Portugalska in Slovenija.
+- zajete lestvice ne pokažejo meje za 8: Belgijo, Dansko, Estonijo, Finsko, Madžarsko, Irsko, Portugalsko in
+  Slovenijo. To je rezultat teh tabel, ne potrjena popolna pravna ureditev; belgijski nacionalni popravek je spodaj.
 
 Pet članic, ki jih OECD ne zajema, je razvrščenih ročno iz virov za leto 2026; skript pred štetjem preveri, da
 navedeno besedilo v zajetem viru res stoji:
@@ -239,8 +244,31 @@ navedeno besedilo v zajetem viru res stoji:
   (`ec-tedb-ssc-ro-880-pension-2026`, `ec-tedb-ssc-ro-880-healthcare-2026`); za prispevek delodajalca TEDB
   meje ne navaja.
 
-Skupaj ima zgornjo mejo vsaj enega prispevka ali padajočo stopnjo 18 od 27 članic, nobene 9: osem zgoraj
-in Romunija.
+Iz teh virov nastane izhodiščno štetje 18 od 27 članic z mejo vsaj enega prispevka ali padajočo stopnjo in
+9 brez prikazane meje. Nacionalni belgijski vir, preverjen 5. 12. 2026, popravi to štetje na **19 z mejo in
+8 brez ugotovljene meje**: Danska, Estonija, Finska, Madžarska, Irska, Portugalska, Romunija in Slovenija.
+Skript ohrani prvotne lestvice in doda ločene stolpce belgijskega dopolnila; ne spreminja podatkov OECD.
+
+**Belgijska delna oprostitev in popravek štetja (5. 12. 2026).** Primarni vir je ONSS, navodila DmfA 2026/4,
+`be-onss-high-pay-cap-2026q4`, zajeti HTML; natančni razdelki so v registru spodaj. Gre za nacionalno
+administrativno razlago, ne za zajeto besedilo zakona. Začetek v tretjem četrtletju 2025 pomeni, da razlike
+z MISSOC januarja 2026 ni mogoče pojasniti zgolj s poznejšo spremembo. Obstoječa razvrstitev šteje tudi mejo
+enega prispevka ali padajočo stopnjo, zato belgijska oprostitev po istem pravilu šteje. Noben sklep ne
+pomeni, da ima Belgija enako splošno kapico kot ZIURS.
+
+| Zapis | Vrsta | Lokator v `be-onss-high-pay-cap-2026q4` | Kaj dokazuje | Omejitev |
+|---|---|---|---|---|
+| BE-CAP-01 | verified fact | uvod, zakon-program z dne 18. 7. 2025 | Oprostitev nad četrtletnim pragom velja od tretjega četrtletja 2025. | Zajeta so navodila ONSS; sam zakon ni zajet. |
+| BE-CAP-02 | verified fact | Travailleurs concernés, prag in prejšnja praga | Prag: 85.000 EUR do konca 2025; 86.700 EUR januar–junij 2026; 88.434 EUR od julija 2026. | Četrtletni prag, ne mesečni; absolutni znesek tudi pri nepolnem četrtletju. |
+| BE-CAP-03 | legal interpretation | uvod; Travailleurs concernés; Montant | Osnova zajema kodi plačila CR1 in CR61 pri istem delodajalcu; oprostitev osnovnega delodajalčevega prispevka in komponente modération salariale. | Ne zajema vseh vrst plačil; posebni in osebni prispevki ostanejo dolgovani tudi nad pragom. |
+| BE-CAP-04 | legal interpretation | Travailleurs concernés, odstavek o športnikih | Od julija 2026 so izločeni plačani športniki, ki izpolnjujejo pogoje navedene ciljne olajšave. | Ne gre za izjemo za vse delavce ali vse športnike. |
+| BE-CAP-05 | own analytical conclusion | BE-CAP-01–04; izračun `analysis/eu-ssc-ceilings.mjs` | Dopolnjeno izhodiščno štetje: 19 članic z vsaj eno obliko meje, 8 brez ugotovljene meje. | Ponovno je preverjena Belgija, ne celotna EU na dan 5. 12. 2026; zgodovinske tabele ostanejo ločene. |
+| Q-BE-ONSS-FORMULA | open question | Calcul; Exemples (simplifiés), Exemple 4 | Stran v formulah še uporablja 86.700 EUR, medtem ko razdelek o veljavnem pragu določa 88.434 EUR; prikazani rezultat prve formule primera se ne ujema z zapisanimi operandi. | ONSS mora pojasniti oziroma popraviti primer. Ne uporabimo ga za izračun prihranka; neskladje ne izpodbije izrecnega obstoja oprostitve. |
+
+Belgijski prag se ne dodaja mediani spodnje primerjave 16 držav: omejuje izbrane četrtletne prejemke pri
+istem delodajalcu in le delodajalčev del. Ohranitev prejšnje primerjave je izrecna omejitev, ne dokaz, da
+Belgija nima meje. Izvorno belgijsko celico MISSOC o odsotnosti najvišje osnove ohranimo kot vsebino vira;
+njena posplošitev na odsotnost katerekoli oprostitve je bila preširoka in je s tem popravljena.
 
 **Katere veje so omejene in kje je meja glede na plače (dodano 3. 12. 2026).** Primerjalne tabele MISSOC
 Evropske komisije (stanje 1. 1. 2026, `ec-missoc-2026-01-all-countries-en`, tabela I »Financiranje«) opisujejo za
@@ -249,8 +277,10 @@ vsako članico najnižje in najvišje osnove ter financiranje po vejah. Skript
 neomejene veje z dobesednim navedkom celice, ki ga pred uporabo preveri, in vsako mejo deli s povprečno bruto plačo
 leta 2025 (Eurostat, `eurostat-earn-nt-net-grs-aw100-2025`, samska oseba brez otrok); izid je
 [`../data/derived/eu-ssc-branches.csv`](../data/derived/eu-ssc-branches.csv).
-- MISSOC potrdi isti nabor: mejo ima 18 članic, nobene 9 (Belgija, Danska, Estonija, Finska, Madžarska, Irska,
-  Portugalska, Romunija, Slovenija); za Romunijo izrecno tudi prispevek delodajalca (2,25 %, »no ceiling«).
+- Branje zajetih celic MISSOC da isti izhodiščni nabor 18 in 9 (med slednjimi Belgija, Danska, Estonija,
+  Finska, Madžarska, Irska, Portugalska, Romunija, Slovenija); za Romunijo izrecno tudi prispevek delodajalca
+  (2,25 %, »no ceiling«). Belgijski nacionalni vir zgoraj pokaže izjemo, ki je ta celica ne zajame; to zato ni
+  neodvisna potrditev popolnega aktualnega štetja. Spodnje veje in razmerja ostanejo primerjava teh celic.
 - Vse ali skoraj vse prispevke omejijo Avstrija (razen delodajalčevega prispevka v družinski sklad), Bolgarija,
   Grčija, Španija, Latvija (nad mejo se plača solidarnostni davek), Malta (stalen najvišji prispevek),
   Luksemburg (razen prispevka za dolgotrajno oskrbo) in Ciper (prispevki službi za socialno zavarovanje; za druge
@@ -297,9 +327,9 @@ Omejitve štetja: razvrstitev je naša; meja za eno vejo se lahko pokaže kot pa
 so v odstavku o MISSOC zgoraj); podatki OECD so za leto 2025, za pet drugih
 članic za leto 2026; podatke v TEDB vnašajo države in niso pravno zavezujoči; morebitnih poznejših sprememb
 hrvaške naredbe nismo preverili; hrvaški in ciprski vir sta zasebna (pravice niso urejene). Lasten sklep:
-trditvi, da ima mejo »vsaj 17« ali »18 od 27« članic, se ujemata s štetjem po naši razvrstitvi; »19 od 27« se
-ne, razlika je ena država in je lahko stvar razvrstitve; Slovenija je ena od devetih članic brez meje, kar je
-tretjina, ne »redke«. Kapice za prispevke torej v
+po belgijskem popravku se »vsaj 17« in »19 od 27« ujemata z dopolnjenim štetjem, natančno »18 od 27« pa
+je za eno prenizko. Slovenija je med osmimi članicami brez ugotovljene meje; »redke« ostane nedoločena
+vrednostna oznaka. Prvotno nasprotovanje številu 19 je s tem umaknjeno. Kapice za prispevke torej v
 sosednjih državah obstajajo, kar je najmočnejši primerjalni argument zagovornikov. Dve razliki pa
 predlog sam pove ali pokaže:
 - avstrijska meja se vsako leto usklajuje z rastjo plač, kapica v ZIURS pa je nominalna;

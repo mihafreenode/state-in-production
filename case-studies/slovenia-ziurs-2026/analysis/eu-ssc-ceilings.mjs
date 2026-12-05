@@ -134,6 +134,22 @@ const noForm = EU_OECD.filter((c) => !anyForm.includes(c));
 const otherCap = OTHER_EU.filter((o) => o.employee === "ceiling" || o.employer === "ceiling").map((o) => o.c);
 const otherNone = OTHER_EU.filter((o) => !otherCap.includes(o.c)).map((o) => o.c);
 const allForm = [...anyForm, ...otherCap], allNone = [...noForm, ...otherNone];
+// National-source correction discovered 5 December 2026. Preserve the OECD schedule observations;
+// this is a supplement to the mixed-date baseline, not a new census of all countries at that date.
+const BE_SOURCE = "be-onss-high-pay-cap-2026q4";
+const bePath = `sources/local/${BE_SOURCE}.html`;
+const beEvidence = ["88.434,00", "86.700,00", "85.000,00", "cotisations personnelles restent dues", "CR 1", "CR 61"];
+if (existsSync(bePath)) {
+  const body = plain(readFileSync(bePath, "utf8"));
+  for (const anchor of beEvidence) if (!body.includes(anchor)) throw new Error(`Belgium: missing ONSS anchor ${anchor}`);
+} else console.warn(`not checked (restricted source absent): ${BE_SOURCE}; see public manifest and cap-study.md`);
+const correctedForm = [...new Set([...allForm, "BEL"])];
+const correctedNone = allNone.filter((c) => c !== "BEL");
+// Separate columns prevent the national update being mistaken for an OECD observation.
+out[0].push("national_supplement_employer", "national_supplement_source", "national_supplement_scope");
+for (const row of out.slice(1)) row.push(...(row[0] === "BEL"
+  ? ["ceiling", BE_SOURCE, "basic employer plus wage moderation; CR1+CR61 per employer per quarter; effective Q3 2025; EUR88434 from July2026; employee and special contributions remain"]
+  : ["", "", ""]));
 const mean = (xs) => xs.reduce((s, x) => s + x, 0) / xs.length;
 const eeVals = recs.map((r) => r.eeAv).filter((x) => x !== null), erVals = recs.map((r) => r.erAv).filter((x) => x !== null);
 const notes = [
@@ -145,7 +161,10 @@ const notes = [
   `# summary: countries where at least one schedule stops growing (a ceiling on at least one contribution): ${anyCeiling.length} of ${EU_OECD.length} (${anyCeiling.join(" ")})`,
   `# summary: countries with a ceiling or a falling rate (cap in some form) on either side: ${anyForm.length} of ${EU_OECD.length}; neither: ${noForm.join(" ")}`,
   `# summary: employee ceiling ${count("ceiling", "a").length}, partial ${count("partial", "a").length}, none ${count("none", "a").length}, no schedule ${count("no schedule", "a").length}; employer ceiling ${count("ceiling", "b").length}, partial ${count("partial", "b").length}, none ${count("none", "b").length}, no schedule ${count("no schedule", "b").length}`,
-  `# summary, all 27 EU members: ceiling or falling rate on either side ${allForm.length} of 27; neither ${allNone.length}: ${allNone.join(" ")} (ROU: employee contributions not capped, employer not stated in TEDB; MISSOC: no ceiling)`,
+  `# historical source-table baseline, all 27 EU members: ceiling or falling rate on either side ${allForm.length} of 27; neither ${allNone.length}: ${allNone.join(" ")} (not a complete legal classification: Belgium national supplement below)`,
+  `# corrected baseline after Belgium check 2026-12-05: ceiling or falling rate on either side ${correctedForm.length} of 27; neither identified ${correctedNone.length}: ${correctedNone.join(" ")}; only Belgium rechecked; ${BE_SOURCE}`,
+  "# Belgium ONSS scope: basic employer and wage-moderation contributions above eligible quarterly wages per employer; employees and special contributions remain uncapped; not all remuneration qualifies",
+  "# Belgium ONSS thresholds: EUR85000 from Q3 2025; EUR86700 January-June2026; EUR88434 from July2026. The current page formula/examples retain inconsistent older numbers; not used for a contribution calculation (Q-BE-ONSS-FORMULA in cap-study.md)",
   `# summary: unweighted mean employee SSC rate at AW ${mean(eeVals).toFixed(1)} % (n=${eeVals.length}), employer ${mean(erVals).toFixed(1)} % (n=${erVals.length}); OECD members only`,
 ];
 writeFileSync("data/derived/eu-ssc-ceilings.csv", [...notes, ...out.map((r) => r.join(","))].join("\n") + "\n");
