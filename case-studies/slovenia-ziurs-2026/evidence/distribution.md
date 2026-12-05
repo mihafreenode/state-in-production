@@ -282,6 +282,17 @@ Napovedi o najemninah in davčnih prihodkih zato ostanejo ločene od opaženega 
 letnima povprečjema oziroma 62,002060 % med decembroma (`historical_2015_2023` v izhodnem JSON).
 Nobena primerjava ne ponovi 73 %. Pred presojo celotne sestavljene trditve potrebujemo njeno serijo,
 območje in obdobje; drugačno merilo bi lahko razliko pojasnilo. Postelje in cene stanovanj s to serijo niso preverjene.
+### Dopolnitev primarnega vira: najemni vzorec
+
+| ID | Vrsta | Vir in lokator | Ugotovitev in meja |
+| --- | --- | --- | --- |
+| RENT-FU01 | verified fact | `eurostat-hicp-si-followup-2019-retry`, str. 2, glava in druga točka § 1, preverjeno ob sliki | Nadaljnji pregled iz januarja 2019 uporablja informacije iz oktobra 2018. Priporočilo o vključitvi obstoječih tržnih pogodb tedaj še ni bilo izvedeno. Delo na podatkovni zbirki je potekalo, vendar kakovost in mesečna razpoložljivost še nista bili zagotovljeni. Ne gre za opis vzorca leta 2026. |
+| RENT-FU02 | own analytical conclusion | RENT-FU01 in zgornja metapodatkovna primerjava | Vrzel dostopa do poročila 2019 je zaprta; zgodovinski zapis neuspešnega prenosa ostane nespremenjen. Dokument zoži časovni okvir znane omejitve, ne potrdi stalnosti metodologije do danes ali učinka davka na najemnine. |
+
+**English update.** The successfully captured 2019 follow-up reports that the recommendation
+to include existing market-rental contracts remained unimplemented in the October 2018
+follow-up information. This resolves access to the historical report, not current sample coverage.
+
 ## Kdo plača
 
 Fiskalni svet ocenjuje, da se ukrepi ne financirajo sami. Brez kompenzacijskih ukrepov se poveča

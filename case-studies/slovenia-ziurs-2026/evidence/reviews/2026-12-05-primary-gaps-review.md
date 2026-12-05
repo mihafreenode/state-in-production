@@ -1,0 +1,49 @@
+# Ločeni pregled primarnih dopolnitev, 5. december 2026
+
+## Obseg in namen
+
+Proporcionalni agentski pregled preverja pet novih evidenc: `housing-needs-primary.md`,
+`migrant-education-primary.md`, `imd-primary-check.md`, `income-tax-primary.md` in
+`ahk-investment-primary.md`; pripadajoča aritmetična skripta ter vidne spremembe povezav
+v evidencah Dela, LinkedIna in Razvojnika. Tveganja so zamenjava populacije, preširoko
+zapiranje vprašanj, zamenjava podobnih primarnih virov in objava lokalnih prepisov tabel.
+To ni pregled vseh sočasnih sprememb repozitorija ali potrdilo pravne dopustnosti objave.
+
+Neodvisno so bile pregledane slike stanovanjskega poročila na straneh 2, 6, 7, 35, 41
+in 43; CReAM 22–23; IMD 67, 84, 147 in 166; FURS 36; MF PDF 4 (tiskana 3);
+AHK 2, 12, 23 in 25. Pregledani sta kodi `housing-needs-check.mjs` in
+`income-tax-primary-check.mjs`; oba zagona sta uspešno preverila hash in aritmetične
+trditve. To ne pomeni preverbe celotnih publikacij ali ponovitve iz mikropodatkov.
+
+## Ugotovitve in zahtevani odzivi
+
+| Vprašanje | Ugotovitev | Odziv |
+| --- | --- | --- |
+| Zasebni prepisi v javni kodi | Prva različica stanovanjskega skripta vsebuje celotne regionalne stolpce; dohodninski skript vsebuje razredne stolpce FURS in MF. Vsi trije viri so v registru pravic razreda 3. Prepis tabel ne postane izvirna programska koda zaradi zapisa v polje JavaScript. | Pred objavo odstraniti izvorne matrike iz javnih skriptov. Vhodi in izpeljane tabele naj ostanejo v `data/local/`; javna koda naj jih pridobi iz zajetih PDF brez omrežja oziroma prebere preverjen lokalni vhod. Ohraniti preverbo hasha, lokatorje, kontrolne vsote in izvirno aritmetiko. |
+| Predznak stanovanjskega primanjkljaja | Tabela 3.2 na str. 43 prikazuje negativni stopnji primanjkljaja. Začetni HN12 in polji z imenom »printed« sta prikazali pozitivni vrednosti brez oznake absolutne velikosti. Ugotovljeno neskladje velikosti stopnje ostane veljavno. | Ohraniti izvirne predznake ali izrecno označiti preračun v absolutne velikosti, v evidenci in izhodu skripta. Ne spreminjati prikaza vira molče. |
+| Stanovanjske potrebe | Poročilo res določa neodziv kot odsotnost potrebe, dopušča različne metode občinskih ocen ter loči obstoječi fond, dodatne potrebe in projekte. Omejena razrešitev DBP22 je utemeljena. | Ohraniti navedene omejitve. Seznam projektov ni že izvedena gradnja, preostala vrzel pa je pogojna. Notranja regionalna neskladja ne dovoljujejo ugibanja popravljene populacije. |
+| CReAM | Sliki potrjujeta državo rojstva, starostni obseg, slovenske vrednosti in različen obseg agregata EU27 ter izbora držav. Portugalska je v tabeli, ne v seznamu. | Popravek državljanstva in odstotnih točk je utemeljen. Ne prevzeti razvrstitve vseh članic ali sklepov o novih prihodih in davčni vzročnosti. Osnovni Eurostatov izračun ostaja neponovljen. |
+| IMD | Skupni rang in retrospektivna serija se ujemata. Širši trg dela in posamezni anketni kazalnik sta ločena. | Podpreti omejeni številčni del LI-B03; rang 68 posameznega kazalnika ohraniti odprt. Ne uporabiti ranga kot absolutne mere razvoja ali dokaza politike, ki ga je povzročila. |
+| FURS proti MF | FURS tabela 13 podpira preverjene zaokrožitve. MF izrecno pojasni drugačno administrativno zajetje. Različni imenovalci dohodka in davčne osnove so pravilno ločeni. | Ne nadomestiti enega vira z drugim. Natančni prag skupine, ki plača polovico dohodnine, in sestava prvega razreda ostaneta odprta; ujemanje številk ne dokazuje, kateri dokument je avtor dejansko uporabil. |
+| AHK | Celotno vprašanje zajema razmišljanje o regionalnem sedežu ali delu dejavnosti. Alternativna lokacija je odgovor na drugo, filtrirano vprašanje o ponovni izbiri investicijske lokacije. | Ohraniti AHK-07 tudi pri nadaljnji uporabi Razvojnikovega B01: deleži destinacij niso neposredna razdelitev skupine, ki razmišlja o selitvi. Skupni vzorec ni potrjen imenovalec vsakega vprašanja; reprezentativnost in primerljivost let nista neodvisno dokazani. |
+
+Prvi dve zahtevi sta bili izvedeni in ponovno preverjeni: javna skripta zdaj iz hash-preverjenih
+PDF brez omrežja izluščita potrebne tabele s Popplerjem; polnih vhodnih matrik v kodi ni več.
+Izvlečki in rezultati ostanejo lokalni. HN12 in diagnostični izhod ohranita negativne predznake.
+Ponovni zagoni z dokumentiranim Popplerjem na poti PATH uspejo in ohranijo preverjene rezultate.
+Privzeta pregledovalčeva seja Popplerja na poti ni imela; skripta sta v tem primeru pravilno
+zavrnila izvajanje, ne uporabila drugega izluščevalnika. Popravki drugih evidenc in objavni
+pregledi ostanejo odgovornost integracije; ta zapis ne potrjuje izvedbe še nevidenih sprememb.
+Razen navedenih vprašanj v pregledanem obsegu ni bila
+ugotovljena materialna napaka, ki bi zahtevala zavrnitev novih omejenih primarnih pripisov.
+
+## English abstract
+
+The bounded review supports the new attribution and population distinctions. It does
+not validate complete reports, underlying microdata, causal effects or all concurrent
+repository changes. Two fixes were requested before publication: keep restricted source
+table transcriptions out of public code, and preserve or explicitly normalise the signs
+of housing-deficit rates. Both fixes were inspected and the revised offline PDF parsers
+passed with the documented Poppler on PATH. AHK's alternative-destination question must remain separate
+from its relocation-consideration question. Both arithmetic scripts passed their checks;
+this does not establish publication rights or resolve the remaining source limitations.

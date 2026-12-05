@@ -27,7 +27,7 @@ trditvam v viru; ne predstavljajo novih preverjenih statističnih ugotovitev.
 | --- | --- | --- | --- |
 | LI-B01 | odprto vprašanje | P2, povprečne plače | Približevanje treh držav zahteva primerljivo časovno vrsto, obdobje, bruto/neto in nominalno/PPS opredelitev. Članek jih ne določi; preveriti pri Eurostatu in nacionalnih statistikah. |
 | LI-B02 | odprto vprašanje | P2, zagonska podjetja | Delež 80 % nima navedene populacije, obdobja ali izvirne raziskave. Ločiti ustanovitev pravne osebe od selitve ekipe, dejavnosti in davčne osnove; izvor lahko pojasnita SBC oziroma govorec. |
-| LI-B03 | odprto vprašanje | P3, IMD | Navedeni rang 49/70 in padec za 11 mest od 2022 še nista preverjena proti izvirnim tabelam IMD. Sprememba ranga ob spremenjenem naboru držav sama ne meri absolutnega nazadovanja. |
+| LI-B03 | preverjeno dejstvo | P3, IMD; primarna primerjava v `imd-primary-check.md`, IMD-01–03 | IMD 2026 potrdi rang 49/70 in retrospektivni rang 38 za 2022, torej padec za 11 mest. Sprememba ranga ob spremenjenem naboru držav sama ne meri absolutnega nazadovanja ali vzroka spremembe. |
 | LI-B04 | strokovno mnenje | P3–P4, pravna država | Sogovornik sodne postopke, birokracijo in davke obravnava kot ključne ovire. To ni razčlenitev vzročnih prispevkov k rangu; trajanje postopkov potrebuje kategorije in sodno statistiko. |
 | LI-B05 | odprto vprašanje | P5, Belektron | Izjava o tretjini zaposlenih na področju skladnosti ni neodvisno preverjen kadrovski podatek. Tudi potrjena bi opisovala konkretno regulirano dejavnost, ne vseh podjetij. |
 | LI-B06 | hipoteza | P5, umetna inteligenca | Predlog poenostavitve z AI nima ocene prihrankov ali preverjanja pravne odgovornosti. Ne enačiti možnosti avtomatizacije z odpravo obveznosti. |
@@ -44,7 +44,7 @@ trditvam v viru; ne predstavljajo novih preverjenih statističnih ugotovitev.
 
 ## Nadaljevanje
 
-Prednost imajo izvirne tabele IMD, statistični izvor deleža zagonskih podjetij in
+Skupni rang IMD je preverjen v `imd-primary-check.md`. Odprta ostajata statistični izvor deleža zagonskih podjetij in
 primerljiva časovna vrsta javnih izdatkov. Te vrzeli ostajajo odprte; pregled članka
 ne pomeni njihove razrešitve. Za kapico se uporablja obstoječa reprodukcija,
 ne nova ocena, zgrajena iz navedb v intervjuju. Nobena presoja H1–H10 se s tem

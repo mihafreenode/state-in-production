@@ -448,3 +448,19 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
 - Further primary follow-up on 5 December: original U-I-79/25 decision of 18 June captured, with 24 detail records in evidence/healthcare-surplus-judgment.md. RTV802095 June holding now supported: current 101-row refresh totals 29 supported, 24 partly, one contradicted, 47 not addressed (earlier totals above are historical). Paragraph37 preserves other justified arrangements; no finding that repeal is automatically unconstitutional. Metadata summary conflates subjects; use dated operative text. Refresh us-u-i-106-26-20261205 is the existing July referendum decision, not a separate surplus judgment; capture-title correction recorded in the evidence.
 - Requested Delo Breznik/Panic article fully read from returned embedded article body: 25 commentary records, plus seven primary MVI records. 2025 figures2534/3611 are reported total/extrapolation, not a confidence interval. New2026 PDF table4098 conflicts with prose4362; both page images checked, clarification remains with MVI. No causal effect of ZIURS inferred. Original housing2025 survey, ZZZS access figures and precarity-definition allegation remain open; teacher-source identification is closed but latest total is unresolved.
 - Current corpus465 records/462 captures,175 public/287 private;461 present matching, one pre-existing private file absent, three unavailable records. Other primary leads above remain open; this is a bounded increment, not closure of the complete research agenda.
+
+- Primarne statistične vrzeli, 5. december: 56 novih atomskih zapisov v housing-needs-primary,
+  migrant-education-primary, imd-primary-check, income-tax-primary in ahk-investment-primary.
+  Potrjeni so pripis stanovanjskih potreb nad 20.000, skupni rang IMD, zaokrožitve FURS
+  in objavljeni deleži AHK. CReAM meri državo rojstva, ne državljanstva; izbor držav ni EU27.
+  AHK destinacije pripadajo drugemu filtriranemu vprašanju. Noben vzročni učinek ZIURS
+  ni s tem potrjen. Eurostat2019 je pridobljen; dva dodatna zapisa v distribution.md
+  omejujeta sklep na stanje spremljanja2018. Sveži pregled v
+  evidence/reviews/2026-12-05-primary-gaps-review.md je pred objavo popravil predznake
+  stanovanjskih stopenj in odstranil zasebne tabelne prepise iz javne kode. Skripta
+  tabele zdaj pridobita brez omrežja iz hash-preverjenih PDF; ponovitvi identični.
+  Zajemni commit dc085dc:483 zapisov/480 zajemov,179 javnih/301 zasebnih;
+ 479 datotek prisotnih in pravilnih, ena predhodna zasebna odsotna, tri zgodovinsko
+ neuspešna pridobivanja. Preverba31 testov in pin uspešna. Še odprto: posamični
+ IMD68, AHKprimerljivostlet, občinske metode, mikrodistribucije in vzroki;
+ proračunski, računovodski in startup vir se pregledujejo v naslednjem koraku.

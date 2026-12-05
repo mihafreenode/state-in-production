@@ -15,6 +15,11 @@ Each file states its sources and the kind of each claim. The table below lists t
 
 | datoteka | vsebina | vrsta trditev |
 | --- | --- | --- |
+| [`housing-needs-primary.md`](housing-needs-primary.md) | Primarna občinska anketa, potrebe proti načrtom, notranja neskladja | empirične ugotovitve, modelni izid in analitične omejitve |
+| [`migrant-education-primary.md`](migrant-education-primary.md) | CReAM: država rojstva, starost, izobrazba in obseg držav | definicije, empirične ugotovitve in odprta vprašanja |
+| [`imd-primary-check.md`](imd-primary-check.md) | IMD skupni rang in ločeni anketni kazalnik | preverjeni rangi in odprt posamični rang |
+| [`income-tax-primary.md`](income-tax-primary.md) | FURS tabela 13 in drugačno zajetje MF; ponovljeni deleži | empirični podatki in izračuni, brez presoje pravičnosti |
+| [`ahk-investment-primary.md`](ahk-investment-primary.md) | Namen selitve, celotno vprašanje in ločeni filter destinacij | objavljeni deleži in omejitve vzorca |
 | [`ziurs-adopted-articles.csv`](ziurs-adopted-articles.csv) | strukturni popis sprejetega besedila, vrstica na člen | preverjeno dejstvo: kaj piše v besedilu |
 | [`structural-integrity.md`](structural-integrity.md) | strojno preverjanje notranjih sklicev; sklic v 41. členu izsleden skozi tri besedila; sklic 6. člena na neobstoječi odstavek ZPZR; sklici ZZDej na črtane in preštevilčene določbe; strojni pregled navodil in sklicev na druge zakone (ZPIZ-2, ZDOsk-1, ZZDej) | opažanja, potrjena napaka in odprta vprašanja so ločeni |
 | [`amendment-tracing.md`](amendment-tracing.md) | izvor vseh 19 vsebinskih sprememb, upoštevanje pripomb ZPS, spremembe po zadnjem glasovanju; povzetek [zapisa preiskave](../model/amendment-inquiry.json) | opažanja, trditve iz obrazložitev in odprta pravna vprašanja so ločeni |

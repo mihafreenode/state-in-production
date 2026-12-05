@@ -1,0 +1,16 @@
+import {execFileSync} from 'node:child_process';import {requirePoppler} from '../../../tools/lib-env.mjs';
+import fs from 'node:fs';import crypto from 'node:crypto';import assert from 'node:assert/strict';
+for(const [id,sha]of [['furs-annual-report-2025','8bf5ad9f6a607d083acedbdb05b940ddf676aabe892950fd3b948cb9a990461d'],['gov-mf-income-tax-assessment-2024','3243c10d469b8cc71838fc4165736b25cbeec1ed75c90025aecd1be1cc0c889a']])assert.equal(crypto.createHash('sha256').update(fs.readFileSync('sources/local/'+id+'.pdf')).digest('hex'),sha);
+// Parse page-image checked table layouts; complete source rows remain private.
+const pdfTool=requirePoppler('pdftotext');fs.mkdirSync('data/local',{recursive:true});
+function page(id,n){const text=execFileSync(pdfTool,['-enc','UTF-8','-layout','-f',String(n),'-l',String(n),'sources/local/'+id+'.pdf','-'],{encoding:'utf8'});fs.writeFileSync('data/local/income-tax-check-'+id+'.txt',text);return text;}
+const ftext=page('furs-annual-report-2025',36),mtext=page('gov-mf-income-tax-assessment-2024',8);
+const numeric=s=>(s.match(/\d[\d.]*(?:,\d+)?%?/g)||[]).map(x=>Number(x.replaceAll('.','').replace(',','.').replace('%','')));
+const furs={total:{}};
+for(const [key,label]of [['n','Št. zavezancev'],['income','Dohodek v €'],['base','Osnova v €'],['pit','Dohodnina v €']]){const line=ftext.split(/\r?\n/).find(l=>l.trim().startsWith(label));assert.ok(line,label);const values=numeric(line.slice(line.indexOf(label)+label.length));assert.equal(values.length,6);furs[key]=values.slice(0,5);furs.total[key]=values[5];}
+const mrows=mtext.split(/\r?\n/).filter(l=>/^\s*DR [1-5]\s/.test(l)).map(l=>numeric(l.replace(/^\s*DR [1-5]\s+/,'')));assert.equal(mrows.length,5);assert.ok(mrows.every(r=>r.length===8));
+const mtline=mtext.split(/\r?\n/).find(l=>/^\s*Skupaj\s/.test(l));assert.ok(mtline);const mt=numeric(mtline);assert.equal(mt.length,8);
+const mf={n:mrows.map(r=>r[0]),income:mrows.map(r=>r[2]),pit:mrows.map(r=>r[5]),total:{n:mt[0],income:mt[2],pit:mt[5]}};
+const sum=a=>a.reduce((x,y)=>x+y,0);function compute(d){const shares=start=>Object.fromEntries(['n','income','pit'].map(k=>[k,sum(d[k].slice(start))/d.total[k]*100]));return{topThree:shares(2),topTwo:shares(3),pitOverIncome:d.pit.map((v,i)=>v/d.income[i]*100),pitPerPerson:d.pit.map((v,i)=>v/d.n[i]),columnSumMinusPrinted:Object.fromEntries(Object.keys(d.total).map(k=>[k,sum(d[k])-d.total[k]]))};}
+const f=compute(furs),m=compute(mf);assert.equal(Number(f.topThree.n.toFixed(1)),7.6);assert.equal(Math.round(f.topThree.income),23);assert.equal(Math.round(f.topThree.pit),46);assert.equal(Number(f.topTwo.n.toFixed(1)),1.3);assert.equal(Math.round(f.topTwo.income),7);assert.equal(Math.round(f.topTwo.pit),19);assert.equal(Number(f.pitOverIncome[0].toFixed(1)),2.3);assert.equal(Number(f.pitOverIncome[4].toFixed(1)),28.2);assert.equal(Math.round(f.pitPerPerson[0]),254);assert.equal(Math.round(f.pitPerPerson[4]),43152);
+const out={furs:f,mf:m,limits:'Separate administrative coverages. Ratios of group sums, not means of individual tax rates. No wealth, total-tax, migration or causal inference. Full report not audited.'};fs.writeFileSync('data/local/income-tax-primary-check.json',JSON.stringify(out,null,2)+'\n');console.log(JSON.stringify(out));
