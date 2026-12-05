@@ -220,3 +220,5 @@ Ponovni poskus pridobitve starega zasebnega `ds-2026-izredna-25-veto` vrne
 drugačne bajte od manifestnega hasha. Starega zajema zato ni mogoče obnoviti
 iz današnjega odziva; hash ni zamenjan. Preverba najde 496 prisotnih pravilnih
 datotek in eno predhodno zasebno odsotno, brez drugih problemov.
+
+Dopolnitev 5. 12.: ahk-investment-survey-2025-pdf je HTML kljub končnici; pravilni PDF je ahk-investment-survey-2025-document. Razširjeni imd-wcy-slovenia-extended-2026 potrdi rang 3.2.23. Zajeta digitalna profila sta druga publikacija, ne nadomestilo WCY. Vseh šest novih zajemov ostane zasebnih po obstoječih pravilih AHK/IMD in zajetih pogojih. Manifest in odzivi niso popravljeni.
