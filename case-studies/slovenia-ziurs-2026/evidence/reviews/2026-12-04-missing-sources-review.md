@@ -81,3 +81,76 @@ iz shranjenih vhodov, ne izvajanje izdajateljevih formul ali potrditev vseh njih
 Pregled ne nasprotuje omejeni potrditvi pripisov Razvojniku in ZPIZ. Številčni rezultati in natančni
 lokatorji ostanejo v pripadajočih evidenčnih zapisih; nobena od teh potrditev ne dokazuje dejanskega
 vedenja, fiskalnega izida ali splošne pravilnosti modela. V tem koraku ni bilo spremembe ocen H1–H10.
+
+## Nadaljevanje 5. decembra: ZPIZ, zgodovinske izjave in različice RTV
+
+Ločeni pregled je ponovno izvedel `analysis/zpiz-pension-recipients-check.mjs`, prebral shranjene
+vrednosti sektorskih in starostnih tabel ter primerjal novi register z odzivom ZPIZ. Uskladitve
+števila oseb uspejo; razlike med tehtanimi povprečji ostanejo vidne. Iz marčevskega stanja ni
+izdelana nova letna ocena. Zahtevana je ožja formulacija angleškega povzetka: uskladijo se tabele
+števila oseb v preglednici s šestimi listi, ne števila na vseh šestih listih; dva lista vsebujeta
+povprečja zneskov oziroma starosti.
+
+Pri DDPSV so bili primerjani zgodovinski povzetki in izvirna besedila, datuma izjave o dvojnem
+statusu ter odpovedi tudi na slikah zaključnih strani, primerjalni odstavek o kapicah pa na sliki
+strani z opombo MISSOC. Razmejitev med avtorjem, zgodovinskim predlogom in ZIURS ostaja pravilna.
+Zlasti seznam držav ni preverba sedanjih pravil, vključitev izjave v arhiv ZPIZ pa ni prevzem
+njenih stališč. V pregledanih zapisih ni bila ugotovljena nova materialna napaka te razmejitve.
+
+Pri novih osnutkih RTV so bile glavnemu pregledu pred vključitvijo poslane naslednje zahteve:
+
+| vprašanje | ugotovitev in zahtevani odziv |
+| --- | --- |
+| Datum vira | Datum zajema v identifikatorju ni datum objave. Ohraniti metapodatke objave in spremembe ter omejitev na poročilo MMC/STA, če izvirna izjava ni zajeta. |
+| Posodobljeni članek o Janši | Starejši odstavki ostanejo v zajemu; dodani sta izjavi Gladka in Žaklja. Ne prepisati starega vira in ne šteti nespremenjenih Janševih trditev ponovno kot novega dokaza. |
+| Ribičeva napoved usposabljanja | Obstoj poročane napovedi ni isto kot izvedba. Če vrstica presoja napoved, jo podpreti kot tako; ne zavrniti je zaradi manjkajočega dokaza izvedbe, enako kot pri predlogu spremljanja cen. |
+| Pravice in dejanska oskrba | Nespremenjene pravne upravičenosti niso dokaz, da bodo stanovalci storitve dejansko prejemali v enakem obsegu. Izrecno obljubo izvedbe obravnavati posebej. |
+| Pogojni pokojninski primer | Bratuškin račun ob predpostavljeni nespremenjeni osnovi sam ne trdi, da vsi izgubijo ugodnejše vrednotenje. Mejo prenehanja zaposlitve in pogoj izplačila celotne pokojnine ohraniti ločeno od računa. |
+| Kučanov opis objave na X | Brez izvirne objave njene vsebine ni mogoče označiti kot preverjeno dejstvo. Ločiti obstoj poročane izjave od resničnosti očitka o spremenjenem sklepu. |
+| Odbor DZ | Nasprotje trditve o odsotnosti vabljenih organizacij in delna presoja omejenega časa razprave sledita že obstoječima zrcalnima zapisoma; zavrnjena javna predstavitev mnenj ostaja drug dogodek. |
+| RTV 802095: obseg ustavne presoje | Članek izrecno omejuje ugotovitev na del ureditve dela zunaj javne mreže. Delne presoje ne utemeljiti z domnevno trditvijo, da je protiustaven ves člen ali vsaka omejitev, saj tega ne trdita niti vir niti parafraza. Ohraniti dejansko vrzel: nezajeto izvirno odločbo in njen natančni osebni ter izrečni obseg. |
+| RTV 802222: enoletna omejitev | Novi Gladkov odstavek pravilno zahteva razlikovanje med zakonskim pravilom ZRLI in ustavno prepovedjo ter med zakonom v nasprotju z referendumsko odločitvijo in vsakim podobnim zakonom. Nespremenjene Janševe napovedi niso ponovno štete. |
+| RTV: letni fiskalni učinek in porazdelitev | Pregled drugega osnutka ohranja omejitev scenarija FS na leto in obseg javnih blagajn ter loči pričakovani izpad od konkretnih rezov šolstva, zdravstva ali drugih programov. Napoved trajnega vsakoletnega zneska izgubi začasno sestavino DDV; pravna možnost zasebnega dobička pa ni napoved njegovega obsega. |
+
+Glavni pregled je potrdil izvedbo popravkov: zožitev angleškega povzetka ZPIZ, podporo poročani
+napovedi usposabljanja, ločitev obljube dejanske oskrbe, pogojni pokojninski primer, odprto vprašanje
+o objavi na X in omejitev razloga delne presoje ustavne odločbe na nezajeti natančni obseg.
+
+Neodvisna dodatna preverba `razvojnik-fiscal-alternatives.md` je primerjala slike strani 30,
+31 in 36 priročnika ter ponovno izvedla `analysis/razvojnik-fiscal-consistency.mjs`.
+Hash vira in vse tri aritmetične preverbe uspejo. Tabela 7 za 2027 res vsebuje razliko
+50 mio EUR med prikazanima komponentama in saldom; besedilo za 2030 se od tabele razlikuje
+za 9 mio EUR. Ločena razlika 1 mio pri odštevanju komponent za 2030 lahko izvira iz zaokroževanja.
+Noben račun ne določa, kateri izvirni podatek je napačen, in ne daje popravljene napovedi.
+Modri okvir na strani 31 izrecno združuje dohodninsko in prispevkovno olajšavo: 1.764 mio EUR
+ni dodatek k ločenemu scenariju 406 mio na strani 30. Register pravilno ohranja to razmejitev
+in povratne davčne učinke; celotnega modela s tem nismo validirali. Materialen popravek teh
+novih zapisov ni bil potreben.
+
+Pregled belgijske dopolnitve je primerjal navodila ONSS 2026/4 (uvod, pogoje, obseg oprostitve,
+izračun in primer 4) z zapisi BE-CAP-01–05 ter obema primerjalnima skriptoma. Popravek na
+19 držav z vsaj eno obliko meje in 8 brez ugotovljene meje je v tej široki definiciji utemeljen.
+Oprostitev obstaja od tretjega četrtletja 2025, zato razlike z MISSOC januarja 2026 ni mogoče
+pojasniti zgolj s poznejšo spremembo. Pravilno ostajajo ločene izvorne zgodovinske celice,
+belgijska nacionalna dopolnitev in primerjava razmerij 16 držav. Posebni in osebni prispevki
+nad pragom ostanejo dolgovani; to ni splošna kapica ZIURS. Neusklajena formula primera ostane
+odprto vprašanje, ne uporaben izračun prihranka in ne razlog za zanikanje izrecne oprostitve.
+Preverba Belgije ni nov pregled aktualnega prava vseh članic.
+
+Omejeni pregled `razvojnik-2026-review.md` in `razvojnik-housing-migration.md` je primerjal
+register z besedili šestih stanovanjskih, selitvenih in dohodkovnih člankov ter neposredno
+z zajetim HTML primerjave plač in obeh člankov o kapicah. V pregledanih zapisih ni našel
+materialnega napačnega pripisa ali izgubljene negotovosti. Oktobrska izključitev Švedske
+temelji na avtorjevi definiciji; razlika med številoma držav zato ni dokaz spremembe prava.
+Izmišljeni parametri grafa niso podatki držav. Popravka pokojninske osnove in ugodnosti za
+priseljene strokovnjake sta potrjena kot objavljena popravka, ne nova neodvisna pravna preverba.
+Stanovanjski register pravilno loči povprečje OECD od slovenskega trajanja sporov, zalogo od
+dokončanj ter nenaseljenost od uporabne ponudbe. Selitveni register ne pretvori namer podjetij
+v odhode ali hipotetičnih davčnih prilivov v neto fiskalno izgubo. Pogoji življenjske bilance,
+odmere pokojnine in omejen obseg dohodninskih podatkov ostanejo izrecni. Ta pregled ni ponovitev
+državnih davčnih modelov, slikovnih grafov ali izvirnih statističnih serij; nova sprememba
+presoj zaradi njega ni potrebna.
+
+To je omejen agentski pregled pred vključitvijo; preglednica zgoraj dokumentira zahtevane
+popravke, njihovo končno besedilo in presoje pa vsebuje register. Ni pregled izvirnih govorov,
+oddaj ali celotne kampanje in ne spreminja ocen H1–H10.

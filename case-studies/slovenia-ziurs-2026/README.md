@@ -95,7 +95,7 @@ politične odločitve. Celotna naloga je shranjena dobesedno:
 | [Pripombe Vlade](evidence/government-objections.md) | Vlada je predlogu nasprotovala; vsi ugovori k posameznim členom so izsledeni: večina ni upoštevana, pet sprememb gre v smeri ugovora brez sklica nanj; Vlada je vnaprej opozorila na sklic v 88. členu ZZDej; mogoča napaka v osnovi za samozaposlene in kmete (145.a člen ZPIZ-2); regresne zahtevke ZIURS omeji za ZZZS, vzporednega 191. člena ZPIZ-2 pa ne (U-I-181/16) |
 | [Ocene javnofinančnih učinkov](evidence/fiscal-estimates.md) | predlagatelji okoli 572 mio EUR letno, Fiskalni svet 1.195 mio EUR za 2027 (1,48 % BDP); razliko večinoma pojasnita polna pokojnina ob delu, ki je predlagatelji niso ocenili, in razvojna kapica; povratni učinki rasti po oceni Fiskalnega sveta pokrijejo okoli polovice v desetih letih; ministrstvo za finance nove vlade 647 mio EUR letno; vlada napoveduje rebalans, ovrednotenih nadomestnih ukrepov ni |
 | [Ustavno sodišče o referendumu](evidence/constitutional-court.md) | 7 : 1 za dopustnost referenduma: davčni deli ZIURS so izvzeti, deli o pokojninah, dolgotrajni oskrbi, delu in zdravstvu ne; povzeta so vsa štiri ločena mnenja; kaj po ZRLI sledi glasovanju in koliko seže enoletna prepoved, o kateri se pritrdilni mnenji razhajata |
-| [Razvojna kapica: koga zajame prag](evidence/cap-study.md) | oktobra 2025 je nad 7.500 EUR bruto zaslužilo 1,34–1,37 % zaposlenih; pri inženirjih in razvijalcih je prag med 90. in 99. percentilom, pri zdravnikih nad mediano, pri direktorjih in kontrolorjih zračnega prometa pod mediano; pokojninske pravice so že omejene z najvišjo pokojninsko osnovo; zgornjo mejo ali padajočo stopnjo ima 18 od 27 članic EU (OECD za 22, TEDB in nacionalni viri za pet), brez nje jih je 9, med njimi Slovenija; šest od 18 zdravstvenega zavarovanja ne omeji, kapica ZIURS (po Eurostatovi meri 2,31-kratnik povprečne plače) bi bila višja od 10 od 16 glavnih mej, primerljivih po isti meri |
+| [Razvojna kapica: koga zajame prag](evidence/cap-study.md) | oktobra 2025 je nad 7.500 EUR bruto zaslužilo 1,34–1,37 % zaposlenih; pri inženirjih in razvijalcih je prag med 90. in 99. percentilom, pri zdravnikih nad mediano, pri direktorjih in kontrolorjih zračnega prometa pod mediano; pokojninske pravice so že omejene z najvišjo pokojninsko osnovo; zgornjo mejo ali padajočo stopnjo ima po belgijski dopolnitvi 19 od 27 članic EU, brez ugotovljene meje jih je 8, med njimi Slovenija; v ločenem izhodišču MISSOC šest od 18 zdravstvenega zavarovanja ne omeji, kapica ZIURS (po Eurostatovi meri 2,31-kratnik povprečne plače) bi bila višja od 10 od 16 glavnih mej, primerljivih po isti meri |
 | [Popis sprememb](evidence/change-manifest.md) | vseh 63 členov: prejšnja in nova ureditev, namen, učinek, prizadeti, odvisnosti, zahtevnost izvedbe, povratnost; referendum je prehitel več fiksnih rokov |
 | [Inženirska načela in ZIURS (osnutek)](evidence/engineering-principles.md) | majhne in ločene spremembe, nujne spremembe, postopno uvajanje, umik, opazljivost: pomen, moč dokazov, analogija, meje analogije in kaj kaže ZIURS |
 | [Stališča interesnih skupin](evidence/stakeholder-positions.md) | 21 dokumentov iz spisa in Državnega sveta ter gradiva GZS, Gospodarskega kroga, štirje ekonomisti in izbor iz arhiva RTV; stališča po ukrepih: sindikati nasprotujejo večini ukrepov in postopku, podpora je ožja in vezana na posamezne ukrepe; od konkretnih zahtev je v zakon prišla le zahteva zdravniških organizacij po daljših rokih ZZDej-N |
@@ -110,7 +110,7 @@ politične odločitve. Celotna naloga je shranjena dobesedno:
 | [Domači precedens za 119.a člen ZDR-1](evidence/zujf-precedent.md) | ZUJF (2012) in ZUPPJS17 (2016) sta pogodbo ob izpolnitvi pogojev za pokojnino prav tako končala po zakonu, a z izrecno odpravnino; odločba U-I-146/12 (6 : 3) in ločena mnenja; U-I-16/21 (2021) je razveljavila odpoved brez utemeljenega razloga zaradi izpolnjenih pogojev za pokojnino in jo ločila od prenehanja po zakonu |
 | [Mednarodne ocene](evidence/international-assessments.md) | OECD, Evropska komisija, IMF, Banka Slovenije in ministrstvo za finance o fiskalnih tveganjih; Komisija ZIURS ocenjuje na okoli 1,2 % BDP; javne ocene IMF po ZIURS iskanje ni našlo |
 | Gradivo kampanj: [zagovorniki](evidence/supporters-material.md), [nasprotniki](evidence/opponents-material.md), [referendumski klepeti](evidence/campaign-chats.md), [razprava v DZ 2. 12. 2026](evidence/dz-debate.md), [primerjava](evidence/campaign-claims.md) | trditve obeh strani, preverjene po istih pravilih: 347 vrstic zagovornikov, 380 nasprotnikov, 880 iz klepetov, 309 iz razprave v DZ (4 v nasprotju: 2 koalicije in Vlade, 2 opozicije), 41 iz sklepnega soočenja na TV (2 v nasprotju, oba zagovornikov) |
-| [Zbrani viri](sources/README.md) | 414 zajetih virov (171 javnih), še dva neuspešna pridobivanja, med njimi celoten zakonodajni spis Državnega zbora, sejna zapisa odbora in seje DZ ter zakoni, ki jih ZIURS spreminja |
+| [Zbrani viri](sources/README.md) | 457 zajetih virov (173 javnih), še tri neuspešna pridobivanja, med njimi celoten zakonodajni spis Državnega zbora, sejna zapisa odbora in seje DZ ter zakoni, ki jih ZIURS spreminja |
 
 Popis pove, kaj v zakonu piše. Učinke ocenjujejo ločeni dokumenti; vsak navede, na čem temelji in česa ne ve.
 
@@ -134,11 +134,11 @@ that must keep running: what the act really changes, whether its parts belong to
 what was genuinely urgent, and what the manner of its adoption means for scrutiny, for
 voters and for future governments. Ten starting hypotheses are tested, not assumed.
 
-**Status, 4 December 2026: work in progress after seven rounds of independent review**
+**Status, 5 December 2026: work in progress after seven rounds of independent review**
 (the first three by Codex and Gemini, the fourth to seventh by Codex only, each with a response table). A report, an executive summary, an essay, a
 change manifest of all 63 articles, a dependency analysis, fiscal estimates, a study of the
 contribution cap, a hypothesis review and claim-by-claim checks of both referendum campaigns
-are published; 414 sources are captured; two further retrievals are recorded as unavailable. None of it is legal advice, and no lawyer or
+are published; 457 sources are captured; three further retrievals are recorded as unavailable. None of it is legal advice, and no lawyer or
 economist has reviewed it. The referendum is on 6 December 2026; its result is not yet
 included.
 
@@ -166,3 +166,20 @@ ZPIZ's original-bill estimate does not validate later adopted-law scenarios, and
 retrospective does not replace the original historical editions. Exact beneficiary
 tables, the later ZPIZ analysis and narrower ZZZS recovery data remain missing.
 No hypothesis verdict changed.
+
+
+### Dopolnitev 5. decembra / Update on 5 December
+
+Najnovejši pregled RTV dodaja 101 zapis za 13 različic člankov, vključno s
+posodobljenim člankom Janše; zajeti sta tudi uradni obvestili DVK in obvestilo o
+volilnem molku. Razvojnik je obravnavan v [pregledu objav 2026](evidence/razvojnik-2026-review.md),
+z ločenima [fiskalnim](evidence/razvojnik-fiscal-alternatives.md) in
+[stanovanjskim/migracijskim pregledom](evidence/razvojnik-housing-migration.md).
+Pregled ni popoln arhiv leta. [Zahtevani članek LinkedIn](evidence/linkedin-trebusak-bandelj.md)
+ločuje intervjujske trditve, modelsko oceno in napovedi. Belgijski nacionalni vir
+popravi široko štetje kapic na 19 držav; prvotni primerjalni posnetki ostanejo ohranjeni.
+
+The new detail records cover recent RTV coverage, historical pension submissions,
+pension-recipient tables, Belgian contribution rules and selected Razvojnik analyses.
+The LinkedIn article is also reviewed. Remaining primary-data gaps are explicit;
+this is neither a complete 2026 archive nor validation of all country tax formulas.

@@ -63,9 +63,9 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/governme
 node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/participants-inquiry.json --as markdown > ../case-studies/slovenia-ziurs-2026/data/derived/participants-inquiry.md
 ```
 
-## Status (from 30 November 2026, last updated 4 December 2026)
+## Status (from 30 November 2026, last updated 5 December 2026)
 
-- 401 sources captured, plus two unavailable-source records (4 December 2026; 285 on 30 November) (127 at the first layer; 171 public): the complete National Assembly file (EPA 15-X), Official Gazette
+- 457 sources captured, plus three unavailable-source records (5 December 2026; 285 on 30 November) (127 at the first layer; 173 public): the complete National Assembly file (EPA 15-X), Official Gazette
   items (including the official consolidated ZPIZ-2 and ZPIZ-2O), the Constitutional Court decision, Fiscal Council analyses. `sources/README.md`
   lists what is still missing.
 - The adopted text is indexed article by article in `evidence/`. Its README lists five
@@ -412,3 +412,34 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   2019 retries, the referendum outcome after 6 December and later fiscal/IMF releases
   remain open. No publication blocker for completed work; this increment does not close
   every outstanding lead.
+
+
+- 5 December continuation: 460 manifest rows, 457 captures (173 public / 284 private),
+  three unavailable records; 456 files present and hash-matching, one pre-existing
+  private file absent. New primary detail work: 16 historical DDPSV records (2019/2021,
+  not 2026 endorsements), 15 pension-recipient records and 24 count reconciliations,
+  two ZPIZ follow-up records, eight DVK/silence records. The June ZPIZ release does not
+  close Q-ANALIZA. Historical OZS URL returned 404; not proof no copy exists elsewhere.
+- RTV refresh: front and first two archive pages reach already-reviewed December 2
+  material. Added 101 claim rows across 13 article versions: 28 supported, 24 partly,
+  one contradicted, 48 not addressed. Prior six owner links remain covered. This is
+  not a rescan of every older version. analysis/rtv-20261205-check.mjs verifies
+  hashes, exact brief quotations, identifiers and selected arithmetic.
+- Belgium's ONSS national guidance corrects broad any-cap EU count from 18 to 19,
+  with 8 without. Preserve original OECD/MISSOC fields and dates; employer-only scope
+  and source-internal formula discrepancies remain explicit. No Belgium value is
+  inserted into the historical 16-country ratio calculation.
+- Razvojnik selected 2026 articles: 14 pay/cap records, 24 fiscal/productivity records,
+  30 housing/migration/income records. Fiscal checks identify a 2027 balance mismatch
+  and 2030 prose/table difference, not a corrected forecast. Bounded fresh review
+  recorded in evidence/reviews/2026-12-04-missing-sources-review.md.
+- Requested LinkedIn article captured in full with terms; 16 records distinguish
+  published positions, numerical claims, scenarios and forecasts. No reader comments
+  used. Its approximate cap cost matches the previously reconstructed Razvojnik
+  scenario, not an observed loss or proof of future revenue recovery.
+- Next primary work: obtain the specific healthcare judgment cited by RTV; seek ZPIZ's
+  separate cap analysis; align original productivity/cost series; trace housing,
+  skilled-migration and FURS income tables; check IMD originals, the startup-share
+  source and the expenditure-series denominator. Earlier Razvojnik simulator and
+  household net-payer articles remain candidates. No full annual-archive or EU27
+  payroll-formula validation claimed; December 6 outcomes remain future observations.
