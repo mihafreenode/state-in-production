@@ -326,3 +326,11 @@ prav tako ne uvod NPB 27. Preverjeno 1. 12. 2026 ob zajetem Uradnem listu RS, š
 - Ali je navedba spremembe prehodne določbe noveliranega zakona v vrsti predpisov, ki spreminjajo ZPIZ-2,
   pravilna nomotehnična praksa, je vprašanje za Službo Vlade za zakonodajo ali Zakonodajno-pravno službo
   DZ. Na vsebino ZIURS ne vpliva. Raziskava ga ne šteje med napake v sklicih.
+
+
+### Proračunska dopolnitev, 5. december
+
+`zzzs-budget-followup.md`, ZBF01–ZBF16, preveri sprejeti ZIPRS2728 in septembrski
+poziv skupščine ZZZS. Namenska sredstva iz 66. člena niso izrecno nadomestilo
+ZIURS, povračilo po 71. členu pa teče od ZZZS ministrstvu. Q-DOSK-KRITJE
+ostane odprt; zakon in dnevni red nista sprejeti finančni načrt z ločitvijo blagajn.
