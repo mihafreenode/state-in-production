@@ -67,6 +67,11 @@
  *                       A textual proxy for dependency between parts, with keyword false positives
  *                       (evidence/reviews/2026-12-06-heterogeneity-review.md): it sees only ties written
  *                       into one provision, not shared funds, payers or administrations.
+ * Census mode (--census): data/derived/law-census.csv, every law adopted in terms VI to X (text sent to the National
+ * Council; 1,395, ratifications excluded); outputs data/derived/census-*. amended_standing_other leaves out an
+ * amending law's own base act; the census thresholds use it. Amending clauses "… se:" followed by a list count;
+ * straight and curly quotation marks enclose inserted wording; a key must be an act name (no ";"). Partial
+ * repeals ("preneha veljati tretji odstavek …") are not counted as amendments.
  * Selection: data/derived/omnibus-laws.csv, 83 adopted laws: by title ("ukrep", "interventn", "uravnote",
  * "izvrševanju proračun"; "določenih/nekaterih zakonov"), plus three found by keyword (ZDeb, ZFRO, ZORZFS).
  * The summary reports the whole set, the title-only set (without the keyword three, which were chosen
@@ -90,10 +95,17 @@ const manifest = new Map(parseCsv(readFileSync("sources/manifest.csv", "utf8")).
 // The extended set (analysis/omnibus-laws.mjs, 80 laws); set23 marks the 23 adopted laws of the first,
 // narrower comparison (data/derived/intervention-laws.csv), whose results are kept separately.
 const first = new Set(parseCsv(readFileSync("data/derived/intervention-laws.csv", "utf8")).filter((r) => r.adopted === "da").map((r) => r.epa));
-const laws = parseCsv(readFileSync("data/derived/omnibus-laws.csv", "utf8")).map((r) => ({ ...r, set23: first.has(r.epa) ? "da" : "ne" }));
-assert.equal(laws.filter((l) => l.set23 === "da").length, 23, "all 23 of the first set are in the extended set");
+// --census: the census of adopted laws (analysis/law-census.mjs) instead of the 83-law set; outputs go to
+// data/derived/census-*; a text whose articles cannot be read as 1..N is recorded (parse_ok = ne) and left
+// out of the measures instead of stopping the run.
+const CENSUS = process.argv.includes("--census");
+const OUT = CENSUS ? "census" : "omnibus";
+const laws = CENSUS
+  ? parseCsv(readFileSync("data/derived/law-census.csv", "utf8")).map((r) => ({ ...r, group: r.omnibus_group || "census", set23: first.has(r.epa) ? "da" : "ne" }))
+  : parseCsv(readFileSync("data/derived/omnibus-laws.csv", "utf8")).map((r) => ({ ...r, set23: first.has(r.epa) ? "da" : "ne" }));
+assert.equal(laws.filter((l) => l.set23 === "da").length, 23, "all 23 of the first set are in the set");
 
-const sourceFor = (law) => law.epa === "0015-X" ? "dz-15x-2839512cd88e-1"
+const sourceFor = (law) => law.source ? law.source : law.epa === "0015-X" ? "dz-15x-2839512cd88e-1"
   : `dz-adopted-${law.epa.toLowerCase()}-${law.kratica.toLowerCase().replace(/č/g, "c").replace(/š/g, "s").replace(/ž/g, "z").replace(/[^a-z0-9-]/g, "")}`;
 
 const CITATION = /\((?:Uradni list (?:RS|Republike Slovenije|SRS)|Ur\. l\. RS),?\s*št\.\s*(\d+\/\d+)/g;
@@ -119,7 +131,10 @@ function stem(text) {
   return novela + (t[3].trim() ? t[3].trim().toLowerCase() : `${t[2].toLowerCase()}:${(t[1] ?? "").toLowerCase().slice(0, 6)}`);
 }
 // "V [N. členu | Prilogi X] <name> [(citation)] se … <amending verb>", at the start of a clause.
-const AMEND_CLAUSE = /(?:^|[.:;)]\s|člen\s)V\s+(?:\d+\.\p{L}?\s+člen\p{L}*\s+(?:\p{L}+\s+odstavk\p{L}*\s+)?|prilog\p{L}*\s+\S+\s+)?((?:\p{L}+\s+)?zakon\p{L}*(?:\s+(?!se\s)[^\s()]+){0,30}?)\s*(?:\([^)]*\)\s*)?se\s[^;]*?(?<!\p{L})(?:spremeni(?:ta|jo)?|črta(?:ta|jo)?|doda(?:ta|jo)?|nadomesti(?:ta|jo)?|glasi(?:ta|jo)?)(?!\p{L})/giu;
+const AMEND_CLAUSE = /(?:^|[.:;)]\s|člen\s)V\s+(?:\d+\.\p{L}?\s+člen\p{L}*\s+(?:\p{L}+\s+odstavk\p{L}*\s+)?|prilog\p{L}*\s+\S+\s+)?((?:\p{L}+\s+)?zakon\p{L}*(?:\s+(?!se\s)[^\s()]+){0,30}?)\s*(?:\([^)]*\)\s*)?se(?:\s*:|\s[^;]*?(?<!\p{L})(?:spremeni(?:ta|jo)?|črta(?:ta|jo)?|doda(?:ta|jo)?|nadomesti(?:ta|jo)?|glasi(?:ta|jo)?)(?!\p{L}))/giu;
+// A key containing ";" is a definition or clause caught inside wording (ZOEE-A), not a name ("." can be
+// part of a name with a date: "… med 30. januarjem in 10. februarjem 2014").
+const validKey = (k) => /^(?:novela:)?(?:(?:o|za|v|z|s|na|glede)\s|[a-zčšž]+:)/u.test(k) && !/;/.test(k);
 const csv = (v) => { const t = String(v ?? ""); return /[",\r\n]/.test(t) ? `"${t.replaceAll('"', '""')}"` : t; };
 
 const headingRepairs = new Map();
@@ -131,16 +146,17 @@ function text(id) {
   const raw = execFileSync(pdftotext, ["-layout", row.path, "-"], { encoding: "utf8", maxBuffer: 64 << 20 });
   // Page breaks become line breaks (a heading can follow one directly); page-number lines are dropped.
   const lines = raw.replace(/\f/g, "\n").split(/\r?\n/).filter((l) => !/^\s*\d{1,3}\s*$/.test(l));
-  // A heading misspelt "N. člena" (ZZUOOP 130) is read as a heading only when N is the next article
-  // number; the 1..N check below still guards the result. Such repairs are counted per law.
+  // A heading misspelt "N. člena" (ZZUOOP 130), "1, člen" (ZUVRAS-A) or "1 . člen" (ZV-1C) is read as a
+  // heading only when N is the next article number; the checks below still guard the result. Such repairs
+  // are counted per law.
   let next = 1;
   headingRepairs.set(id, 0);
   return lines.map((l) => {
-    const h = l.match(/^(\s*)(\d+)\.\s*(člena?)\s*$/);
+    const h = l.match(/^(\s*)(\d+)(\s*[.,]\s*)(člena?)\s*$/);
     if (!h) return l;
     if (Number(h[2]) !== next) return l;
     next++;
-    if (h[3] === "člena") { headingRepairs.set(id, headingRepairs.get(id) + 1); return `${h[1]}${h[2]}. člen`; }
+    if (h[4] === "člena" || h[3].trimEnd() !== ".") { headingRepairs.set(id, headingRepairs.get(id) + 1); return `${h[1]}${h[2]}. člen`; }
     return l;
   }).join("\n");
 }
@@ -161,8 +177,12 @@ function unquoted(t) {
     if (inside) spans[spans.length - 1] += "\n";
     let kept = "";
     for (const c of line) {
-      if (c === "»") { if (!inside) { kept += `»Q${spans.length}«`; spans.push(""); } inside = true; continue; }
-      if (c === "«") { inside = false; continue; }
+      // » « as in current texts; older texts use „ “, “ ” or straight quotes.
+      const opens = c === "»" || c === "„" || ((c === "“" || c === "\"") && !inside);
+      const closes = c === "«" || ((c === "“" || c === "”" || c === "\"") && inside);
+      if (opens) { if (!inside) { kept += `»Q${spans.length}«`; spans.push(""); } inside = true; continue; }
+      if (closes) { inside = false; continue; }
+      if (c === "”") continue;
       if (!inside) kept += c; else spans[spans.length - 1] += c;
     }
     const own = kept.match(/^\s*(\d+)\.\s*člen\s*$/);
@@ -177,13 +197,34 @@ function unquoted(t) {
 const FIELDS = parseCsv(readFileSync("analysis/policy-fields.csv", "utf8")).map((r) => ({ field: r.field, re: new RegExp(String.raw`(?<!\p{L})(?:` + r.keywords + ")", "iu") }));
 const CRISIS = "interventni_zakoni";
 function fieldOf(t) { let best = null, pos = Infinity; for (const f of FIELDS) { const m = t.match(f.re); if (m && m.index < pos) { pos = m.index; best = f.field; } } return best; }
-const rows = [], acts = [], fieldRows = [], abbrevRows = [], unassignedRows = [];
+const rows = [], acts = [], fieldRows = [], abbrevRows = [], unassignedRows = [], unread = [];
 for (const law of laws) {
   const id = sourceFor(law);
-  const { body, recoveries, spans } = unquoted(text(id));
+  let raw;
+  try { raw = text(id); } catch (e) { if (!CENSUS) throw e; unread.push({ epa: law.epa, kratica: law.kratica, source: id, reason: String(e.message).split("\n")[0].slice(0, 120) }); continue; }
+  const unq = unquoted(raw);
+  const { recoveries, spans } = unq;
+  // In the census some texts insert whole articles without quotation marks (ZVPSBNO-B: "12. člen" inside
+  // article 3). A heading counts as the law's own only when it is the next number; any other plain heading is
+  // marked as inserted text ("~"), so it neither counts nor splits the law. The guard is that the last own
+  // article must be the entry-into-force provision; a text that fails it is left unread and listed.
+  let expected = 1, skippedHeadings = 0;
+  const body = unq.body.split("\n").map((l) => {
+    const h = l.match(/^\s*(\d+)\.\s*člen\s*$/);
+    if (!h) return l;
+    if (Number(h[1]) === expected) { expected++; return l; }
+    skippedHeadings++;
+    return "~" + l;
+  }).join("\n");
   const headings = [...body.matchAll(/^\s*(\d+)\.([a-zčšž]?)\s*člen\s*$/gm)];
   const plain = headings.filter((h) => !h[2]).map((h) => Number(h[1]));
-  assert.deepEqual(plain, plain.map((_, i) => i + 1), `${law.kratica}: article numbers not 1..N`);
+  const lastArticle = body.split(/^\s*\d+\.\s*člen\s*$/m).at(-1) ?? "";
+  const endsWithEntry = /(?:začne|začneta|začnejo|pričn\p{L}*)\s+veljati|veljati\s+naslednji\s+dan|uveljavi/u.test(lastArticle.replace(/\s+/g, " "));
+  if (!plain.length || !endsWithEntry || (!CENSUS && skippedHeadings)) {
+    if (!CENSUS) assert.fail(`${law.kratica}: ${skippedHeadings} headings out of sequence or no entry-into-force article last`);
+    unread.push({ epa: law.epa, kratica: law.kratica, source: id, reason: !plain.length ? "no article headings" : `last own article (${plain.length}) is not the entry-into-force provision; ${skippedHeadings} headings out of sequence` });
+    continue;
+  }
   const flat = body.replace(/\s+/g, " ");
   const found = new Map();
   const matches = [...flat.matchAll(CITATION)];
@@ -199,7 +240,8 @@ for (const law of laws) {
     // Zakonu o dohodnini"), or, for a name such as "Stanovanjski zakon", the adjective's stem.
     const key = `${m[1]} ${stem(before)}`;
     const a = found.get(key) ?? { key, name, amended: false, derogated: false, repealed: false };
-    if (AMEND.test(after)) a.amended = true;
+    // ") se:" introduces a list of changes; END would cut it at the colon.
+    if (AMEND.test(after) || /^\s*se\s*:/u.test(flat.slice(close + 1, close + 12))) a.amended = true;
     if (REPEAL.test(after) || REPEAL.test(before)) a.repealed = true;
     if (DEROGATE.test(before)) a.derogated = true;
     found.set(key, a);
@@ -215,27 +257,27 @@ for (const law of laws) {
   // to another act's article, annex, title or the act itself ("tega zakona" excluded), then "se" and an
   // amending verb; or "Črta se …"; or "Za N. členom (se) doda" (ZIURS art. 21 omits "se"). Articles that
   // open with "Ne glede na" are derogations, not amendments.
-  const INSTR = /^(?:Črta se|Za\s+\d+\.\p{L}?\s+členom\s+(?:se\s+)?doda|(?!Ne glede)[^;]{0,250}?(?<!\p{L})(?:\d+\.\p{L}?(?:,\s*\d+\.\p{L}?)*(?:\s+in\s+\d+\.\p{L}?)?\s+člen\p{L}*(?!\p{L})(?!\s+tega zakona)|[Pp]rilog\p{L}*|(?<!(?:tem|tega|ta)\s)[Zz]akon\p{L}*(?!\p{L})(?!,? ki ureja)|[Nn]aslov\p{L}*|poglavj\p{L}*)(?:\([^)]*\)|(?!, ki )[^;()]){0,600}?(?<!\p{L})se(?!\p{L})[^;]{0,200}?(?<!\p{L})(?:spremeni|črta|doda|nadomesti)(?:ta|jo)?(?!\p{L}))/u;
+  const INSTR = /^(?:Črta se|Za\s+\d+\.\p{L}?\s+členom\s+(?:se\s+)?doda|(?!Ne glede)[^;]{0,250}?(?<!\p{L})(?:\d+\.\p{L}?(?:,\s*\d+\.\p{L}?)*(?:\s+in\s+\d+\.\p{L}?)?\s+člen\p{L}*(?!\p{L})(?!\s+tega zakona)|[Pp]rilog\p{L}*|(?<!(?:tem|tega|ta)\s)[Zz]akon\p{L}*(?!\p{L})(?!,? ki ureja)|[Nn]aslov\p{L}*|poglavj\p{L}*)(?:\([^)]*\)|(?!, ki )[^;()]){0,600}?(?<!\p{L})se(?:\s*:|(?!\p{L})[^;]{0,200}?(?<!\p{L})(?:spremeni|črta|doda|nadomesti)(?:ta|jo)?(?!\p{L})))/u;
   const opening = (p) => p.replace(/\s+/g, " ").trim().replace(/^\([^)]*\)\s*/, "").replace(/^\(1\)\s*/, "");
   const amendedNames = new Map();
   // A captured name ends before a position ("… trga dela v 137. členu: …") or a colon.
   const trimName = (n) => n.replace(/\s+v\s+(?:\d|\p{Ll}+\s+(?:odstavk|točk|alinej|stavk))[\s\S]*$/u, "").replace(/:[\s\S]*$/, "").trim();
   for (const m of flat.matchAll(AMEND_CLAUSE)) {
     const name = trimName(m[1]), s = stem(name);
-    if (s !== "?" && !amendedNames.has(s)) amendedNames.set(s, name);
+    if (validKey(s) && !amendedNames.has(s)) amendedNames.set(s, name);
   }
   // Union with acts whose own citation stands in an amending clause (same name key).
-  for (const a of list) if (a.amended) { const s = a.key.slice(a.key.indexOf(" ") + 1); if (s !== "?" && !amendedNames.has(s)) amendedNames.set(s, a.name); }
+  for (const a of list) if (a.amended) { const s = a.key.slice(a.key.indexOf(" ") + 1); if (validKey(s) && !amendedNames.has(s)) amendedNames.set(s, a.name); }
   // Union with the act named at the opening of each amending article ("Tretji odstavek 105. člena Zakona
   // o prostorskem načrtovanju se spremeni …", ZUUJFO), when the opening names one.
-  const NAMED = /(?<!(?:tem|tega|ta)\s)((?:\p{L}+\s+)?[Zz]akon\p{L}*(?!\p{L})(?!,? ki ureja)(?:\s+(?!se\s)[^\s()]+){0,30}?)\s*(?:\([^)]*\)\s*)?se\s/u;
+  const NAMED = /(?<!(?:tem|tega|ta)\s)((?:\p{L}+\s+)?[Zz]akon\p{L}*(?!\p{L})(?!,? ki ureja)(?:\s+(?!se\s)[^\s()]+){0,30}?)\s*(?:\([^)]*\)\s*)?se(?:\s|\s*:)/u;
   for (const p of parts) {
     const op = opening(p);
     if (!INSTR.test(op)) continue;
     const m = op.match(NAMED);
     if (!m) continue;
     const name = trimName(m[1]), k = stem(name);
-    if (k !== "?" && !amendedNames.has(k)) amendedNames.set(k, name);
+    if (validKey(k) && !amendedNames.has(k)) amendedNames.set(k, name);
   }
   for (const [s, name] of amendedNames) acts.push({ kratica: law.kratica, source: id, kind: "amending-clause", key: s, amended: true, derogated: false, repealed: false, name });
   // The law's own list in article 1 of acts it "spreminja in dopolnjuje", where it has one: items up
@@ -359,20 +401,26 @@ for (const law of laws) {
     pair_density: possible ? Math.round(pairs.size / possible * 100) / 100 : "",
     field_list: [...fieldsNamed].sort().join(" "), amended_field_list: [...fieldsAmended].sort().join(" "),
   };
+  const baseKey = /^Zakona? o (?:spremembah|spremembi|dopolnitvi|dopolnitvah)/.test(law.naziv ?? "") ? stem(law.naziv).replace(/^novela:/, "") : null;
   rows.push({
-    term: law.term, epa: law.epa, kratica: law.kratica, group: law.group, set23: law.set23, postopek: law.postopek, proposer: law.predlagatelj.startsWith("Vlada") ? "Vlada" : law.predlagatelj.startsWith("Skupina") ? "poslanci" : law.predlagatelj, source: id, adopted_on: law.date,
-    articles: plain.length, lettered_articles: headings.length - plain.length, quote_recoveries: recoveries, heading_repairs: headingRepairs.get(id),
+    term: law.term, epa: law.epa, kratica: law.kratica, group: law.group, amending_law: /^Zakona? o (?:spremembah|spremembi|dopolnitvi|dopolnitvah)/.test(law.naziv ?? "") ? "da" : "ne", set23: law.set23, postopek: law.postopek, // Proposer: the Government, the National Council, 5,000 voters, or members of the National Assembly (groups
+    // or named members, as the open data record them).
+    proposer: /^Vlada/.test(law.predlagatelj) ? "Vlada" : /Državni svet/.test(law.predlagatelj) ? "Državni svet" : /volivk|volivc/.test(law.predlagatelj) ? "volivci" : "poslanci", source: id, adopted_on: law.date,
+    articles: plain.length, lettered_articles: headings.length - plain.length, quote_recoveries: recoveries, heading_repairs: headingRepairs.get(id), skipped_headings: skippedHeadings,
     listed_in_article1: listedCount, cited: list.length, generic_refs: generic.size, amended: amendedNames.size, amended_by_citation: list.filter((a) => a.amended).length,
     ...fieldColumns,
     derogated: list.filter((a) => a.derogated).length, notwithstanding, amending_articles: amendingArticles,
     // Amended acts that are not themselves intervention, urgent or temporary measures laws (nor amending
     // acts): a rough line between amending standing legislation and adjusting earlier crisis laws.
-    amended_standing: [...amendedNames.keys()].filter((k) => !/novela:|interventn|nujnih ukrepih|začasnih ukrepih|covid/i.test(k)).length, repealed: list.filter((a) => a.repealed).length,
+    amended_standing: [...amendedNames.keys()].filter((k) => !/novela:|interventn|nujnih ukrepih|začasnih ukrepih|covid/i.test(k)).length,
+    // The same without an amending law's own base act ("Zakon o spremembah … Zakona o X" amends X by
+    // definition): standing acts changed beyond the act the law is named after.
+    amended_standing_other: [...amendedNames.keys()].filter((k) => !/novela:|interventn|nujnih ukrepih|začasnih ukrepih|covid/i.test(k) && k !== baseKey).length, repealed: list.filter((a) => a.repealed).length,
   });
 }
 
 // Checks against counts established by reading the texts (OMB01, OMB02 in evidence/timeline.md).
-const by = (k) => rows.find((r) => r.kratica === k);
+const by = (k) => rows.find((r) => r.kratica === k && (k !== "ZIURS" || r.epa === "0015-X"));
 assert.equal(by("ZIURS").articles, 63, "ZIURS has 63 articles");
 assert.equal(by("ZIURS").amended, 10, "ZIURS amends the ten acts of its article 1(1)");
 // Amending articles checked by reading the texts: ZIURS's part II is articles 2 to 38, ZIUPOPDVE's
@@ -384,26 +432,31 @@ assert.equal(by("ZIUPOPDVE").amending_articles, 21, "ZIUPOPDVE amending articles
 //   ZUJF art. 80 (PDF p. 29) and ZFRO art. 27 (p. 8) amend an amending act under the heading of the act
 //   it amends (Kindergartens Act 25/08; Municipal Finance Act 71/17); ZZUOOP art. 131 (p. 60) amends
 //   ZDLGPE (61/20) among its final provisions.
-const LIST_EXCEPTIONS = { ZUJF: 1, ZFRO: 1, ZZUOOP: 1 };
-for (const r of rows) if (r.listed_in_article1 !== "") assert.equal(r.amended, r.listed_in_article1 + (LIST_EXCEPTIONS[r.kratica] ?? 0), `${r.kratica}: detected vs listed`);
+//   In the census, ZUNPEOVE (0654-IX) lists the Cultural Heritage Protection Act among the acts it amends,
+//   but no section or clause amends it (full-text search of the text layer: the act appears only in the
+//   list and in general wording), so the list overstates by one.
+const LIST_EXCEPTIONS = { ZUJF: 1, ZFRO: 1, ZZUOOP: 1, ZUNPEOVE: -1 };
+// In the census the same check is recorded for every law with a list; the assertion stays on the 83-law set.
+const listMismatch = rows.filter((r) => r.listed_in_article1 !== "" && r.amended !== r.listed_in_article1 + (LIST_EXCEPTIONS[r.kratica] ?? 0));
+for (const r of rows) if (r.listed_in_article1 !== "" && r.group !== "census") assert.equal(r.amended, r.listed_in_article1 + (LIST_EXCEPTIONS[r.kratica] ?? 0), `${r.kratica}: detected vs listed`);
 
 // Share of the articles naming another act that tie two or more policy fields.
 for (const r of rows) r.bridge_share = r.articles_naming_fields ? Math.round(r.bridge_articles / r.articles_naming_fields * 1000) / 1000 : "";
-const cols = ["term", "epa", "kratica", "group", "set23", "postopek", "proposer", "source", "adopted_on", "articles", "lettered_articles", "quote_recoveries", "heading_repairs", "listed_in_article1", "cited", "generic_refs", "amended", "amended_standing", "amended_by_citation", "derogated", "notwithstanding", "amending_articles", "repealed", "names_seen", "names_unassigned", "fields_named", "fields_amended", "amended_crisis_laws", "amending_articles_unassigned", "eff_fields_amending", "articles_naming_fields", "bridge_articles", "field_pairs", "pair_density", "bridge_share", "bridge_articles_full", "bridge_share_full", "non_amending_naming", "bridge_share_non_amending", "field_list", "amended_field_list"];
-writeFileSync("data/derived/omnibus-breadth.csv", [cols.join(","), ...rows.map((r) => cols.map((c) => csv(r[c])).join(","))].join("\n") + "\n");
+const cols = ["term", "epa", "kratica", "group", "set23", "amending_law", "postopek", "proposer", "source", "adopted_on", "articles", "lettered_articles", "quote_recoveries", "heading_repairs", "skipped_headings", "listed_in_article1", "cited", "generic_refs", "amended", "amended_standing", "amended_standing_other", "amended_by_citation", "derogated", "notwithstanding", "amending_articles", "repealed", "names_seen", "names_unassigned", "fields_named", "fields_amended", "amended_crisis_laws", "amending_articles_unassigned", "eff_fields_amending", "articles_naming_fields", "bridge_articles", "field_pairs", "pair_density", "bridge_share", "bridge_articles_full", "bridge_share_full", "non_amending_naming", "bridge_share_non_amending", "field_list", "amended_field_list"];
+writeFileSync(`data/derived/${OUT}-breadth.csv`, [cols.join(","), ...rows.map((r) => cols.map((c) => csv(r[c])).join(","))].join("\n") + "\n");
 const acols = ["kratica", "source", "kind", "key", "amended", "derogated", "repealed", "name"];
-writeFileSync("data/derived/omnibus-breadth-acts.csv", [acols.join(","), ...acts.map((r) => acols.map((c) => csv(r[c])).join(","))].join("\n") + "\n");
+writeFileSync(`data/derived/${OUT}-breadth-acts.csv`, [acols.join(","), ...acts.map((r) => acols.map((c) => csv(r[c])).join(","))].join("\n") + "\n");
 
 // Summary for the evidence register: per measure the median of the 23 laws, how many laws score
 // strictly higher than ZIURS, and the ordered top of the list.
-writeFileSync("data/derived/omnibus-fields.csv", ["kratica,article,amending,amended_field,repealing,fields,fields_full", ...fieldRows.map((r) => [r.kratica, r.article, r.amending, r.amended_field, r.repealing, r.fields, r.fields_full].map(csv).join(","))].join("\n") + "\n");
-writeFileSync("data/derived/omnibus-unassigned-names.csv", ["kratica,window", ...unassignedRows.map((r) => [r.kratica, r.window].map(csv).join(","))].join("\n") + "\n");
-writeFileSync("data/derived/omnibus-abbreviations.csv", ["kratica,abbreviation,field", ...abbrevRows.map((r) => [r.kratica, r.abbreviation, r.field].map(csv).join(","))].join("\n") + "\n");
+writeFileSync(`data/derived/${OUT}-fields.csv`, ["kratica,article,amending,amended_field,repealing,fields,fields_full", ...fieldRows.map((r) => [r.kratica, r.article, r.amending, r.amended_field, r.repealing, r.fields, r.fields_full].map(csv).join(","))].join("\n") + "\n");
+writeFileSync(`data/derived/${OUT}-unassigned-names.csv`, ["kratica,window", ...unassignedRows.map((r) => [r.kratica, r.window].map(csv).join(","))].join("\n") + "\n");
+writeFileSync(`data/derived/${OUT}-abbreviations.csv`, ["kratica,abbreviation,field", ...abbrevRows.map((r) => [r.kratica, r.abbreviation, r.field].map(csv).join(","))].join("\n") + "\n");
 const ziurs = by("ZIURS");
 const median = (xs) => { const a = [...xs].sort((x, y) => x - y), n = a.length; return n % 2 ? a[(n - 1) / 2] : (a[n / 2 - 1] + a[n / 2]) / 2; };
 // Two sets: all 80 laws of analysis/omnibus-laws.mjs, and the 23 of the first comparison (set23).
 // For the cross-field tie share, laws with fewer than 10 articles naming another act are left out.
-const MEASURES = ["articles", "cited", "generic_refs", "amended", "amended_standing", "amending_articles", "derogated", "notwithstanding",
+const MEASURES = ["articles", "cited", "generic_refs", "amended", "amended_standing", "amended_standing_other", "amending_articles", "derogated", "notwithstanding",
   "fields_named", "fields_amended", "eff_fields_amending", "bridge_articles", "field_pairs", "bridge_share", "bridge_share_full", "bridge_share_non_amending"];
 const describe = (set) => {
   const out = { laws: set.length, measures: {} };
@@ -423,8 +476,23 @@ const describe = (set) => {
   return out;
 };
 const totalNames = rows.reduce((s, r) => s + r.names_seen, 0), unassignedNames = rows.reduce((s, r) => s + r.names_unassigned, 0);
-const summary = { all: describe(rows), title_only: describe(rows.filter((r) => r.group === "title" || r.kratica === "ZIURS")), set23: describe(rows.filter((r) => r.set23 === "da")), names: { seen: totalNames, unassigned: unassignedNames } };
-writeFileSync("data/derived/omnibus-breadth-summary.json", JSON.stringify(summary, null, 2) + "\n");
-console.log(cols.filter((c) => !["term", "epa", "source", "adopted_on"].includes(c)).join("\t"));
-for (const r of rows) console.log(cols.filter((c) => !["term", "epa", "source", "adopted_on"].includes(c)).map((c) => r[c]).join("\t"));
-console.log(JSON.stringify(summary, null, 1));
+const summary = CENSUS
+  ? { all: describe(rows), new_laws: describe(rows.filter((r) => r.amending_law === "ne")), omnibus83: describe(rows.filter((r) => r.group !== "census")),
+      // Laws that amend at least t standing acts, by proposer and procedure (H8: was there a broad members' omnibus?).
+      thresholds: Object.fromEntries([2, 5, 9].map((t) => {
+        // Thresholds count standing acts other than an amending law's own base act.
+        const set = rows.filter((r) => r.amended_standing_other >= t);
+        const tally = (k) => set.reduce((o, r) => ({ ...o, [r[k]]: (o[r[k]] ?? 0) + 1 }), {});
+        return [t, { laws: set.length, by_proposer: tally("proposer"), by_procedure: tally("postopek"),
+          not_government: set.filter((r) => r.proposer !== "Vlada").map((r) => [r.epa, r.kratica, r.proposer, r.postopek, r.amended_standing_other]),
+          regular_procedure: set.filter((r) => r.postopek === "redni").map((r) => [r.epa, r.kratica, r.proposer, r.amended_standing_other]),
+          laws_list: set.map((r) => [r.epa, r.kratica, r.proposer, r.postopek, r.amended_standing_other]) }];
+      })),
+      population: laws.length, measured: rows.length, unread, list_checks: rows.filter((r) => r.listed_in_article1 !== "").length,
+      list_mismatches: listMismatch.map((r) => [r.epa, r.kratica, r.listed_in_article1, r.amended]), names: { seen: totalNames, unassigned: unassignedNames } }
+  : { all: describe(rows), title_only: describe(rows.filter((r) => r.group === "title" || r.kratica === "ZIURS")), set23: describe(rows.filter((r) => r.set23 === "da")), names: { seen: totalNames, unassigned: unassignedNames } };
+writeFileSync(`data/derived/${OUT}-breadth-summary.json`, JSON.stringify(summary, null, 2) + "\n");
+if (!CENSUS) console.log(cols.filter((c) => !["term", "epa", "source", "adopted_on"].includes(c)).join("\t"));
+if (!CENSUS) for (const r of rows) console.log(cols.filter((c) => !["term", "epa", "source", "adopted_on"].includes(c)).map((c) => r[c]).join("\t"));
+if (CENSUS) console.log(`census: ${rows.length} of ${laws.length} measured, ${unread.length} unread, ${listMismatch.length} of ${summary.list_checks} list checks differ`);
+else console.log(JSON.stringify(summary, null, 1));

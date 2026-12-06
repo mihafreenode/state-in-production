@@ -33,7 +33,9 @@ procedure, the only adopted one proposed by members, and the only one with a ref
 recorded. Government intervention laws under the urgent procedure took 2 to 24 days. Breadth was
 later measured from the adopted texts of 23 and then 83 laws (OMB05–OMB17): ZIURS is in the upper half by
 articles, 7th of 83 by standing acts amended in place, 4th by the spread of its amendments across policy fields,
-and below the median in written ties between fields; non-crisis Government laws (ZFRO, ZDeb) were as broad.
+and below the median in written ties between fields; non-crisis Government laws (ZFRO, ZDeb) were as broad. A census of all
+1,395 laws adopted in terms VI–X (OMB18–OMB22) finds ZIURS 10th by other standing acts amended and the only
+non-Government law among the ten that amend nine or more.
 
 Stanje: 2. 12. 2026. Datumi so v [`ziurs-timeline-events.csv`](ziurs-timeline-events.csv),
 vsak z virom in mestom v njem. Razmike izračuna [`tools/timeline.mjs`](../tools/timeline.mjs)
@@ -399,3 +401,38 @@ določbi, ne skupnih blagajn, plačnikov ali uprav; vsebinsko analizo odvisnosti
 | OMB17 | own analytical conclusion | OMB12–16 | Popravek OMB10 in OMB11: trditev, da je bil ZUJF v izboru edini primerljivi precedens za trajno spreminjanje sistemskih zakonov in da je nekrizna utemeljitev nova, v razširjenem izboru ne drži. ZFRO in ZDeb sta nekrizna vladna zakona po rednem postopku z dvanajstimi spremenjenimi stalnimi zakoni; ZFRO ima tudi večjo raznorodnost področij (4,89). Te zakone pa druži en deklarirani namen (financiranje občin, debirokratizacija), ZIURS pa združuje ukrepe z različnimi nameni (lastna presoja; mera področij namena ne meri). Kar ostane posebno, je pot: poslanski predlog, redni postopek in referendumska faza. | Presoja enotnosti namena je kvalitativna; ni merjena za vseh 83 zakonov. |
 
 **English update (6 December).** The comparison was extended to 83 adopted laws (by title, by the "certain acts" amending-law title, and three found by keyword, reported with and without them). ZIURS is 7th of 83 by standing acts amended in place (3rd without the keyword three), 5th by amending articles, and 4th by the effective number of policy fields across its amending articles (3.09; behind ZUJF, ZFRO and ZUUJFO). Non-crisis Government laws under the regular procedure (ZdZPVHVVR 2012, ZFRO 2020, ZDeb 2021) amended ten to twelve standing acts, which corrects the earlier statement (OMB10–OMB11) that ZUJF was the only comparable precedent; those laws, however, each serve one declared purpose. A textual proxy for ties between policy fields places ZIURS below the median (lower quarter on its own text, lower third with the wording it inserts), not at the bottom; in a random sample 9 of 25 detected ties were genuine, 14 marginal (mostly budget-law enumerations) and 2 artefacts; low values are typical of amendment-heavy omnibuses, so the proxy partly measures drafting form. On ZIURS it agrees with the hand-reviewed dependency analysis (one cross-field legal link, pensions–labour). What remains distinctive about ZIURS is its route: a members' bill, the regular procedure and a referendum stage.
+
+## Popis vseh sprejetih zakonov mandatov VI–X (6. december)
+
+Po odločitvi lastnika ([`prompts/2026-12-06-full-census-adopted-laws.md`](../prompts/2026-12-06-full-census-adopted-laws.md))
+so izmerjeni vsi zakoni, ki jih je Državni zbor v mandatih VI–X sprejel, torej katerih besedilo je poslal Državnemu svetu,
+ne glede na nadaljnjo usodo: 1.395 zakonov (1.377 v fazi »sprejet predlog«, 16 končanih po neuspešnem ponovnem glasovanju
+po vetu ali po referendumu, 2 v referendumski fazi: ZIURS in ZPPre-B). Ratifikacije mednarodnih pogodb (210) niso vključene,
+ker ne spreminjajo slovenskih zakonov. Seznam: `analysis/law-census.mjs`, `data/derived/law-census.csv`. Besedila
+(1.312 novih) so po odločitvi lastnika v `sources/local/`; vrstice manifesta z naslovom in sha256 so javne, zato jih lahko
+vsakdo ponovno pridobi (`capture-source.mjs --fetch-missing`) in preveri.
+
+`node analysis/omnibus-breadth.mjs --census` (Node 24.19.0, Poppler 26.09.0) uporabi iste mere kot OMB05–OMB17 in zapiše
+`data/derived/census-breadth.csv`, `census-breadth-summary.json`, `census-breadth-acts.csv`, `census-fields.csv`; ponovitev
+da enake bajte. Prebranih je vseh 1.395 besedil: pri petih je popravljen tipkarski naslov člena (»1, člen«, »1 . člen«,
+»130. člena«), pri devetih so naslovi vstavljenih členov brez narekovajev izločeni, pri vseh je zadnji lastni člen
+določba o uveljavitvi. Pri vseh 31 zakonih, ki v 1. členu naštejejo spremenjene akte, se zaznava ujema s seznamom; štiri
+izjeme so preverjene (ZUJF, ZFRO, ZZUOOP spremenijo še en nenaveden akt; ZUNPEOVE navede Zakon o varstvu kulturne dediščine,
+ki ga ne spremeni). Svež nasprotni pregled ([`reviews/2026-12-06-census-review.md`](reviews/2026-12-06-census-review.md)) je
+pred objavo našel dve napaki zaznave (sezname sprememb za »se:« in narekovaje starejših besedil); obe sta popravljeni,
+rezultati spodaj so popravljeni.
+
+Mera za prag je število **drugih stalnih zakonov**, ki jih zakon neposredno spremeni: brez prejšnjih interventnih in
+kriznih zakonov, brez novel in, pri noveli, brez zakona, po katerem se imenuje. Delne razveljavitve (»preneha veljati
+tretji odstavek …«) niso štete kot sprememba.
+
+| ID | Vrsta | Vir in lokator | Ugotovitev | Meja |
+|---|---|---|---|---|
+| OMB18 | empirical finding | `census-breadth-summary.json`, `thresholds` | Od 1.395 sprejetih zakonov jih vsaj dva druga stalna zakona spremeni 66, vsaj pet 22 in vsaj devet 10. Med desetimi je devet vladnih in ZIURS; šest jih je bilo sprejetih po rednem postopku (ZdZPVHVVR, ZNOrg, ZFRO, ZDeb, ZS-1, ZIURS). ZIURS (9) je deseti; več jih spremenijo ZUJF (38), ZDU-1O (35), ZNOrg (20), ZDeb, ZFRO, ZS-1, ZdZEETD (po 12), ZUUJFO (11) in ZdZPVHVVR (10). | Mehanska zaznava. Na vzorcu 30 zakonov brez seznama se je pred popravki natančno ujemala v 22 primerih, po popravkih na novem vzorcu 20 v 18 (razvrstitev ≥ 2 v 19); preostali napaki ne prestopita praga (pregled). |
+| OMB19 | empirical finding | isto, `not_government` | Poslanskih zakonov, ki spremenijo vsaj dva druga stalna zakona, je osem; vsaj pet le trije: ZUPŠ (2017, pet), ZUPŠ-1 (2022, šest), oba zakona za urejanje položaja študentov, in ZIURS (devet). Noben drug nevladni zakon v mandatih VI–X ne spremeni toliko stalnih zakonov kot ZIURS. | Pregled vseh nevladnih zakonov z iskanjem novelirnih stavkov ni našel drugega z vsaj petimi; ZPPKŽ (poslanski, zavrnjen na referendumu, OMB22) spremeni štiri. |
+| OMB20 | empirical finding | `census-breadth.csv`, `eff_fields_amending` | Med 856 zakoni z vsaj enim novelirnim členom z dodeljenim področjem ima ZIURS šesto najvišje efektivno število področij (3,09); višje ZUJF (6,68), ZFRO (4,89), ZDU-1O (4,36), ZUUJFO (3,33) in ZUPŠ (3,27, na sedmih novelirnih členih). Več široko zastavljenih zakonov je po področjih enotnih (ZdZPVHVVR in ZdZEETD 1,0; ZDeb 1,57; ZS-1 1,68). | Mera šteje področja noveliranih aktov po novelirnih členih; zakon, ki vse spremembe zbere v en člen (ZNOrg), dobi 1,0; majhno število členov poveča nihanje. Ne meri števila namenov. |
+| OMB21 | own analytical conclusion | OMB18–20; OMB12–17 | Za H8: širok trajen omnibus ni nov, tudi nekrizni po rednem postopku ne (ZNOrg 2018, ZFRO 2020, ZDeb 2021, ZS-1 2025, vsi vladni). Nov je poslanski predlog takšne širine: ZIURS je edini nevladni zakon mandatov VI–X med desetimi, ki spremenijo devet ali več drugih stalnih zakonov, in edini poslanski z več kot šestimi. Za H6: širina in raznorodnost sta ločeni lastnosti; ZIURS ima obe (deseti po širini, šesti po razpršenosti), a z malo zapisanimi vezmi med področji (OMB15). | Mehanska zaznava s preverjeno, ne popolno natančnostjo; namen zakona ni merjen. |
+
+| OMB22 | verified fact | `dvk-referendum-zppkz`, `dvk-referendum-zdpidu`, `dvk-referendum-zppre-b`, `dvk-referendum-zv-1g` (strani DVK, besedilo o izidu) | Popis vključuje tudi sprejete zakone, ki niso začeli veljati. DVK navaja, da so bili na referendumu zavrnjeni ZDPIDU (11. 5. 2025; proti 404.214 oz. 92,53 %), ZPPKŽ (23. 11. 2025; proti 370.802 oz. 53,44 %) in ZPPre-B (11. 10. 2026; proti 474.950 oz. 51,36 %). Za ZV-1G stran navaja le referendum 11. 7. 2021 in poročilo v Uradnem listu RS, št. 143/2021; izida zajeta stran ne vsebuje. | ZPPre-B ima v odprtih podatkih (posnetek 30. 11. 2026) še fazo »Zakonodajni referendum«. Izid ZV-1G in razlogi konca postopka pri drugih 14 zakonih (veto, ponovno glasovanje) niso preverjeni; za mere popisa to ni pomembno, ker merijo sprejeto besedilo. |
+
+**English update (6 December).** By the owner's decision every law the National Assembly adopted in terms VI to X was measured (1,395 laws, ratifications excluded; texts kept locally with public hashes). After the fresh-context review's detector fixes, 66 laws amend at least two other standing acts, 22 at least five and 10 at least nine. Of those ten, nine are Government laws and one is ZIURS; six were adopted under the regular procedure. Only three members' bills amend five or more: two student-status laws (5 and 6) and ZIURS (9). ZIURS is 10th by breadth and 6th of 856 by the spread of its amending articles across policy fields. A broad permanent omnibus is therefore not new, even outside a crisis and under the regular procedure; a members' bill of this breadth is.

@@ -311,6 +311,55 @@
           ]
         ]
       },
+      "amended_standing_other": {
+        "laws": 83,
+        "median": 0,
+        "ziurs": 9,
+        "laws_higher_than_ziurs": [
+          "ZUJF",
+          "ZdZPVHVVR",
+          "ZUUJFO",
+          "ZFRO",
+          "ZDeb",
+          "ZdZEETD"
+        ],
+        "laws_equal_to_ziurs": [],
+        "laws_lower_than_ziurs": 76,
+        "top": [
+          [
+            "ZUJF",
+            38
+          ],
+          [
+            "ZDeb",
+            12
+          ],
+          [
+            "ZdZEETD",
+            12
+          ],
+          [
+            "ZFRO",
+            12
+          ],
+          [
+            "ZUUJFO",
+            11
+          ],
+          [
+            "ZdZPVHVVR",
+            10
+          ],
+          [
+            "ZIURS",
+            9
+          ],
+          [
+            "ZDUPŠOP",
+            6
+          ]
+        ]
+      },
       "amending_articles": {
         "laws": 83,
         "median": 0,
@@ -1406,6 +1455,51 @@
           ]
         ]
       },
+      "amended_standing_other": {
+        "laws": 77,
+        "median": 0,
+        "ziurs": 9,
+        "laws_higher_than_ziurs": [
+          "ZUJF",
+          "ZUUJFO"
+        ],
+        "laws_equal_to_ziurs": [],
+        "laws_lower_than_ziurs": 74,
+        "top": [
+          [
+            "ZUJF",
+            38
+          ],
+          [
+            "ZUUJFO",
+            11
+          ],
+          [
+            "ZIURS",
+            9
+          ],
+          [
+            "ZDUPŠOP",
+            6
+          ],
+          [
+            "ZIPRS2122",
+            6
+          ],
+          [
+            "ZIUPOPDVE",
+            6
+          ],
+          [
+            "ZIUZDS",
+            5
+          ],
+          [
+            "ZIUOPDVE",
+            4
+          ]
+        ]
+      },
       "amending_articles": {
         "laws": 77,
         "median": 0,
@@ -2380,6 +2474,50 @@
         ]
       },
       "amended_standing": {
+        "laws": 23,
+        "median": 1,
+        "ziurs": 9,
+        "laws_higher_than_ziurs": [
+          "ZUJF"
+        ],
+        "laws_equal_to_ziurs": [],
+        "laws_lower_than_ziurs": 21,
+        "top": [
+          [
+            "ZUJF",
+            38
+          ],
+          [
+            "ZIURS",
+            9
+          ],
+          [
+            "ZIUPOPDVE",
+            6
+          ],
+          [
+            "ZIUZDS",
+            5
+          ],
+          [
+            "ZIUOPDVE",
+            4
+          ],
+          [
+            "ZIUOOPE",
+            2
+          ],
+          [
+            "ZIUOPZP",
+            2
+          ],
+          [
+            "ZDIUPZ",
+            1
+          ]
+        ]
+      },
+      "amended_standing_other": {
         "laws": 23,
         "median": 1,
         "ziurs": 9,
