@@ -529,4 +529,4 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   members' bill, not the only non-Government law, among the eleven with nine or more. Rule 4 on partly/contradicted
   sharpened: contradicted on campaign pages 2 v 2, debate 2 v 1. No hypothesis verdict changed. Open: terms of several
   class 3 sources, a single vocabulary of record kinds, partial repeals (upper bound only), U-I-371/22 on ZZNSPP; the chat
-  nicknames remain in earlier git history (owner's decision).
+  nicknames remain in earlier git history: the owner decided to leave history as is (`prompts/2026-12-06-chat-nicknames-history.md`).
