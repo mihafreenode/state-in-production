@@ -1,0 +1,399 @@
+{
+  "laws": 23,
+  "measures": {
+    "articles": {
+      "median": 24,
+      "ziurs": 63,
+      "laws_higher_than_ziurs": [
+        "ZUJF",
+        "ZIUZEOP",
+        "ZIUOOPE",
+        "ZIUOPDVE",
+        "ZIUPOPDVE",
+        "ZIUOPZP",
+        "ZIUZDS"
+      ],
+      "laws_equal_to_ziurs": [],
+      "top": [
+        [
+          "ZUJF",
+          251
+        ],
+        [
+          "ZIUOPZP",
+          173
+        ],
+        [
+          "ZIUOPDVE",
+          142
+        ],
+        [
+          "ZIUPOPDVE",
+          133
+        ],
+        [
+          "ZIUZEOP",
+          109
+        ],
+        [
+          "ZIUOOPE",
+          85
+        ],
+        [
+          "ZIUZDS",
+          67
+        ],
+        [
+          "ZIURS",
+          63
+        ]
+      ]
+    },
+    "cited": {
+      "median": 11,
+      "ziurs": 22,
+      "laws_higher_than_ziurs": [
+        "ZUJF",
+        "ZIUZEOP",
+        "ZIUOOPE",
+        "ZIUOPDVE",
+        "ZIUPOPDVE",
+        "ZIUOPZP"
+      ],
+      "laws_equal_to_ziurs": [],
+      "top": [
+        [
+          "ZIUZEOP",
+          89
+        ],
+        [
+          "ZUJF",
+          68
+        ],
+        [
+          "ZIUPOPDVE",
+          59
+        ],
+        [
+          "ZIUOPZP",
+          58
+        ],
+        [
+          "ZIUOPDVE",
+          43
+        ],
+        [
+          "ZIUOOPE",
+          30
+        ],
+        [
+          "ZIURS",
+          22
+        ],
+        [
+          "ZIUZDS",
+          21
+        ]
+      ]
+    },
+    "generic_refs": {
+      "median": 6,
+      "ziurs": 6,
+      "laws_higher_than_ziurs": [
+        "ZIUPPP",
+        "ZIUZEOP",
+        "ZIUOOPE",
+        "ZIUPOPDVE",
+        "ZIUPGT",
+        "ZIUOPZP",
+        "ZIUZDS",
+        "ZDIUPZ"
+      ],
+      "laws_equal_to_ziurs": [
+        "ZUJF",
+        "ZIUFSZZ",
+        "ZIUPDV",
+        "ZIUOPDVE"
+      ],
+      "top": [
+        [
+          "ZIUOPZP",
+          25
+        ],
+        [
+          "ZIUPOPDVE",
+          20
+        ],
+        [
+          "ZIUOOPE",
+          13
+        ],
+        [
+          "ZDIUPZ",
+          12
+        ],
+        [
+          "ZIUZEOP",
+          11
+        ],
+        [
+          "ZIUPGT",
+          10
+        ],
+        [
+          "ZIUZDS",
+          10
+        ],
+        [
+          "ZIUPPP",
+          8
+        ]
+      ]
+    },
+    "amended": {
+      "median": 1,
+      "ziurs": 10,
+      "laws_higher_than_ziurs": [
+        "ZUJF"
+      ],
+      "laws_equal_to_ziurs": [
+        "ZIUPOPDVE"
+      ],
+      "top": [
+        [
+          "ZUJF",
+          40
+        ],
+        [
+          "ZIUPOPDVE",
+          10
+        ],
+        [
+          "ZIURS",
+          10
+        ],
+        [
+          "ZIUOPDVE",
+          9
+        ],
+        [
+          "ZIUZDS",
+          8
+        ],
+        [
+          "ZDIUZDZ",
+          3
+        ],
+        [
+          "ZIUOPZP",
+          3
+        ],
+        [
+          "ZIUPGT",
+          3
+        ]
+      ]
+    },
+    "amended_standing": {
+      "median": 1,
+      "ziurs": 9,
+      "laws_higher_than_ziurs": [
+        "ZUJF"
+      ],
+      "laws_equal_to_ziurs": [],
+      "top": [
+        [
+          "ZUJF",
+          38
+        ],
+        [
+          "ZIURS",
+          9
+        ],
+        [
+          "ZIUPOPDVE",
+          6
+        ],
+        [
+          "ZIUZDS",
+          5
+        ],
+        [
+          "ZIUOPDVE",
+          4
+        ],
+        [
+          "ZIUOOPE",
+          2
+        ],
+        [
+          "ZIUOPZP",
+          2
+        ],
+        [
+          "ZDIUPZ",
+          1
+        ]
+      ]
+    },
+    "amending_articles": {
+      "median": 1,
+      "ziurs": 37,
+      "laws_higher_than_ziurs": [
+        "ZUJF",
+        "ZIUOPDVE"
+      ],
+      "laws_equal_to_ziurs": [],
+      "top": [
+        [
+          "ZUJF",
+          128
+        ],
+        [
+          "ZIUOPDVE",
+          54
+        ],
+        [
+          "ZIURS",
+          37
+        ],
+        [
+          "ZIUZDS",
+          27
+        ],
+        [
+          "ZIUPOPDVE",
+          21
+        ],
+        [
+          "ZIUZEOP",
+          18
+        ],
+        [
+          "ZIUOPZP",
+          15
+        ],
+        [
+          "ZIUPGT",
+          6
+        ]
+      ]
+    },
+    "derogated": {
+      "median": 3,
+      "ziurs": 4,
+      "laws_higher_than_ziurs": [
+        "ZDIU12",
+        "ZUJF",
+        "ZIUZEOP",
+        "ZIUOOPE",
+        "ZIUPDV",
+        "ZIUOPDVE",
+        "ZIUPOPDVE",
+        "ZIUPGT"
+      ],
+      "laws_equal_to_ziurs": [],
+      "top": [
+        [
+          "ZIUOPDVE",
+          29
+        ],
+        [
+          "ZIUPOPDVE",
+          28
+        ],
+        [
+          "ZIUZEOP",
+          19
+        ],
+        [
+          "ZUJF",
+          15
+        ],
+        [
+          "ZIUOOPE",
+          14
+        ],
+        [
+          "ZDIU12",
+          8
+        ],
+        [
+          "ZIUPGT",
+          7
+        ],
+        [
+          "ZIUPDV",
+          5
+        ]
+      ]
+    },
+    "notwithstanding": {
+      "median": 11,
+      "ziurs": 10,
+      "laws_higher_than_ziurs": [
+        "ZDIU12",
+        "ZUJF",
+        "ZIUJP",
+        "ZIUZEOP",
+        "ZIUOOPE",
+        "ZIUPDV",
+        "ZIUOPDVE",
+        "ZIUPOPDVE",
+        "ZIUPGT",
+        "ZIUOPZP",
+        "ZIUZDS",
+        "ZDIUPZ"
+      ],
+      "laws_equal_to_ziurs": [],
+      "top": [
+        [
+          "ZIUOPZP",
+          106
+        ],
+        [
+          "ZIUPOPDVE",
+          81
+        ],
+        [
+          "ZUJF",
+          76
+        ],
+        [
+          "ZIUOPDVE",
+          66
+        ],
+        [
+          "ZIUZEOP",
+          57
+        ],
+        [
+          "ZIUZDS",
+          48
+        ],
+        [
+          "ZIUOOPE",
+          44
+        ],
+        [
+          "ZDIUPZ",
+          38
+        ]
+      ]
+    }
+  },
+  "laws_amending_at_least_one_act": [
+    "ZUJF",
+    "ZIURKOE",
+    "ZIUZEOP",
+    "ZIUOOPE",
+    "ZIUOPDVE",
+    "ZIUPOPDVE",
+    "ZIUPGT",
+    "ZIUOPZP",
+    "ZIUZDS",
+    "ZDIUZDZ",
+    "ZDIUPZ",
+    "ZIURS"
+  ]
+}

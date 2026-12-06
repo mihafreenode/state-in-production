@@ -30,8 +30,9 @@ Among the laws of the current term, ZIURS's 31 days were closer to the urgent la
 the other law under the regular procedure (149); the sample is small. Of 28 intervention bills in
 terms VI–X, selected by title, 23 were adopted. ZIURS is the only one adopted under the regular
 procedure, the only adopted one proposed by members, and the only one with a referendum stage
-recorded. Government intervention laws under the urgent procedure took 2 to 24 days. Breadth (the
-number of acts amended) was not compared.
+recorded. Government intervention laws under the urgent procedure took 2 to 24 days. Breadth was
+later measured from the adopted texts of all 23 laws (OMB05–OMB11): ZIURS is in the upper half by articles,
+not at the top, and second only to ZUJF by standing legislation amended in place.
 
 Stanje: 2. 12. 2026. Datumi so v [`ziurs-timeline-events.csv`](ziurs-timeline-events.csv),
 vsak z virom in mestom v njem. Razmike izračuna [`tools/timeline.mjs`](../tools/timeline.mjs)
@@ -256,7 +257,7 @@ ukrepu ...«). Izbranih je 28 predlogov, sprejetih 23.
 
 Meje primerjave:
 - naslov je približek. »Interventni« pove, kako je predlagatelj zakon poimenoval, ne koliko zakonov
-  spreminja; odprti podatki tega ne beležijo, zato širina (omnibus) ni primerjana;
+  spreminja; odprti podatki tega ne beležijo; širina je zato primerjana ločeno, iz besedil (OMB05–OMB11 spodaj);
 - vsebina, nujnost in okoliščine (epidemija, poplave, finančna kriza) se razlikujejo; primerjava kaže
   postopek, ne upravičenosti;
 - referendum o davčnih in proračunskih zakonih je po spremembi 90. člena ustave leta 2013 izključen; ZUJF
@@ -335,4 +336,30 @@ Tveganje te dopolnitve je zamenjava izjemnosti postopka z izjemnostjo števila p
 | OMB03 | legal interpretation | ista vira, ZUJF 1(2)–(3), ZIURS 1(2) | Oba zakona posebej določata tudi ukrepe zunaj seznama neposredno noveliranih aktov. | Štetje seznamov zato ni celovita mera širine. Vpis ukrepa še ne določi njegovega obsega ali zahtevnosti izvedbe. |
 | OMB04 | own analytical conclusion | OMB01–03; proceduralna primerjava zgoraj | ZIURS po tem ozkem merilu ni brez širšega zgodovinskega precedensa. Izjemnost kombinacije predlagatelja, postopka in referenduma ne pomeni izjemnosti surovega števila noveliranih aktov. | To ne utemelji ustavnosti ZIURS in ne ovrže posameznih nepravilnosti; okoliščine in pravila referenduma se razlikujejo. Ni lestvica vseh interventnih zakonov. |
 
-**English update.** A narrow primary-text comparison finds more enumerated amendment targets in ZUJF than in ZIURS. This is a counterexample to unprecedented numerical breadth, not a measure of operational complexity or a constitutional conclusion. The full historical breadth comparison remains unfinished.
+**English update.** A narrow primary-text comparison finds more enumerated amendment targets in ZUJF than in ZIURS. This is a counterexample to unprecedented numerical breadth, not a measure of operational complexity or a constitutional conclusion. The full comparison of all 23 adopted intervention laws follows below (OMB05–OMB11).
+
+## Celotna primerjava širine sprejetih interventnih zakonov (6. december)
+
+Dopolni OMB01–04 za vseh 23 sprejetih zakonov iz primerjave postopkov zgoraj: zakonov z naslovom »interventni« ter ZUJF. Omnibus
+zakoni z drugačnim naslovom (ZUPPJS17, zakoni o »nujnih« ali »začasnih ukrepih«, zakoni o izvrševanju proračuna) niso
+vključeni, zato rangi veljajo le za ta izbor. Vir je za vse isti tip dokumenta, »Besedilo zakona poslano Državnemu svetu«
+iz zakonodajnega spisa DZ (`dz-adopted-*`, 22 novih javnih zajemov; za ZIURS `dz-15x-2839512cd88e-1`), izbran mehanično
+iz odprtih podatkov. `node analysis/omnibus-breadth.mjs` (Node 24.19.0, Poppler 26.09.0) preveri hashe, meri besedilo
+zunaj narekovajev (vstavljeno besedilo drugih zakonov se ne šteje) in zapiše `data/derived/omnibus-breadth.csv`,
+`omnibus-breadth-acts.csv` (vsak akt z imenom za revizijo) ter `omnibus-breadth-summary.json` (mediane, položaj ZIURS);
+ponovitev da enake bajte. Skript se ustavi, če številke členov ne tečejo 1..N, če se zaznano število noveliranih aktov
+ne ujema s seznamom v 1. členu zakona ali če se števili novelirnih členov ZIURS (2.–38.) in ZIUPOPDVE (2.–22.) ne ujemata.
+Svež nasprotni pregled ([`reviews/2026-12-06-breadth-review.md`](reviews/2026-12-06-breadth-review.md)) je potrdil
+številke in popravil razlago; spodnji zapisi ga upoštevajo.
+
+| ID | Vrsta | Vir in lokator | Ugotovitev | Meja |
+|---|---|---|---|---|
+| OMB05 | verified fact | `dz-adopted-*`, naslovi členov; skript; slike: ZUJF str. 29 in 80, ZIUOPZP str. 75, ZIUPOPDVE str. 1 | Vseh 23 besedil ima zaporedno oštevilčene člene. Največ jih imajo ZUJF (251), ZIUOPZP (173), ZIUOPDVE (142), ZIUPOPDVE (133) in ZIUZEOP (109); ZIURS jih ima 63, mediana je 24. Sedem zakonov ima več členov kot ZIURS. Po številu predpisov, navedenih s polnim sklicem na Uradni list (zakoni, uredbe, pravilniki, kolektivna pogodba), je ZIURS (22) sedmi. | Besedilo, poslano DS, ni objava v Uradnem listu; za ZUJF se število ujema z Uradnim listom (OMB01). Število členov ne meri vsebine. |
+| OMB06 | verified fact | isti viri; `omnibus-breadth-acts.csv`; ročno štetje v pregledu | Deset zakonov ima v 1. členu seznam aktov, ki jih spreminja in dopolnjuje; zaznava se z njim ujema pri vseh desetih, pri ZUJF z eno izjemo: 80. člen pod naslovom za Zakon o vrtcih spreminja tudi novelo tega zakona (Uradni list RS, št. 25/08), ki je seznam 39 aktov ne navaja posebej (slika str. 29). Pri sedmih zakonih brez seznama (ZIUOOPE 2, ZIURKOE 1, ZDIU12, ZIUPDV, ZIUPPP, ZIUJP, ZIUFSZZ po 0) je pregled ročno potrdil zaznano število. | Preostalih šest zakonov brez seznama sloni le na zaznavi. |
+| OMB07 | empirical finding | skript, stolpca `amended`, `amended_standing` | ZUJF neposredno spreminja 40 aktov, ZIUPOPDVE in ZIURS po deset, ZIUOPDVE devet, ZIUZDS osem; dvanajst od 23 zakonov spremeni vsaj en akt, enajst nobenega. Različna pa je sestava: od desetih aktov ZIUPOPDVE so trije protikoronski interventni zakoni in ena novela, šest je stalnih zakonov; ZIURS spreminja devet stalnih zakonov (ZDoh-2, ZPZR, ZPSV, ZPIZ-2, ZDOsk-1, ZDR-1, ZDDV-1, ZZDej, ZZVZZ) in interventni ZDIUPZ. Po številu spremenjenih stalnih zakonov je ZIURS drugi (9), za ZUJF (38); naslednji je ZIUPOPDVE (6). | Ločnica med stalnim in interventnim zakonom je izpeljana iz imena akta. Šteje akte, ne globine posegov. |
+| OMB08 | empirical finding | skript, stolpec `amending_articles`; preverjeno na ZIURS 2.–38. in ZIUPOPDVE 2.–22. členu | Členov, ki spreminjajo druge zakone, ima ZUJF 128, ZIUOPDVE 54, ZIURS 37 (od 63), ZIUZDS 27, ZIUPOPDVE 21 (od 133); mediana je 1. | Člen se šteje, če se začne z novelirnim navodilom; obseg posameznega navodila je različen. |
+| OMB09 | empirical finding | skript, stolpca `notwithstanding`, `derogated` | Zakoni pogosto delujejo z odstopom (»ne glede na«): ZIUOPZP 106-krat, ZIUPOPDVE 81, ZUJF 76, ZIUOPDVE 66, ZIUZEOP 57; ZIURS 10-krat, mediana 11, dvanajst zakonov več. Štetje odstopov s sklicem (`derogated`) med zakoni ni primerljivo, ker zakoni odstope pišejo različno (s kratico ali s sklicem). | Šteje tudi odstope od lastnih členov. ZIURS poleg tega v celoti začasno zadrži uporabo ZGos-1 in obudi prejšnji zakon s petimi podzakonskimi predpisi (42. člen); tega nobena mera ne zajame. |
+| OMB10 | own analytical conclusion | OMB05–09; primerjava postopkov zgoraj | Po številu členov in navedenih predpisov je ZIURS v zgornji polovici, ne na vrhu; po odstopih v sredini. Po neposrednem spreminjanju stalne zakonodaje je drugi, za ZUJF; protikoronski in poplavni zakoni so bili daljši, a so delovali predvsem z začasnimi odstopi in spremembami prejšnjih interventnih zakonov. Obseg ZIURS torej ni brez primere, vendar je primerljiv precedens po spreminjanju stalnih sistemskih zakonov le ZUJF (2012), krizni vladni zakon po nujnem postopku. ZIURS je nekrizni razvojni zakon poslancev po rednem postopku. | Velja za izbor 23 zakonov z interventnim naslovom. Štetje ne meri heterogenosti področij, odvisnosti med deli ali izvedbene zahtevnosti in o tveganjih, ki jih obravnava H6, ne presoja. |
+| OMB11 | own analytical conclusion | OMB10; [`dependencies.md`](dependencies.md) | Za H8: zakon, ki naenkrat trajno spremeni okoli deset sistemskih zakonov, je v tem izboru imel en precedens (ZUJF). Nova je pot sprejetja (poslanski predlog, redni postopek, referendum) in nekrizna utemeljitev, ne sam obseg. | Ne govori o ustavni dopustnosti združitev (U-I-106/26). |
+
+**English update (6 December).** All 23 adopted intervention laws of terms VI to X (selected by title, plus ZUJF) were measured the same way from the text the National Assembly sent to the National Council (22 new public captures). The detector of directly amended acts agrees with every law's own article-1 list (ZUJF has one additional amended act, checked on the page image) and with hand counts for seven laws without a list. By articles (63) and cited acts (22) ZIURS is in the upper half, not at the top; by "ne glede na" derogations (10) it is in the middle. By standing legislation amended in place it is second only to ZUJF (9 against 38; next ZIUPOPDVE 6), with 37 of its 63 articles amending other acts. The COVID-19 and flood laws were longer but worked mostly through temporary derogations and changes to earlier intervention laws. ZIURS's breadth therefore has a precedent, but the only comparable one for permanent change to systemic acts is ZUJF, an urgent Government crisis law; ZIURS is a non-crisis members' bill under the regular procedure. Counts do not measure heterogeneity, dependencies or implementation difficulty, and the ranks hold for this selection only.
