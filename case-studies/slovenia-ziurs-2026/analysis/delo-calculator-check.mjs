@@ -17,7 +17,8 @@ for(const token of ['function items()','function result()','Math.max(0,parseFloa
 assert.equal((html.match(/<script\b/g)||[]).length,1);
 assert.equal((html.match(/<script[^>]*\bsrc=/g)||[]).length,0);
 const tax=r=>(r-(Math.min(r,100000)*.8+Math.max(0,Math.min(r,120000)-100000)*.7+Math.max(0,Math.min(r,150000)-120000)*.4))*.2;
-// Independent integer oracle: revenue cents, tax numerator in hundredths of cents.
+// Integer oracle: revenue cents, tax numerator in hundredths of cents. It checks the arithmetic of our transcription of
+// the formulas, not that the transcription matches the publisher's code (review v8, Fable N10).
 const oracle=c=>{let rest=c,n=0n;for(const [width,rate] of [[10000000n,4n],[2000000n,6n],[3000000n,12n]]){const part=rest<width?rest:width;n+=part*rate;rest-=part;}return n+rest*20n;};
 const cases=[];
 for(const bound of [0,10000000,12000000,15000000])for(let d=-100;d<=100;d++){const c=bound+d;if(c<0)continue;const a=tax(c/100),b=Number(oracle(BigInt(c)))/10000;assert.ok(Math.abs(a-b)<1e-8);cases.push({revenue:c/100,tax:a});}

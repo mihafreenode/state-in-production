@@ -22,8 +22,8 @@ That reflects who filed documents, not the distribution of support: the main
 employer organisations (GZS, ZDS, OZS) and the proposers' referendum material are not in the
 register (their own campaign material, four economists' views, a labour-law scholar and a selection from the RTV referendum
 archive are summarised at the end; so is a consultant's LinkedIn analysis, whose factual claims are
-checked in `commentary-claims.csv`: of 28 rows 6 are supported, 14 partly, 4 contradicted and 4 not
-addressed, and its poverty and inequality projections give no method; a Delo column by Peter Glavič is
+checked in `commentary-claims.csv`: of 28 rows 6 are supported, 15 partly, 3 contradicted and 4 not
+addressed (14 partly and 4 contradicted before rule 4 was sharpened after review v8), and its poverty and inequality projections give no method; a Delo column by Peter Glavič is
 checked the same way, 6 rows, as are 13 claims from an STA report of 3 December 2026 quoting the prime
 minister, the opposition and unions: one former union leader's claim that no union was invited to the
 committee session is contradicted by the committee's report). The exception is the National Council's employers' group, which supports the act as a
@@ -281,10 +281,11 @@ Dokumenta ni mogoče prenesti; zajet je kot posnetki zaslona objave in vseh 13 s
 združeni v PDF (besedilna plast je OCR, izpeljava). Navedki so preverjeni ob posnetkih.
 
 Dejanske trditve so presojene po pravilih iz [`campaign-claims.md`](campaign-claims.md) in zapisane v
-[`commentary-claims.csv`](commentary-claims.csv) (28 vrstic: 6 podprtih, 14 deloma, 4 v nasprotju, 4 ni
-obravnavanih). Ločeno od kampanj, ker avtor ni organizator kampanje.
-- **V nasprotju:** upokojenci naj bi plačevali 2 % prispevka za dolgotrajno oskrbo (plačevali so 1 %);
-  oprostitev upokojencev naj bi stala 200–250 mio EUR (ocene so 65–81 mio EUR, prispevek od pokojnin je
+[`commentary-claims.csv`](commentary-claims.csv) (28 vrstic: 6 podprtih, 15 deloma, 3 v nasprotju, 4 ni
+obravnavanih; pred izostrenim pravilom 4 po neodvisnem pregledu v8, Fable N4, 14 deloma in 4 v nasprotju). Ločeno od kampanj, ker avtor ni organizator kampanje.
+- **Deloma** (do pregleda v8 »v nasprotju«): upokojenci naj ne bi več plačevali 2 % prispevka za dolgotrajno
+  oskrbo: prispevek od pokojnin je res odpravljen, plačevali pa so 1 %; napačna stopnja sklepa ne obrne.
+- **V nasprotju:** oprostitev upokojencev naj bi stala 200–250 mio EUR (ocene so 65–81 mio EUR, prispevek od pokojnin je
   prinašal okoli 70 mio EUR) in naj bi šla v breme pokojninske blagajne (gre za blagajno za dolgotrajno
   oskrbo pri ZZZS); zakon naj bi omejil odgovornost delavca (omeji regresno odgovornost delodajalca do
   ZZZS).
@@ -311,7 +312,7 @@ zaposlenih; predlaga premik bremena k prispevkom delodajalcev ter davkom na prem
 ki po njegovem koristi predvsem vodstvom podjetij.
 
 Dejanske trditve so presojene po pravilih kampanj v [`commentary-claims.csv`](commentary-claims.csv) (6 vrstic:
-1 podprta, 5 deloma po dopolnitvi s podatki OECD; [`cap-study.md`](cap-study.md), »Zgornje meje v EU«). Po Eurostatu (`eurostat-gov-10a-taxag-total-si-eu-hr`, objava
+2 podprti, 4 deloma po dopolnitvi s podatki OECD in belgijskem popravku; [`cap-study.md`](cap-study.md), »Zgornje meje v EU«). Po Eurostatu (`eurostat-gov-10a-taxag-total-si-eu-hr`, objava
 novembra 2026) so bili skupni davki in neto socialni prispevki leta 2025 v Sloveniji 39,1 % BDP, v EU27 40,7 %
 in na Hrvaškem 38,9 %: Slovenija je pod povprečjem EU, kot trdi avtor, njegovi številki (38,5 in 39,4 %) pa se
 z objavljenimi ne ujemata. Trditev o 1,2 milijarde EUR primanjkljaja zamenja oceno Fiskalnega sveta za sam ZIURS
@@ -353,7 +354,8 @@ Je eno mnenje, ki se razlikuje od stališča GZS, ne pregled stroke.
 zasebni korpus) razloži ukrepe na zgledih (serviser koles in znižana osnova, normiranec in dohodnina, regresni
 zahtevki, polna pokojnina ob delu, DDV na hrano, najem mlademu najemniku, kapica pri vodji razvoja) in navaja
 ministrstvo za finance, Fiskalni svet, ZZZS ter ekonomiste. Presojenih je 65 trditev v
-[`commentary-claims.csv`](commentary-claims.csv): 51 podprtih, 4 deloma, 10 ni obravnavano, nobena v nasprotju;
+[`commentary-claims.csv`](commentary-claims.csv): 50 podprtih, 5 deloma, 10 ni obravnavano, nobena v nasprotju (po pregledu v8 je »pogodba bi po zakonu
+prenehala« brez omembe nadaljevanja v isti vrstici »deloma«, prej 51 in 4);
 računi v zgledih so preverjeni z zakonskimi parametri iz registra. Nov podatek ZZZS o regresnih zahtevkih je v
 [`government-objections.md`](government-objections.md) (»Obseg zahtevkov«).
 

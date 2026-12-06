@@ -2,10 +2,12 @@
 
 **English abstract.** The publicly embedded calculator accompanying Delo's 3 December
 2026 article was captured and inspected statically. Thirty atomic records distinguish
-arithmetic from eligibility: 18 supported, seven partly supported, two contradicted
-and three not addressed. The two contradictions concern automatic exit from lump-sum
-taxation above one year's revenue threshold and a landlord-family checkbox used for
-tenant-based rental relief. Pension savings use a gross input although government
+arithmetic from eligibility: 18 supported, eight partly supported, one contradicted
+and three not addressed. The contradiction is a landlord-family checkbox used for
+tenant-based rental relief. Automatic exit from lump-sum taxation above one year's
+revenue was contradicted until rule 4 was sharpened after independent review v8 (Fable
+N4); it is now partly supported, because the threshold is right and only the two-year
+averaging condition is misstated, as in the opponents' "must leave at 120,000". Pension savings use a gross input although government
 guidance specifies net pension. Independent offline reconstruction checks numerical
 boundaries; no publisher code or browser session was executed. These findings do not
 change the study's hypothesis verdicts.
@@ -32,7 +34,11 @@ izgubo statusa. Pravilo obveznega izstopa uporablja povprečje dveh let, vstopno
 pravilo pa prihodke preteklega leta. Reproducirani protiprimer v skriptu pokaže,
 zakaj enoletni presežek sam ne zadostuje. Poleg tega splošno polje za normiranca
 uporabi lestvico polnega zavarovanja brez preverjanja zavarovalnega pogoja;
-popoldanski normiranec ima drugačno lestvico (2. in 3. člen ZIURS).
+popoldanski normiranec ima drugačno lestvico (2. in 3. člen ZIURS). Trditev je bila »v nasprotju«; po
+izostrenem pravilu 4 (neodvisni pregled v8, Fable N4) je »deloma«: prag drži, napačno je naveden le pogoj
+povprečja, kar sklepa ne obrne (enako kot nasprotnikova »pri 120.000 € letnega dohodka«). Potrditveno polje
+za mlado družino ostaja »v nasprotju«, ker je pogoj vezan na napačno osebo in obrne rezultat. Skupaj: 18
+podprtih, osem deloma, eden v nasprotju, trije ni obravnavano.
 
 Pri najemnini je pravilno zahtevana davčna osnova po stroških. Potrditveno polje
 pa lastnika sprašuje, ali je njegova družina mlada, in na tej podlagi uporabi

@@ -29,11 +29,16 @@ The opponents' own figures differ: the ZZZS loss is given as 113, 137 or 207 mil
 million" for the total long-term care shortfall is close to ZZZS's reported estimate of 98 million for
 all five measures together; it is above every estimate for the pensioners' contribution alone.
 
-Four claims are contradicted:
-- the exit threshold for side-activity lump-sum filers was 30,000 or 50,000 EUR, not 12,500;
+Two claims are contradicted (four before rule 4 was sharpened after independent review v8, Fable N4):
 - doctors' pay would not stay the same: a quarter to a half of doctors earn above the cap;
-- sole traders under 80,000 EUR are not all left without gain;
-- the 5 % rental tax is not for non-profit lets (ZSSS calculator): it depends on the tenant.
+- sole traders under 80,000 EUR are not all left without gain.
+
+Under the sharpened rule two former contradictions are partly supported, because the core of the claim holds
+and the error does not reverse it: the side-activity exit threshold rises to 70,000 EUR, though it was
+30,000 or 50,000 EUR before, not 12,500; and the rental tax falls from 25 % to 15 %, though the 5 % rate
+depends on the tenant, not on a non-profit let (ZSSS calculator). "Lump-sum status must be left at 120,000 EUR
+of annual income" moved from supported to partly: the threshold applies to the two-year average. The counts
+are small and sensitive to this line.
 
 On 3 December 2026, after the Croatian, IMF and CESifo evidence and decision U-I-16/21 were captured, seven
 rows were recoded from not addressed to partly supported: five claims about Croatia's 2022 cut, which drop
@@ -41,7 +46,7 @@ that a third of traders reported a full cut, and two claims that the Constitutio
 forced retirement unconstitutional (U-I-16/21 annulled dismissal without a valid reason and expressly
 distinguished termination by law).
 
-Stanje: 1. 12. 2026, sedem presoj popravljenih 3. 12. 2026 (spodaj). Zapisi: [`opponents-claims.csv`](opponents-claims.csv) (enaki stolpci kot pri
+Stanje: 1. 12. 2026, sedem presoj popravljenih 3. 12. 2026, tri po neodvisnem pregledu v8 6. 12. 2026 (spodaj). Zapisi: [`opponents-claims.csv`](opponents-claims.csv) (enaki stolpci kot pri
 zagovornikih); štetje obeh strani: [`../analysis/campaign-claims-summary.mjs`](../analysis/campaign-claims-summary.mjs)
 → [`../data/derived/campaign-claims-summary.csv`](../data/derived/campaign-claims-summary.csv). Viri so v
 zasebnem korpusu (`camp-*`). Trditve je izluščil in presodil agent po istem navodilu kot pri zagovornikih,
@@ -102,8 +107,9 @@ Lastni sklepi na podlagi [`opponents-claims.csv`](opponents-claims.csv):
   Enako kot pri zagovornikih je trditev »deloma«, ker je mehanizem prenehanja po samem zakonu resničen.
 - **Kdo pridobi.** Trditev, da bodo plače zdravnikov ostale enake, nasprotuje študiji kapice: prag leži
   med mediano in zgornjim kvartilom plač zdravnikov ([`cap-study.md`](cap-study.md)). Trditvi, da
-  normiranci do 80.000 EUR ne pridobijo ničesar in da je bil izstopni prag za popoldanske normirance
-  12.500 EUR, nasprotuje popis sprememb (2. in 3. člen).
+  normiranci do 80.000 EUR ne pridobijo ničesar, nasprotuje popis sprememb (2. in 3. člen). Trditev, da je bil
+  izstopni prag za popoldanske normirance 12.500 EUR, je po izostrenem pravilu 4 (pregled v8) »deloma«: novi
+  prag 70.000 EUR drži, napačna prejšnja vrednost dvig poveča, ne obrne.
 - **Dolgotrajna oskrba.** »Okoli 100 mio EUR« skupnega izpada je blizu ocene ZZZS, kot jo je 1. 12. 2026
   poročal MMC: 98 mio EUR letno za vseh pet ukrepov skupaj ([`participants-objections.md`](participants-objections.md)).
   Za sam prispevek upokojencev so ocene nižje (65 do 81 mio EUR, ZZZS 74 mio EUR); trditev, ki 100 mio EUR
@@ -129,8 +135,8 @@ imenovanih posameznikov (predsednik uprave banke, predsednik DZ) niso izluščen
   72.000 oziroma 33.000 EUR osnove in nato 35 % (7. člen ZPZR), splošna stopnja DDV 22 %, pogoji 27. člena
   ZPIZ-2. Meja 12.500 EUR, ki jo protirazkroju.si navaja kot izstopni prag popoldanskih normirancev, je v
   59. členu ZDoh-2 meja stopnje normiranih odhodkov; da gre za zamenjavo, je verjetno, ni pa potrjeno.
-- **V nasprotju z registrom**: stopnja 5 % pri najemu po kalkulatorju velja za »neprofitne najeme«, zakon pa
-  jo veže na najemnika.
+- **Deloma** (do pregleda v8 »v nasprotju«): stopnja 5 % pri najemu po kalkulatorju velja za »neprofitne
+  najeme«, zakon pa jo veže na najemnika; znižanje s 25 na 15 % drži, napačna podskupina ga ne obrne.
 - **Deloma**: znižanje prispevka za DO pri popoldanskem s.p. je prikazano »od julija 2026«, uporablja pa se
   od prvega dne meseca po uveljavitvi; davek pri najemu je izračunan od celotne najemnine brez 10 %
   normiranih stroškov (77. člen ZDoh-2); delež poklicev nad pragom je pri zdravnikih specialistih podcenjen.
@@ -138,6 +144,13 @@ imenovanih posameznikov (predsednik uprave banke, predsednik DZ) niso izluščen
   pri 10.000 EUR bruto 221 EUR na mesec ali 3.465 EUR na leto.
 
 ## Popravljene presoje
+
+Dopolnitev 6. 12. po neodvisnem pregledu v8 (Fable N4), po izostrenem pravilu 4
+([`campaign-claims.md`](campaign-claims.md)): iz »v nasprotju« v »deloma« sta prešli trditev o dvigu praga
+popoldanskih normirancev z 12.500 na 70.000 EUR (napačna prejšnja vrednost) in kalkulator ZSSS o 5 % za
+»neprofitne najeme« (napačna podskupina); iz »podprto« v »deloma« trditev, da je treba status normiranca
+zapustiti pri 120.000 EUR letnega dohodka (prag velja za dveletno povprečje; enako kot Delov kalkulator).
+Skupaj nasprotniki: 187 podprtih, 115 deloma, dve v nasprotju, 76 ni obravnavano.
 
 Dopolnitev 4. 12. ob pregledu novih poročanih števil SURS: dve vrstici kalkulatorja ZSSS
 o natančnem deležu 1,6 % in njegovem komplementu 98,4 % sta zoženi na »deloma«.

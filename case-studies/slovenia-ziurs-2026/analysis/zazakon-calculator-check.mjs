@@ -49,7 +49,8 @@ function floatTax(revenue,full){
   return {oldExpense,newExpense,oldBase,newBase,oldTax,newTax,saving:oldTax-newTax,
     rateSaving:oldTax-flatTax,expenseSaving:flatTax-newTax,monthlySaving:Math.round((oldTax-newTax)/12)};
 }
-// Independent rational oracle: integer cent input, exact percentages and positive half-up rounding.
+// Rational oracle: integer cent input, exact percentages and positive half-up rounding. It checks the arithmetic of the
+// transcribed formulas, not that the transcription matches the publisher's code (review v8, Fable N10).
 const divRound=(n,d)=>(n+d/2n)/d;
 function exactExpense(cents,bands){
   let remaining=cents,lower=0n,total=0n;

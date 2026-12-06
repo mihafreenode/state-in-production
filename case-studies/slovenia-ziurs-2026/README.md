@@ -29,7 +29,7 @@
 > ([register](evidence/government-objections.md)). Objavljeni dnevni red za 16. 12. napoveduje
 > pripravo finančnega načrta 2027, ne njegovega sprejema ([sled](evidence/participants-objections.md)).
 > Pri ZaZakon so zdaj pregledana vsa zajeta poglavja, uvodne kartice, besedila zgodb in koda obeh
-> kalkulatorjev: 163 zapisov (130 podprtih, 14 deloma, štirje v nasprotju, 15 ni obravnavano).
+> kalkulatorjev: 163 zapisov (130 podprtih, 17 deloma, eden v nasprotju, 15 ni obravnavano; po osmem pregledu).
 > FURS potrdi datirana prispevna izhodišča; nejasnost nove osnove `Q-145A` ostaja. Zabeleženi so
 > napačen pripis odprave petletne omejitve, zamenjave odstotkov in odstotnih točk ter predolg
 > energetski scenarij. Pravilni računi ne dokazujejo upravičenosti ali dejanskih učinkov.
@@ -116,7 +116,7 @@ politične odločitve. Celotna naloga je shranjena dobesedno:
 | [Strukturna celovitost besedila](evidence/structural-integrity.md) | strojno preverjeni sklici in navodila za spremembe drugih zakonov; potrjene redakcijske napake (sklic v 41. členu, 4. člen ZPZR, 56. člen ZDOsk-1, 88. člen ZZDej) in neusklajeni sklici v ZZDej in ZPIZ-2 |
 | [Domači precedens za 119.a člen ZDR-1](evidence/zujf-precedent.md) | ZUJF (2012) in ZUPPJS17 (2016) sta pogodbo ob izpolnitvi pogojev za pokojnino prav tako končala po zakonu, a z izrecno odpravnino; odločba U-I-146/12 (6 : 3) in ločena mnenja; U-I-16/21 (2021) je razveljavila odpoved brez utemeljenega razloga zaradi izpolnjenih pogojev za pokojnino in jo ločila od prenehanja po zakonu |
 | [Mednarodne ocene](evidence/international-assessments.md) | OECD, Evropska komisija, IMF, Banka Slovenije in ministrstvo za finance o fiskalnih tveganjih; Komisija ZIURS ocenjuje na okoli 1,2 % BDP; javne ocene IMF po ZIURS iskanje ni našlo |
-| Gradivo kampanj: [zagovorniki](evidence/supporters-material.md), [nasprotniki](evidence/opponents-material.md), [referendumski klepeti](evidence/campaign-chats.md), [razprava v DZ 2. 12. 2026](evidence/dz-debate.md), [primerjava](evidence/campaign-claims.md) | trditve obeh strani, preverjene po istih pravilih: 347 vrstic zagovornikov, 380 nasprotnikov, 880 iz klepetov, 309 iz razprave v DZ (4 v nasprotju: 2 koalicije in Vlade, 2 opozicije), 41 iz sklepnega soočenja na TV (2 v nasprotju, oba zagovornikov) |
+| Gradivo kampanj: [zagovorniki](evidence/supporters-material.md), [nasprotniki](evidence/opponents-material.md), [referendumski klepeti](evidence/campaign-chats.md), [razprava v DZ 2. 12. 2026](evidence/dz-debate.md), [primerjava](evidence/campaign-claims.md) | trditve obeh strani, preverjene po istih pravilih: 347 vrstic zagovornikov, 380 nasprotnikov, 880 iz klepetov, 309 iz razprave v DZ (3 v nasprotju: 2 koalicije in Vlade, 1 opozicije; po izostritvi pravila 4 v osmem pregledu), 41 iz sklepnega soočenja na TV (2 v nasprotju, oba zagovornikov) |
 | [Zbrani viri](sources/README.md) | 1.946 zajetih virov (282 javnih; 1.317 besedil popisa zakonov lokalno), še devet neuspešnih pridobivanj, med njimi celoten zakonodajni spis Državnega zbora, sejna zapisa odbora in seje DZ ter zakoni, ki jih ZIURS spreminja |
 
 Popis pove, kaj v zakonu piše. Učinke ocenjujejo ločeni dokumenti; vsak navede, na čem temelji in česa ne ve.
@@ -153,7 +153,7 @@ On 4 December the ZZZS annual report's recovery section was checked: it does not
 employer work-injury figures reported by 24ur, and its prose and table totals differ. Both limitations
 are recorded. The agenda for 16 December announces preparation of the 2027 financial plan, not its
 adoption. All captured ZaZakon chapters, home cards, story texts and both calculators' code are
-now reviewed: 163 records (130 supported, 14 partly, four contradicted, 15 not addressed).
+now reviewed: 163 records (130 supported, 17 partly, one contradicted, 15 not addressed; after the eighth review).
 Dated FURS inputs are verified; the proposed contribution base remains legally ambiguous.
 The review records a wrong attribution of the five-year restriction's removal, percentage-point
 errors and an overlong energy scenario. Fresh review narrowed ambiguous rental headlines and

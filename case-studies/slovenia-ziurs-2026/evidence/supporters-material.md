@@ -30,7 +30,8 @@ Farming adds 15 records (ten supported, three partly, two not addressed), bringi
 258 rows at that stage. Its conditional farm-tax example checks out, while the 24-month wording
 fails to distinguish a one-time duration from an interval. The completed text review below adds
 89 records and verifies dated contribution inputs: 163 ZaZakon records and 347 supporters'
-records overall (213 supported, 79 partly, five contradicted, 50 not addressed). The side-occupation
+records overall (212 supported, 83 partly, two contradicted, 50 not addressed, after rule 4 was sharpened
+after independent review v8, Fable N4; 213/79/5/50 before). The side-occupation
 baseline is recoded as supported. All eight chapters, home cards, story texts and calculator code
 are assessed; browser execution, privacy assurances and separately captured videos remain outside
 the completed review. The counts measure records, not independent claims or credibility.
@@ -50,7 +51,10 @@ and household calculators:
 Claims that the money comes back are partly founded: the Fiscal Council puts the return at about half
 over ten years, and no simulation shows self-financing.
 
-One claim is contradicted: the 4za.si sentence on health workers above. The weakest of the others is the FAQ answer, on two sites, that puts the cap's cost at 50 to
+Two claims are contradicted: the 4za.si sentence on health workers above, and ZaZakon's attribution to
+ZIURS of removing the five-year re-entry bar, which ZPZR-A had already replaced in March. Three ZaZakon tax
+headlines that write percentage points as per cent ("20 % manj davka", the 10 % and 15 % tiles) were
+contradicted until review v8 and are now partly: the points are right and the direction holds. The weakest of the others is the FAQ answer, on two sites, that puts the cap's cost at 50 to
 60 million EUR. It matches only the proposers' own estimate, and every other estimate is far higher. It
 was first marked as contradicted and changed to partly, so that one rule applies to both sides. The
 opponents' claims are checked the same way in [`opponents-material.md`](opponents-material.md), and the
@@ -150,6 +154,13 @@ Lastni sklepi na podlagi [`supporters-claims.csv`](supporters-claims.csv):
 
 ## Popravljene presoje
 
+- Po neodvisnem pregledu v8 (Fable N4) je izostreno pravilo 4 ([`campaign-claims.md`](campaign-claims.md)).
+  V »deloma« so prešli trije naslovi ZaZakon, ki odstotne točke zapišejo kot odstotke (»20 % manj davka pri
+  najemu« ter ploščici z vrednostma 10 % in 15 %; prej »v nasprotju«), in vrstica GZS in Gospodarskega kroga,
+  da pogodba ob izpolnitvi pogojev preneha po samem zakonu, ker sama ne omeni nadaljevanja (prej »podprto«;
+  enako kot »avtomatično preneha« pri nasprotnikih). Skupaj zagovorniki: 212 podprtih, 83 deloma, dva v
+  nasprotju, 50 ni obravnavano. Števila trditev v nasprotju so majhna in občutljiva na to mejo.
+
 - Trditev o 50 do 60 mio EUR za kapico: prvotno »v nasprotju«, ob pregledu trditev nasprotnikov
   popravljeno v »deloma« (pravilo 3 v [`campaign-claims.md`](campaign-claims.md)).
 
@@ -210,7 +221,9 @@ nasprotju), skupaj za ZaZakon 38, ne pregled celotnega spletišča.
 
 - Naslov ukrepa 4-1 govori o »20 % manj davka pri najemu«. To ni pravilna velikost spremembe:
   pri isti osnovi je prehod s 25 na 5 % zmanjšanje davka za 80 %, sprememba stopnje pa za
-  20 odstotnih točk. Naslov je zato v nasprotju; pravilna stopnja v besedilu je presojena ločeno.
+  20 odstotnih točk. Naslov je bil zato »v nasprotju«; po izostrenem pravilu 4 (pregled v8, Fable N4) je
+  »deloma«: 20 je pravilna sprememba v odstotnih točkah, smer drži in napaka velikost zmanjša, ne obrne
+  sklepa. Pravilna stopnja v besedilu je presojena ločeno.
 - Pri nespremenjenem neto prihodku lastnika je nova najemnina `R × (1 − 0,25 × 0,9) / (1 − t × 0,9)`,
   kjer je `t` nova stopnja. Predpostavka normiranih stroškov je potrjena v zajetem ZDoh-2, 77(1),
   vozlišče `358726898`; odstavek 2 dopušča dejanske stroške, zato izračun ni univerzalen.
@@ -327,7 +340,8 @@ Dodano je 89 zapisov: 20 iz poglavja 3 (16 podprtih, trije deloma, eden v naspro
 13 iz kalkulatorjev (12 podprtih, eden ni obravnavano) in 56 iz preostalih besedil
 (35 podprtih, sedem deloma, dva v nasprotju, 12 ni obravnavano). Ob eni popravljeni
 starejši presoji je skupaj 163 zapisov ZaZakon: 130 podprtih, 14 deloma, štirje v nasprotju,
-15 ni obravnavano. Vir štetja je `data/derived/campaign-claims-summary.csv`.
+15 ni obravnavano. Po izostrenem pravilu 4 (pregled v8, Fable N4) so trije davčni naslovi, ki odstotne točke
+zapišejo kot odstotke, »deloma«: zdaj 130 podprtih, 17 deloma, eden v nasprotju, 15 ni obravnavano. Vir štetja je `data/derived/campaign-claims-summary.csv`.
 Odzivi na sveži pregled so v [zapisu pregleda](reviews/2026-12-04-zazakon-review.md).
 
 Pregled zajetega aplikacijskega besedila zdaj obsega vseh osem poglavij, uvodne kartice,

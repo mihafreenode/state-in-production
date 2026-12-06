@@ -11,14 +11,19 @@ The session's verbatim transcript is captured. Every factual claim about the act
 the register by the campaign rules ([`campaign-claims.md`](campaign-claims.md)): 309 claim rows from 42
 speakers, 197 by the act's supporters (the coalition parties, Resni.ca, the Government and one unaffiliated
 deputy) and 112 by its opponents (Svoboda, SD, Levica). Of these:
-- 129 are supported, 122 partly, 54 not addressed and 4 contradicted (one row on the number of EU countries
-  with a cap moved from supported to partly after the Belgian correction of 5 December).
+- 127 are supported, 125 partly, 54 not addressed and 3 contradicted (one row on the number of EU countries
+  with a cap moved from supported to partly after the Belgian correction of 5 December; three rows recoded
+  to partly under the sharpened rule 4 after independent review v8, Fable N4). These counts are small and
+  sensitive to where the line between partly and contradicted is drawn.
 - Two of the contradicted rows are by the coalition and the Government. A state secretary said the cap
   is "not a measure for existing managers"; it applies to everyone above EUR 7,500. A deputy said the
   act loosens the tax wedge so that workers have more in their pocket; for about 98.6 % of employees
   the contributions do not change.
-- Two are by the opposition: that the act was adopted by the urgent procedure (it was the regular one),
-  and that concessionaires will no longer have to do emergency duty (the duty stays in ZZDej). The claim
+- One is by the opposition: that the act was adopted by the urgent procedure (it was the regular one).
+  That concessionaires will no longer have to do emergency duty is partly supported: the duty stays in
+  ZZDej, but its contract basis is deleted and whether it still works is an open legal question. Two
+  predictions by coalition speakers that benefits will not be lowered are partly supported, because
+  they rest only on the absence of a provision while the cost is not covered. The claim
   that 800 of a billion euros go to 2 % of people is partly supported: the register's eligibility data cast
   doubt on it, but how the amounts of benefit are distributed is not measured.
 
@@ -92,7 +97,12 @@ navedek do 15 besed, presoja, sklic na register, opomba); štetje:
 Presoje so lastne analitične presoje, ne ugotovitve sodišča ali ustanove.
 
 - Obe strani ukrepe večinoma opišeta pravilno; pridržki se izgubijo tam, kjer govor prepričuje.
-- V nasprotju z registrom so štiri trditve, dve koalicije in Vlade, dve opozicije (naštete v povzetku zgoraj).
+- V nasprotju z registrom so tri trditve, dve koalicije in Vlade, ena opozicije (naštete v povzetku zgoraj).
+  Po neodvisnem pregledu v8 (Fable N4) so po izostrenem pravilu 4 v »deloma« prešle tri vrstice: trditev, da
+  koncesionarjem ne bo treba več dežurati (iz »v nasprotju«; delovanje dolžnosti brez črtane pogodbene podlage
+  je odprto pravno vprašanje, enako kot v klepetih), in dve napovedi koalicije, da zakon ne bo znižal
+  porodniških, otroških dodatkov in štipendij (iz »podprto«; sklepata le iz odsotnosti določbe). Števila so
+  majhna in občutljiva na mejo med »deloma« in »v nasprotju«.
 - Ponavljajoči se nenatančnosti koalicije in Vlade: nižji davek od oddajanja v najem je štirikrat imenovan »DDV«
   (člen 4 ZIURS spremeni dohodnino, 135.č ZDoh-2), trditev, da zakon ne znižuje pokojnin, pa je štirikrat
   »deloma«, ker kapica lahko zniža nekatere prihodnje pokojninske osnove; izplačevanih pokojnin zakon ne zniža.

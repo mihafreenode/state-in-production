@@ -5,8 +5,12 @@ the same method and rules ([`supporters-material.md`](supporters-material.md),
 [`opponents-material.md`](opponents-material.md)). The counts by verdict are in
 [`../data/derived/campaign-claims-summary.csv`](../data/derived/campaign-claims-summary.csv).
 
-On the reviewed campaign pages five of the supporters' claim records and four of the opponents' are contradicted. That
-number is too small to judge either side; what matters is where qualifications are lost.
+On the reviewed campaign pages two of the supporters' claim records and two of the opponents' are contradicted
+(five and four before rule 4 was sharpened after independent review v8, Fable N4: a claim is contradicted when its
+core is false for the case or group it names, or when a wrong number or condition reverses its conclusion; a
+misstated condition, subgroup or prior value that leaves the conclusion standing is partly; a prediction or legal
+effect resting on an unresolved legal question or on the mere absence of a provision is never supported or
+contradicted). These counts are small and sensitive to that line; what matters is where qualifications are lost.
 
 The pattern is similar on both sides:
 - each describes what the act does mostly accurately;
@@ -16,20 +20,20 @@ The pattern is similar on both sides:
   the opponents on the Fiscal Council's.
 
 In the RTV referendum chats, where 33 organisers answered the same questions
-([`campaign-chats.md`](campaign-chats.md)), the pattern is the same: one supporters' claim and six
-opponents' claims are contradicted, again too few to judge a side.
+([`campaign-chats.md`](campaign-chats.md)), the pattern is the same: one supporters' claim and five
+opponents' claims are contradicted (six before review v8), again too few to judge a side.
 
 On 3 December 2026 both sides' claims about VAT pass-through and neighbours' rates were re-judged by the
 same rules after the Croatian, IMF, CESifo and TEDB sources were captured: the opponents' Croatian claims
 are mostly partly supported, where they drop that a third of traders reported a full cut; the supporters'
 "about 70 % in Germany" is partly supported; "about 5 % in all four neighbours" is partly supported. In the
 National Assembly debate of 2 December 2026 ([`dz-debate.md`](dz-debate.md)), 309 claims were checked: two
-by the act's supporters and two by its opponents are contradicted, and the pattern is the same. In MMC's
+by the act's supporters and one by its opponents are contradicted (two before review v8), and the pattern is the same. In MMC's
 live summary of the closing TV debate of 3 December 2026, 41 claims were checked: two by supporters are
 contradicted (that the Government can extend the energy VAT cut at any time, and that the budget hole is a
 lie), none by opponents.
 
-Stanje: 2. 12. 2026, dopolnjeno 3. 12. 2026 (ponovna presoja prenosa DDV in sosed, razprava v DZ, sklepno soočenje). Presoje so lastne analitične presoje raziskave, ne ugotovitve organa.
+Stanje: 2. 12. 2026, dopolnjeno 3. 12. 2026 (ponovna presoja prenosa DDV in sosed, razprava v DZ, sklepno soočenje) in 6. 12. 2026 (izostreno pravilo 4 po neodvisnem pregledu v8, Fable N4). Presoje so lastne analitične presoje raziskave, ne ugotovitve organa.
 
 ## Pravila, ki veljajo za obe strani
 
@@ -39,7 +43,25 @@ Stanje: 2. 12. 2026, dopolnjeno 3. 12. 2026 (ponovna presoja prenosa DDV in sose
    je »ni obravnavano« ali »deloma« z opombo.
 3. Številka enega ocenjevalca, predstavljena kot strošek brez navedbe, da drugi ocenjujejo drugače, je
    »deloma«. Pravilno navedena številka z imenovanim virom je podprta kot navedek.
-4. Trditev, ki ne drži za pomemben del skupine, o kateri govori, je »v nasprotju«.
+4. Meja med »deloma« in »v nasprotju«:
+   - »v nasprotju« je trditev, katere jedro ne drži za primer ali skupino, ki jo imenuje (tudi kadar ne drži
+     za pomemben del skupine, ki jo trditev predstavlja kot celoto), ali trditev, v kateri je navedena
+     številka, prag ali pogoj napačen in napaka obrne sklep, ki ga trditev izpelje; kadar je številka sama
+     jedro trditve (npr. znesek stroška), je napačna številka napačno jedro;
+   - »deloma« je trditev, katere jedro drži, pogoj, prag, podskupina ali časovni okvir pa je napačno naveden
+     ali izpuščen, ne da bi to obrnilo sklep (npr. napačna prejšnja vrednost ob pravilni novi, odstotne točke,
+     zapisane kot odstotki, ob pravilni smeri, ali prenehanje pogodbe po zakonu brez omembe nadaljevanja, ne
+     glede na to, ali je zapisano »po samem zakonu« ali »avtomatično«);
+   - napoved ali pravni učinek, ki je odvisen od nerazrešenega pravnega vprašanja ali je sklepan le iz
+     odsotnosti določbe, je »deloma« ali »ni obravnavano«, nikoli »podprto« ali »v nasprotju«.
+
+   Prvotno pravilo se je glasilo: »Trditev, ki ne drži za pomemben del skupine, o kateri govori, je »v
+   nasprotju««. Izostreno je bilo po neodvisnem pregledu v8 (Fable N4), ki je pokazal, da meja med »deloma« in
+   »v nasprotju« ni bila uporabljena enotno. Po izostrenem pravilu je bilo simetrično za obe strani ponovno
+   presojenih vseh naštetih parov in vseh vrstic »v nasprotju«; spremenjenih je 15 vrstic (deset iz »v
+   nasprotju« v »deloma«, pet iz »podprto« v »deloma«), vsaka z opombo »Recoded … after independent review v8
+   (Fable N4)«. Števila trditev v nasprotju so majhna in občutljiva na to mejo: ena ali dve vrstici jih
+   obrneta, zato jih ni dopustno brati kot mero poštenosti strani.
 5. Zrcalne trditve dobijo zrcalne presoje (npr. »se sami odločijo« in »prisilno upokojevanje« sta obe
    »deloma«).
 
@@ -110,9 +132,11 @@ unverified. Partial verdicts preserve the base ambiguity and the distinction bet
 ### Zaključek besedilnega pregleda ZaZakon, 4. 12. 2026
 
 Preostala besedila in oba kalkulatorja dodajo 89 zapisov, skupaj 163 ZaZakon in 347 zagovornikov.
-ZaZakon: 130 podprtih, 14 deloma, štirje v nasprotju, 15 ni obravnavano; skupaj zagovorniki:
-213 podprtih, 79 deloma, pet v nasprotju, 50 ni obravnavano. Štetje je iz izpeljane tabele.
-Dva nova davčna naslova zamenjata odstotke in odstotne točke; petletni pogoj ponovnega vstopa
+ZaZakon: 130 podprtih, 17 deloma, eden v nasprotju, 15 ni obravnavano; skupaj zagovorniki:
+212 podprtih, 83 deloma, dva v nasprotju, 50 ni obravnavano (po izostrenem pravilu 4 po pregledu v8;
+prej 130/14/4/15 in 213/79/5/50). Štetje je iz izpeljane tabele.
+Dva nova davčna naslova zamenjata odstotke in odstotne točke (po pregledu v8, kot naslov o 20-odstotnem
+znižanju, »deloma«: pravilne odstotne točke ob pravilni smeri ne obrnejo sklepa); petletni pogoj ponovnega vstopa
 je spremenil že ZPZR-A marca, ob ohranjenem prehodnem pridržku. Dve širši najemni oznaki sta
 dvoumni in zato deloma, ne v nasprotju. Zrcalna presoja dolgoročnega oddajanja je usklajena
 z GZS. FURS omogoči popravek ene starejše nepreverjene prispevne osnove v podprto.
@@ -121,7 +145,9 @@ ni vsebinsko pregledanih; pregled kode ne potrdi delovanja brskalnika ali zasebn
 [Podrobnosti](supporters-material.md), [adversarni pregled](reviews/2026-12-04-zazakon-review.md).
 
 **English update.** The remaining text and calculator review adds 89 records: 163 ZaZakon,
-347 supporters overall. Two further tax headlines confuse percentages and percentage points;
+347 supporters overall (after review v8: ZaZakon 130 supported, 17 partly, 1 contradicted, 15 not addressed;
+supporters 212/83/2/50). Two further tax headlines confuse percentages and percentage points (partly after
+review v8, like the 20 % heading: the points are right and the direction holds);
 the five-year re-entry assertion overlooks the March amendment, qualified by its saving clause.
 Two ambiguous rental headlines remain partly supported, and equivalent long-term-letting
 claims receive the same verdict. Dated FURS evidence supports a previously unverified baseline.
@@ -135,7 +161,7 @@ The six videos remain unreviewed. Record counts do not measure distinct argument
 | kapica | strošek 50 do 60 mio EUR; zadrži razvojni kader | koristi le bogatim; zdravniki nič |
 | starejši delavci | »se sami odločijo« | »prisilno upokojevanje«, »brez navedbe razloga« |
 | DDV na hrano | izračuni s popolnim prenosom v cene | dvom o prenosu v cene |
-| v nasprotju z registrom (iz `campaign-claims-summary.csv`) | 5 | 4 |
+| v nasprotju z registrom (iz `campaign-claims-summary.csv`; pred pregledom v8 5 in 4) | 2 | 2 |
 
 Število trditev v nasprotju je za presojo strani premajhno; pomembnejše je, kje se pridržki izgubijo.
 
@@ -155,13 +181,14 @@ Primerljivejše gradivo so odgovori 33 organizatorjev na ista vprašanja bralcev
 objavila MMC RTV SLO ([`campaign-chats.md`](campaign-chats.md)). Presojeni so po istih pravilih; štetje je v
 vrsticah `klepeti` izpeljane tabele. Vzorec je enak kot na straneh kampanje: obe strani mehaniko ukrepov
 opišeta večinoma pravilno in izgubita pridržke tam, kjer prepričujeta. V nasprotju z registrom so ena
-trditev zagovornikov in šest trditev nasprotnikov (dve o nujnem postopku); tudi tu je število za presojo strani premajhno.
+trditev zagovornikov in pet trditev nasprotnikov (dve o nujnem postopku; pred pregledom v8 šest); tudi tu je število za presojo strani premajhno.
 
 ## Razprava v Državnem zboru 2. 12. 2026 (dopolnitev 3. 12. 2026)
 
 Na 32. izredni seji DZ so poslanci in predstavniki Vlade štiri dni pred referendumom razpravljali o zakonu
 ([`dz-debate.md`](dz-debate.md)). Po istih pravilih je presojenih 309 trditev (vrstice `dz-2026-12-02`); v
-nasprotju z registrom sta dve trditvi koalicije in Vlade ter dve opozicije, med njimi spet »nujni postopek«.
+nasprotju z registrom sta dve trditvi koalicije in Vlade ter ena opozicije, spet »nujni postopek« (pred pregledom v8
+dve opozicije).
 Vzorec je enak kot v kampanji.
 
 ## Sklepno soočenje na TV Slovenija 3. 12. 2026 (dopolnitev 3. 12. 2026)

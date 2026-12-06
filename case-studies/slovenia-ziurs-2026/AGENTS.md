@@ -251,7 +251,7 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   An MMC report on the National Assembly's 32nd extraordinary session (2 December 2026: a recommendation on
   communication ethics, adopted 57 to 0, and a debate on ZIURS) led to the session transcript; its 309 factual
   claims were checked by the campaign rules (`evidence/dz-debate.md`, `evidence/dz-debate-claims.csv`: 129
-  supported, 122 partly (after the Belgian correction of 5 December), 54 not addressed, 4 contradicted, 2 by the coalition and Government, 2 by the opposition,
+  supported, 122 partly (after the Belgian correction of 5 December), 54 not addressed, 4 contradicted, 2 by the coalition and Government, 2 by the opposition (127/125/54/3, 2 and 1, after the partly/contradicted rule was sharpened in review v8),
   after review v7; a blind sample of 45 agreed on 41).
   The documents changed since the v6 candidate were then checked again by two fresh-context agents (25
   discrepancies corrected) and the independent review of version 7 (candidate 86e6ad5) was prepared in
@@ -341,7 +341,7 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   cards and interactive calculators; dated FURS/ZZZS contribution schedules. No hypothesis verdict changed.
 - Remaining ZaZakon text review completed on 4 December: 89 new records (20 chapter 3,
   13 calculators, 56 home/story/source-note records); total 163 ZaZakon (130 supported,
-  14 partly, 4 contradicted, 15 not addressed), 347 supporters overall (213/79/5/50).
+  14 partly, 4 contradicted, 15 not addressed), 347 supporters overall (213/79/5/50); after review v8 (rule 4 sharpened) 130/17/1/15 and 212/83/2/50.
   All eight chapters, 15 home cards, six story texts, source notes and both calculator
   implementations reviewed statically. FURS establishes dated contribution inputs;
   one earlier side-occupation baseline recoded supported. Q-145A and combined-relief

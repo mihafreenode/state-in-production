@@ -13,17 +13,21 @@ campaign pages:
 - qualifications are lost where an answer persuades;
 - many claims rest on figures or effects the register cannot settle.
 
-Seven claims are contradicted by the register:
+Six claims are contradicted by the register (seven before rule 4 was sharpened after independent review
+v8, Fable N4):
 - one supporter says a lease of at least three years lowers the rental tax; the act sets no such
   condition;
-- six opponents: the full pension while working is said to be only for employees, a minimum-wage
-  worker is said to gain only the abolition of the long-term care contribution (which stays for
-  employees), the cap is said to help only a handful of doctors, two
+- five opponents: the full pension while working is said to be only for employees, the cap is said
+  to help only a handful of doctors, two
   organisers say the act was passed by the urgent procedure (it was the regular one), and one puts
   ZZZS's 137 million on the cap alone and the health fund alone (review v4, Codex N3).
 
-Seven claims are contradicted, one supporters' and six opponents'; the research does not use the count to
-judge either side.
+Six claims are contradicted, one supporters' and five opponents'; the count is small and sensitive to
+where the line between partly and contradicted is drawn, and the research does not use it to judge either
+side. After review v8 two rows were recoded to partly: a minimum-wage worker said to gain only the abolition
+of the long-term care contribution (the misstated exception does not reverse the conclusion, and the food VAT
+cut depends on pass-through), and one organiser's bare "the contract ends by law" without the continuation
+route (formerly supported; same verdict as "ends automatically").
 
 An agent that had not seen the verdicts re-judged a random sample of 60 rows and agreed on 51; four
 verdicts were corrected. This shows the verdicts are mostly repeatable, not that they are all right.
@@ -83,12 +87,22 @@ Lastni sklepi na podlagi [`campaign-chats-claims.csv`](campaign-chats-claims.csv
 | --- | --- | --- |
 | Družinska pobuda (za) | najemna pogodba vsaj za 3 leta davek zniža še bolj | novi 135.č člen ZDoh-2 trajanja najema ne pogojuje; stopnja 5 % je odvisna le od najemnika |
 | Socialni demokrati (proti) | ukrep je za zaposlene, ne za kmete, obrtnike in samostojne poklice | novi 115.a člen ZPIZ-2 zajame tudi tiste, ki opravljajo dejavnost; le prenehanje pogodbe po 119.a velja samo za zaposlene |
-| Stranka Nič od tega (proti) | delavcu z minimalno plačo zakon prinese le prispevek za dolgotrajno oskrbo | prispevek za DO se ukine le od pokojnin, postranskega poklica in pri že plačanih 2 %; zaposlenemu ostane |
 | Visokošolski sindikat (proti) | kapica koristi le peščici zdravnikov | prag leži med mediano in zgornjim kvartilom plač zdravnikov ([`cap-study.md`](cap-study.md)); enako kot pri CNVOS |
 | KSJS (proti) | zaradi kapice bo »samo zdravstvena blagajna po ocenah ZZZS letno izgubila 137 milijonov evrov« | po oceni ZZZS je to skupni izpad štirih ukrepov v obeh blagajnah; za kapico ZZZS navaja 82,6 milijona za OZZ in 95,8 milijona za obe blagajni ([`participants-objections.md`](participants-objections.md)) |
 | SZS Alternativa, ZSSS (proti) | zakon je bil sprejet po nujnem postopku | vložen in sprejet je bil po rednem postopku ([`timeline.md`](timeline.md)); da je omnibus, drži |
 
 ## Popravljene presoje
+
+- Po neodvisnem pregledu v8 (Fable N4) je bilo izostreno pravilo 4 ([`campaign-claims.md`](campaign-claims.md)).
+  Trditev Stranke Nič od tega, da delavcu z minimalno plačo zakon prinese le prispevek za dolgotrajno oskrbo,
+  je iz »v nasprotju« prešla v »deloma«: napačna izjema (prispevek zaposlenemu ostane) delavcu prinese manj, ne
+  več, zato sklepa ne obrne, izpuščeno znižanje DDV na hrano pa je odvisno od prenosa v cene. Levičina
+  »pogodba se odpove po zakonu« je iz »podprto« prešla v »deloma«, ker vrstica ne omeni nadaljevanja; enako kot
+  »avtomatično preneha« (presoja je odvisna od tega, ali vrstica omeni pot nadaljevanja, ne od besede). V
+  nasprotju je zdaj šest trditev, ena zagovornikov in pet nasprotnikov; števila so majhna in občutljiva na to mejo.
+- Vzdevki bralcev v lokatorjih (npr. »Klepet, vprašanje 8: …«) so po pregledu v8 (Fable N12) nadomeščeni z
+  »bralec« oziroma »bralec A/B/C«, kadar si isto številko vprašanja delijo različni bralci; lokator ostane
+  uporaben skupaj z identifikatorjem organizatorja. Preslikava ni javna.
 
 - Trditve o oceni ZZZS (137 milijonov; KSJS, Pravni center): prej »ni obravnavano«, ker je register napačno
   navajal, da skupna ocena ZZZS ni zajeta. Zajeta je bila v mnenju ZZZS in preglednici (pregled v4, Codex

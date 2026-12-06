@@ -91,7 +91,7 @@ What the research finds:
   ZZZS recovery claims against employers but leaves the parallel article 191 of ZPIZ-2 unchanged, although
   the Constitutional Court reviewed the two together in 2018 (U-I-181/16).
 - **Campaigns.** Both sides' material was checked against the register by the same rules: on the
-  campaign pages, including the ZaZakon site, 5 of 347 supporters' claim rows and 4 of 380 opponents' rows contradict it; the counts are small and sensitive to where the line between partly and contradicted is drawn.
+  campaign pages, including the ZaZakon site, 2 of 347 supporters' claim rows and 2 of 380 opponents' rows contradict it (after the line between partly and contradicted was sharpened in the eighth review); the counts are small and sensitive to where the line between partly and contradicted is drawn.
 
 The engineering lens helps on decision granularity, emergency change and monitoring. It helps less on
 testing and rollback, which have weak legal analogues. The report does not recommend a referendum
@@ -446,8 +446,8 @@ je preverjeno po istem postopku: opisi ukrepov so večinoma pravilni, pridržki 
 milijarde vsako leto« (ocena Fiskalnega sveta velja za 2027 in vključuje začasne ukrepe) in pri tem,
 kdo pridobi. Obe strani se oprata na oceno, ki jima ustreza; primerjava je v
 [`../evidence/campaign-claims.md`](../evidence/campaign-claims.md). Na straneh kampanje je pri
-zagovornikih 347 vrstic trditev (skupaj s stranjo ZaZakon in s trditvami, ki jih register ne obravnava), pet v nasprotju z registrom, pri nasprotnikih 380, od tega štiri
-v nasprotju; števila so majhna in občutljiva na mejo med »deloma« in »v nasprotju«; števila ne merijo poštenosti, ker sta strani objavili različno gradivo
+zagovornikih 347 vrstic trditev (skupaj s stranjo ZaZakon in s trditvami, ki jih register ne obravnava), dve v nasprotju z registrom, pri nasprotnikih 380, od tega dve
+v nasprotju (po izostritvi pravila 4 v osmem pregledu); števila so majhna in občutljiva na mejo med »deloma« in »v nasprotju«; števila ne merijo poštenosti, ker sta strani objavili različno gradivo
 ([`../data/derived/campaign-claims-summary.csv`](../data/derived/campaign-claims-summary.csv)). Enak vzorec kažejo odgovori 33 organizatorjev obeh strani na ista
 vprašanja v referendumskih klepetih RTV (880 vrstic trditev; [`../evidence/campaign-chats.md`](../evidence/campaign-chats.md)).
 
