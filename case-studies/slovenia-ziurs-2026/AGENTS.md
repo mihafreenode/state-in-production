@@ -520,4 +520,5 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   6 December 2026 (brief and identical prompt for any reviewer; each writes only to its own subfolder). Before
   the candidate, two fresh-context agents checked the abstracts, READMEs and status lines changed since v7
   (35 discrepancies, 34 corrected) and the rights rows of the four DVK pages were added. Which reviewers run
-  it is the owner's decision.
+  it is the owner's decision. The owner chose Claude Fable only on 6 December 2026 (quotas); it writes only to
+  `docs/reviews/ziurs-research-v8/fable/`.

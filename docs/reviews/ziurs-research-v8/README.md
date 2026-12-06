@@ -1,7 +1,7 @@
 # Neodvisni pregled raziskave ZIURS, različica 8
 
 **English abstract.** This folder prepares the eighth independent review of the ZIURS case study. The
-candidate is commit `5e63be551ebaaaf8897350764f4a0252639c3481` on `main`. The brief and the prompt are the same for any reviewer.
+candidate is commit `5e63be551ebaaaf8897350764f4a0252639c3481` on `main`. The brief and the prompt are the same for any reviewer; the owner chose one review, by Claude Fable only (6 December 2026, because of quotas).
 
 Version 8 differs from version 7 (`86e6ad5`) in four ways:
 - it answers the findings of the seventh review (Codex only)
@@ -176,7 +176,7 @@ ga berite; pri prioritetah 2 do 7 najprej oblikujte lastne ugotovitve in nato oz
 
 ## Oddaja ugotovitev
 
-Pregledovalec piše le v svojo podmapo (`codex/`, `gemini/` ali drugo ime). Datoteka `README.md` v podmapi
+Pregledovalec piše le v svojo podmapo (`fable/`; lastnik je 6. 12. 2026 zaradi kvot izbral le Claude Fable). Datoteka `README.md` v podmapi
 naj vsebuje:
 
 1. **Priporočilo**: sprejeti / sprejeti s popravki / zahtevati popravke, z enim odstavkom utemeljitve.
