@@ -60,6 +60,7 @@ Tabela razvršča prvih 127 virov; poznejši so našteti po skupinah v odstavku 
 | sklop | št. | id | opomba |
 | --- | --- | --- | --- |
 | Odprti podatki DZ, vsi predlogi zakonov mandata X | 1 | `dz-opendata-pz-20261130` | posnetek živega izvoza; iz njega je izpeljan indeks spisa |
+| Sprejeta besedila 22 drugih interventnih zakonov mandatov VI–IX (6. 12. 2026) | 22 | `dz-adopted-*` | »Besedilo zakona poslano Državnemu svetu« iz spisov DZ, izbrano iz odprtih podatkov; javno (uradna besedila); za primerjavo širine (`analysis/omnibus-breadth.mjs`, OMB05–OMB10) |
 | Zakonodajni spis ZIURS, EPA 15-X: vse priloge | 86 | `dz-15x-*` | seznam v [`data/derived/dz-epa-0015-x-attachments.csv`](../data/derived/dz-epa-0015-x-attachments.csv) |
 | Uradni list RS | 6 | `ul-*` | sklep o nedopustnosti referenduma; odlok o razpisu referenduma; uredba o občinah z visokim tveganjem (321/2026) in ZPZR-A (32/2026), za preverbo sklica v 45. členu; celotni številki 48/2022 (ZPIZ-2-UPB18) in 90/2025 (ZPIZ-2O), za veljavni 40.a člen ZPIZ-2 |
 | PISRS, prečiščeno besedilo | 1 | `pisrs-zpiz2-npb-400298307` | ZPIZ-2, NPB 27, neuradno; zasebno, ker pogoji uporabe PISRS (8. točka) odpirajo vprašanje pravic |
