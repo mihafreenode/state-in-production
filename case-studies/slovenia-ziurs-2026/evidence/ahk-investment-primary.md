@@ -29,7 +29,9 @@ Primarni vir `ahk-investment-survey-2026-pdf`, gospodarsko poročilo AHK Sloveni
 *Slovenija in primerjava Slovenije z državami Srednje in Vzhodne Evrope (SVE) 2026*,
 sha256 `f2d8d81639a752e12a4c1bdecdb16c83a54d8c16c0ea385e03edd793ecd687d8`.
 Uporabljen je dejanski PDF; predhodni zajem `ahk-investment-survey-2026` je odziv HTML
-kljub končnici datoteke in ni dokaz vsebine poročila.
+kljub končnici datoteke in ni dokaz vsebine poročila. Zajema `ahk-investment-survey-2026` in `ahk-investment-survey-2025-pdf` imata isti sha256
+(`1d296c3e…`): oba sta ista pristajalna stran HTML, ne poročili; poročili sta v `ahk-investment-survey-2026-pdf` in
+`ahk-investment-survey-2025-document` (zapisano po osmem pregledu, Fable N12).
 
 Pregled zajema metodologijo, odsek o selitvi in ustrezni vprašanji v prilogi. Vse spodnje
 številke in besedilo vprašanj so preverjeni ob slikah strani, izrisanih s Popplerjem

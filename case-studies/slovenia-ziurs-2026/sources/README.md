@@ -7,7 +7,7 @@ natančno to, kar je vrnil strežnik, in se ne urejajo.
 Captured primary sources. Each has a row in `manifest.csv`. Files under `files/` are the
 bytes the server returned and are never edited.
 
-**Stanje 5. 12. 2026.** 500 zapisov virov: 497 zajemov in tri neuspešna pridobivanja. Ta stran jih razvršča po tem, kako jih imenuje izdajatelj, in ne
+**Stanje 6. 12. 2026.** 1.955 zapisov virov: 1.946 zajemov in devet zgodovinsko neuspešnih pridobivanj; 1.317 zajemov so besedila popisa sprejetih zakonov (`dz-census-*`, glej spodaj). Posodobljeno po osmem neodvisnem pregledu (Fable N5). Ta stran jih razvršča po tem, kako jih imenuje izdajatelj, in ne
 povzema, kaj pravijo; to je v registru dokazov ([`../evidence/`](../evidence/)). (Prva različica te
 strani je opisovala stanje ob prvem zajemu, ko vsebina še ni bila prebrana; posodobljeno po neodvisnem
 pregledu Gemini, P2-6.)
@@ -15,12 +15,14 @@ pregledu Gemini, P2-6.)
 ## Javni in zasebni korpus
 
 V repozitoriju (`files/`) so samo viri, za katere je pravica do nadaljnje objave
-ugotovljena z razumno gotovostjo: 184 od 497 zajetih (5. 12. 2026). Preostalih 313 (med njimi stališča tretjih
+ugotovljena z razumno gotovostjo in ki niso zasebni zaradi odločitve o hrambi: 282 od 1.946 zajetih (6. 12. 2026). Preostali (med njimi stališča tretjih
 oseb v spisu DZ, gradiva in strani Državnega sveta, druge spletne strani, neuradna prečiščena besedila iz
 PISRS, Nomotehnične smernice, koalicijska pogodba, novinarska poročila, gradiva Ministrstva za finance in
 Banke Slovenije, dokumenti IMF, delovni dokument CESifo, analiza hrvaške Porezne uprave, gradiva strank in
-referendumske kampanje) je v zasebni lokalni mapi `local/`,
-ki je git ne sledi.
+referendumske kampanje) so v zasebni lokalni mapi `local/`,
+ki je git ne sledi. Izjema so besedila popisa (`dz-census-*`, 1.317): uradna besedila razreda 1, ki so lokalna
+samo zaradi obsega (okoli 600 MB) po odločitvi lastnika ([`../prompts/2026-12-06-full-census-adopted-laws.md`](../prompts/2026-12-06-full-census-adopted-laws.md)),
+ne zaradi pravic. Razred 4 (objava ni dovoljena) imajo viri, katerih pogoji to izrecno izključujejo; tudi ti so lokalni.
 Zanje repozitorij hrani vrstico manifesta in vrstico v [`rights.csv`](rights.csv).
 Manifest v stolpcu `path` navaja pot ob zajemu; ali je vir javen, pove `rights.csv`.
 
@@ -60,7 +62,9 @@ Tabela razvršča prvih 127 virov; poznejši so našteti po skupinah v odstavku 
 | sklop | št. | id | opomba |
 | --- | --- | --- | --- |
 | Odprti podatki DZ, vsi predlogi zakonov mandata X | 1 | `dz-opendata-pz-20261130` | posnetek živega izvoza; iz njega je izpeljan indeks spisa |
-| Sprejeta besedila 79 drugih interventnih, ukrepnih in proračunskih zakonov mandatov VI–X (6. 12. 2026) | 79 | `dz-adopted-*` | »Besedilo zakona poslano Državnemu svetu« iz spisov DZ, izbrano iz odprtih podatkov (`analysis/omnibus-laws.mjs`); javno (uradna besedila); za primerjavo širine, raznorodnosti in vezi med področji (`analysis/omnibus-breadth.mjs`) |
+| Sprejeta besedila 82 drugih interventnih, ukrepnih in proračunskih zakonov mandatov VI–X (6. 12. 2026) | 82 | `dz-adopted-*` | »Besedilo zakona poslano Državnemu svetu« iz spisov DZ, izbrano iz odprtih podatkov (`analysis/omnibus-laws.mjs`); javno (uradna besedila); za primerjavo širine, raznorodnosti in vezi med področji (`analysis/omnibus-breadth.mjs`) |
+| Popis vseh sprejetih zakonov mandatov VI–X (6. 12. 2026) | 1.317 | `dz-census-*` | »Besedilo zakona poslano Državnemu svetu« iz odprtih podatkov DZ (`analysis/law-census.mjs`); lokalno po odločitvi lastnika o hrambi, vrstice manifesta javne, ponovna pridobitev z `--fetch-missing`; Družinski zakonik (`dz-census-0817-v-dz`) je zajet, a je zunaj mandatov VI–X in ni v popisu |
+| Strani Državne volilne komisije o izidih drugih referendumov (6. 12. 2026) | 4 | `dvk-referendum-zppkz`, `-zdpidu`, `-zppre-b`, `-zv-1g` | izidi referendumov o sprejetih zakonih iz popisa (OMB22); javno |
 | Zakonodajni spis ZIURS, EPA 15-X: vse priloge | 86 | `dz-15x-*` | seznam v [`data/derived/dz-epa-0015-x-attachments.csv`](../data/derived/dz-epa-0015-x-attachments.csv) |
 | Uradni list RS | 6 | `ul-*` | sklep o nedopustnosti referenduma; odlok o razpisu referenduma; uredba o občinah z visokim tveganjem (321/2026) in ZPZR-A (32/2026), za preverbo sklica v 45. členu; celotni številki 48/2022 (ZPIZ-2-UPB18) in 90/2025 (ZPIZ-2O), za veljavni 40.a člen ZPIZ-2 |
 | PISRS, prečiščeno besedilo | 1 | `pisrs-zpiz2-npb-400298307` | ZPIZ-2, NPB 27, neuradno; zasebno, ker pogoji uporabe PISRS (8. točka) odpirajo vprašanje pravic |

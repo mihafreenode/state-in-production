@@ -8,8 +8,8 @@ The counts below are for the first case study, Slovenia, ZIURS 2026.
 **Povzetek (slovensko).** Izvirna raziskovalna vsebina je na voljo pod CC BY 4.0, izvirna
 programska koda pod MIT. Arhivirani viri tretjih oseb in pripeti `semantic-core/` s tem
 niso zajeti in ohranijo svoj status. Javni repozitorij vsebuje samo vire, za katere je
-pravica do nadaljnje objave ugotovljena z razumno gotovostjo (83 od 107). Preostalih 24
-ostane v zasebnem lokalnem korpusu; v repozitoriju so njihov naslov, URL, čas pridobitve
+pravica do nadaljnje objave ugotovljena z razumno gotovostjo (30. 11. 2026: 83 od 107; 6. 12. 2026:
+282 od 1.955, glej 5. razdelek). Preostali ostanejo v zasebnem lokalnem korpusu; v repozitoriju so njihov naslov, URL, čas pridobitve
 in sha256, tako da jih lahko vsak pridobi sam in preveri. To ni pravno mnenje in ne
 pomeni celovite pravne potrditve.
 
@@ -129,6 +129,29 @@ classification, and a source no rule covers is class 3 and therefore private.
 | 2 permitted subject to conditions | 16 | yes | Fiscal Council publications; Constitutional Court pages; opinions of ZZZS and ZPIZ; the Assembly's open-data export; the two statutes as consolidated by PISRS | the publishers' own terms; ZDIJZ articles 1, 4(3), 6.d and 10.b on reuse of public-sector information. Condition: name the source, respect personal-data law |
 | 3 uncertain | 24 | no | 20 third-party submissions in the legislative file (trade unions, associations of municipalities, medical organisations, chambers, an individual expert, the referendum initiators); 4 web pages of the Assembly and the National Council | no licence; ZDIJZ article 6(6), point 2, excludes from reuse information protected by third parties' intellectual property |
 | 4 not permitted | 0 | | | |
+
+**Update, 6 December 2026** (after independent review v8, Fable N12). The table above is the state of
+30 November. On 6 December the register has 1,955 sources:
+
+| class | count | public | private |
+| --- | --- | --- | --- |
+| 1 supported by documented rights | 1,502 | 185 | 1,317 |
+| 2 permitted subject to conditions | 97 | 97 | 0 |
+| 3 uncertain | 300 | 0 | 300 |
+| 4 not permitted | 56 | 0 | 56 |
+
+Two rules now apply that the 30 November text did not have:
+
+- **Class 1 kept private for volume.** The 1,317 adopted-law texts of the census of laws (`dz-census-*`) are
+  official texts, class 1, but stay in `sources/local/` because of their size (about 600 MB), by the owner's
+  decision ([`prompts/2026-12-06-full-census-adopted-laws.md`](../case-studies/slovenia-ziurs-2026/prompts/2026-12-06-full-census-adopted-laws.md)).
+  `rights.csv` marks them class 1 and not public; their manifest rows are public, so they can be refetched.
+- **Class 4.** A source whose publisher's terms expressly restrict reuse beyond brief citation (some news
+  publishers, institutional models and analyses, the IMD, a council archive, an association publication) is
+  class 4 and private; it is quoted only briefly with attribution, as its terms allow.
+
+Several class 3 rules still rest on terms that were not reviewed (some news sites, campaign and party pages).
+All such sources are private, so nothing is published on that basis; reviewing their terms remains open.
 
 **For a private source the public repository keeps** its manifest row (id, title,
 publisher, document date, URL, retrieval time, sha256), its row in the rights register,

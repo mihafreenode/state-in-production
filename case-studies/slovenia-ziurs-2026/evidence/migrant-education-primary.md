@@ -71,6 +71,7 @@ podatki še niso preverjeni, se s tem zoži; aprilska različica ni rekonstruira
 | ME17 | own analytical conclusion | Primarne številke neodvisno ponovijo slovensko vrstico poročila, kljub napačni navedbi kode zbirke. | ME15–ME16; `analysis/migrant-attainment-check.mjs`, `slovenia` in `sloveniaEUBorn`. To ne dokazuje, katero datoteko so avtorji dejansko uporabili; njihova koda ali pojasnilo bi razrešila izvorno sled. |
 | ME18 | own analytical conclusion | Slovenija ima največjo negativno razliko med zunaj EU rojenimi in doma rojenimi med 26 članicami z obema podatkoma v zajemu. | Isti skript, `ordered`, `available`, `missing`; razlika −25,1 odstotne točke, Malta brez primerljive dvojice. S tem je primerjava širša od izbora poročila, vendar še ni popolna primerjava vseh članic ali test statistične značilnosti razlik. |
 | ME19 | verified fact | Zajeta različica podatkov je posodobljena 30. 10. 2026, poročilo pa navaja prenos 22. 4. 2026. | JSON `updated` v ME16 in ME10. Ujemanje slovenskih številk ne dokazuje nespremenjenosti vseh drugih opazovanj med različicama. |
+| ME20 | empirical finding | Za Malto, ki v zajetem Eurostatovem izvozu nima primerljive dvojice, poročilo navaja 33,0 % terciarno izobraženih med doma rojenimi in 40,5 % med zunaj EU rojenimi; Malta torej v različici poročila ni imela negativne razlike. | `rfberlin-education-report-202605`, str. 23, Table A.1, vrstica Malta; preverjeno ob sliki strani. Druga različica podatkov (prenos 22. 4. 2026) in koda zbirke, ki jo ME15 označi kot napačno navedeno; vrzel ME18 zoži, ne zapre. Dodano po osmem pregledu (Fable N11). |
 
 Skript bere hash-preverjeni JSON brez omrežja, izbira celice po dimenzijah,
 ohrani manjkajoče vrednosti in oznake ter računa razlike. Celoten izhod ostane
@@ -82,7 +83,7 @@ je nova, širša preverba, ne retroaktivna sprememba vzorca poročila.
 **English update.** Direct Eurostat attainment data reproduce all three Slovenian
 figures. The report's cited dataset code instead identifies employment rates.
 Slovenia has the most negative point-estimate gap among the 26 EU members with
-both observations in the captured vintage; Malta is missing. This is not a full
+both observations in the captured vintage; Malta is missing (the report's own April table shows Malta with a higher share among non-EU-born than among native-born residents, ME20). This is not a full
 27-country ranking, a significance test or evidence of tax-induced migration.
 
 ## English abstract (report reading)

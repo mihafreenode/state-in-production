@@ -12,11 +12,15 @@
  * Rich text runs are joined. Rows are placed by their r attribute, so a row the file omits (an empty row)
  * comes back as an empty array at its position (fixed after independent review v7, Codex N8).
  * Not supported: ZIP64, encrypted workbooks, .xls (BIFF).
+ *
+ * unzip(buffer) is exported too: a Map from entry name to a function returning the entry's bytes, for reading a
+ * workbook that is itself a member of a captured archive (first met: the ZPIZ council bundle; independent review v8,
+ * Fable N11). Entry names are read as UTF-8.
  */
 
 import { inflateRawSync } from "node:zlib";
 
-function unzip(buf) {
+export function unzip(buf) {
   let eocd = -1;
   for (let i = buf.length - 22; i >= Math.max(0, buf.length - 65557); i--) if (buf.readUInt32LE(i) === 0x06054b50) { eocd = i; break; }
   if (eocd < 0) throw new Error("not a ZIP file (no end of central directory)");
@@ -31,7 +35,7 @@ function unzip(buf) {
     const name = buf.subarray(p + 46, p + 46 + nlen).toString("utf8");
     const data = buf.subarray(local + 30 + buf.readUInt16LE(local + 26) + buf.readUInt16LE(local + 28)).subarray(0, csize);
     if (method !== 0 && method !== 8) throw new Error(`unsupported compression method ${method} for ${name}`);
-    files.set(name, () => (method === 8 ? inflateRawSync(data) : data).toString("utf8"));
+    files.set(name, () => (method === 8 ? inflateRawSync(data) : data));
     p += 46 + nlen + elen + clen;
   }
   return files;
@@ -45,7 +49,7 @@ const colIndex = (ref) => [...ref.match(/^[A-Z]+/)[0]].reduce((n, ch) => n * 26 
 
 export function readXlsx(buffer) {
   const files = unzip(buffer);
-  const get = (name) => { const f = files.get(name); if (!f) throw new Error(`missing ${name}`); return f(); };
+  const get = (name) => { const f = files.get(name); if (!f) throw new Error(`missing ${name}`); return f().toString("utf8"); };
   const shared = files.has("xl/sharedStrings.xml")
     ? [...get("xl/sharedStrings.xml").matchAll(/<si>([\s\S]*?)<\/si>/g)].map((m) => texts(m[1])) : [];
   const rels = new Map([...get("xl/_rels/workbook.xml.rels").matchAll(/<Relationship\b[^>]*>/g)].map((m) => [
