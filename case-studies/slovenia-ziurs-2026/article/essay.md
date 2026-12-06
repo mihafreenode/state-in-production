@@ -15,7 +15,10 @@ lesson holds:
 
 It reports the drafting defects that remained in the act (references broken by renumbering, one of which
 the Government had warned about, and dates overtaken by the referendum), and notes that it is not shown
-that size and speed caused them.
+that size and speed caused them. Several crisis laws were longer, but they mostly derogated temporarily;
+in permanent change to standing acts only ZUJF (2012), an urgent Government crisis law, went further. What is
+new is that so broad a permanent change, without a crisis, came from members of parliament and went through
+the regular procedure to a referendum.
 
 It is explicit about where the comparison breaks:
 - a law cannot be tested on part of the population;
@@ -77,6 +80,12 @@ omejil čas na pet minut. Komisiji Državnega sveta sta imeli za isti dan sklica
 z 31 vabljenimi organizacijami in osebami. Odpovedali sta jo dva dni prej zaradi sklica seje odbora. Za hiter
 postopek bi prišli v poštev kvečjemu nekateri ukrepi, na primer začasno znižanje DDV na energente, če bi se
 izkazalo, da odlog povzroči škodo. Ali je bil res nujen, raziskava ni presodila.
+
+Po dolžini ZIURS ni izjema; protikoronski in poplavni zakoni so bili daljši. A tisti so večinoma začasno
+odstopali od drugih zakonov. ZIURS jih trajno spreminja devet, in to sistemskih, od davkov do pokojnin in
+zdravstva. Več jih je naenkrat spremenil le ZUJF leta 2012, vladni zakon sredi finančne krize, sprejet po nujnem
+postopku. Novo je, da je tako širok trajen poseg brez krize predlagala skupina poslancev in da je šel po rednem
+postopku do referenduma.
 
 Hitrost sama po sebi ni napaka. Večina v Državnem zboru ima pravico hitro uresničiti svoj program. Vprašanje je, ali je hitrost potrebna za vse, kar je v zakonu, ali le za del.
 

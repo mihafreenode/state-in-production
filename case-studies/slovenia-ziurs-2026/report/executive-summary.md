@@ -1,6 +1,6 @@
 # ZIURS na kratko: kaj zakon spreminja in kaj nas uči o spreminjanju države
 
-Povzetek raziskave (rezultat B), 30. 11. 2026, dopolnjen do 5. 12. 2026. Delovno gradivo. Podrobnosti in viri so v
+Povzetek raziskave (rezultat B), 30. 11. 2026, dopolnjen do 6. 12. 2026. Delovno gradivo. Podrobnosti in viri so v
 [raziskovalnem poročilu](report.md).
 
 Primarna preverba 5. decembra potrjuje več številčnih navedb o poslovnem okolju, vendar ankete ne merijo učinka ZIURS. Stanovanjske potrebe so pomemben del razvojne diagnoze, ocene praznega fonda pa niso ponudba takoj uporabnih stanovanj. Podatki o obremenitvi višjih dohodkov podpirajo preizkus razbremenitve, ne dokazujejo samofinanciranja kapice. Vmesni presežek dolgotrajne oskrbe lahko začasno blaži izpad; trajno kritje še ni izkazano. Junijska zdravstvena odločba dopušča tudi druge utemeljene ureditve, zato sama ne odloči o ustavnosti odprave omejitve presežkov. [Posodobljeni pregled hipotez](hypothesis-review.md) ohranja dosedanje kategorije ocen in izrecno dodaja nasprotno evidenco.
@@ -8,7 +8,8 @@ Primarna preverba 5. decembra potrjuje več številčnih navedb o poslovnem okol
 **English abstract.** A plain-language summary of the research for readers without a legal, economic or
 technical background:
 - what the act changes;
-- how fast it was adopted, and how little of the Government's and interest groups' objections reached
+- how fast it was adopted, how it compares with 22 earlier intervention laws (unique in its proposer,
+  procedure and referendum stage; by permanent change to standing acts second only to ZUJF, 2012), and how little of the Government's and interest groups' objections reached
   the adopted text;
 - what it costs according to the available estimates;
 - whom the contribution cap reaches, and who gains from the food VAT cut assuming full pass-through,
@@ -67,6 +68,12 @@ sejo odbora, mnenje Vlade na dan seje; ob kateri uri, ni znano.
 Na seji je odbor časovno omejil razprave, govorci so imeli po pet minut. Komisiji Državnega sveta sta
 imeli isti dan sklicano skupno sejo z vabljenimi deležniki in sta jo zaradi seje odbora odpovedali
 ([časovnica](../evidence/timeline.md)).
+
+Med 23 sprejetimi interventnimi zakoni od leta 2011 je ZIURS edini, ki so ga predlagali poslanci, edini
+sprejet po rednem postopku in edini z referendumsko fazo. Po dolžini ni izjema: več zakonov iz let 2020 in 2023 je imelo več členov. Po trajnem spreminjanju
+drugih zakonov pa je drugi: spreminja devet stalnih zakonov, več jih je spremenil le ZUJF leta 2012 (38), krizni
+vladni zakon po nujnem postopku. Protikoronski zakoni so delovali predvsem z začasnimi odstopi. Štetje zakonov ne
+pove, kako raznorodni so posegi in kako so med seboj povezani ([primerjava širine](../evidence/timeline.md)).
 
 Sindikati in interesna skupina delojemalcev v Državnem svetu so trdili, da niso imeli priložnosti za
 sodelovanje. Predlagatelji odgovarjajo, da so sindikati razpravo zavrnili na Ekonomsko-socialnem svetu.
