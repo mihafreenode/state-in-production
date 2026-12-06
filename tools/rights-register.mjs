@@ -97,6 +97,9 @@ function classify(s) {
     if (PUBLIC_INSTITUTE.test(who)) return { status: 2, category: "opinion of a public institute", basis: `Document made by a body governed by public law in its field and published by the National Assembly: public information whose reuse the law provides for (${ZDIJZ}); no third-party rights apparent. Possibly also an official text under ${ZASP}. Legal interpretation.`, conditions: "Name the source; comply with personal-data law." };
     return { ...OFFICIAL, category: "parliamentary document", basis: OFFICIAL.basis + " Provisional: classified from the publisher's metadata, not from the document." };
   }
+  // Census captures (case study slovenia-ziurs-2026, owner decision 2026-12-06-full-census-adopted-laws):
+  // statute texts with the same rights as dz-adopted-*, kept out of git only for repository size.
+  if (id.startsWith("dz-census-")) return { ...OFFICIAL, public: "no", category: "parliamentary document", basis: OFFICIAL.basis + " The text of a law as adopted by the National Assembly and sent to the National Council. Kept in sources/local/ by the owner's storage decision (about 600 MB), not for want of rights; the manifest row allows refetching." };
   if (id.startsWith("dz-adopted-")) return { ...OFFICIAL, category: "parliamentary document", basis: OFFICIAL.basis + " The text of an intervention law as adopted by the National Assembly and sent to the National Council (terms VI to IX), a statute text; checked on the first page of each document." };
   if (id === "dz-1917ix-zzdejn-ul") return { ...OFFICIAL, category: "parliamentary document", basis: OFFICIAL.basis + " The text of ZZDej-N that the National Assembly sent to the Official Gazette (EPA 1917-IX), a statute text." };
   if (id === "dz-2412ix-osnovno-besedilo") return { ...OFFICIAL, category: "parliamentary document", basis: OFFICIAL.basis + " The text of a bill (ZDDV-1P, EPA 2412-IX) filed by members of the National Assembly and published in its legislative file; a draft of a statute." };
@@ -150,7 +153,7 @@ function classify(s) {
 const LABEL = { 1: "supported by documented rights", 2: "permitted subject to conditions", 3: "uncertain", 4: "not permitted" };
 const manifest = parseCsv(readFileSync("sources/manifest.csv", "utf8"));
 const columns = ["id", "publisher", "category", "status", "status_label", "public", "conditions", "basis"];
-const rows = manifest.map((s) => { const c = classify(s); return { id: s.id, publisher: s.publisher, ...c, status_label: LABEL[c.status], public: c.status <= 2 ? "yes" : "no", path: s.path }; });
+const rows = manifest.map((s) => { const c = classify(s); return { id: s.id, publisher: s.publisher, ...c, status_label: LABEL[c.status], public: c.public ?? (c.status <= 2 ? "yes" : "no"), path: s.path }; });
 writeFileSync("sources/rights.csv", [columns.join(","), ...rows.map((r) => columns.map((c) => csv(r[c])).join(","))].join("\n") + "\n");
 
 const count = {}; for (const r of rows) count[r.status] = (count[r.status] ?? 0) + 1;
