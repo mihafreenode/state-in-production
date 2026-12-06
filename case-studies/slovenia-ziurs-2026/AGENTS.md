@@ -530,3 +530,9 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   sharpened: contradicted on campaign pages 2 v 2, debate 2 v 1. No hypothesis verdict changed. Open: terms of several
   class 3 sources, a single vocabulary of record kinds, partial repeals (upper bound only), U-I-371/22 on ZZNSPP; the chat
   nicknames remain in earlier git history: the owner decided to leave history as is (`prompts/2026-12-06-chat-nicknames-history.md`).
+- Referendum night, 6 December 2026: DVK's provisional results (začasni izidi) captured from its results application
+  (`dvk-referendum-ziurs-results-2210`, refresh 22:10, 99.96 % of ballots counted, `is_final` false; the site is behind a
+  Cloudflare browser check, bytes taken in a browser and checked by sha256). They had not changed by 00:00 on 7 December.
+  Not yet in the evidence register or deliverables: by the owner's instruction the timeline entry, the rejection-quorum
+  check and the deliverable updates wait for DVK's final (or unofficial final) results. Next: check DVK again (postal
+  votes) and capture the final data; the official result will also appear in the Official Gazette.
