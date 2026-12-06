@@ -2,7 +2,7 @@
 
 **Slovenija, ZIURS 2026.** Prva študija primera projekta [State in Production](../../README.md).
 
-> **Stanje 4. 12. 2026: delo v teku, po sedmih krogih neodvisnega pregleda.** Rezultati so
+> **Stanje 6. 12. 2026: delo v teku, po sedmih krogih neodvisnega pregleda.** Rezultati so
 > šli skozi sedem krogov pregleda (prvi trije Codex in Gemini, četrti do sedmi le Codex), vsakemu sledi tabela odzivov:
 > [v1](../../docs/reviews/ziurs-research-v1/response.md), [v2](../../docs/reviews/ziurs-research-v2/response.md),
 > [v3](../../docs/reviews/ziurs-research-v3/response.md), [v4](../../docs/reviews/ziurs-research-v4/response.md), [v5](../../docs/reviews/ziurs-research-v5/response.md), [v6](../../docs/reviews/ziurs-research-v6/response.md), [v7](../../docs/reviews/ziurs-research-v7/response.md). Rezultati obsegajo popis sprememb, analizo
@@ -47,6 +47,12 @@
 > Šest dodatno zahtevanih povezav RTV je pregledanih: dve že prej, štiri na novo
 > ([sled in omejitve](evidence/stakeholder-positions.md)). Dodanih je 52 atomskih zapisov;
 > novi natančni podatki o upravičencih ter predlog spremljanja cen ostajajo sledi za primarne vire.
+>
+> 5. in 6. 12.: primarne preverbe navedb Razvojnika, RTV, Dela in drugih (stanovanja, selitve, IMD, AHK,
+> zaupanje, ZZZS, ZPIZ, odločbi U-I-79/25 in U-I-158/24); belgijski nacionalni vir popravi štetje držav s kapico
+> na 19 od 27. Popis vseh 1.395 zakonov, sprejetih v mandatih VI–X: deset jih spremeni devet ali več drugih
+> stalnih zakonov, ZIURS je deseti in edini nevladni med njimi ([OMB18–OMB22](evidence/timeline.md)).
+> Ocene hipotez se niso spremenile.
 
 ## Za kaj gre
 
@@ -110,7 +116,7 @@ politične odločitve. Celotna naloga je shranjena dobesedno:
 | [Domači precedens za 119.a člen ZDR-1](evidence/zujf-precedent.md) | ZUJF (2012) in ZUPPJS17 (2016) sta pogodbo ob izpolnitvi pogojev za pokojnino prav tako končala po zakonu, a z izrecno odpravnino; odločba U-I-146/12 (6 : 3) in ločena mnenja; U-I-16/21 (2021) je razveljavila odpoved brez utemeljenega razloga zaradi izpolnjenih pogojev za pokojnino in jo ločila od prenehanja po zakonu |
 | [Mednarodne ocene](evidence/international-assessments.md) | OECD, Evropska komisija, IMF, Banka Slovenije in ministrstvo za finance o fiskalnih tveganjih; Komisija ZIURS ocenjuje na okoli 1,2 % BDP; javne ocene IMF po ZIURS iskanje ni našlo |
 | Gradivo kampanj: [zagovorniki](evidence/supporters-material.md), [nasprotniki](evidence/opponents-material.md), [referendumski klepeti](evidence/campaign-chats.md), [razprava v DZ 2. 12. 2026](evidence/dz-debate.md), [primerjava](evidence/campaign-claims.md) | trditve obeh strani, preverjene po istih pravilih: 347 vrstic zagovornikov, 380 nasprotnikov, 880 iz klepetov, 309 iz razprave v DZ (4 v nasprotju: 2 koalicije in Vlade, 2 opozicije), 41 iz sklepnega soočenja na TV (2 v nasprotju, oba zagovornikov) |
-| [Zbrani viri](sources/README.md) | 462 zajetih virov (175 javnih), še tri neuspešna pridobivanja, med njimi celoten zakonodajni spis Državnega zbora, sejna zapisa odbora in seje DZ ter zakoni, ki jih ZIURS spreminja |
+| [Zbrani viri](sources/README.md) | 1.941 zajetih virov (282 javnih; 1.312 besedil popisa zakonov lokalno), še devet neuspešnih pridobivanj, med njimi celoten zakonodajni spis Državnega zbora, sejna zapisa odbora in seje DZ ter zakoni, ki jih ZIURS spreminja |
 
 Popis pove, kaj v zakonu piše. Učinke ocenjujejo ločeni dokumenti; vsak navede, na čem temelji in česa ne ve.
 
@@ -134,11 +140,11 @@ that must keep running: what the act really changes, whether its parts belong to
 what was genuinely urgent, and what the manner of its adoption means for scrutiny, for
 voters and for future governments. Ten starting hypotheses are tested, not assumed.
 
-**Status, 5 December 2026: work in progress after seven rounds of independent review**
+**Status, 6 December 2026: work in progress after seven rounds of independent review**
 (the first three by Codex and Gemini, the fourth to seventh by Codex only, each with a response table). A report, an executive summary, an essay, a
 change manifest of all 63 articles, a dependency analysis, fiscal estimates, a study of the
 contribution cap, a hypothesis review and claim-by-claim checks of both referendum campaigns
-are published; 462 sources are captured; three further retrievals are recorded as unavailable. None of it is legal advice, and no lawyer or
+are published; 1,941 sources are captured (282 public; the 1,312 census texts are kept locally); nine further retrievals are recorded as unavailable. None of it is legal advice, and no lawyer or
 economist has reviewed it. The referendum is on 6 December 2026; its result is not yet
 included.
 
@@ -186,3 +192,15 @@ this is neither a complete 2026 archive nor validation of all country tax formul
 
 
 Nadaljnja primarna preverba: [junijska odločba o presežkih koncesionarjev](evidence/healthcare-surplus-judgment.md) in [Delo: Breznik/Panić, s preverbo ministrskih kadrovskih analiz](evidence/delo-breznik-panic.md). Ustavna skladnost omejitve ne dokazuje protiustavnosti njene odprave. Kadrovska ocena ločuje poročane podatke od ekstrapolacije; novejše poročilo vsebuje nerešeno neskladje med tabelo in prozo. / Further primary checks distinguish the healthcare holding from policy outcomes and identify the teacher-shortage figures and a source-internal discrepancy.
+
+### Dopolnitev 6. decembra / Update on 6 December
+
+Popis vseh 1.395 zakonov, ki jih je DZ sprejel v mandatih VI–X (brez ratifikacij), pokaže deset zakonov, ki spremenijo
+devet ali več drugih stalnih zakonov; devet je vladnih, ZIURS je deseti in edini poslanski. Po razpršenosti sprememb
+med področja je šesti od 856. DVK navaja tri sprejete zakone, zavrnjene na referendumu (ZDPIDU, ZPPKŽ, ZPPre-B)
+([OMB18–OMB22](evidence/timeline.md), [pregled](evidence/reviews/2026-12-06-census-review.md)).
+
+A census of all 1,395 laws adopted in terms VI–X (ratifications excluded) finds ten that amend nine or more other
+standing acts; nine are Government laws, and ZIURS is 10th and the only members' bill among them. It is 6th of 856 by
+the spread of its amendments across policy fields. The detection is mechanical, with checked but not complete accuracy.
+No hypothesis verdict changed.

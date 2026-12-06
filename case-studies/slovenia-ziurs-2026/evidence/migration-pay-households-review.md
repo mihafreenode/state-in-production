@@ -1,6 +1,6 @@
 # Selitve, plačna porazdelitev in neto plačniki
 
-**English abstract.** Primary migration releases distinguish a positive total balance from a negative Slovenian-citizen balance, and identify the education data as an earlier year. Neither identifies a tax-induced migration response. Razvojnik's wage methodology explicitly records population breaks. Its household article distinguishes selected fiscal flows from the whole budget; its change in the share of net payers is not a monetary valuation of services.
+**English abstract.** Primary migration releases distinguish a positive total balance from a negative Slovenian-citizen balance, and identify the education data as an earlier year. Neither identifies a tax-induced migration response. Razvojnik's wage methodology explicitly records population breaks. Its household article distinguishes selected fiscal flows from the whole budget; its change in the share of net payers is not a monetary valuation of services. The original study it cites was not obtained (a protection page was returned), so the 67% and 53% net-payer shares remain unverified secondary figures (MPH14, MPH18).
 
 Namen: preprečiti prenos različnih populacij, obdobij in merskih enot v H4 in H9. Pregled 5. decembra 2026. Viri in hashi so v manifestu; celotni Razvojnikovi zajemi in izpeljave ostanejo lokalni.
 

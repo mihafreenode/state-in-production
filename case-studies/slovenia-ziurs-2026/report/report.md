@@ -1,6 +1,6 @@
 # Država ni development branch: ZIURS in upravljanje sprememb v delujočem sistemu
 
-Raziskovalno poročilo (rezultat A), različica 1, 30. 11. 2026, dopolnjena do 5. 12. 2026. Delovno gradivo.
+Raziskovalno poročilo (rezultat A), različica 1, 30. 11. 2026, dopolnjena do 6. 12. 2026. Delovno gradivo.
 
 ## Kaj spremeni primarna preverba 5. decembra
 
@@ -57,8 +57,9 @@ What the research finds:
   assumption: Croatian and euro-area (IMF) evidence points to partial pass-through, German evidence to an
   average above full, with wide variation.
 - **The cap.** It sits between the 90th and 99th percentile of pay for typical engineers and
-  developers, and below the median for chief executives. By our classification 18 of the 27 EU members
-  cap contributions in some form and 9, Slovenia among them, do not; the ZIURS cap would be 2.31 times
+  developers, and below the median for chief executives. By our classification, corrected with a Belgian national source on
+  5 December, 19 of the 27 EU members cap at least one contribution in some form and 8, Slovenia among them,
+  have no identified cap; the ZIURS cap would be 2.31 times
   the average wage on Eurostat's common measure (about three times the SURS mean), above 10 of the 16 main
   ceilings on that measure (median 1.84), and unlike six capping members it would also cap
   health contributions.
@@ -75,7 +76,10 @@ What the research finds:
   parameters for several covered ones (an inference about origin, not a documented drafting history).
   Among 28 intervention laws of terms VI to X, ZIURS is the only members' bill adopted, the only one
   passed under the regular procedure and the only one with a recorded referendum stage: a new form, not
-  yet a precedent.
+  yet a precedent. Breadth is not unprecedented: of all 1,395 laws adopted in terms VI to X, ten amend nine
+  or more other standing acts, nine of them Government laws, some outside a crisis and under the regular
+  procedure; ZIURS is 10th, the only members' bill among them, and 6th of 856 by the spread of its amendments
+  across policy fields, with few written ties between fields.
 - **Article 119.a.** A 2012 precedent (ZUJF) ended public employees' contracts on the same basis but
   provided severance expressly; ZIURS does not, and whether general retirement severance applies is an
   open legal question. In 2021 (U-I-16/21) the Court annulled dismissal without a valid reason of workers

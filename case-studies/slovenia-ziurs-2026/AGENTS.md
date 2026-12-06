@@ -63,9 +63,9 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/governme
 node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/participants-inquiry.json --as markdown > ../case-studies/slovenia-ziurs-2026/data/derived/participants-inquiry.md
 ```
 
-## Status (from 30 November 2026, last updated 5 December 2026)
+## Status (from 30 November 2026, last updated 6 December 2026)
 
-- Current corpus: 543 captures and nine historical unavailable-source records (5 December 2026; 285 captures on 30 November), 196 public captures: the complete National Assembly file (EPA 15-X), Official Gazette
+- Current corpus: 1,941 captures and nine historical unavailable-source records (6 December 2026, including 1,312 local census texts; 543 captures on 5 December, 285 on 30 November), 282 public captures: the complete National Assembly file (EPA 15-X), Official Gazette
   items (including the official consolidated ZPIZ-2 and ZPIZ-2O), the Constitutional Court decision, Fiscal Council analyses. `sources/README.md`
   lists what is still missing.
 - The adopted text is indexed article by article in `evidence/`. Its README lists five
@@ -242,7 +242,7 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   `evidence/commentary-claims.csv`. OECD 2025 contribution schedules then settled how many EU members cap
   contributions (`analysis/eu-ssc-ceilings.mjs`: 14 of the 22 covered, 8 without, Slovenia among them); the five
   members outside the OECD were then classified from TEDB, the Croatian gazette and a Cyprus notice (2026): 18 of
-  27 cap at least one contribution in some form, 9 do not (a 'full ceiling' sub-count was withdrawn after review v7); claims about the count were recoded on both sides (`evidence/cap-study.md`).
+  27 cap at least one contribution in some form, 9 do not (19 and 8 after the Belgian check of 5 December; a 'full ceiling' sub-count was withdrawn after review v7); claims about the count were recoded on both sides (`evidence/cap-study.md`).
   The Commission's MISSOC tables (January 2026, read with the new `../../tools/xlsx.mjs`) then gave the capped
   branches and each ceiling against Eurostat's 2025 average wage (`analysis/eu-ssc-branches.mjs`): six of the 18
   leave health uncapped; main ceilings 0.64 to 8.3 times Eurostat's average wage, median 1.84 for the 16 on that measure (corrected
@@ -250,8 +250,8 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   (about 3 against the SURS mean).
   An MMC report on the National Assembly's 32nd extraordinary session (2 December 2026: a recommendation on
   communication ethics, adopted 57 to 0, and a debate on ZIURS) led to the session transcript; its 309 factual
-  claims were checked by the campaign rules (`evidence/dz-debate.md`, `evidence/dz-debate-claims.csv`: 130
-  supported, 121 partly, 54 not addressed, 4 contradicted, 2 by the coalition and Government, 2 by the opposition,
+  claims were checked by the campaign rules (`evidence/dz-debate.md`, `evidence/dz-debate-claims.csv`: 129
+  supported, 122 partly (after the Belgian correction of 5 December), 54 not addressed, 4 contradicted, 2 by the coalition and Government, 2 by the opposition,
   after review v7; a blind sample of 45 agreed on 41).
   The documents changed since the v6 candidate were then checked again by two fresh-context agents (25
   discrepancies corrected) and the independent review of version 7 (candidate 86e6ad5) was prepared in
@@ -339,28 +339,28 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   Thirteen arithmetic groups rerun without validating unknown inputs. Prior 24ur attribution notes
   now point to the direct review, with verdicts unchanged. Remaining: chapter 3, stories, home
   cards and interactive calculators; dated FURS/ZZZS contribution schedules. No hypothesis verdict changed.
-- Remaining ZaZakon text review completed on 4 December: 89 new records (20 chapter3,
-  13 calculators,56 home/story/source-note records); total163 ZaZakon (130supported,
-  14partly,4contradicted,15not-addressed),347 supporters overall (213/79/5/50).
-  All eight chapters,15 homecards,six story texts,source notes and both calculator
+- Remaining ZaZakon text review completed on 4 December: 89 new records (20 chapter 3,
+  13 calculators, 56 home/story/source-note records); total 163 ZaZakon (130 supported,
+  14 partly, 4 contradicted, 15 not addressed), 347 supporters overall (213/79/5/50).
+  All eight chapters, 15 home cards, six story texts, source notes and both calculator
   implementations reviewed statically. FURS establishes dated contribution inputs;
   one earlier side-occupation baseline recoded supported. Q-145A and combined-relief
   implementation stay open. ZPZR-A already replaced the five-year re-entry bar in March,
-  subject to its article5 saving clause; ZIURS late2026 registration assessed separately.
+  subject to its article 5 saving clause; ZIURS late 2026 registration assessed separately.
   Fresh adversarial review narrowed two ambiguous rental headlines and aligned the
   long-term-rental verdict with GZS; see evidence/reviews/2026-12-04-zazakon-review.md.
-  Offline checks cover chapter/story tables,calculator boundaries/input parsing,
+  Offline checks cover chapter/story tables, calculator boundaries/input parsing,
   contribution components and ten statutory modals. No hypothesis verdict changed.
   Six separately captured MP4s remain unreviewed; story texts are not transcripts.
-  Browser execution and privacy/network assurances not audited. Corpus now384 (165public,
-  219private); all available bytes verified. Next: audiovisual review where supported,
-  Delo calculator,SURS rental evidence,national LT/PL ceiling sources,ZZZS primary recovery
-  breakdown and2027 plan. DVK result only after6December; later fiscal/IMF sources when issued.
-  Validation:31 shared tests passed;163 ZaZakon quotations matched the captured bundle
-  (at most15words each) and locators were unique; all arithmetic checks passed with the
-  documented discrepancies retained. Pin unchanged; REUSE1091/1091. Source verification:
-  384rows,383present matching,one pre-existing non-public file absent,zero problems.
-  Privacy scan:165public sources,one known statutory-text false positive; no new public
+  Browser execution and privacy/network assurances not audited. Corpus now 384 (165 public,
+  219 private); all available bytes verified. Next: audiovisual review where supported,
+  Delo calculator, SURS rental evidence, national LT/PL ceiling sources, ZZZS primary recovery
+  breakdown and 2027 plan. DVK result only after 6 December; later fiscal/IMF sources when issued.
+  Validation: 31 shared tests passed; 163 ZaZakon quotations matched the captured bundle
+  (at most 15 words each) and locators were unique; all arithmetic checks passed with the
+  documented discrepancies retained. Pin unchanged; REUSE 1091/1091. Source verification:
+  384 rows, 383 present matching, one pre-existing non-public file absent, zero problems.
+  Privacy scan: 165 public sources, one known statutory-text false positive; no new public
   source bytes in this increment. Evidence commit c6b9d7b pushed; no publication blocker.
 - Missing-source batch completed on 4 December: 13 new captures and two unavailable-source
   records; 397 captures (171 public), 399 manifest rows. National LT/PL nominal ceilings
@@ -445,25 +445,25 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   payroll-formula validation claimed; December 6 outcomes remain future observations.
 
 
-- Further primary follow-up on 5 December: original U-I-79/25 decision of 18 June captured, with 24 detail records in evidence/healthcare-surplus-judgment.md. RTV802095 June holding now supported: current 101-row refresh totals 29 supported, 24 partly, one contradicted, 47 not addressed (earlier totals above are historical). Paragraph37 preserves other justified arrangements; no finding that repeal is automatically unconstitutional. Metadata summary conflates subjects; use dated operative text. Refresh us-u-i-106-26-20261205 is the existing July referendum decision, not a separate surplus judgment; capture-title correction recorded in the evidence.
-- Requested Delo Breznik/Panic article fully read from returned embedded article body: 25 commentary records, plus seven primary MVI records. 2025 figures2534/3611 are reported total/extrapolation, not a confidence interval. New2026 PDF table4098 conflicts with prose4362; both page images checked, clarification remains with MVI. No causal effect of ZIURS inferred. Original housing2025 survey, ZZZS access figures and precarity-definition allegation remain open; teacher-source identification is closed but latest total is unresolved.
-- Current corpus465 records/462 captures,175 public/287 private;461 present matching, one pre-existing private file absent, three unavailable records. Other primary leads above remain open; this is a bounded increment, not closure of the complete research agenda.
+- Further primary follow-up on 5 December: original U-I-79/25 decision of 18 June captured, with 24 detail records in evidence/healthcare-surplus-judgment.md. RTV 802095 June holding now supported: current 101-row refresh totals 29 supported, 24 partly, one contradicted, 47 not addressed (earlier totals above are historical). Paragraph 37 preserves other justified arrangements; no finding that repeal is automatically unconstitutional. Metadata summary conflates subjects; use dated operative text. Refresh us-u-i-106-26-20261205 is the existing July referendum decision, not a separate surplus judgment; capture-title correction recorded in the evidence.
+- Requested Delo Breznik/Panic article fully read from returned embedded article body: 25 commentary records, plus seven primary MVI records. 2025 figures 2534/3611 are reported total/extrapolation, not a confidence interval. New 2026 PDF table 4098 conflicts with prose 4362; both page images checked, clarification remains with MVI. No causal effect of ZIURS inferred. Original housing 2025 survey, ZZZS access figures and precarity-definition allegation remain open; teacher-source identification is closed but latest total is unresolved.
+- Current corpus 465 records/462 captures, 175 public/287 private; 461 present matching, one pre-existing private file absent, three unavailable records. Other primary leads above remain open; this is a bounded increment, not closure of the complete research agenda.
 
 - Primarne statistične vrzeli, 5. december: 56 novih atomskih zapisov v housing-needs-primary,
   migrant-education-primary, imd-primary-check, income-tax-primary in ahk-investment-primary.
   Potrjeni so pripis stanovanjskih potreb nad 20.000, skupni rang IMD, zaokrožitve FURS
   in objavljeni deleži AHK. CReAM meri državo rojstva, ne državljanstva; izbor držav ni EU27.
   AHK destinacije pripadajo drugemu filtriranemu vprašanju. Noben vzročni učinek ZIURS
-  ni s tem potrjen. Eurostat2019 je pridobljen; dva dodatna zapisa v distribution.md
-  omejujeta sklep na stanje spremljanja2018. Sveži pregled v
+  ni s tem potrjen. Eurostat 2019 je pridobljen; dva dodatna zapisa v distribution.md
+  omejujeta sklep na stanje spremljanja 2018. Sveži pregled v
   evidence/reviews/2026-12-05-primary-gaps-review.md je pred objavo popravil predznake
   stanovanjskih stopenj in odstranil zasebne tabelne prepise iz javne kode. Skripta
   tabele zdaj pridobita brez omrežja iz hash-preverjenih PDF; ponovitvi identični.
-  Zajemni commit dc085dc:483 zapisov/480 zajemov,179 javnih/301 zasebnih;
+  Zajemni commit dc085dc: 483 zapisov/480 zajemov, 179 javnih/301 zasebnih;
  479 datotek prisotnih in pravilnih, ena predhodna zasebna odsotna, tri zgodovinsko
- neuspešna pridobivanja. Preverba31 testov in pin uspešna. Še odprto: posamični
- IMD68, AHKprimerljivostlet, občinske metode, mikrodistribucije in vzroki;
- proračunski, računovodski in startup vir se pregledujejo v naslednjem koraku.
+  neuspešna pridobivanja. Preverba 31 testov in pin uspešna. Še odprto: posamični
+  IMD 68, AHK primerljivost let, občinske metode, mikrodistribucije in vzroki;
+  proračunski, računovodski in startup vir se pregledujejo v naslednjem koraku.
 
 - Nadaljevanje 5. decembra: proračunski, računovodski in startup pregled so končani
   v omejenem obsegu svojih zapisov. Dodani so zzzs-budget-followup (tudi ločena
@@ -506,10 +506,10 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
 
 - Zaključek nadaljnje preverbe 5. decembra: Eurobarometrov indeks in EU korelacije so ponovljeni (TRP10–15). Belgija je v IMD; popravljen izbor je 26 članic in SI 20., opisne korelacije se skoraj ne spremenijo. OECD primerjava in povprečja trdih/anketnih rangov niso reproducirani. Poznejši RTV arhiv nima novih ID med dvajsetimi prikazanimi članki. Bibliografsko najdeni izvirni URL OZS 2014 vrne 404. Stanje: 535 manifestnih vrstic, 527 zajemov (193 javnih / 334 zasebnih), 526 prisotnih pravilnih datotek, ena stara zasebna odsotna, osem zgodovinsko neuspešnih poizvedb. Preostale odločilne vrzeli zahtevajo neobjavljene administrativne podatke, razlago prava, dostop do izvirnikov ali prihodnjo realizacijo; širši metodološki pregledi niso predstavljeni kot opravljeni.
 
-- Širši pregled 5. decembra: 551 manifestnih vrstic, 543 zajemi (196 javnih / 347 zasebnih), 542 prisotnih pravilnih datotek, ena stara zasebna odsotna, osem zgodovinskih neuspešnih poizvedb. Popis javnega letnega endpointa Razvojnika zaključen: 91 objav, telesa zajeta, izbrane relevantne trditve podrobno preverjene; to ni pregled vseh trditev arhiva. OECD presek in povprečja rangov IMD so zdaj reproducirani, stare oznake nedokončanosti teh opisnih računov so presežene. Dodani MPH01–18, IR-ARC-01–26 in TRP16–21; SURS/Eurostat, ZZZS, SZ-1 ter EUROGRADUATE dopolnijo primarno osnovo. Poročilo, povzetek in hipoteze posodobljeni, kategorije nespremenjene.
+- Širši pregled 5. decembra: 551 manifestnih vrstic, 543 zajemov (196 javnih / 347 zasebnih), 542 prisotnih pravilnih datotek, ena stara zasebna odsotna, osem zgodovinskih neuspešnih poizvedb. Popis javnega letnega endpointa Razvojnika zaključen: 91 objav, telesa zajeta, izbrane relevantne trditve podrobno preverjene; to ni pregled vseh trditev arhiva. OECD presek in povprečja rangov IMD so zdaj reproducirani, stare oznake nedokončanosti teh opisnih računov so presežene. Dodani MPH01–18, IR-ARC-01–26 in TRP16–21; SURS/Eurostat, ZZZS, SZ-1 ter EUROGRADUATE dopolnijo primarno osnovo. Poročilo, povzetek in hipoteze posodobljeni, kategorije nespremenjene.
 - Meje širšega pregleda: objavljeni PDF plač ne vsebuje izvedbene kode za neodvisno reprodukcijo vseh državnih formul EU27; šest videov nima preverjenega vsebinskega prepisa; ministrski DOCX še brez vizualne potrditve; GLO izvirnik vrne zaščitno stran, ne dokumenta. Vzročni odzivi, mikropodatki in prihodnji uradni izidi ostanejo odprti. Popis arhiva in računi ne odpravijo teh omejitev.
 
-- Omejena dodatna preverba širine: OMB01–04 primerjajo primarna uvodna seznama ZUJF in ZIURS (39 proti desetim aktom); to je protiprimer številčni neprecedenčnosti, ne celotni popis ali mera kompleksnosti. Revijalni izvirnik gospodinjske študije na Wiley vrne 403. Sedaj 552 vrstic, 543 zajemi, 542 prisotnih pravilnih datotek, ena stara zasebna odsotna, devet zgodovinsko neuspešnih poizvedb; razdelitev javno/zasebno nespremenjena.
+- Omejena dodatna preverba širine: OMB01–04 primerjajo primarna uvodna seznama ZUJF in ZIURS (39 proti desetim aktom); to je protiprimer številčni neprecedenčnosti, ne celotni popis ali mera kompleksnosti. Revijalni izvirnik gospodinjske študije na Wiley vrne 403. Sedaj 552 vrstic, 543 zajemov, 542 prisotnih pravilnih datotek, ena stara zasebna odsotna, devet zgodovinsko neuspešnih poizvedb; razdelitev javno/zasebno nespremenjena.
 
 - Celotna primerjava širine, 6. december: 22 sprejetih besedil interventnih zakonov mandatov VI–IX zajetih (javno, `dz-adopted-*`; commit 2c81f91), `analysis/omnibus-breadth.mjs` meri vseh 23 enako (členi, navedeni predpisi, novelirani in stalni novelirani akti, novelirni členi, »ne glede na«). Zaznava noveliranih aktov se ujema s seznami v 1. členu (ZUJF +1, preverjeno na sliki) in z ročnim štetjem sedmih zakonov. ZIURS: po dolžini v zgornji polovici (63 členov, 8.), po odstopih v sredini, po trajnem spreminjanju stalnih zakonov drugi (9, za ZUJF 38; 37 novelirnih členov). Svež nasprotni pregled (`evidence/reviews/2026-12-06-breadth-review.md`) brez napačnih številk, osem ugotovitev sprejetih; sklep popravljen iz »izenačen drugi« v »drugi za ZUJF po trajnih spremembah«. OMB05–OMB11 v `evidence/timeline.md`; poročilo, povzetek, pregled hipotez in esej posodobljeni; kategorije hipotez nespremenjene. Odprto: omnibus zakoni z drugačnim naslovom, mera heterogenosti in odvisnosti. Referendumski izid po 19. uri 6. decembra.
 

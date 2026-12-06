@@ -9,7 +9,9 @@ precedent for article 119.a ZDR-1, the cap, the dependency analysis, the referen
 stakeholder positions with a review of the RTV referendum archive and two commentators' claims, both
 campaigns' material and claims, the National Assembly debate of 2 December 2026, international assessments, the
 development baseline, distribution, the coalition agreement and the engineering principles.
-Each file states its sources and the kind of each claim. The table below lists them.
+Since 4 December, primary checks of commentators' and Razvojnik's claims (housing, migration, IMD, AHK, trust, ZZZS,
+ZPIZ, decisions U-I-79/25 and U-I-158/24) and, in the timeline (OMB01–OMB22), a breadth comparison and a census of all
+1,395 laws adopted in terms VI–X were added. Each file states its sources and the kind of each claim. The table below lists them.
 
 ## Kaj je tukaj
 
@@ -48,6 +50,20 @@ Each file states its sources and the kind of each claim. The table below lists t
 | [`supporters-material.md`](supporters-material.md), [`opponents-material.md`](opponents-material.md) (+ `*-claims.csv`), [`campaign-claims.md`](campaign-claims.md), [`campaign-chats.md`](campaign-chats.md) (+ `campaign-chats-claims.csv`), [`dz-debate.md`](dz-debate.md) (+ `dz-debate-claims.csv`), `tv-debate-claims.csv` (sklepno soočenje 3. 12. 2026, v `campaign-claims.md`) | gradivo obeh strani v kampanji in odgovori organizatorjev v klepetih RTV, preverjanje trditev ob registru po istih pravilih, primerjava | navedbe strani; presoje so lastne |
 | [`international-assessments.md`](international-assessments.md) | ocene in priporočila OECD, Komisije in Sveta EU, IMF, Banke Slovenije in Ministrstva za finance | strokovne ocene in rezultati modelov; primerjava z ZIURS je lasten sklep |
 | [`engineering-principles.md`](engineering-principles.md) | načela upravljanja sprememb iz programskega inženirstva in njihove meje | viri literature; prenos je lasten sklep |
+| [`delo-calculator.md`](delo-calculator.md) | Delov osebni kalkulator: račun in upravičenost; 30 zapisov | preverjanje trditev |
+| [`delo-breznik-panic.md`](delo-breznik-panic.md) | Breznik in Panić (Delo): krizna teza, kadrovske analize MVI | preverjanje trditev, empirične ugotovitve |
+| [`razvojnik-2026-review.md`](razvojnik-2026-review.md) | Razvojnik: pregled objav 2026, popis letnega arhiva (91 objav), dolg, SZ-1 | preverjanje trditev, empirične ugotovitve |
+| [`razvojnik-cap-model.md`](razvojnik-cap-model.md) | Razvojnikova ocena kapice: reprodukcija in meje | rezultat modela, lastni sklepi |
+| [`razvojnik-fiscal-alternatives.md`](razvojnik-fiscal-alternatives.md) | Razvojnik: fiskalna alternativa in produktivnost; neskladja salda | rezultat modela, empirične ugotovitve |
+| [`razvojnik-housing-migration.md`](razvojnik-housing-migration.md) | Razvojnik: stanovanja, selitve kadrov in porazdelitev dohodkov | preverjanje trditev |
+| [`migration-pay-households-review.md`](migration-pay-households-review.md) | Selitve, plačna porazdelitev in neto plačniki | empirične ugotovitve, odprta vprašanja |
+| [`linkedin-trebusak-bandelj.md`](linkedin-trebusak-bandelj.md) | Trebušak / Bandelj (LinkedIn): konkurenčnost in kapica | preverjanje trditev |
+| [`digital-deprivation-primary.md`](digital-deprivation-primary.md) | Digitalne veščine, prikrajšanost in IKT strokovnjaki (Eurostat) | empirične ugotovitve |
+| [`trust-primary-check.md`](trust-primary-check.md) | Zaupanje: OECD, Eurobarometer, IMD; meja vzročnega sklepa | empirične ugotovitve, lastni sklepi |
+| [`healthcare-surplus-judgment.md`](healthcare-surplus-judgment.md) | Odločba U-I-79/25 o presežkih koncesionarjev in ločena mnenja | pravne razlage, strokovna mnenja |
+| [`tax-alternatives-constitutional.md`](tax-alternatives-constitutional.md) | Odločba U-I-158/24, OECD o pavšalnih režimih; meje argumenta stabilnosti | pravne razlage, strokovna mnenja |
+| [`stf-tax-alternatives.md`](stf-tax-alternatives.md) | STF: podpora smeri razbremenitve in preverjanje alternativ | strokovna mnenja, empirične ugotovitve |
+| [`zpiz-pension-recipients.md`](zpiz-pension-recipients.md) | Prejemniki dela starostne pokojnine marca 2026 (ZPIZ) | empirične ugotovitve |
 | [`reviews/`](reviews/) | agentni adversarialni pregled dokazov z odzivom | pregled, ne vir |
 
 Vir vseh vrstic: `dz-15x-2839512cd88e-1`, »Besedilo zakona poslano Državnemu svetu«, DZ,
@@ -137,4 +153,4 @@ selitvene populacije, plačni prelom in gospodinjske fiskalne koncepte. Razširi
 `razvojnik-2026-review.md` vsebuje letni API popis in ciljne vsebinske preverbe;
 `trust-primary-check.md` zdaj vključuje tudi IMD povprečja in OECD korelacije.
 
-Omejena primerjava širine ZUJF–ZIURS: [OMB01–04](timeline.md), ponovljiv izračun iz uvodnih seznamov zakonov. Celotna primerjava 23 sprejetih interventnih zakonov mandatov VI–X: [OMB05–OMB11](timeline.md); razširjena na 83 zakonov z raznorodnostjo področij in zapisanimi vezmi med področji: [OMB12–OMB17](timeline.md), ki popravi OMB10–OMB11 (`analysis/omnibus-laws.mjs`, `analysis/omnibus-breadth.mjs`, `analysis/policy-fields.csv`; [pregled](reviews/2026-12-06-heterogeneity-review.md)). Popis vseh 1.395 sprejetih zakonov mandatov VI–X (brez ratifikacij): [OMB18–OMB22](timeline.md) (`analysis/law-census.mjs`, `analysis/omnibus-breadth.mjs --census`; besedila lokalno po odločitvi lastnika; [pregled](reviews/2026-12-06-census-review.md)).
+Omejena primerjava širine ZUJF–ZIURS: [OMB01–04](timeline.md), ponovljiv izračun iz uvodnih seznamov zakonov. Celotna primerjava 23 sprejetih interventnih zakonov mandatov VI–X: [OMB05–OMB11](timeline.md) ([pregled](reviews/2026-12-06-breadth-review.md)); razširjena na 83 zakonov z raznorodnostjo področij in zapisanimi vezmi med področji: [OMB12–OMB17](timeline.md), ki popravi OMB10–OMB11 (`analysis/omnibus-laws.mjs`, `analysis/omnibus-breadth.mjs`, `analysis/policy-fields.csv`; [pregled](reviews/2026-12-06-heterogeneity-review.md)). Popis vseh 1.395 sprejetih zakonov mandatov VI–X (brez ratifikacij): [OMB18–OMB22](timeline.md) (`analysis/law-census.mjs`, `analysis/omnibus-breadth.mjs --census`; besedila lokalno po odločitvi lastnika; [pregled](reviews/2026-12-06-census-review.md)).

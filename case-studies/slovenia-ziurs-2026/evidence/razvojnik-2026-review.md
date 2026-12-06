@@ -6,7 +6,11 @@ pay-tax comparisons, housing and migration. These are relevant beyond the refere
 but institutional authorship does not validate every underlying dataset or causal claim.
 The cap comparison led to a national-source correction in our own Belgian classification.
 The pay study discloses important scenario limitations and December corrections. This is
-not a reproduction of every country calculation or an exhaustive review of the yearly archive.
+not a reproduction of every country calculation. A later inventory of the public yearly endpoint lists 91 posts;
+selected relevant claims, not all claims, were checked. Eurostat shows Slovenia's gross debt falling from 47,221 to
+46,315 million EUR between the first quarters of 2025 and 2026 (69.6 % to 64.8 % of GDP), counter-evidence to a
+narrative of continuously rising debt (IR-ARC-05–07). Under SZ-1 non-payment is a statutory fault ground for
+terminating a lease, after a warning and notice and, if needed, a court eviction order (IR-ARC-18–20).
 
 ## Obseg in razlog izbire
 

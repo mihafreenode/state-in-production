@@ -3,8 +3,9 @@
 **English abstract.** The requested LinkedIn article is directly referendum-related.
 It republishes Bandelj's arguments in an SBC context. Its fiscal-cost attribution is
 consistent with the existing Razvojnik scenario review; this does not validate revenue
-recovery, salary responses or migration effects. Comparative statistics need their
-original datasets and definitions. The author's disclosed institutional links are
+recovery, salary responses or migration effects. The IMD rank and its decline, the marginal net
+example and a compatible expenditure-growth comparison are checked against primary data;
+the start-up share and the wage comparisons remain open. The author's disclosed institutional links are
 relevant provenance, not grounds to reject his claims.
 
 ## Obseg in izvor
@@ -45,7 +46,7 @@ trditvam v viru; ne predstavljajo novih preverjenih statističnih ugotovitev.
 ## Nadaljevanje
 
 Skupni rang IMD je preverjen v `imd-primary-check.md`. Odprta ostajata statistični izvor deleža zagonskih podjetij in
-primerljiva časovna vrsta javnih izdatkov. Te vrzeli ostajajo odprte; pregled članka
+avtorjevo izhodiščno obdobje javnih izdatkov (združljiva Eurostatova primerjava je v LI-B14). Te vrzeli ostajajo odprte; pregled članka
 ne pomeni njihove razrešitve. Za kapico se uporablja obstoječa reprodukcija,
 ne nova ocena, zgrajena iz navedb v intervjuju. Nobena presoja H1–H10 se s tem
 pregledom ne spremeni.

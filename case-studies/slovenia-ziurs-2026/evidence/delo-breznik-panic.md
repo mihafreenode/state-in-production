@@ -3,8 +3,9 @@
 **English abstract.** The Delo commentary is relevant to the study's omnibus-law,
 distribution and public-service questions. Its legal descriptions need qualifications;
 its prediction of a crisis is not an observed result. The Croatian VAT analogy is
-overstated against the captured mixed evidence. Several social-service statistics
-need original sources. No hypothesis verdict changes from this commentary alone.
+overstated against the captured mixed evidence. Primary sources now trace the doctor,
+housing-need and teacher-shortage figures, with denominator and definition limits; the
+precarity claim still lacks a source. No hypothesis verdict changes from this commentary alone.
 
 Maja Breznik in Saša Panić, Delo, 4. december 2026:
 [Zakon, ki bo umetno ustvaril novo krizo](https://www.delo.si/mnenja/gostujoce-pero/zakon-ki-bo-umetno-ustvaril-novo-krizo).
@@ -46,8 +47,8 @@ začetek odstavka in temo, da ne zamenjajo besedila z vdelanimi priporočili.
 
 ## Nadaljnji primarni viri
 
-Prednost imajo izvirna stanovanjska anketa 2025, razrešitev neskladja ministrske analize
-in časovno usklajene evidence ZZZS. Za merjenje porazdelitve je potreben skupni
+Izvirna stanovanjska anketa 2025 (DBP22) in datirane skupine ZZZS (DBP21) so pridobljene. Prednost
+imajo statistika prekarnosti (DBP23), razrešitev neskladja ministrske analize in imenovalci ZZZS. Za merjenje porazdelitve je potreben skupni
 scenarij davkov, prispevkov, transferjev in storitev; seznam posameznih koristi tega
 ne nadomesti. Članek ne dodaja primarnega dokaza za novo krizo.
 

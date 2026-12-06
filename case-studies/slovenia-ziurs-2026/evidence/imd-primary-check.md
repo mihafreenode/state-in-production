@@ -50,5 +50,4 @@ ostaja. Trditve o razlogih za padec niso s tem potrjene; zlasti ne pripis davkom
 sodstvu ali določeni vladi brez ločene analize.
 
 **S01** v [`razvojnik-housing-migration.md`](razvojnik-housing-migration.md): anketna narava in
-predmet kazalnika sta zdaj preverjena z IMD-07. Objavljeni rang 68 je zdaj potrjen z IMD-10; odprta ostaja pokritost odgovorov.
-Prvotni pregled knjižice številke ni razrešil; dopolnitev jo potrdi. Razširjena tabela zdaj potrdi letnik in rang; za pokritost odgovorov je potrebno pojasnilo IMD.
+predmet kazalnika sta zdaj preverjena z IMD-07. Objavljeni rang 68 in letnik potrdi razširjena tabela (IMD-10); za pokritost odgovorov je potrebno pojasnilo IMD.

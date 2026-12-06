@@ -20,7 +20,8 @@ this is consideration, not a completed relocation or a binding plan. The 2026 su
 from 3 March to 2 April and received 101 valid responses overall from AHK member companies.
 The report does not establish the item-specific denominators, response rate, weights or a
 matched panel across years. Razvojnik record B01 is therefore supported as a report of
-AHK's published percentages, with population and comparability limits retained.
+AHK's published percentages, with population and comparability limits retained. The original 2025 report (108 firms,
+fielded 3–28 March 2025) shows the 17% figure; matched panels and item denominators remain unpublished.
 
 ## Obseg in izvor
 

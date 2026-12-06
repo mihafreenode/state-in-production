@@ -7,7 +7,7 @@ six-sheet workbook. The workbook
 provides grouped counts and mean payments, not individual benefits or a full
 benefit distribution. Small differences between sector means and count-weighted
 benefit-type means remain unexplained. This snapshot cannot reproduce ZPIZ's
-EUR240million annual estimate: the original response explicitly uses the 2026
+EUR 240 million annual estimate: the original response explicitly uses the 2026
 financial plan and also includes partial and increased partial pensions, beyond
 the population separately identified here. No forecast or hypothesis verdict is
 inferred from the snapshot.

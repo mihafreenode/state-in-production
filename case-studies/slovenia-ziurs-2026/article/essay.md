@@ -16,7 +16,7 @@ lesson holds:
 It reports the drafting defects that remained in the act (references broken by renumbering, one of which
 the Government had warned about, and dates overtaken by the referendum), and notes that it is not shown
 that size and speed caused them. Its breadth is not new: ZUJF (2012) and non-crisis Government laws
-(municipal finance 2020, debureaucratisation 2021) changed as many standing acts, each with one purpose. ZIURS's
+(municipal finance 2020, debureaucratisation 2021) changed as many standing acts; the two non-crisis laws each served one purpose. ZIURS's
 parts serve different purposes and are barely tied together in the text. Of all 1,395 laws adopted since 2011, ten
 changed nine or more other acts, nine of them Government laws. What is new is that such a package came from members
 of parliament and went through the regular procedure to a referendum.

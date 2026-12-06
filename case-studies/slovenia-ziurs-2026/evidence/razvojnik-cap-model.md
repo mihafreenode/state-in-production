@@ -2,7 +2,7 @@
 
 **English abstract.** Razvojnik's November comparison and September workbook permit
 an independent reconstruction of its cap scenario. The reconstructed 2027 model
-count is 16,236, with a direct revenue loss of EUR161.1million and EUR147.1million
+count is 16,236, with a direct revenue loss of EUR 161.1 million and EUR 147.1 million
 after the model's VAT feedback. These are scenario results, not observed recipients
 or independently verified forecasts. A VAT-base inconsistency is identified:
 tax-exclusive rates are applied to the amount described as domestic spending out

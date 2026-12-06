@@ -6,8 +6,9 @@ Pregled vseh besedil šestih zajetih člankov ločuje avtorjeve navedbe od preve
 primarnih podatkov. Tveganje je prenos med različnimi populacijami in merami:
 nenaseljeno stanovanje ni nujno razpoložljivo, namera selitve ni odhod, visok dohodek
 ni premoženje, delež dohodnine pa ni delež vseh javnih dajatev. Podatki v slikah ali
-povezanih prilogah niso bili dodatno odčitani. Izvirne statistike in scenariji v tem
-pregledu niso neodvisno reproducirani. Vsaka spodnja vrstica je samostojen zapis
+povezanih prilogah niso bili dodatno odčitani. Izvirne statistike in scenariji v prvem
+pregledu niso bili neodvisno reproducirani; poznejše primarne preverbe so navedene v vrsticah
+(R01, E02, E03, S01, S02, B01, B03, I03) in v razdelku »Najmočnejši naslednji primarni pregledi«. Vsaka spodnja vrstica je samostojen zapis
 z eno vrsto trditve; »odprto« ne pomeni, da je navedba napačna.
 
 ## Zajeti članki in datumi
@@ -45,13 +46,13 @@ so avtorjeve navedbe, ne novo izmerjeni rezultati tega pregleda.
 | E03 | empirical finding | OECD približek 19 % združuje prazna in sekundarna/počitniška stanovanja. | E, isti razdelek, četrti odstavek in vrstica vira. Primarni WP 1810, slika 8, za Slovenijo določa leto 2021; `oecd-housing-primary.md`, OECD-H03–H04. Približen odčitek ni natančna administrativna meritev aktivabilnih stanovanj. |
 | E04 | legal interpretation | Opis omejitev kratkotrajnega najema zahteva ločitev veljavnosti, začetka uporabe in ZIURS. | E, »Kratkoročni najem: regulacija, ki se je ustavila«, prvi odstavek. Članek povezuje pravila 2025, identifikacijo 2026, omejitve 2027 in predlagani odlog; ne dokazuje, da so omejitve že dejansko veljale v celotnem opisanem obsegu. |
 | E05 | hypothesis | Aktivacija obstoječega fonda naj bi bila hitrejša in cenejša od novogradenj. | E, »Pogled Razvojnika«, prvi odstavek. Trditev je omejena na mnoge primere, ne ves fond; manjka ocena obnove, lokacijske ustreznosti in odziva lastnikov. |
-| S01 | empirical finding | Uvrstitev 68/70 pri privabljanju visoko usposobljenih ni število prihodov. | S, odstavek zIMD po povezavah na druge članke in pred naslovom o terciarni izobrazbi. `imd-primary-check.md`, IMD-07, potrdi anketno presojo privlačnosti poslovnega okolja; IMD-10 potrdi rang 68 za 2026; skupna izdaja zajema 70 gospodarstev, pokritost odgovorov postavke ostane odprta. Ne gre za neposreden migracijski tok. |
+| S01 | empirical finding | Uvrstitev 68/70 pri privabljanju visoko usposobljenih ni število prihodov. | S, odstavek z IMD po povezavah na druge članke in pred naslovom o terciarni izobrazbi. `imd-primary-check.md`, IMD-07, potrdi anketno presojo privlačnosti poslovnega okolja; IMD-10 potrdi rang 68 za 2026; skupna izdaja zajema 70 gospodarstev, pokritost odgovorov postavke ostane odprta. Ne gre za neposreden migracijski tok. |
 | S02 | empirical finding | Izobrazbena struktura priseljencev ne meri izobrazbe vseh novih prihodov v letu 2026. | S, razdelek o terciarni izobrazbi; `migrant-education-primary.md`, ME01–ME19. Eurostat neposredno ponovi 38,6 % in 13,5 % za prebivalce zasebnih gospodinjstev 25–64 let po rojstvu, leto 2025. Razlika je 25,1 odstotne točke; širša preverba postavi Slovenijo najnižje med 26 članicami s podatkoma, Malta manjka. |
 | S03 | model result | Mejni klin pri petkratniku povprečne plače ni povprečna obdavčitev vseh visokih plač. | S, »Tretja najvišja obdavčitev visokih plač v celotni OECD«, drugi odstavek: tretje mesto in 67 centov. Potrebni so profil gospodinjstva, leto in imenovalec skupnega stroška dela; ne avtomatično dodatni evro bruto plače. |
 | S04 | hypothesis | Iz davčne razlike same ne sledi selitev podjetniške funkcije. | S, isti razdelek, odstavek o dodatnih 1.000 EUR neto in naslednji odstavki. Članek drugje našteva kariero, stanovanja, storitve in dovoljenja; njihova relativna teža ni empirično identificirana. |
 | S05 | hypothesis | Izjava, da po odhodu blagajna dobi nič, ni ocena neto fiskalnega učinka. | S, isti razdelek, odstavek »Slovenija je torej v absurdnem položaju«. Odvisno od davčnega rezidentstva, preostalih dejavnosti, nadomestne zaposlitve in izdatkov; bruto izgubljeni priliv ni neto družbeni strošek. |
 | B01 | empirical finding | AHK 17 % proti 31 % opisuje razmišljanje o selitvi, ne realizirane odhode. | B, uvodni odstavek po povezavah na serijo, pred »Kdo odhaja in zakaj«. `ahk-investment-primary.md`, AHK-01–07, potrdi navedena deleža in vprašanje o regionalnem sedežu ali delu dejavnosti. Imenovalci po vprašanjih, uteži in primerljivost let ostajajo odprti. Graf alternativnih držav sledi zavrnitvi ponovne investicijske izbire Slovenije, ne skupini 31 %; Razvojnikove povezave »med temi« zato ne prevzamemo. |
-| B02 | model result | Ilustracije 310.000,342.000 in 199.000 EUR so hipotetični letni prilivi profilov. | B, »Kaj izgubimo, ko odide ena sama struktura«, tri točke in opomba. Vključujejo ocenjeni DDV ter fiksne sestave/plače; niso opazovana izguba podjetij s seznama niti učinek kapice. |
+| B02 | model result | Ilustracije 310.000, 342.000 in 199.000 EUR so hipotetični letni prilivi profilov. | B, »Kaj izgubimo, ko odide ena sama struktura«, tri točke in opomba. Vključujejo ocenjeni DDV ter fiksne sestave/plače; niso opazovana izguba podjetij s seznama niti učinek kapice. |
 | B03 | empirical finding | Koncentracija dohodnine med zavezanci ni porazdelitev bruto plač zaposlenih. | B, »Visoko plačani so steber javnih blagajn – ne problem«, prvi odstavek in opomba pod grafom. `income-tax-primary.md`, IT02–IT12, potrdi skupinske deleže in razmerja; natančni prag manj kot desetina za polovico ostaja nepotrjen. Deleži poklicnih skupin prvega razreda so avtorjeve ocene, ne preverjena križna tabela FURS. |
 | B04 | model result | Življenjska bilanca ni celotni fiskalni račun posameznika. | B, isti razdelek, primer 8.000 EUR; sklepni »Kako smo izračunali koliko posameznik prispeva državi in koliko od države prejme?«, odstavki 1–6. Stalna plača 40 let, zdravstvo do 85 let, pokojnina 20 let, zdravstvena ocena±20 %; druge javne storitve, rast in inflacija niso vključene. |
 | B05 | model result | Primerjava INR s pokojnino ni primerjava enakovrednih zagotovljenih pravic. | B, odstavek »Zanimivo dejstvo« v istem razdelku: predpostavljena 5,5 % letna donosnost, izrecno brez davka in inflacijske korekcije. Potrebni so tveganje, stroški, omejitve vplačil, čas izplačil in zavarovanje dolgoživosti; izračun ni reproduciran. |
@@ -84,8 +85,10 @@ Prednost imajo viri, ki lahko razrešijo razliko v imenovalcu ali pravnem obsegu
   preveriti koncentracijo dohodnine in mesečne plačne pragove ločeno. Za vprašanje
   bogastva potrebujemo podatke o sredstvih in obveznostih; podatki o dohodku ne zadoščajo.
 
-Navedene povezave in identifikatorji so smeri za naslednji zajem, ne že opravljeno
-primarno preverjanje. ŠOS anketa in uporabljena metoda ocene praznih stanovanj
+Stanje 5. decembra: opravljeni so pregledi OECD WP 1810 (`oecd-housing-primary.md`), AHK
+(`ahk-investment-primary.md`), CReAM in Eurostat (`migrant-education-primary.md`), FURS
+(`income-tax-primary.md`), SURS 2021 in Rener (`oecd-housing-primary.md`) ter SZ-1 (`razvojnik-2026-review.md`,
+IR-ARC-18–20); vsak z mejami, zapisanimi tam. Preostale povezave so smeri za naslednji zajem. ŠOS anketa in uporabljena metoda ocene praznih stanovanj
 potrebujeta izvirno dokumentacijo pri izvajalcu. Metodologijo življenjskega scenarija
 in selitvenih ilustracij lahko dodatno pojasni avtor. Nobena od teh navedb sama ne
 identificira davčne elastičnosti selitev ali učinka ZIURS na ponudbo najemnih stanovanj.
@@ -116,8 +119,9 @@ has been corrected. The observation year and court population remain unidentifie
 annual construction need consistent denominators. Migration tax examples and lifetime
 balances are conditional illustrations, not observed net fiscal losses. The income
 article records a December correction to its pension-base comparison; its pension
-example remains conditional on the accrual rate. Underlying statistics, legal rules
-and full model scenarios have not been independently validated in this review.
+example remains conditional on the accrual rate. Later primary checks confirm the AHK shares, IMD rank 68, the CReAM/Eurostat attainment
+figures, the FURS concentration shares and the OECD/Rener provenance; the remaining statistics,
+legal rules and full model scenarios have not been independently validated.
 Follow-up calculations reproduce the lifetime subtraction, but the stated housing
 inputs do not yield 1.5%, and two explicit annuity conventions do not reproduce the
 published investment totals. These are bounded checks, not replacement forecasts.

@@ -26,7 +26,7 @@ U-I-16/21 was added to the open legal questions on article 119.a. On 6 December 
 | **H7** (small-change principles partly transferable) | supported with explicit limits |
 | **H10** (stability and predictability as development factors) | supported by expert assessment, not by causal evidence |
 | **H5** (resembles a political programme) | partly supported, strengthened: the coalition agreement names four of 13 groups of measures explicitly and four more as a direction; the parties' own programmes contain two of the five missing groups (food VAT, ZGos-1) and more detailed parameters for several covered ones (cap floor, lump-sum thresholds, rental rate); 119.a, the ZZZS recovery claims and the energy VAT option have no programme source |
-| **H8** (precedent) | not testable yet; among 28 intervention laws of terms VI to X, ZIURS is the only members' bill adopted, the only one under the regular procedure and the only one with a recorded referendum stage: a new form, not a continuation of a pattern; whether it becomes a precedent depends on future legislators. A census of all 1,395 laws adopted in terms VI to X finds ten that amend nine or more other standing acts: nine Government laws (six under the regular procedure across both groups, several without a crisis) and ZIURS, which is 10th by breadth and 6th of 856 by the spread of its amendments across policy fields. Broad permanent omnibus laws are not new; a members' bill of this breadth is (the next-broadest members' bills amend five and six acts). What is new is the proposer and route |
+| **H8** (precedent) | not testable yet; among 28 intervention laws of terms VI to X, ZIURS is the only members' bill adopted, the only one under the regular procedure and the only one with a recorded referendum stage: a new form, not a continuation of a pattern; whether it becomes a precedent depends on future legislators. A census of all 1,395 laws adopted in terms VI to X finds ten that amend nine or more other standing acts: nine Government laws (five of them under the regular procedure, several without a crisis) and ZIURS (also under the regular procedure), which is 10th by breadth and 6th of 856 by the spread of its amendments across policy fields. Broad permanent omnibus laws are not new; a members' bill of this breadth is (the next-broadest members' bills amend five and six acts). What is new is the proposer and route |
 | **H9** (personal gain is a poor welfare measure) | a conceptual claim that the evidence can illustrate but not settle |
 
 Several findings favour the proposers:
@@ -38,7 +38,7 @@ Several findings favour the proposers:
 - the Constitutional Court accepts that the choice of legislative technique is within the
   legislature's discretion.
 
-Stanje: dopolnjeno tudi 5. 12. 2026 s spodaj označenimi primarnimi preveritvami; začetna različica 30. 11. 2026, dopolnjeno 1. 12. 2026 z ugotovitvami registra z istega dne (napake v sklicih,
+Stanje: dopolnjeno tudi 5. in 6. 12. 2026 s spodaj označenimi primarnimi preveritvami; začetna različica 30. 11. 2026, dopolnjeno 1. 12. 2026 z ugotovitvami registra z istega dne (napake v sklicih,
 precedens ZUJF, ESS, izpad pri dolgotrajni oskrbi, ločena mnenja U-I-106/26) in 2. 12. 2026 (programi
 koalicijskih strank za H5, primerjava z interventnimi zakoni za H8, uradni povzetek ESS, kritje izpada pri
 dolgotrajni oskrbi, scenarij za DDV na energente) ter 3. 12. 2026 (U-I-16/21 med odprtimi pravnimi vprašanji); kategorije ocen hipotez se niso spremenile. Ta pregled je sinteza. Vsaka trditev se sklicuje na dokument v `evidence/`, kjer
@@ -393,7 +393,7 @@ ki jih predlaga izvršilna oblast ([`international-assessments.md`](../evidence/
   druge ukrepe so potrebni mikropodatki (H9).
 - Primerjava širine, raznorodnosti področij in zapisanih vezi je opravljena za 83 zakonov, širina in raznorodnost še za
   popis vseh 1.395 sprejetih zakonov ([OMB05–OMB21](../evidence/timeline.md)). Manjkajo mera enotnosti namena, vsebinska
-  analiza odvisnosti za druge zakone, štetje delnih razveljavitev in ponovna ročna preverba natančnosti po popravkih zaznave;
+  analiza odvisnosti za druge zakone, štetje delnih razveljavitev in širša ročna preverba natančnosti (po popravkih le vzorec 20 zakonov, 18 natančno);
   besedilna mera vezi ne vidi skupnih blagajn in uprav (H6).
 - Pravna presoja učinka napak v sklicih (H6) in prenosljivosti odločb U-I-146/12 in U-I-16/21 na 119.a ZDR-1.
 - Zapisnik ESS z 17. 4. 2026 (H8); objavljen je le uradni povzetek seje.

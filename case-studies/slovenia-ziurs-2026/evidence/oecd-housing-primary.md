@@ -79,3 +79,7 @@ remain unverified; the presentation itself acknowledges spatial mismatch.
 | SURH02 | verified fact | SURS to število izrecno označi kot zgornjo mejo. | Isti vir, »Število nenaseljenih stanovanj nekoliko manjše«. Del uradno nenaseljenih enot je lahko dejansko naseljen, med drugim zaradi manjkajočih hišnih številk in prijave v bližnji starejši hiši. To ni izmerjen delež napačno razvrščenih enot. |
 | SURH03 | empirical finding | Skoraj polovico registrsko nenaseljenih SURS opiše kot stara stanovanja ali stanovanja brez dela osnovne infrastrukture. | Isti razdelek, zadnji stavek; starost pomeni gradnjo pred 1945. Starost sama ni dokaz neuporabnosti, zato tega deleža ne odštejemo mehanično kot neprimernih stanovanj. |
 | SURH04 | own analytical conclusion | Primarna objava potrjuje velikost registrske kategorije iz Razvojnikove E01, ne ocene 90.000 praznih in uporabnih stanovanj. | SURH01–03 in REN01–02. Ni dovoljeno zamenjati zgornje registrske meje s ponudbo, ki jo je mogoče aktivirati na potrebnih lokacijah. |
+
+**English update (SURH01–04).** SURS counts 165,576 unoccupied dwellings on 1 January 2021 and calls the
+number an upper bound; almost half are old or lack part of the basic infrastructure. This confirms the size of
+the register category Razvojnik cites, not an estimate of 90,000 empty and usable dwellings.

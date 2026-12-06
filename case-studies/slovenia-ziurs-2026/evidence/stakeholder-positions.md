@@ -405,8 +405,8 @@ različica članka 802222. Članek 802043 je že imel ločen pregled; zdaj je po
 tudi v indeksu, brez podvojenih trditev. Pregled ne trdi, da so ponovno prebrane
 vse stare različice vseh člankov ali njihove video priloge.
 
-`commentary-claims.csv` dodaja 101 zapis (28 podprtih, 24 deloma, eden v nasprotju,
-48 ni obravnavano); skupaj ima 302 zapisa. Štetje, kratke dobesedne navedke in
+`commentary-claims.csv` dodaja 101 zapis (29 podprtih, 24 deloma, eden v nasprotju,
+47 ni obravnavano; po junijski odločbi U-I-79/25 je zapis 802095 podprt); skupaj ima 302 zapisa. Štetje, kratke dobesedne navedke in
 aritmetiko preveri `analysis/rtv-20261205-check.mjs`. Datum v ID pomeni zajem,
 ne prve objave: dvanajst novih člankov je iz obdobja 2.–4. decembra. Članek o
 molku 802202 je bil posodobljen 5. decembra ob 00:00:05; 802222 je dodal koalicijski

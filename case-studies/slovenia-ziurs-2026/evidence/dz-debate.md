@@ -11,7 +11,8 @@ The session's verbatim transcript is captured. Every factual claim about the act
 the register by the campaign rules ([`campaign-claims.md`](campaign-claims.md)): 309 claim rows from 42
 speakers, 197 by the act's supporters (the coalition parties, Resni.ca, the Government and one unaffiliated
 deputy) and 112 by its opponents (Svoboda, SD, Levica). Of these:
-- 130 are supported, 121 partly, 54 not addressed and 4 contradicted.
+- 129 are supported, 122 partly, 54 not addressed and 4 contradicted (one row on the number of EU countries
+  with a cap moved from supported to partly after the Belgian correction of 5 December).
 - Two of the contradicted rows are by the coalition and the Government. A state secretary said the cap
   is "not a measure for existing managers"; it applies to everyone above EUR 7,500. A deputy said the
   act loosens the tax wedge so that workers have more in their pocket; for about 98.6 % of employees

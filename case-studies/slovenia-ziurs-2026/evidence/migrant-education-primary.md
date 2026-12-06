@@ -11,7 +11,7 @@ Educational Attainment in the European Union: Origin, Gender and Cross-Country
 Differences* (Christian Dustmann, Tommaso Frattini, Camilla Piovesan), in njegova
 predstavitvena stran `rfberlin-education-landing-20261205`. Stran publikacijo označi
 kot *No. 4/26 – May 2026*. To je primarni vir za izračune avtorjev poročila; osnovna
-Eurostatova zbirka v tem pregledu ni samostojno reproducirana. Izvirnika in njune
+Eurostatova zbirka v prvem pregledu ni bila samostojno reproducirana (ponovljeno pozneje, ME15–ME19). Izvirnika in njune
 izpeljave ostanejo v lokalnem korpusu skladno z registrom pravic.
 
 ## Atomski register
@@ -48,8 +48,8 @@ To dopolnjuje S02; ne spreminja hipotez raziskave o učinkih ZIURS.
 
 ## Kaj ostaja odprto
 
-- **Ponovitev iz osnovnih podatkov:** zajeti točno različico Eurostatovih podatkov in
-  metodološke metapodatke ter rekonstruirati izračun avtorjev. Morebitno neskladje z
+- **Različica podatkov:** slovenske številke so ponovljene iz Eurostata (ME15–ME19), aprilska
+  različica 2026, ki jo navaja poročilo, pa ni rekonstruirana. Morebitno neskladje z
   današnjo zbirko samo po sebi ne dokazuje napake starejšega izračuna.
 - **Obseg izbora držav:** avtorji poročila lahko pojasnijo neskladje med seznamom in
   tabelo (ME09). Za trditev o vseh članicah so potrebni ustrezni podatki tudi za države,
@@ -94,6 +94,7 @@ citizenship, and describes resident populations rather than new arrivals in 2026
 The reported gap is 25.1 percentage points. The report restricts its country comparisons
 while using an EU27 aggregate, so its ranking does not establish a ranking of every EU
 member. Its country list also omits Portugal although the appendix table includes it.
-The relevant PDF pages were checked visually. The underlying Eurostat calculation has
-not been independently reproduced, and these descriptive results do not identify a tax
+The relevant PDF pages were checked visually. Direct Eurostat attainment data (`edat_lfs_9912`)
+later reproduced the three Slovenian figures (ME15–ME19); the April 2026 vintage the report
+cites was not reconstructed, and these descriptive results do not identify a tax
 effect on migration or an effect of ZIURS.

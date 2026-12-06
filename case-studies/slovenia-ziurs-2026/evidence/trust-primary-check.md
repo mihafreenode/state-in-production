@@ -1,6 +1,6 @@
 # Zaupanje: opisni podatki in meja vzročnega sklepa
 
-**English abstract.** OECD's original table confirms low Slovenian trust and the decline in local-government trust. Its methodology explicitly warns against causal interpretation. The survey predates ZIURS. Razvojnik's causal language is therefore stronger than the verified evidence, even though its methodological note acknowledges that correlation is not causation.
+**English abstract.** OECD's original table confirms low Slovenian trust and the decline in local-government trust. Its methodology explicitly warns against causal interpretation. The survey predates ZIURS. Razvojnik's causal language is therefore stronger than the verified evidence, even though its methodological note acknowledges that correlation is not causation. Later checks (TRP10–21) reproduce the Eurobarometer annex values, the article's trust index and its IMD rank averages; but Belgium is ranked in the IMD (32nd), so Slovenia is 20th of 26 EU members, not 19th of 25. The correlations stay strong with Belgium included; none is causal.
 
 Odstotki OECD pomenijo visoko ali zmerno visoko zaupanje; dopolnilo do celote ni samodejno nezaupanje.
 
