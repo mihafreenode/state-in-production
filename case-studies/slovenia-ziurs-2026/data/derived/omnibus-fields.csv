@@ -1,0 +1,3765 @@
+kratica,article,amending,amended_field,repealing,fields,fields_full
+ZDIU12,1,ne,,ne,socialno_varstvo socialno_zavarovanje,socialno_varstvo socialno_zavarovanje
+ZDIU12,2,ne,,ne,socialno_varstvo,socialno_varstvo
+ZDIU12,3,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZDIU12,4,ne,,ne,pravosodje_uprava_varnost socialno_varstvo zdravstvo,pravosodje_uprava_varnost socialno_varstvo zdravstvo
+ZDIU12,5,ne,,ne,delo javni_sektor,delo javni_sektor
+ZDIU12,6,ne,,ne,javni_sektor,javni_sektor
+ZDIU12,7,ne,,ne,javni_sektor,javni_sektor
+ZDIU12,8,ne,,ne,javne_finance,javne_finance
+ZDIU12,9,ne,,da,,
+ZDIU12,10,ne,,ne,,
+ZUJF,1,ne,,ne,davki delo energija_promet izobrazevanje_kultura javni_sektor lokalna_samouprava okolje_prostor_kmetijstvo pravosodje_uprava_varnost socialno_varstvo zdravstvo,davki delo energija_promet izobrazevanje_kultura javni_sektor lokalna_samouprava okolje_prostor_kmetijstvo pravosodje_uprava_varnost socialno_varstvo zdravstvo
+ZUJF,2,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZUJF,3,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZUJF,4,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZUJF,5,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZUJF,6,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZUJF,7,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZUJF,8,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZUJF,9,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZUJF,10,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZUJF,11,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZUJF,12,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZUJF,13,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZUJF,14,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZUJF,15,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZUJF,16,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZUJF,17,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZUJF,18,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZUJF,19,da,zdravstvo,ne,zdravstvo,delo zdravstvo
+ZUJF,20,da,energija_promet,ne,energija_promet,energija_promet
+ZUJF,21,da,energija_promet,ne,energija_promet,energija_promet
+ZUJF,22,da,energija_promet,ne,energija_promet,energija_promet
+ZUJF,23,da,energija_promet,ne,energija_promet,energija_promet okolje_prostor_kmetijstvo
+ZUJF,24,da,energija_promet,ne,energija_promet,energija_promet
+ZUJF,25,da,energija_promet,ne,energija_promet,energija_promet
+ZUJF,26,da,energija_promet,ne,energija_promet,energija_promet
+ZUJF,27,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUJF,28,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUJF,29,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUJF,30,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUJF,31,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUJF,32,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUJF,33,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUJF,34,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUJF,35,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUJF,36,da,energija_promet,ne,energija_promet,energija_promet
+ZUJF,37,da,energija_promet,ne,energija_promet,energija_promet
+ZUJF,38,da,energija_promet,ne,energija_promet,energija_promet
+ZUJF,39,da,energija_promet,ne,energija_promet,energija_promet
+ZUJF,40,da,energija_promet,ne,energija_promet,energija_promet
+ZUJF,41,da,energija_promet,ne,energija_promet,energija_promet
+ZUJF,42,da,energija_promet,ne,energija_promet,energija_promet
+ZUJF,43,da,energija_promet,ne,energija_promet,energija_promet
+ZUJF,44,da,energija_promet,ne,energija_promet,energija_promet
+ZUJF,45,da,energija_promet,ne,energija_promet,energija_promet
+ZUJF,46,da,energija_promet,ne,energija_promet,energija_promet
+ZUJF,47,da,energija_promet,ne,energija_promet,energija_promet
+ZUJF,48,da,gospodarstvo,ne,gospodarstvo,gospodarstvo
+ZUJF,49,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUJF,50,da,izobrazevanje_kultura,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZUJF,51,da,izobrazevanje_kultura,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZUJF,52,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUJF,53,da,izobrazevanje_kultura,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZUJF,54,da,izobrazevanje_kultura,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZUJF,55,da,izobrazevanje_kultura,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZUJF,56,da,izobrazevanje_kultura,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZUJF,57,da,izobrazevanje_kultura,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZUJF,58,da,izobrazevanje_kultura,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZUJF,59,da,izobrazevanje_kultura,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZUJF,60,da,izobrazevanje_kultura,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZUJF,61,da,izobrazevanje_kultura,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZUJF,62,da,izobrazevanje_kultura,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZUJF,63,da,izobrazevanje_kultura,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZUJF,64,da,izobrazevanje_kultura,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZUJF,65,da,izobrazevanje_kultura,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZUJF,66,da,izobrazevanje_kultura,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZUJF,67,da,izobrazevanje_kultura,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZUJF,68,da,izobrazevanje_kultura,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZUJF,69,da,izobrazevanje_kultura,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZUJF,70,da,izobrazevanje_kultura,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZUJF,71,da,izobrazevanje_kultura,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZUJF,72,da,izobrazevanje_kultura,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZUJF,73,da,izobrazevanje_kultura,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZUJF,74,da,izobrazevanje_kultura,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZUJF,75,da,izobrazevanje_kultura,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZUJF,76,da,izobrazevanje_kultura,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZUJF,77,da,izobrazevanje_kultura,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZUJF,78,da,izobrazevanje_kultura,ne,izobrazevanje_kultura,izobrazevanje_kultura socialno_varstvo
+ZUJF,79,da,izobrazevanje_kultura,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZUJF,80,da,izobrazevanje_kultura,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZUJF,81,da,socialno_varstvo,ne,socialno_varstvo,socialno_varstvo
+ZUJF,82,da,neopredeljeno,ne,,
+ZUJF,83,da,energija_promet,ne,energija_promet,energija_promet
+ZUJF,84,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUJF,85,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUJF,86,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUJF,87,da,izobrazevanje_kultura,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZUJF,88,da,delo,ne,delo,delo
+ZUJF,89,da,delo,ne,delo,delo
+ZUJF,90,da,delo,ne,delo,delo
+ZUJF,91,da,delo,ne,delo,delo
+ZUJF,92,da,delo,ne,delo,delo
+ZUJF,93,da,socialno_varstvo,ne,socialno_varstvo,socialno_varstvo
+ZUJF,94,da,socialno_varstvo,ne,socialno_varstvo,socialno_varstvo
+ZUJF,95,da,socialno_varstvo,ne,socialno_varstvo,socialno_varstvo
+ZUJF,96,da,socialno_varstvo,ne,socialno_varstvo,socialno_varstvo
+ZUJF,97,da,socialno_varstvo,ne,socialno_varstvo,socialno_varstvo
+ZUJF,98,da,socialno_varstvo,ne,socialno_varstvo,socialno_varstvo
+ZUJF,99,da,socialno_varstvo,ne,socialno_varstvo,socialno_varstvo
+ZUJF,100,da,socialno_varstvo,ne,socialno_varstvo,socialno_varstvo
+ZUJF,101,da,socialno_varstvo,ne,socialno_varstvo,socialno_varstvo
+ZUJF,102,da,socialno_varstvo,ne,socialno_varstvo,socialno_varstvo
+ZUJF,103,da,socialno_varstvo,ne,socialno_varstvo,socialno_varstvo
+ZUJF,104,da,socialno_varstvo,ne,socialno_varstvo,socialno_varstvo
+ZUJF,105,da,socialno_varstvo,ne,socialno_varstvo,socialno_varstvo
+ZUJF,106,da,socialno_varstvo,ne,socialno_varstvo,socialno_varstvo
+ZUJF,107,da,socialno_varstvo,ne,socialno_varstvo,socialno_varstvo
+ZUJF,108,da,socialno_varstvo,ne,socialno_varstvo,socialno_varstvo
+ZUJF,109,da,socialno_varstvo,ne,socialno_varstvo,socialno_varstvo
+ZUJF,110,da,izobrazevanje_kultura,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZUJF,111,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUJF,112,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUJF,113,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUJF,114,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUJF,115,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUJF,116,da,javni_sektor,ne,javni_sektor,javni_sektor
+ZUJF,117,da,javni_sektor,ne,javni_sektor,javni_sektor
+ZUJF,118,da,davki,ne,davki,davki
+ZUJF,119,da,davki,ne,davki,davki
+ZUJF,120,da,davki,ne,davki,davki
+ZUJF,121,da,davki,ne,davki,davki
+ZUJF,122,da,davki,ne,davki,davki
+ZUJF,123,da,davki,ne,davki,davki
+ZUJF,124,da,davki,ne,davki,davki
+ZUJF,125,da,davki,ne,davki,davki
+ZUJF,126,da,davki,ne,davki,davki
+ZUJF,127,da,davki,ne,davki,davki
+ZUJF,128,da,lokalna_samouprava,ne,lokalna_samouprava,lokalna_samouprava
+ZUJF,129,ne,,ne,delo,delo
+ZUJF,130,ne,,ne,delo,delo
+ZUJF,131,ne,,ne,,
+ZUJF,132,ne,,ne,,
+ZUJF,133,ne,,ne,,
+ZUJF,134,ne,,ne,,
+ZUJF,135,ne,,ne,,
+ZUJF,136,ne,,ne,,
+ZUJF,137,ne,,ne,davki,davki
+ZUJF,138,ne,,ne,,
+ZUJF,139,ne,,ne,,
+ZUJF,140,ne,,ne,davki,davki
+ZUJF,141,ne,,ne,izobrazevanje_kultura socialno_varstvo,izobrazevanje_kultura socialno_varstvo
+ZUJF,142,ne,,ne,lokalna_samouprava,lokalna_samouprava
+ZUJF,143,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZUJF,144,ne,,ne,delo socialno_varstvo,delo socialno_varstvo
+ZUJF,145,ne,,ne,socialno_varstvo,socialno_varstvo
+ZUJF,146,ne,,ne,socialno_varstvo,socialno_varstvo
+ZUJF,147,ne,,ne,socialno_varstvo,socialno_varstvo
+ZUJF,148,ne,,ne,socialno_varstvo,socialno_varstvo
+ZUJF,149,ne,,ne,socialno_varstvo,socialno_varstvo
+ZUJF,150,ne,,ne,,
+ZUJF,151,ne,,ne,,
+ZUJF,152,ne,,ne,socialno_varstvo zdravstvo,socialno_varstvo zdravstvo
+ZUJF,153,ne,,ne,socialno_varstvo,socialno_varstvo
+ZUJF,154,ne,,ne,,
+ZUJF,155,ne,,ne,,
+ZUJF,156,ne,,ne,javni_sektor,javni_sektor
+ZUJF,157,ne,,ne,javni_sektor,javni_sektor
+ZUJF,158,ne,,ne,,
+ZUJF,159,ne,,ne,javni_sektor,javni_sektor
+ZUJF,160,ne,,ne,javni_sektor,javni_sektor
+ZUJF,161,ne,,ne,gospodarstvo javni_sektor,gospodarstvo javni_sektor
+ZUJF,162,ne,,ne,javni_sektor,javni_sektor
+ZUJF,163,ne,,ne,javni_sektor,javni_sektor
+ZUJF,164,ne,,ne,,
+ZUJF,165,ne,,ne,,
+ZUJF,166,ne,,ne,,
+ZUJF,167,ne,,ne,,
+ZUJF,168,ne,,ne,,
+ZUJF,169,ne,,ne,,
+ZUJF,170,ne,,ne,delo,delo
+ZUJF,171,ne,,ne,,
+ZUJF,172,ne,,ne,,
+ZUJF,173,ne,,ne,,
+ZUJF,174,ne,,ne,,
+ZUJF,175,ne,,ne,,
+ZUJF,176,ne,,ne,delo,delo
+ZUJF,177,ne,,ne,,
+ZUJF,178,ne,,ne,,
+ZUJF,179,ne,,ne,,
+ZUJF,180,ne,,ne,,
+ZUJF,181,ne,,ne,,
+ZUJF,182,ne,,ne,,
+ZUJF,183,ne,,ne,,
+ZUJF,184,ne,,ne,,
+ZUJF,185,ne,,ne,,
+ZUJF,186,ne,,ne,,
+ZUJF,187,ne,,ne,,
+ZUJF,188,ne,,da,socialno_zavarovanje,socialno_zavarovanje
+ZUJF,189,ne,,ne,,
+ZUJF,190,ne,,ne,,
+ZUJF,191,ne,,ne,,
+ZUJF,192,ne,,ne,,
+ZUJF,193,ne,,ne,,
+ZUJF,194,ne,,ne,,
+ZUJF,195,ne,,ne,davki,davki
+ZUJF,196,ne,,ne,,
+ZUJF,197,ne,,ne,delo,delo
+ZUJF,198,ne,,ne,davki,davki
+ZUJF,199,ne,,ne,davki,davki
+ZUJF,200,ne,,ne,,
+ZUJF,201,ne,,ne,,
+ZUJF,202,ne,,ne,,
+ZUJF,203,ne,,da,,
+ZUJF,204,ne,,ne,zdravstvo,zdravstvo
+ZUJF,205,ne,,da,zdravstvo,zdravstvo
+ZUJF,206,ne,,ne,energija_promet,energija_promet
+ZUJF,207,ne,,ne,,
+ZUJF,208,ne,,da,,
+ZUJF,209,ne,,da,,
+ZUJF,210,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUJF,211,ne,,ne,,
+ZUJF,212,ne,,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZUJF,213,ne,,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZUJF,214,ne,,ne,,
+ZUJF,215,ne,,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZUJF,216,ne,,ne,,
+ZUJF,217,ne,,ne,,
+ZUJF,218,ne,,ne,,
+ZUJF,219,ne,,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZUJF,220,ne,,ne,,
+ZUJF,221,ne,,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZUJF,222,ne,,ne,socialno_varstvo,socialno_varstvo
+ZUJF,223,ne,,da,,
+ZUJF,224,ne,,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZUJF,225,ne,,ne,,
+ZUJF,226,ne,,ne,,
+ZUJF,227,ne,,ne,,
+ZUJF,228,ne,,ne,socialno_zavarovanje zdravstvo,socialno_zavarovanje zdravstvo
+ZUJF,229,ne,,ne,delo,delo
+ZUJF,230,ne,,ne,,
+ZUJF,231,ne,,ne,,
+ZUJF,232,ne,,ne,,
+ZUJF,233,ne,,ne,,
+ZUJF,234,ne,,ne,,
+ZUJF,235,ne,,ne,javni_sektor,javni_sektor
+ZUJF,236,da,javni_sektor,ne,javni_sektor,javni_sektor
+ZUJF,237,ne,,ne,,
+ZUJF,238,ne,,ne,,
+ZUJF,239,ne,,ne,,
+ZUJF,240,ne,,ne,,
+ZUJF,241,ne,,ne,,
+ZUJF,242,ne,,ne,delo,delo
+ZUJF,243,ne,,ne,delo,delo
+ZUJF,244,ne,,ne,,
+ZUJF,245,ne,,ne,,
+ZUJF,246,ne,,da,socialno_zavarovanje,socialno_zavarovanje
+ZUJF,247,ne,,da,,
+ZUJF,248,ne,,ne,,
+ZUJF,249,ne,,ne,,
+ZUJF,250,ne,,ne,,
+ZUJF,251,ne,,ne,,
+ZdZPVHVVR,1,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,2,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,3,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,4,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,5,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,6,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,7,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,8,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,9,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,10,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,11,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,12,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,13,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,14,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,15,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,16,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,17,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,18,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,19,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,20,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,21,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,22,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,23,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,24,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,25,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,26,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,27,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,28,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,29,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,30,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,31,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,32,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,33,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,34,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,35,ne,,ne,,
+ZdZPVHVVR,36,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,37,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,38,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,39,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,40,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,41,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,42,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,43,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,44,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,45,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,46,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,47,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,48,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZdZPVHVVR,49,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUKSB,1,ne,,ne,,
+ZUKSB,2,ne,,ne,gospodarstvo,gospodarstvo
+ZUKSB,3,ne,,ne,gospodarstvo,gospodarstvo
+ZUKSB,4,ne,,ne,gospodarstvo,gospodarstvo
+ZUKSB,5,ne,,ne,,
+ZUKSB,6,ne,,ne,,
+ZUKSB,7,ne,,ne,,
+ZUKSB,8,ne,,ne,gospodarstvo izobrazevanje_kultura pravosodje_uprava_varnost,gospodarstvo izobrazevanje_kultura pravosodje_uprava_varnost
+ZUKSB,9,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUKSB,10,ne,,ne,,
+ZUKSB,11,ne,,ne,gospodarstvo pravosodje_uprava_varnost,gospodarstvo pravosodje_uprava_varnost
+ZUKSB,12,ne,,ne,,
+ZUKSB,13,ne,,ne,,
+ZUKSB,14,ne,,ne,javne_finance,javne_finance
+ZUKSB,15,ne,,ne,gospodarstvo,gospodarstvo
+ZUKSB,16,ne,,ne,,
+ZUKSB,17,ne,,ne,,
+ZUKSB,18,ne,,ne,,
+ZUKSB,19,ne,,ne,,
+ZUKSB,20,ne,,ne,gospodarstvo,gospodarstvo
+ZUKSB,21,ne,,ne,gospodarstvo,gospodarstvo
+ZUKSB,22,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZUKSB,23,ne,,ne,gospodarstvo,gospodarstvo
+ZUKSB,24,ne,,ne,javne_finance,javne_finance
+ZUKSB,25,ne,,ne,,
+ZUKSB,26,ne,,ne,,
+ZUKSB,27,ne,,ne,,
+ZUKSB,28,ne,,ne,gospodarstvo,gospodarstvo
+ZUKSB,29,ne,,ne,gospodarstvo pravosodje_uprava_varnost,gospodarstvo pravosodje_uprava_varnost
+ZUKSB,30,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUKSB,31,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUKSB,32,ne,,ne,,
+ZUKSB,33,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUKSB,34,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUKSB,35,ne,,ne,,
+ZUKSB,36,ne,,ne,,
+ZUKSB,37,ne,,ne,,
+ZUKSB,38,ne,,ne,,
+ZUKSB,39,ne,,ne,,
+ZIPRS1314,1,ne,,ne,javne_finance lokalna_samouprava,javne_finance lokalna_samouprava
+ZIPRS1314,2,ne,,ne,javne_finance,javne_finance
+ZIPRS1314,3,ne,,ne,javne_finance,javne_finance
+ZIPRS1314,4,ne,,ne,,
+ZIPRS1314,5,ne,,ne,javne_finance,javne_finance
+ZIPRS1314,6,ne,,ne,,
+ZIPRS1314,7,ne,,ne,,
+ZIPRS1314,8,ne,,ne,,
+ZIPRS1314,9,ne,,ne,,
+ZIPRS1314,10,ne,,ne,,
+ZIPRS1314,11,ne,,ne,javne_finance,javne_finance
+ZIPRS1314,12,ne,,ne,,
+ZIPRS1314,13,ne,,ne,,
+ZIPRS1314,14,ne,,ne,davki energija_promet gospodarstvo javne_finance okolje_prostor_kmetijstvo,davki energija_promet gospodarstvo javne_finance okolje_prostor_kmetijstvo
+ZIPRS1314,15,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS1314,16,ne,,ne,,
+ZIPRS1314,17,ne,,ne,,
+ZIPRS1314,18,ne,,ne,,
+ZIPRS1314,19,ne,,ne,,
+ZIPRS1314,20,ne,,ne,lokalna_samouprava,lokalna_samouprava
+ZIPRS1314,21,ne,,ne,javne_finance,javne_finance
+ZIPRS1314,22,ne,,ne,,
+ZIPRS1314,23,ne,,ne,,
+ZIPRS1314,24,ne,,ne,,
+ZIPRS1314,25,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIPRS1314,26,ne,,ne,javne_finance,javne_finance
+ZIPRS1314,27,ne,,ne,,
+ZIPRS1314,28,ne,,ne,javne_finance,javne_finance
+ZIPRS1314,29,ne,,ne,,
+ZIPRS1314,30,ne,,ne,,
+ZIPRS1314,31,ne,,ne,,
+ZIPRS1314,32,ne,,ne,,
+ZIPRS1314,33,ne,,ne,,
+ZIPRS1314,34,ne,,ne,delo gospodarstvo javne_finance zdravstvo,delo gospodarstvo javne_finance zdravstvo
+ZIPRS1314,35,ne,,ne,javne_finance,javne_finance
+ZIPRS1314,36,ne,,ne,,
+ZIPRS1314,37,ne,,ne,javne_finance,javne_finance
+ZIPRS1314,38,ne,,ne,gospodarstvo,gospodarstvo
+ZIPRS1314,39,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS1314,40,ne,,ne,,
+ZIPRS1314,41,ne,,ne,gospodarstvo,gospodarstvo
+ZIPRS1314,42,ne,,ne,,
+ZIPRS1314,43,ne,,ne,,
+ZIPRS1314,44,ne,,ne,gospodarstvo,gospodarstvo
+ZIPRS1314,45,ne,,ne,lokalna_samouprava,lokalna_samouprava
+ZIPRS1314,46,ne,,ne,lokalna_samouprava,lokalna_samouprava
+ZIPRS1314,47,ne,,ne,,
+ZIPRS1314,48,ne,,ne,,
+ZIPRS1314,49,ne,,ne,,
+ZIPRS1314,50,ne,,ne,javni_sektor,javni_sektor
+ZIPRS1314,51,ne,,ne,,
+ZIPRS1314,52,ne,,ne,,
+ZIPRS1314,53,ne,,ne,javne_finance,javne_finance
+ZIPRS1314,54,ne,,ne,,
+ZIPRS1314,55,ne,,ne,davki,davki
+ZIPRS1314,56,ne,,ne,,
+ZIPRS1314,57,ne,,ne,davki,davki
+ZIPRS1314,58,ne,,ne,javne_finance,javne_finance
+ZIPRS1314,59,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZIPRS1314,60,ne,,ne,,
+ZIPRS1314,61,ne,,ne,,
+ZIPRS1314,62,ne,,ne,gospodarstvo,gospodarstvo
+ZIPRS1314,63,ne,,ne,,
+ZIPRS1314,64,ne,,ne,,
+ZIPRS1314,65,ne,,ne,,
+ZIPRS1314,66,ne,,ne,,
+ZIPRS1314,67,ne,,ne,,
+ZIPRS1314,68,ne,,ne,,
+ZIPRS1314,69,ne,,da,,
+ZIPRS1314,70,ne,,ne,,
+ZOPRZUJF,1,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZOPRZUJF,2,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZOPRZUJF,3,ne,,ne,davki socialno_zavarovanje,davki socialno_zavarovanje
+ZOPRZUJF,4,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZOPRZUJF,5,ne,,ne,,
+ZIUPTDSV,1,ne,,ne,,
+ZIUPTDSV,2,ne,,ne,delo gospodarstvo socialno_varstvo socialno_zavarovanje zdravstvo,delo gospodarstvo socialno_varstvo socialno_zavarovanje zdravstvo
+ZIUPTDSV,3,ne,,ne,socialno_varstvo,socialno_varstvo
+ZIUPTDSV,4,ne,,ne,,
+ZIUPTDSV,5,ne,,ne,,
+ZIPRS1415,1,ne,,ne,javne_finance lokalna_samouprava,javne_finance lokalna_samouprava
+ZIPRS1415,2,ne,,ne,javne_finance,javne_finance
+ZIPRS1415,3,ne,,ne,javne_finance,javne_finance
+ZIPRS1415,4,ne,,ne,,
+ZIPRS1415,5,ne,,ne,javne_finance,javne_finance
+ZIPRS1415,6,ne,,ne,,
+ZIPRS1415,7,ne,,ne,,
+ZIPRS1415,8,ne,,ne,,
+ZIPRS1415,9,ne,,ne,,
+ZIPRS1415,10,ne,,ne,,
+ZIPRS1415,11,ne,,ne,javne_finance,javne_finance
+ZIPRS1415,12,ne,,ne,,
+ZIPRS1415,13,ne,,ne,,
+ZIPRS1415,14,ne,,ne,davki energija_promet gospodarstvo javne_finance okolje_prostor_kmetijstvo,davki energija_promet gospodarstvo javne_finance okolje_prostor_kmetijstvo
+ZIPRS1415,15,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS1415,16,ne,,ne,javne_finance,javne_finance
+ZIPRS1415,17,ne,,ne,,
+ZIPRS1415,18,ne,,ne,,
+ZIPRS1415,19,ne,,ne,,
+ZIPRS1415,20,ne,,ne,,
+ZIPRS1415,21,ne,,ne,lokalna_samouprava,lokalna_samouprava
+ZIPRS1415,22,ne,,ne,javne_finance,javne_finance
+ZIPRS1415,23,ne,,ne,,
+ZIPRS1415,24,ne,,ne,,
+ZIPRS1415,25,ne,,ne,,
+ZIPRS1415,26,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIPRS1415,27,ne,,ne,javne_finance,javne_finance
+ZIPRS1415,28,ne,,ne,,
+ZIPRS1415,29,ne,,ne,javne_finance,javne_finance
+ZIPRS1415,30,ne,,ne,,
+ZIPRS1415,31,ne,,ne,,
+ZIPRS1415,32,ne,,ne,,
+ZIPRS1415,33,ne,,ne,,
+ZIPRS1415,34,ne,,ne,,
+ZIPRS1415,35,ne,,ne,gospodarstvo javne_finance zdravstvo,gospodarstvo javne_finance zdravstvo
+ZIPRS1415,36,ne,,ne,javne_finance,javne_finance
+ZIPRS1415,37,ne,,ne,,
+ZIPRS1415,38,ne,,ne,javne_finance,javne_finance
+ZIPRS1415,39,ne,,ne,,
+ZIPRS1415,40,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS1415,41,ne,,ne,,
+ZIPRS1415,42,ne,,ne,gospodarstvo,gospodarstvo
+ZIPRS1415,43,ne,,ne,,
+ZIPRS1415,44,ne,,ne,,
+ZIPRS1415,45,ne,,ne,gospodarstvo,gospodarstvo
+ZIPRS1415,46,ne,,ne,lokalna_samouprava,lokalna_samouprava
+ZIPRS1415,47,ne,,ne,lokalna_samouprava,lokalna_samouprava
+ZIPRS1415,48,ne,,ne,,
+ZIPRS1415,49,ne,,ne,,
+ZIPRS1415,50,ne,,ne,,
+ZIPRS1415,51,ne,,ne,,
+ZIPRS1415,52,ne,,ne,,
+ZIPRS1415,53,ne,,ne,,
+ZIPRS1415,54,ne,,ne,,
+ZIPRS1415,55,ne,,ne,javne_finance,javne_finance
+ZIPRS1415,56,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZIPRS1415,57,ne,,ne,socialno_varstvo,socialno_varstvo
+ZIPRS1415,58,ne,,ne,davki,davki
+ZIPRS1415,59,ne,,ne,,
+ZIPRS1415,60,ne,,ne,davki,davki
+ZIPRS1415,61,ne,,ne,javne_finance,javne_finance
+ZIPRS1415,62,ne,,ne,davki,davki
+ZIPRS1415,63,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIPRS1415,64,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS1415,65,ne,,ne,,
+ZIPRS1415,66,ne,,ne,delo,delo
+ZIPRS1415,67,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZIPRS1415,68,ne,,ne,javni_sektor,javni_sektor
+ZIPRS1415,69,ne,,ne,javni_sektor,javni_sektor
+ZIPRS1415,70,ne,,ne,,
+ZIPRS1415,71,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZIPRS1415,72,ne,,ne,javne_finance,javne_finance
+ZIPRS1415,73,ne,,ne,,
+ZIPRS1415,74,ne,,ne,,
+ZIPRS1415,75,ne,,ne,,
+ZIPRS1415,76,ne,,ne,,
+ZIPRS1415,77,ne,,ne,,
+ZIPRS1415,78,ne,,da,socialno_zavarovanje,socialno_zavarovanje
+ZIPRS1415,79,ne,,ne,,
+ZUOPŽ,1,ne,,ne,,
+ZUOPŽ,2,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUOPŽ,3,ne,,ne,,
+ZUOPŽ,4,ne,,ne,,
+ZUOPŽ,5,ne,,ne,,
+ZUOPŽ,6,ne,,ne,,
+ZUOPŽ,7,ne,,ne,,
+ZUOPŽ,8,ne,,ne,,
+ZUOPŽ,9,ne,,ne,,
+ZUOPŽ,10,ne,,ne,,
+ZUOPŽ,11,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUOPŽ,12,ne,,ne,,
+ZUOPŽ,13,ne,,ne,,
+ZUOPŽ,14,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUOPŽ,15,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUOPŽ,16,ne,,ne,,
+ZUOPŽ,17,ne,,ne,,
+ZUOPŽ,18,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUOPŽ,19,ne,,ne,okolje_prostor_kmetijstvo pravosodje_uprava_varnost,okolje_prostor_kmetijstvo pravosodje_uprava_varnost
+ZUOPŽ,20,ne,,ne,energija_promet,energija_promet
+ZUOPŽ,21,ne,,ne,,
+ZUOPŽ,22,ne,,ne,,
+ZUOPŽ,23,ne,,ne,lokalna_samouprava okolje_prostor_kmetijstvo,lokalna_samouprava okolje_prostor_kmetijstvo
+ZUOPŽ,24,ne,,ne,delo okolje_prostor_kmetijstvo socialno_varstvo socialno_zavarovanje,delo okolje_prostor_kmetijstvo socialno_varstvo socialno_zavarovanje
+ZUOPŽ,25,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUOPŽ,26,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUOPŽ,27,ne,,ne,davki okolje_prostor_kmetijstvo,davki okolje_prostor_kmetijstvo
+ZUOPŽ,28,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZUOPŽ,29,ne,,ne,,
+ZUOPŽ,30,ne,,ne,,
+ZUPPJS15,1,ne,,ne,,
+ZUPPJS15,2,ne,,ne,javni_sektor,javni_sektor
+ZUPPJS15,3,ne,,ne,javni_sektor,javni_sektor
+ZUPPJS15,4,ne,,ne,javni_sektor,javni_sektor
+ZUPPJS15,5,ne,,ne,javni_sektor,javni_sektor
+ZUPPJS15,6,ne,,ne,gospodarstvo javni_sektor,gospodarstvo javni_sektor
+ZUPPJS15,7,ne,,ne,javni_sektor,javni_sektor
+ZUPPJS15,8,ne,,ne,delo,delo
+ZUPPJS15,9,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZUPPJS15,10,ne,,da,javni_sektor pravosodje_uprava_varnost,javni_sektor pravosodje_uprava_varnost
+ZUPPJS15,11,ne,,ne,,
+ZUUJFO,1,ne,,ne,izobrazevanje_kultura lokalna_samouprava okolje_prostor_kmetijstvo pravosodje_uprava_varnost socialno_varstvo,izobrazevanje_kultura lokalna_samouprava okolje_prostor_kmetijstvo pravosodje_uprava_varnost socialno_varstvo
+ZUUJFO,2,da,lokalna_samouprava,ne,lokalna_samouprava,lokalna_samouprava
+ZUUJFO,3,da,lokalna_samouprava,ne,lokalna_samouprava,lokalna_samouprava
+ZUUJFO,4,da,lokalna_samouprava,ne,lokalna_samouprava,lokalna_samouprava
+ZUUJFO,5,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUUJFO,6,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUUJFO,7,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUUJFO,8,da,lokalna_samouprava,ne,lokalna_samouprava,lokalna_samouprava
+ZUUJFO,9,da,lokalna_samouprava,ne,lokalna_samouprava,lokalna_samouprava
+ZUUJFO,10,da,lokalna_samouprava,ne,lokalna_samouprava,lokalna_samouprava
+ZUUJFO,11,da,lokalna_samouprava,ne,lokalna_samouprava,lokalna_samouprava
+ZUUJFO,12,da,lokalna_samouprava,ne,lokalna_samouprava,lokalna_samouprava
+ZUUJFO,13,da,lokalna_samouprava,ne,lokalna_samouprava,lokalna_samouprava
+ZUUJFO,14,da,lokalna_samouprava,ne,lokalna_samouprava,lokalna_samouprava
+ZUUJFO,15,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUUJFO,16,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUUJFO,17,da,izobrazevanje_kultura,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZUUJFO,18,da,izobrazevanje_kultura,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZUUJFO,19,da,neopredeljeno,ne,,
+ZUUJFO,20,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUUJFO,21,da,javne_finance,ne,javne_finance,javne_finance
+ZUUJFO,22,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUUJFO,23,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUUJFO,24,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUUJFO,25,da,socialno_varstvo,ne,socialno_varstvo,socialno_varstvo
+ZUUJFO,26,ne,,ne,lokalna_samouprava,lokalna_samouprava
+ZUUJFO,27,ne,,ne,,
+ZUUJFO,28,ne,,ne,,
+ZUUJFO,29,ne,,ne,izobrazevanje_kultura socialno_varstvo,izobrazevanje_kultura socialno_varstvo
+ZUUJFO,30,ne,,ne,,
+ZUUJFO,31,ne,,ne,,
+ZPIUOD,1,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZPIUOD,2,ne,,ne,pravosodje_uprava_varnost socialno_varstvo,pravosodje_uprava_varnost socialno_varstvo
+ZPIUOD,3,ne,,ne,davki,davki
+ZPIUOD,4,ne,,ne,davki,davki
+ZPIUOD,5,ne,,ne,javne_finance socialno_varstvo,javne_finance socialno_varstvo
+ZPIUOD,6,ne,,ne,,
+ZPIUOD,7,ne,,ne,,
+ZPIUOD,8,ne,,ne,,
+ZIUPTD,1,ne,,ne,,
+ZIUPTD,2,ne,,ne,delo gospodarstvo socialno_varstvo socialno_zavarovanje zdravstvo,delo gospodarstvo socialno_varstvo socialno_zavarovanje zdravstvo
+ZIUPTD,3,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZIUPTD,4,ne,,ne,,
+ZIPRS1617,1,ne,,ne,lokalna_samouprava,lokalna_samouprava
+ZIPRS1617,2,ne,,ne,javne_finance,javne_finance
+ZIPRS1617,3,ne,,ne,javne_finance,javne_finance
+ZIPRS1617,4,ne,,ne,,
+ZIPRS1617,5,ne,,ne,javne_finance,javne_finance
+ZIPRS1617,6,ne,,ne,,
+ZIPRS1617,7,ne,,ne,,
+ZIPRS1617,8,ne,,ne,javne_finance,javne_finance
+ZIPRS1617,9,ne,,ne,,
+ZIPRS1617,10,ne,,ne,,
+ZIPRS1617,11,ne,,ne,javne_finance,javne_finance
+ZIPRS1617,12,ne,,ne,,
+ZIPRS1617,13,ne,,ne,,
+ZIPRS1617,14,ne,,ne,,
+ZIPRS1617,15,ne,,ne,,
+ZIPRS1617,16,ne,,ne,,
+ZIPRS1617,17,ne,,ne,,
+ZIPRS1617,18,ne,,ne,,
+ZIPRS1617,19,ne,,ne,,
+ZIPRS1617,20,ne,,ne,,
+ZIPRS1617,21,ne,,ne,davki delo javne_finance okolje_prostor_kmetijstvo,davki delo javne_finance okolje_prostor_kmetijstvo
+ZIPRS1617,22,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS1617,23,ne,,ne,,
+ZIPRS1617,24,ne,,ne,,
+ZIPRS1617,25,ne,,ne,,
+ZIPRS1617,26,ne,,ne,,
+ZIPRS1617,27,ne,,ne,,
+ZIPRS1617,28,ne,,ne,javne_finance,javne_finance
+ZIPRS1617,29,ne,,ne,,
+ZIPRS1617,30,ne,,ne,,
+ZIPRS1617,31,ne,,ne,,
+ZIPRS1617,32,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIPRS1617,33,ne,,ne,javne_finance pravosodje_uprava_varnost,javne_finance pravosodje_uprava_varnost
+ZIPRS1617,34,ne,,ne,,
+ZIPRS1617,35,ne,,ne,,
+ZIPRS1617,36,ne,,ne,javne_finance,javne_finance
+ZIPRS1617,37,ne,,ne,,
+ZIPRS1617,38,ne,,ne,,
+ZIPRS1617,39,ne,,ne,,
+ZIPRS1617,40,ne,,ne,,
+ZIPRS1617,41,ne,,ne,,
+ZIPRS1617,42,ne,,ne,gospodarstvo javne_finance okolje_prostor_kmetijstvo zdravstvo,gospodarstvo javne_finance okolje_prostor_kmetijstvo zdravstvo
+ZIPRS1617,43,ne,,ne,javne_finance,javne_finance
+ZIPRS1617,44,ne,,ne,,
+ZIPRS1617,45,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS1617,46,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS1617,47,ne,,ne,,
+ZIPRS1617,48,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS1617,49,ne,,ne,,
+ZIPRS1617,50,ne,,ne,gospodarstvo,gospodarstvo
+ZIPRS1617,51,ne,,ne,,
+ZIPRS1617,52,ne,,ne,,
+ZIPRS1617,53,ne,,ne,gospodarstvo,gospodarstvo
+ZIPRS1617,54,ne,,ne,,
+ZIPRS1617,55,ne,,ne,,
+ZIPRS1617,56,ne,,ne,,
+ZIPRS1617,57,ne,,ne,,
+ZIPRS1617,58,ne,,ne,lokalna_samouprava okolje_prostor_kmetijstvo,lokalna_samouprava okolje_prostor_kmetijstvo
+ZIPRS1617,59,ne,,ne,,
+ZIPRS1617,60,ne,,ne,,
+ZIPRS1617,61,ne,,ne,,
+ZIPRS1617,62,ne,,ne,javne_finance,javne_finance
+ZIPRS1617,63,ne,,ne,,
+ZIPRS1617,64,ne,,ne,,
+ZIPRS1617,65,ne,,ne,,
+ZIPRS1617,66,ne,,ne,javne_finance,javne_finance
+ZIPRS1617,67,ne,,ne,gospodarstvo socialno_zavarovanje,gospodarstvo socialno_zavarovanje
+ZIPRS1617,68,ne,,ne,socialno_varstvo,socialno_varstvo
+ZIPRS1617,69,ne,,ne,javne_finance,javne_finance
+ZIPRS1617,70,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS1617,71,ne,,ne,,
+ZIPRS1617,72,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZIPRS1617,73,ne,,ne,javne_finance,javne_finance
+ZIPRS1617,74,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIPRS1617,75,ne,,ne,socialno_varstvo,socialno_varstvo
+ZIPRS1617,76,ne,,ne,,
+ZIPRS1617,77,ne,,ne,,
+ZIPRS1617,78,ne,,ne,,
+ZIPRS1617,79,ne,,da,javne_finance,javne_finance
+ZIPRS1617,80,ne,,ne,,
+ZUPPJS16,1,ne,,ne,,
+ZUPPJS16,2,ne,,ne,javni_sektor,javni_sektor
+ZUPPJS16,3,ne,,ne,javni_sektor,javni_sektor
+ZUPPJS16,4,ne,,ne,javni_sektor,javni_sektor
+ZUPPJS16,5,ne,,ne,javni_sektor,javni_sektor
+ZUPPJS16,6,ne,,ne,gospodarstvo javni_sektor,gospodarstvo javni_sektor
+ZUPPJS16,7,ne,,ne,delo,delo
+ZUPPJS16,8,ne,,ne,,
+ZUPPJS16,9,ne,,ne,,
+ZUPPJS16,10,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZUPPJS16,11,ne,,da,socialno_zavarovanje,socialno_zavarovanje
+ZUPPJS16,12,ne,,ne,,
+ZUPPJS16,13,ne,,ne,,
+ZUPPJS16,14,ne,,ne,,
+ZUOPPSKP,1,ne,,ne,,
+ZUOPPSKP,2,ne,,ne,,
+ZUOPPSKP,3,ne,,ne,,
+ZUOPPSKP,4,ne,,ne,,
+ZUOPPSKP,5,ne,,ne,,
+ZUOPPSKP,6,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZUOPPSKP,7,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZUOPPSKP,8,ne,,ne,,
+ZUOPPSKP,9,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUOPPSKP,10,ne,,ne,,
+ZUOPPSKP,11,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUOPPSKP,12,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUOPPSKP,13,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUOPPSKP,14,ne,,ne,,
+ZUOPPSKP,15,ne,,ne,,
+ZUOPPSKP,16,ne,,ne,,
+ZUOPPSKP,17,ne,,ne,,
+ZUOPPSKP,18,ne,,ne,,
+ZUOPPSKP,19,ne,,ne,,
+ZIPRS1718,1,ne,,ne,lokalna_samouprava,lokalna_samouprava
+ZIPRS1718,2,ne,,ne,javne_finance,javne_finance
+ZIPRS1718,3,ne,,ne,javne_finance,javne_finance
+ZIPRS1718,4,ne,,ne,,
+ZIPRS1718,5,ne,,ne,javne_finance,javne_finance
+ZIPRS1718,6,ne,,ne,,
+ZIPRS1718,7,ne,,ne,,
+ZIPRS1718,8,ne,,ne,javne_finance,javne_finance
+ZIPRS1718,9,ne,,ne,,
+ZIPRS1718,10,ne,,ne,,
+ZIPRS1718,11,ne,,ne,javne_finance,javne_finance
+ZIPRS1718,12,ne,,ne,gospodarstvo javne_finance pravosodje_uprava_varnost,gospodarstvo javne_finance pravosodje_uprava_varnost
+ZIPRS1718,13,ne,,ne,,
+ZIPRS1718,14,ne,,ne,,
+ZIPRS1718,15,ne,,ne,,
+ZIPRS1718,16,ne,,ne,,
+ZIPRS1718,17,ne,,ne,,
+ZIPRS1718,18,ne,,ne,,
+ZIPRS1718,19,ne,,ne,,
+ZIPRS1718,20,ne,,ne,,
+ZIPRS1718,21,ne,,ne,davki delo javne_finance okolje_prostor_kmetijstvo pravosodje_uprava_varnost,davki delo javne_finance okolje_prostor_kmetijstvo pravosodje_uprava_varnost
+ZIPRS1718,22,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS1718,23,ne,,ne,,
+ZIPRS1718,24,ne,,ne,,
+ZIPRS1718,25,ne,,ne,,
+ZIPRS1718,26,ne,,ne,,
+ZIPRS1718,27,ne,,ne,,
+ZIPRS1718,28,ne,,ne,javne_finance,javne_finance
+ZIPRS1718,29,ne,,ne,,
+ZIPRS1718,30,ne,,ne,,
+ZIPRS1718,31,ne,,ne,,
+ZIPRS1718,32,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIPRS1718,33,ne,,ne,javne_finance pravosodje_uprava_varnost,javne_finance pravosodje_uprava_varnost
+ZIPRS1718,34,ne,,ne,,
+ZIPRS1718,35,ne,,ne,javne_finance,javne_finance
+ZIPRS1718,36,ne,,ne,,
+ZIPRS1718,37,ne,,ne,,
+ZIPRS1718,38,ne,,ne,,
+ZIPRS1718,39,ne,,ne,,
+ZIPRS1718,40,ne,,ne,,
+ZIPRS1718,41,ne,,ne,,
+ZIPRS1718,42,ne,,ne,gospodarstvo javne_finance okolje_prostor_kmetijstvo zdravstvo,gospodarstvo javne_finance okolje_prostor_kmetijstvo zdravstvo
+ZIPRS1718,43,ne,,ne,javne_finance,javne_finance
+ZIPRS1718,44,ne,,ne,,
+ZIPRS1718,45,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS1718,46,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS1718,47,ne,,ne,,
+ZIPRS1718,48,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS1718,49,ne,,ne,,
+ZIPRS1718,50,ne,,ne,gospodarstvo,gospodarstvo
+ZIPRS1718,51,ne,,ne,,
+ZIPRS1718,52,ne,,ne,,
+ZIPRS1718,53,ne,,ne,gospodarstvo,gospodarstvo
+ZIPRS1718,54,ne,,ne,,
+ZIPRS1718,55,ne,,ne,,
+ZIPRS1718,56,ne,,ne,,
+ZIPRS1718,57,ne,,ne,,
+ZIPRS1718,58,ne,,ne,,
+ZIPRS1718,59,ne,,ne,lokalna_samouprava okolje_prostor_kmetijstvo,lokalna_samouprava okolje_prostor_kmetijstvo
+ZIPRS1718,60,ne,,ne,,
+ZIPRS1718,61,ne,,ne,,
+ZIPRS1718,62,ne,,ne,,
+ZIPRS1718,63,ne,,ne,javne_finance,javne_finance
+ZIPRS1718,64,ne,,ne,,
+ZIPRS1718,65,ne,,ne,,
+ZIPRS1718,66,ne,,ne,,
+ZIPRS1718,67,ne,,ne,javne_finance,javne_finance
+ZIPRS1718,68,ne,,ne,gospodarstvo socialno_zavarovanje,gospodarstvo socialno_zavarovanje
+ZIPRS1718,69,ne,,ne,socialno_varstvo,socialno_varstvo
+ZIPRS1718,70,ne,,ne,javne_finance,javne_finance
+ZIPRS1718,71,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS1718,72,ne,,ne,,
+ZIPRS1718,73,ne,,ne,,
+ZIPRS1718,74,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZIPRS1718,75,ne,,ne,javne_finance,javne_finance
+ZIPRS1718,76,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIPRS1718,77,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIPRS1718,78,ne,,ne,,
+ZIPRS1718,79,ne,,ne,,
+ZIPRS1718,80,ne,,ne,,
+ZIPRS1718,81,ne,,da,,
+ZIPRS1718,82,ne,,ne,,
+ZdZPZD,1,ne,,ne,zdravstvo,zdravstvo
+ZdZPZD,2,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZdZPZD,3,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZdZPZD,4,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZdZPZD,5,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZdZPZD,6,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZdZPZD,7,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZdZPZD,8,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZdZPZD,9,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZdZPZD,10,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZdZPZD,11,da,zdravstvo,ne,zdravstvo,izobrazevanje_kultura zdravstvo
+ZdZPZD,12,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZdZPZD,13,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZdZPZD,14,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZdZPZD,15,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZdZPZD,16,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZdZPZD,17,ne,,ne,,
+ZdZPZD,18,ne,,ne,,
+ZdZPZD,19,ne,,ne,zdravstvo,zdravstvo
+ZdZPZD,20,ne,,ne,,
+ZdZPZD,21,ne,,ne,,
+ZdZPZD,22,ne,,ne,,
+ZdZPZD,23,ne,,ne,,
+ZdZPZD,24,ne,,da,zdravstvo,zdravstvo
+ZdZPZD,25,ne,,da,zdravstvo,zdravstvo
+ZdZPZD,26,ne,,ne,,
+ZUPPJS17,1,ne,,ne,,
+ZUPPJS17,2,ne,,ne,javni_sektor,javni_sektor
+ZUPPJS17,3,ne,,ne,gospodarstvo javni_sektor,gospodarstvo javni_sektor
+ZUPPJS17,4,ne,,ne,javni_sektor,javni_sektor
+ZUPPJS17,5,ne,,ne,delo,delo
+ZUPPJS17,6,ne,,ne,,
+ZUPPJS17,7,ne,,ne,,
+ZUPPJS17,8,ne,,ne,javni_sektor socialno_zavarovanje,javni_sektor socialno_zavarovanje
+ZUPPJS17,9,ne,,da,javni_sektor,javni_sektor
+ZUPPJS17,10,ne,,ne,,
+ZUPPJS17,11,ne,,ne,,
+ZUPPJS17,12,ne,,ne,javni_sektor,javni_sektor
+ZUPPJS17,13,ne,,ne,,
+ZUOPPKP,1,ne,,ne,,
+ZUOPPKP,2,ne,,ne,,
+ZUOPPKP,3,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUOPPKP,4,ne,,ne,,
+ZUOPPKP,5,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUOPPKP,6,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZUOPPKP,7,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZUOPPKP,8,ne,,ne,,
+ZUOPPKP,9,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUOPPKP,10,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUOPPKP,11,ne,,ne,,
+ZUOPPKP,12,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUOPPKP,13,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUOPPKP,14,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUOPPKP,15,ne,,ne,,
+ZUOPPKP,16,ne,,ne,,
+ZUOPPKP,17,ne,,ne,,
+ZUOPPKP,18,ne,,ne,,
+ZUOPPKP,19,ne,,ne,,
+ZUOPPKP,20,ne,,ne,,
+ZIUFSZZ,1,ne,,ne,,
+ZIUFSZZ,2,ne,,ne,,
+ZIUFSZZ,3,ne,,ne,,
+ZIUFSZZ,4,ne,,ne,,
+ZIUFSZZ,5,ne,,ne,,
+ZIUFSZZ,6,ne,,ne,zdravstvo,zdravstvo
+ZIUFSZZ,7,ne,,ne,,
+ZIUFSZZ,8,ne,,ne,,
+ZIUFSZZ,9,ne,,ne,gospodarstvo,gospodarstvo
+ZIUFSZZ,10,ne,,ne,,
+ZIUFSZZ,11,ne,,ne,,
+ZIUFSZZ,12,ne,,ne,zdravstvo,zdravstvo
+ZIUFSZZ,13,ne,,ne,,
+ZIUFSZZ,14,ne,,ne,zdravstvo,zdravstvo
+ZIUFSZZ,15,ne,,ne,,
+ZIUFSZZ,16,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIUFSZZ,17,ne,,ne,,
+ZIUFSZZ,18,ne,,ne,,
+ZIUFSZZ,19,ne,,ne,,
+ZIUFSZZ,20,ne,,ne,,
+ZIUFSZZ,21,ne,,ne,,
+ZIUFSZZ,22,ne,,ne,,
+ZIUFSZZ,23,ne,,ne,,
+ZIUFSZZ,24,ne,,ne,,
+ZIPRS1819,1,ne,,ne,lokalna_samouprava,lokalna_samouprava
+ZIPRS1819,2,ne,,ne,javne_finance,javne_finance
+ZIPRS1819,3,ne,,ne,javne_finance,javne_finance
+ZIPRS1819,4,ne,,ne,,
+ZIPRS1819,5,ne,,ne,javne_finance,javne_finance
+ZIPRS1819,6,ne,,ne,,
+ZIPRS1819,7,ne,,ne,,
+ZIPRS1819,8,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS1819,9,ne,,ne,,
+ZIPRS1819,10,ne,,ne,,
+ZIPRS1819,11,ne,,ne,javne_finance,javne_finance
+ZIPRS1819,12,ne,,ne,gospodarstvo javne_finance pravosodje_uprava_varnost,gospodarstvo javne_finance pravosodje_uprava_varnost
+ZIPRS1819,13,ne,,ne,,
+ZIPRS1819,14,ne,,ne,,
+ZIPRS1819,15,ne,,ne,,
+ZIPRS1819,16,ne,,ne,,
+ZIPRS1819,17,ne,,ne,,
+ZIPRS1819,18,ne,,ne,,
+ZIPRS1819,19,ne,,ne,,
+ZIPRS1819,20,ne,,ne,,
+ZIPRS1819,21,ne,,ne,davki delo energija_promet javne_finance okolje_prostor_kmetijstvo pravosodje_uprava_varnost zdravstvo,davki delo energija_promet javne_finance okolje_prostor_kmetijstvo pravosodje_uprava_varnost zdravstvo
+ZIPRS1819,22,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS1819,23,ne,,ne,,
+ZIPRS1819,24,ne,,ne,,
+ZIPRS1819,25,ne,,ne,,
+ZIPRS1819,26,ne,,ne,,
+ZIPRS1819,27,ne,,ne,,
+ZIPRS1819,28,ne,,ne,javne_finance,javne_finance
+ZIPRS1819,29,ne,,ne,,
+ZIPRS1819,30,ne,,ne,,
+ZIPRS1819,31,ne,,ne,,
+ZIPRS1819,32,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIPRS1819,33,ne,,ne,davki javne_finance pravosodje_uprava_varnost,davki javne_finance pravosodje_uprava_varnost
+ZIPRS1819,34,ne,,ne,,
+ZIPRS1819,35,ne,,ne,javne_finance,javne_finance
+ZIPRS1819,36,ne,,ne,,
+ZIPRS1819,37,ne,,ne,,
+ZIPRS1819,38,ne,,ne,,
+ZIPRS1819,39,ne,,ne,,
+ZIPRS1819,40,ne,,ne,,
+ZIPRS1819,41,ne,,ne,,
+ZIPRS1819,42,ne,,ne,gospodarstvo javne_finance okolje_prostor_kmetijstvo zdravstvo,gospodarstvo javne_finance okolje_prostor_kmetijstvo zdravstvo
+ZIPRS1819,43,ne,,ne,javne_finance,javne_finance
+ZIPRS1819,44,ne,,ne,,
+ZIPRS1819,45,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS1819,46,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS1819,47,ne,,ne,,
+ZIPRS1819,48,ne,,ne,javne_finance,javne_finance
+ZIPRS1819,49,ne,,ne,,
+ZIPRS1819,50,ne,,ne,gospodarstvo,gospodarstvo
+ZIPRS1819,51,ne,,ne,,
+ZIPRS1819,52,ne,,ne,,
+ZIPRS1819,53,ne,,ne,gospodarstvo,gospodarstvo
+ZIPRS1819,54,ne,,ne,lokalna_samouprava,lokalna_samouprava
+ZIPRS1819,55,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIPRS1819,56,ne,,ne,javne_finance,javne_finance
+ZIPRS1819,57,ne,,ne,,
+ZIPRS1819,58,ne,,ne,,
+ZIPRS1819,59,ne,,ne,,
+ZIPRS1819,60,ne,,ne,javne_finance,javne_finance
+ZIPRS1819,61,ne,,ne,,
+ZIPRS1819,62,ne,,ne,,
+ZIPRS1819,63,ne,,ne,,
+ZIPRS1819,64,ne,,ne,javne_finance,javne_finance
+ZIPRS1819,65,ne,,ne,gospodarstvo socialno_zavarovanje,gospodarstvo socialno_zavarovanje
+ZIPRS1819,66,ne,,ne,socialno_varstvo,socialno_varstvo
+ZIPRS1819,67,ne,,ne,javne_finance,javne_finance
+ZIPRS1819,68,ne,,ne,energija_promet gospodarstvo javne_finance,energija_promet gospodarstvo javne_finance
+ZIPRS1819,69,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZIPRS1819,70,ne,,ne,javne_finance,javne_finance
+ZIPRS1819,71,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIPRS1819,72,ne,,ne,,
+ZIPRS1819,73,ne,,ne,,
+ZIPRS1819,74,ne,,ne,,
+ZIPRS1819,75,ne,,da,,
+ZIPRS1819,76,ne,,ne,,
+ZUOPŠP,1,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUOPŠP,2,ne,,ne,,
+ZUOPŠP,3,ne,,ne,,
+ZUOPŠP,4,ne,,ne,,
+ZUOPŠP,5,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUOPŠP,6,ne,,ne,,
+ZUOPŠP,7,ne,,ne,,
+ZUOPŠP,8,ne,,ne,,
+ZUOPŠP,9,ne,,ne,energija_promet,energija_promet
+ZUOPŠP,10,ne,,ne,,
+ZUOPŠP,11,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZUOPŠP,12,ne,,ne,,
+ZUOPŠP,13,ne,,ne,,
+ZIURKOE,1,ne,,ne,,
+ZIURKOE,2,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIURKOE,3,ne,,ne,,
+ZIURKOE,4,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIURKOE,5,ne,,ne,,
+ZIURKOE,6,ne,,ne,,
+ZIURKOE,7,ne,,ne,,
+ZIURKOE,8,ne,,ne,,
+ZIURKOE,9,ne,,ne,,
+ZIURKOE,10,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIURKOE,11,ne,,ne,,
+ZIURKOE,12,ne,,ne,,
+ZIURKOE,13,ne,,ne,,
+ZIURKOE,14,ne,,da,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIURKOE,15,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIURKOE,16,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIURKOE,17,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIURKOE,18,ne,,ne,,
+ZIURKOE,19,ne,,ne,,
+ZIOMVN,1,ne,,ne,,
+ZIOMVN,2,ne,,ne,,
+ZIOMVN,3,ne,,ne,,
+ZIOMVN,4,ne,,ne,,
+ZIOMVN,5,ne,,ne,,
+ZIOMVN,6,ne,,ne,,
+ZIOMVN,7,ne,,ne,,
+ZIOMVN,8,ne,,ne,,
+ZIOMVN,9,ne,,ne,,
+ZIOMVN,10,ne,,ne,,
+ZIOMVN,11,ne,,ne,,
+ZIOMVN,12,ne,,ne,,
+ZIOMVN,13,ne,,ne,,
+ZIOMVN,14,ne,,ne,,
+ZIOMVN,15,ne,,ne,,
+ZIPRS2021,1,ne,,ne,lokalna_samouprava,lokalna_samouprava
+ZIPRS2021,2,ne,,ne,javne_finance,javne_finance
+ZIPRS2021,3,ne,,ne,javne_finance,javne_finance
+ZIPRS2021,4,ne,,ne,,
+ZIPRS2021,5,ne,,ne,javne_finance,javne_finance
+ZIPRS2021,6,ne,,ne,,
+ZIPRS2021,7,ne,,ne,,
+ZIPRS2021,8,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS2021,9,ne,,ne,,
+ZIPRS2021,10,ne,,ne,,
+ZIPRS2021,11,ne,,ne,javne_finance,javne_finance
+ZIPRS2021,12,ne,,ne,gospodarstvo javne_finance pravosodje_uprava_varnost,gospodarstvo javne_finance pravosodje_uprava_varnost
+ZIPRS2021,13,ne,,ne,,
+ZIPRS2021,14,ne,,ne,,
+ZIPRS2021,15,ne,,ne,,
+ZIPRS2021,16,ne,,ne,,
+ZIPRS2021,17,ne,,ne,,
+ZIPRS2021,18,ne,,ne,,
+ZIPRS2021,19,ne,,ne,,
+ZIPRS2021,20,ne,,ne,,
+ZIPRS2021,21,ne,,ne,davki delo energija_promet javne_finance okolje_prostor_kmetijstvo pravosodje_uprava_varnost zdravstvo,davki delo energija_promet javne_finance okolje_prostor_kmetijstvo pravosodje_uprava_varnost zdravstvo
+ZIPRS2021,22,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS2021,23,ne,,ne,,
+ZIPRS2021,24,ne,,ne,,
+ZIPRS2021,25,ne,,ne,,
+ZIPRS2021,26,ne,,ne,,
+ZIPRS2021,27,ne,,ne,,
+ZIPRS2021,28,ne,,ne,javne_finance,javne_finance
+ZIPRS2021,29,ne,,ne,,
+ZIPRS2021,30,ne,,ne,,
+ZIPRS2021,31,ne,,ne,,
+ZIPRS2021,32,ne,,ne,okolje_prostor_kmetijstvo pravosodje_uprava_varnost,okolje_prostor_kmetijstvo pravosodje_uprava_varnost
+ZIPRS2021,33,ne,,ne,davki javne_finance pravosodje_uprava_varnost,davki javne_finance pravosodje_uprava_varnost
+ZIPRS2021,34,ne,,ne,,
+ZIPRS2021,35,ne,,ne,,
+ZIPRS2021,36,ne,,ne,,
+ZIPRS2021,37,ne,,ne,,
+ZIPRS2021,38,ne,,ne,,
+ZIPRS2021,39,ne,,ne,,
+ZIPRS2021,40,ne,,ne,,
+ZIPRS2021,41,ne,,ne,gospodarstvo javne_finance okolje_prostor_kmetijstvo zdravstvo,gospodarstvo javne_finance okolje_prostor_kmetijstvo zdravstvo
+ZIPRS2021,42,ne,,ne,javne_finance,javne_finance
+ZIPRS2021,43,ne,,ne,,
+ZIPRS2021,44,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS2021,45,ne,,ne,javne_finance,javne_finance
+ZIPRS2021,46,ne,,ne,energija_promet gospodarstvo okolje_prostor_kmetijstvo,energija_promet gospodarstvo okolje_prostor_kmetijstvo
+ZIPRS2021,47,ne,,ne,,
+ZIPRS2021,48,ne,,ne,javne_finance,javne_finance
+ZIPRS2021,49,ne,,ne,,
+ZIPRS2021,50,ne,,ne,gospodarstvo,gospodarstvo
+ZIPRS2021,51,ne,,ne,,
+ZIPRS2021,52,ne,,ne,,
+ZIPRS2021,53,ne,,ne,gospodarstvo,gospodarstvo
+ZIPRS2021,54,ne,,ne,javne_finance lokalna_samouprava,javne_finance lokalna_samouprava
+ZIPRS2021,55,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIPRS2021,56,ne,,ne,javne_finance,javne_finance
+ZIPRS2021,57,ne,,ne,,
+ZIPRS2021,58,ne,,ne,,
+ZIPRS2021,59,ne,,ne,,
+ZIPRS2021,60,ne,,ne,javne_finance javni_sektor,javne_finance javni_sektor
+ZIPRS2021,61,ne,,ne,,
+ZIPRS2021,62,ne,,ne,,
+ZIPRS2021,63,ne,,ne,,
+ZIPRS2021,64,ne,,ne,javne_finance,javne_finance
+ZIPRS2021,65,ne,,ne,javne_finance,javne_finance
+ZIPRS2021,66,ne,,ne,energija_promet gospodarstvo javne_finance,energija_promet gospodarstvo javne_finance
+ZIPRS2021,67,ne,,ne,javne_finance,javne_finance
+ZIPRS2021,68,ne,,ne,,
+ZIPRS2021,69,ne,,ne,,
+ZIPRS2021,70,ne,,ne,,
+ZIPRS2021,71,ne,,ne,,
+ZIPRS2021,72,ne,,ne,,
+ZIPRS2021,73,ne,,ne,,
+ZIPRS2021,74,ne,,ne,,
+ZUPPJS2021,1,ne,,ne,,
+ZUPPJS2021,2,ne,,ne,,
+ZUPPJS2021,3,ne,,ne,,
+ZUPPJS2021,4,ne,,ne,javni_sektor,javni_sektor
+ZUPPJS2021,5,ne,,ne,gospodarstvo javni_sektor,gospodarstvo javni_sektor
+ZUPPJS2021,6,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZUPPJS2021,7,ne,,ne,,
+ZFRO,1,ne,,ne,delo izobrazevanje_kultura lokalna_samouprava okolje_prostor_kmetijstvo pravosodje_uprava_varnost socialno_varstvo socialno_zavarovanje zdravstvo,delo izobrazevanje_kultura lokalna_samouprava okolje_prostor_kmetijstvo pravosodje_uprava_varnost socialno_varstvo socialno_zavarovanje zdravstvo
+ZFRO,2,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZFRO,3,da,izobrazevanje_kultura,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZFRO,4,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZFRO,5,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZFRO,6,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZFRO,7,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZFRO,8,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZFRO,9,da,socialno_varstvo,ne,socialno_varstvo,socialno_varstvo
+ZFRO,10,da,socialno_varstvo,ne,socialno_varstvo,socialno_varstvo
+ZFRO,11,da,socialno_varstvo,ne,socialno_varstvo,socialno_varstvo
+ZFRO,12,da,socialno_varstvo,ne,socialno_varstvo,socialno_varstvo
+ZFRO,13,da,socialno_varstvo,ne,socialno_varstvo,socialno_varstvo
+ZFRO,14,da,socialno_varstvo,ne,socialno_varstvo,socialno_varstvo zdravstvo
+ZFRO,15,da,delo,ne,delo,delo
+ZFRO,16,da,socialno_zavarovanje,ne,socialno_zavarovanje,socialno_zavarovanje
+ZFRO,17,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,okolje_prostor_kmetijstvo pravosodje_uprava_varnost
+ZFRO,18,da,lokalna_samouprava,ne,lokalna_samouprava,gospodarstvo lokalna_samouprava
+ZFRO,19,da,lokalna_samouprava,ne,lokalna_samouprava,lokalna_samouprava
+ZFRO,20,da,lokalna_samouprava,ne,lokalna_samouprava,lokalna_samouprava
+ZFRO,21,da,lokalna_samouprava,ne,lokalna_samouprava,lokalna_samouprava
+ZFRO,22,da,lokalna_samouprava,ne,lokalna_samouprava,lokalna_samouprava
+ZFRO,23,da,lokalna_samouprava,ne,lokalna_samouprava,lokalna_samouprava
+ZFRO,24,da,lokalna_samouprava,ne,lokalna_samouprava,lokalna_samouprava
+ZFRO,25,da,lokalna_samouprava,ne,lokalna_samouprava,lokalna_samouprava
+ZFRO,26,da,lokalna_samouprava,ne,lokalna_samouprava,lokalna_samouprava
+ZFRO,27,da,lokalna_samouprava,ne,lokalna_samouprava,lokalna_samouprava
+ZFRO,28,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZFRO,29,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZFRO,30,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZFRO,31,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZFRO,32,ne,,ne,zdravstvo,zdravstvo
+ZFRO,33,ne,,ne,socialno_varstvo zdravstvo,socialno_varstvo zdravstvo
+ZFRO,34,ne,,ne,zdravstvo,zdravstvo
+ZFRO,35,ne,,ne,socialno_varstvo,socialno_varstvo
+ZFRO,36,ne,,ne,socialno_varstvo,socialno_varstvo
+ZFRO,37,ne,,ne,pravosodje_uprava_varnost socialno_varstvo,pravosodje_uprava_varnost socialno_varstvo
+ZFRO,38,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZFRO,39,ne,,ne,lokalna_samouprava,lokalna_samouprava
+ZFRO,40,ne,,ne,javne_finance lokalna_samouprava,javne_finance lokalna_samouprava
+ZFRO,41,ne,,ne,,
+ZIUPPP,1,ne,,ne,zdravstvo,zdravstvo
+ZIUPPP,2,ne,,ne,davki delo gospodarstvo pravosodje_uprava_varnost,davki delo gospodarstvo pravosodje_uprava_varnost
+ZIUPPP,3,ne,,ne,,
+ZIUPPP,4,ne,,ne,delo,delo
+ZIUPPP,5,ne,,ne,delo,delo
+ZIUPPP,6,ne,,ne,,
+ZIUPPP,7,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIUPPP,8,ne,,ne,delo,delo
+ZIUPPP,9,ne,,ne,gospodarstvo,gospodarstvo
+ZIUPPP,10,ne,,ne,,
+ZIUPPP,11,ne,,ne,,
+ZIUPPP,12,ne,,ne,davki,davki
+ZIUPPP,13,ne,,ne,davki,davki
+ZIUPPP,14,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZIUPPP,15,ne,,ne,,
+ZIUPPP,16,ne,,ne,,
+ZIUPPP,17,ne,,ne,,
+ZIUPPP,18,ne,,ne,delo,delo
+ZIUPPP,19,ne,,ne,,
+ZIUPKGP,1,ne,,ne,,
+ZIUPKGP,2,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUPKGP,3,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUPKGP,4,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUPKGP,5,ne,,ne,,
+ZIUPKGP,6,ne,,ne,,
+ZIUPKGP,7,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUPKGP,8,ne,,ne,,
+ZIUPKGP,9,ne,,ne,,
+ZIUPKGP,10,ne,,ne,,
+ZIUPKGP,11,ne,,ne,,
+ZIUPKGP,12,ne,,ne,,
+ZIUPKGP,13,ne,,ne,,
+ZIUPKGP,14,ne,,ne,,
+ZZUSUDJZ,1,ne,,ne,,
+ZZUSUDJZ,2,ne,,ne,,
+ZZUSUDJZ,3,ne,,ne,,
+ZZUSUDJZ,4,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZZUSUDJZ,5,ne,,ne,,
+ZZUSUDJZ,6,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZZUSUDJZ,7,ne,,ne,,
+ZZUSUDJZ,8,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZZUSUDJZ,9,ne,,ne,,
+ZZUSUDJZ,10,ne,,ne,,
+ZZUSUDJZ,11,ne,,ne,,
+ZZUSUDJZ,12,ne,,ne,,
+ZZUSUDJZ,13,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZZUSUDJZ,14,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZZUSUDJZ,15,ne,,ne,,
+ZIUJP,1,ne,,ne,davki javne_finance,davki javne_finance
+ZIUJP,2,ne,,ne,,
+ZIUJP,3,ne,,ne,davki,davki
+ZIUJP,4,ne,,ne,davki,davki
+ZIUJP,5,ne,,ne,davki,davki
+ZIUJP,6,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZIUJP,7,ne,,ne,davki,davki
+ZIUJP,8,ne,,ne,davki,davki
+ZIUJP,9,ne,,ne,davki,davki
+ZIUJP,10,ne,,ne,davki,davki
+ZIUJP,11,ne,,ne,,
+ZIUJP,12,ne,,ne,,
+ZIUJP,13,ne,,ne,,
+ZIUJP,14,ne,,ne,,
+ZIUJP,15,ne,,ne,,
+ZIUJP,16,ne,,ne,,
+ZIUOPOK,1,ne,,ne,,
+ZIUOPOK,2,ne,,ne,delo gospodarstvo okolje_prostor_kmetijstvo,delo gospodarstvo okolje_prostor_kmetijstvo
+ZIUOPOK,3,ne,,ne,,
+ZIUOPOK,4,ne,,ne,,
+ZIUOPOK,5,ne,,ne,,
+ZIUOPOK,6,ne,,ne,,
+ZIUOPOK,7,ne,,ne,,
+ZIUOPOK,8,ne,,ne,gospodarstvo,gospodarstvo
+ZIUOPOK,9,ne,,ne,delo gospodarstvo,delo gospodarstvo
+ZIUOPOK,10,ne,,ne,,
+ZIUZEOP,1,ne,,ne,zdravstvo,zdravstvo
+ZIUZEOP,2,da,interventni_zakoni,ne,,
+ZIUZEOP,3,da,interventni_zakoni,ne,,davki socialno_zavarovanje
+ZIUZEOP,4,da,interventni_zakoni,ne,,
+ZIUZEOP,5,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUZEOP,6,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUZEOP,7,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUZEOP,8,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUZEOP,9,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUZEOP,10,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUZEOP,11,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUZEOP,12,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUZEOP,13,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUZEOP,14,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUZEOP,15,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUZEOP,16,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUZEOP,17,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUZEOP,18,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUZEOP,19,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUZEOP,20,ne,,ne,,
+ZIUZEOP,21,ne,,ne,delo,delo
+ZIUZEOP,22,ne,,ne,,
+ZIUZEOP,23,ne,,ne,,
+ZIUZEOP,24,ne,,ne,delo,delo
+ZIUZEOP,25,ne,,ne,,
+ZIUZEOP,26,ne,,ne,delo,delo
+ZIUZEOP,27,ne,,ne,,
+ZIUZEOP,28,ne,,ne,delo,delo
+ZIUZEOP,29,ne,,ne,davki,davki
+ZIUZEOP,30,ne,,ne,,
+ZIUZEOP,31,ne,,ne,gospodarstvo,gospodarstvo
+ZIUZEOP,32,ne,,ne,,
+ZIUZEOP,33,ne,,ne,,
+ZIUZEOP,34,ne,,ne,davki izobrazevanje_kultura,davki izobrazevanje_kultura
+ZIUZEOP,35,ne,,ne,,
+ZIUZEOP,36,ne,,ne,,
+ZIUZEOP,37,ne,,ne,,
+ZIUZEOP,38,ne,,ne,davki,davki
+ZIUZEOP,39,ne,,ne,,
+ZIUZEOP,40,ne,,ne,socialno_varstvo,socialno_varstvo
+ZIUZEOP,41,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUZEOP,42,ne,,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZIUZEOP,43,ne,,ne,,
+ZIUZEOP,44,ne,,ne,,
+ZIUZEOP,45,ne,,ne,,
+ZIUZEOP,46,ne,,ne,,
+ZIUZEOP,47,ne,,ne,delo,delo
+ZIUZEOP,48,ne,,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZIUZEOP,49,ne,,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZIUZEOP,50,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUZEOP,51,ne,,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZIUZEOP,52,ne,,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZIUZEOP,53,ne,,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZIUZEOP,54,ne,,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZIUZEOP,55,ne,,ne,,
+ZIUZEOP,56,ne,,ne,delo zdravstvo,delo zdravstvo
+ZIUZEOP,57,ne,,ne,davki,davki
+ZIUZEOP,58,ne,,ne,davki socialno_varstvo,davki socialno_varstvo
+ZIUZEOP,59,ne,,ne,,
+ZIUZEOP,60,ne,,ne,socialno_varstvo,socialno_varstvo
+ZIUZEOP,61,ne,,ne,socialno_varstvo,socialno_varstvo
+ZIUZEOP,62,ne,,ne,davki,davki
+ZIUZEOP,63,ne,,ne,davki,davki
+ZIUZEOP,64,ne,,ne,,
+ZIUZEOP,65,ne,,ne,javne_finance,javne_finance
+ZIUZEOP,66,ne,,ne,,
+ZIUZEOP,67,ne,,ne,delo,delo
+ZIUZEOP,68,ne,,ne,,
+ZIUZEOP,69,ne,,ne,javni_sektor,javni_sektor
+ZIUZEOP,70,ne,,ne,delo,delo
+ZIUZEOP,71,ne,,ne,delo javni_sektor,delo javni_sektor
+ZIUZEOP,72,ne,,ne,davki okolje_prostor_kmetijstvo,davki okolje_prostor_kmetijstvo
+ZIUZEOP,73,ne,,ne,,
+ZIUZEOP,74,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUZEOP,75,ne,,ne,,
+ZIUZEOP,76,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUZEOP,77,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIUZEOP,78,ne,,ne,,
+ZIUZEOP,79,ne,,ne,,
+ZIUZEOP,80,ne,,ne,,
+ZIUZEOP,81,ne,,ne,,
+ZIUZEOP,82,ne,,ne,gospodarstvo,gospodarstvo
+ZIUZEOP,83,ne,,ne,,
+ZIUZEOP,84,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUZEOP,85,ne,,ne,izobrazevanje_kultura socialno_zavarovanje,izobrazevanje_kultura socialno_zavarovanje
+ZIUZEOP,86,ne,,ne,,
+ZIUZEOP,87,ne,,ne,,
+ZIUZEOP,88,ne,,ne,gospodarstvo,gospodarstvo
+ZIUZEOP,89,ne,,ne,gospodarstvo,gospodarstvo
+ZIUZEOP,90,ne,,ne,gospodarstvo,gospodarstvo
+ZIUZEOP,91,ne,,ne,,
+ZIUZEOP,92,ne,,ne,davki gospodarstvo pravosodje_uprava_varnost,davki gospodarstvo pravosodje_uprava_varnost
+ZIUZEOP,93,ne,,ne,davki pravosodje_uprava_varnost,davki pravosodje_uprava_varnost
+ZIUZEOP,94,ne,,ne,,
+ZIUZEOP,95,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIUZEOP,96,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIUZEOP,97,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIUZEOP,98,ne,,ne,gospodarstvo,gospodarstvo
+ZIUZEOP,99,ne,,ne,,
+ZIUZEOP,100,ne,,ne,energija_promet lokalna_samouprava okolje_prostor_kmetijstvo,energija_promet lokalna_samouprava okolje_prostor_kmetijstvo
+ZIUZEOP,101,ne,,ne,,
+ZIUZEOP,102,ne,,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZIUZEOP,103,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIUZEOP,104,ne,,ne,,
+ZIUZEOP,105,ne,,ne,,
+ZIUZEOP,106,ne,,ne,,
+ZIUZEOP,107,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZIUZEOP,108,ne,,ne,,
+ZIUZEOP,109,ne,,ne,,
+IZOOPIZG,1,ne,,ne,,
+IZOOPIZG,2,ne,,ne,,
+IZOOPIZG,3,ne,,ne,,
+IZOOPIZG,4,ne,,ne,,
+IZOOPIZG,5,ne,,ne,,
+IZOOPIZG,6,ne,,ne,,
+IZOOPIZG,7,ne,,ne,,
+IZOOPIZG,8,ne,,ne,,
+IZOOPIZG,9,ne,,ne,,
+IZOOPIZG,10,ne,,ne,,
+IZOOPIZG,11,ne,,ne,,
+IZOOPIZG,12,ne,,ne,,
+ZIUOOPE,1,ne,,ne,davki gospodarstvo lokalna_samouprava zdravstvo,davki gospodarstvo lokalna_samouprava zdravstvo
+ZIUOOPE,2,ne,,ne,,
+ZIUOOPE,3,ne,,ne,,
+ZIUOOPE,4,ne,,ne,davki,davki
+ZIUOOPE,5,da,lokalna_samouprava,ne,lokalna_samouprava,lokalna_samouprava
+ZIUOOPE,6,da,lokalna_samouprava,ne,lokalna_samouprava,lokalna_samouprava
+ZIUOOPE,7,ne,,ne,gospodarstvo,gospodarstvo
+ZIUOOPE,8,ne,,ne,zdravstvo,zdravstvo
+ZIUOOPE,9,ne,,ne,,
+ZIUOOPE,10,ne,,ne,,
+ZIUOOPE,11,ne,,ne,,
+ZIUOOPE,12,ne,,ne,,
+ZIUOOPE,13,ne,,ne,,
+ZIUOOPE,14,ne,,ne,delo,delo
+ZIUOOPE,15,ne,,ne,,
+ZIUOOPE,16,ne,,ne,,
+ZIUOOPE,17,ne,,ne,,
+ZIUOOPE,18,ne,,ne,gospodarstvo,gospodarstvo
+ZIUOOPE,19,ne,,ne,,
+ZIUOOPE,20,ne,,ne,,
+ZIUOOPE,21,ne,,ne,,
+ZIUOOPE,22,ne,,ne,,
+ZIUOOPE,23,ne,,ne,,
+ZIUOOPE,24,ne,,ne,socialno_varstvo,socialno_varstvo
+ZIUOOPE,25,ne,,ne,,
+ZIUOOPE,26,ne,,ne,delo,delo
+ZIUOOPE,27,ne,,ne,delo,delo
+ZIUOOPE,28,ne,,ne,,
+ZIUOOPE,29,ne,,ne,delo,delo
+ZIUOOPE,30,ne,,ne,davki,davki
+ZIUOOPE,31,ne,,ne,,
+ZIUOOPE,32,ne,,ne,gospodarstvo,gospodarstvo
+ZIUOOPE,33,ne,,ne,,
+ZIUOOPE,34,ne,,ne,,
+ZIUOOPE,35,ne,,ne,davki pravosodje_uprava_varnost,davki pravosodje_uprava_varnost
+ZIUOOPE,36,ne,,ne,davki javne_finance okolje_prostor_kmetijstvo,davki javne_finance okolje_prostor_kmetijstvo
+ZIUOOPE,37,ne,,ne,javne_finance,javne_finance
+ZIUOOPE,38,ne,,ne,davki gospodarstvo,davki gospodarstvo
+ZIUOOPE,39,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIUOOPE,40,ne,,ne,,
+ZIUOOPE,41,ne,,ne,gospodarstvo,gospodarstvo
+ZIUOOPE,42,ne,,ne,,
+ZIUOOPE,43,ne,,ne,delo pravosodje_uprava_varnost,delo pravosodje_uprava_varnost
+ZIUOOPE,44,ne,,ne,davki,davki
+ZIUOOPE,45,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOOPE,46,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOOPE,47,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOOPE,48,ne,,ne,,
+ZIUOOPE,49,ne,,ne,,
+ZIUOOPE,50,ne,,ne,,
+ZIUOOPE,51,ne,,ne,,
+ZIUOOPE,52,ne,,ne,socialno_varstvo,socialno_varstvo
+ZIUOOPE,53,ne,,ne,socialno_varstvo,socialno_varstvo
+ZIUOOPE,54,ne,,ne,socialno_varstvo,socialno_varstvo
+ZIUOOPE,55,ne,,ne,,
+ZIUOOPE,56,ne,,ne,delo socialno_varstvo,delo socialno_varstvo
+ZIUOOPE,57,ne,,ne,delo,delo
+ZIUOOPE,58,ne,,ne,delo,delo
+ZIUOOPE,59,ne,,ne,delo,delo
+ZIUOOPE,60,ne,,ne,delo,delo
+ZIUOOPE,61,ne,,ne,davki,davki
+ZIUOOPE,62,ne,,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZIUOOPE,63,ne,,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZIUOOPE,64,ne,,ne,,
+ZIUOOPE,65,ne,,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZIUOOPE,66,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOOPE,67,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIUOOPE,68,ne,,ne,,
+ZIUOOPE,69,ne,,ne,,
+ZIUOOPE,70,ne,,ne,,
+ZIUOOPE,71,ne,,ne,,
+ZIUOOPE,72,ne,,ne,,
+ZIUOOPE,73,ne,,ne,,
+ZIUOOPE,74,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIUOOPE,75,ne,,ne,,
+ZIUOOPE,76,ne,,ne,zdravstvo,zdravstvo
+ZIUOOPE,77,ne,,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZIUOOPE,78,ne,,da,,
+ZIUOOPE,79,ne,,ne,,
+ZIUOOPE,80,ne,,ne,,
+ZIUOOPE,81,ne,,ne,gospodarstvo,gospodarstvo
+ZIUOOPE,82,ne,,ne,,
+ZIUOOPE,83,ne,,da,,
+ZIUOOPE,84,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZIUOOPE,85,ne,,ne,,
+ZIUPDV,1,ne,,ne,delo izobrazevanje_kultura,delo izobrazevanje_kultura
+ZIUPDV,2,ne,,ne,socialno_varstvo,socialno_varstvo
+ZIUPDV,3,ne,,ne,,
+ZIUPDV,4,ne,,ne,delo,delo
+ZIUPDV,5,ne,,ne,delo,delo
+ZIUPDV,6,ne,,ne,,
+ZIUPDV,7,ne,,ne,delo,delo
+ZIUPDV,8,ne,,ne,davki,davki
+ZIUPDV,9,ne,,ne,,
+ZIUPDV,10,ne,,ne,gospodarstvo,gospodarstvo
+ZIUPDV,11,ne,,ne,,
+ZIUPDV,12,ne,,ne,,
+ZIUPDV,13,ne,,ne,zdravstvo,zdravstvo
+ZIUPDV,14,ne,,ne,,
+ZIUPDV,15,ne,,ne,delo,delo
+ZIUPDV,16,ne,,ne,,
+ZIUPDV,17,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIUPDV,18,ne,,ne,,
+ZIUPDV,19,ne,,ne,,
+ZIUPDV,20,ne,,ne,,
+ZIUPDV,21,ne,,ne,,
+ZIUPDV,22,ne,,ne,,
+ZIUPDV,23,ne,,ne,,
+ZIUPDV,24,ne,,ne,pravosodje_uprava_varnost zdravstvo,pravosodje_uprava_varnost zdravstvo
+ZIUPDV,25,ne,,ne,,
+ZIUPDV,26,ne,,ne,,
+ZIUPDV,27,ne,,ne,,
+ZIUPDV,28,ne,,ne,,
+ZIUPDV,29,ne,,ne,,
+ZIUPDV,30,ne,,ne,,
+ZIUPDV,31,ne,,ne,,
+ZIUPDV,32,ne,,ne,,
+ZIUPDV,33,ne,,ne,,
+ZIUPDV,34,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIUPDV,35,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIUPDV,36,ne,,ne,socialno_varstvo,socialno_varstvo
+ZIUPDV,37,ne,,ne,delo,delo
+ZIUPDV,38,ne,,ne,delo,delo
+ZIUPDV,39,ne,,ne,,
+ZIUPDV,40,ne,,ne,,
+ZIUPDV,41,ne,,ne,,
+ZIUPDV,42,ne,,ne,delo,delo
+ZIUPDV,43,ne,,ne,delo izobrazevanje_kultura,delo izobrazevanje_kultura
+ZIUPDV,44,ne,,ne,delo,delo
+ZIUPDV,45,ne,,ne,,
+ZIUPDV,46,ne,,ne,,
+ZIUPDV,47,ne,,ne,,
+ZIUPDV,48,ne,,ne,,
+ZIUPDV,49,ne,,ne,,
+ZIUPDV,50,ne,,ne,,
+ZIUPDV,51,ne,,ne,,
+ZZUOOP,1,ne,,ne,davki gospodarstvo izobrazevanje_kultura pravosodje_uprava_varnost zdravstvo,davki gospodarstvo izobrazevanje_kultura pravosodje_uprava_varnost zdravstvo
+ZZUOOP,2,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZZUOOP,3,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZZUOOP,4,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZZUOOP,5,da,interventni_zakoni,ne,,
+ZZUOOP,6,da,interventni_zakoni,ne,,
+ZZUOOP,7,da,interventni_zakoni,ne,,
+ZZUOOP,8,da,interventni_zakoni,ne,,
+ZZUOOP,9,da,interventni_zakoni,ne,,
+ZZUOOP,10,ne,,ne,,
+ZZUOOP,11,ne,,ne,,
+ZZUOOP,12,ne,,ne,zdravstvo,zdravstvo
+ZZUOOP,13,ne,,ne,,
+ZZUOOP,14,ne,,ne,zdravstvo,zdravstvo
+ZZUOOP,15,ne,,ne,zdravstvo,zdravstvo
+ZZUOOP,16,ne,,ne,,
+ZZUOOP,17,ne,,ne,zdravstvo,zdravstvo
+ZZUOOP,18,ne,,ne,zdravstvo,zdravstvo
+ZZUOOP,19,ne,,ne,gospodarstvo,gospodarstvo
+ZZUOOP,20,ne,,ne,delo zdravstvo,delo zdravstvo
+ZZUOOP,21,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZZUOOP,22,ne,,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZZUOOP,23,ne,,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZZUOOP,24,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZZUOOP,25,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZZUOOP,26,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZZUOOP,27,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZZUOOP,28,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZZUOOP,29,ne,,ne,okolje_prostor_kmetijstvo socialno_varstvo,okolje_prostor_kmetijstvo socialno_varstvo
+ZZUOOP,30,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZZUOOP,31,ne,,ne,zdravstvo,zdravstvo
+ZZUOOP,32,ne,,ne,davki,davki
+ZZUOOP,33,ne,,ne,davki,davki
+ZZUOOP,34,ne,,ne,zdravstvo,zdravstvo
+ZZUOOP,35,ne,,ne,davki javni_sektor,davki javni_sektor
+ZZUOOP,36,ne,,ne,,
+ZZUOOP,37,ne,,ne,,
+ZZUOOP,38,ne,,ne,,
+ZZUOOP,39,ne,,ne,javne_finance,javne_finance
+ZZUOOP,40,ne,,ne,,
+ZZUOOP,41,ne,,ne,,
+ZZUOOP,42,ne,,ne,,
+ZZUOOP,43,ne,,ne,zdravstvo,zdravstvo
+ZZUOOP,44,ne,,ne,,
+ZZUOOP,45,ne,,ne,davki,davki
+ZZUOOP,46,ne,,ne,,
+ZZUOOP,47,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZZUOOP,48,ne,,ne,,
+ZZUOOP,49,ne,,ne,,
+ZZUOOP,50,ne,,ne,,
+ZZUOOP,51,ne,,ne,,
+ZZUOOP,52,ne,,ne,,
+ZZUOOP,53,ne,,ne,,
+ZZUOOP,54,ne,,ne,,
+ZZUOOP,55,ne,,ne,delo javni_sektor,delo javni_sektor
+ZZUOOP,56,ne,,ne,javni_sektor socialno_varstvo,javni_sektor socialno_varstvo
+ZZUOOP,57,ne,,ne,zdravstvo,zdravstvo
+ZZUOOP,58,ne,,ne,,
+ZZUOOP,59,ne,,ne,delo zdravstvo,delo zdravstvo
+ZZUOOP,60,ne,,ne,,
+ZZUOOP,61,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZZUOOP,62,ne,,ne,,
+ZZUOOP,63,ne,,ne,,
+ZZUOOP,64,ne,,ne,zdravstvo,zdravstvo
+ZZUOOP,65,ne,,ne,,
+ZZUOOP,66,ne,,ne,,
+ZZUOOP,67,ne,,ne,,
+ZZUOOP,68,ne,,ne,socialno_varstvo,socialno_varstvo
+ZZUOOP,69,ne,,ne,,
+ZZUOOP,70,ne,,ne,delo,delo
+ZZUOOP,71,ne,,ne,delo,delo
+ZZUOOP,72,ne,,ne,,
+ZZUOOP,73,ne,,ne,delo,delo
+ZZUOOP,74,ne,,ne,davki,davki
+ZZUOOP,75,ne,,ne,,
+ZZUOOP,76,ne,,ne,gospodarstvo,gospodarstvo
+ZZUOOP,77,ne,,ne,,
+ZZUOOP,78,ne,,ne,,
+ZZUOOP,79,ne,,ne,,
+ZZUOOP,80,ne,,ne,delo,delo
+ZZUOOP,81,ne,,ne,socialno_varstvo,socialno_varstvo
+ZZUOOP,82,ne,,ne,socialno_varstvo,socialno_varstvo
+ZZUOOP,83,ne,,ne,socialno_varstvo,socialno_varstvo
+ZZUOOP,84,ne,,ne,socialno_varstvo,socialno_varstvo
+ZZUOOP,85,ne,,ne,,
+ZZUOOP,86,ne,,ne,,
+ZZUOOP,87,ne,,ne,,
+ZZUOOP,88,ne,,ne,davki izobrazevanje_kultura socialno_zavarovanje,davki izobrazevanje_kultura socialno_zavarovanje
+ZZUOOP,89,ne,,ne,,
+ZZUOOP,90,ne,,ne,,
+ZZUOOP,91,ne,,ne,davki gospodarstvo,davki gospodarstvo
+ZZUOOP,92,ne,,ne,,
+ZZUOOP,93,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZZUOOP,94,ne,,ne,,
+ZZUOOP,95,ne,,ne,,
+ZZUOOP,96,ne,,ne,,
+ZZUOOP,97,ne,,ne,,
+ZZUOOP,98,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZZUOOP,99,ne,,ne,,
+ZZUOOP,100,ne,,ne,,
+ZZUOOP,101,ne,,ne,,
+ZZUOOP,102,ne,,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZZUOOP,103,ne,,ne,,
+ZZUOOP,104,ne,,ne,,
+ZZUOOP,105,ne,,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZZUOOP,106,ne,,ne,,
+ZZUOOP,107,ne,,ne,,
+ZZUOOP,108,ne,,ne,,
+ZZUOOP,109,ne,,ne,,
+ZZUOOP,110,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZZUOOP,111,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZZUOOP,112,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZZUOOP,113,ne,,ne,,
+ZZUOOP,114,ne,,ne,davki okolje_prostor_kmetijstvo socialno_zavarovanje,davki okolje_prostor_kmetijstvo socialno_zavarovanje
+ZZUOOP,115,ne,,ne,,
+ZZUOOP,116,ne,,ne,,
+ZZUOOP,117,ne,,ne,,
+ZZUOOP,118,ne,,ne,,
+ZZUOOP,119,ne,,ne,energija_promet,energija_promet
+ZZUOOP,120,ne,,ne,energija_promet,energija_promet
+ZZUOOP,121,ne,,ne,,
+ZZUOOP,122,ne,,ne,,
+ZZUOOP,123,ne,,ne,,
+ZZUOOP,124,ne,,ne,,
+ZZUOOP,125,ne,,ne,,
+ZZUOOP,126,ne,,ne,,
+ZZUOOP,127,ne,,ne,,
+ZZUOOP,128,ne,,ne,,
+ZZUOOP,129,ne,,da,gospodarstvo zdravstvo,gospodarstvo zdravstvo
+ZZUOOP,130,ne,,ne,,
+ZZUOOP,131,da,gospodarstvo,ne,gospodarstvo,gospodarstvo
+ZZUOOP,132,ne,,ne,,
+ZZUOOP,133,ne,,ne,,
+ZZUOOP,134,ne,,ne,,
+ZIPRS2122,1,ne,,ne,lokalna_samouprava,lokalna_samouprava
+ZIPRS2122,2,ne,,ne,javne_finance,javne_finance
+ZIPRS2122,3,ne,,ne,javne_finance,javne_finance
+ZIPRS2122,4,ne,,ne,,
+ZIPRS2122,5,ne,,ne,javne_finance,javne_finance
+ZIPRS2122,6,ne,,ne,,
+ZIPRS2122,7,ne,,ne,,
+ZIPRS2122,8,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS2122,9,ne,,ne,,
+ZIPRS2122,10,ne,,ne,,
+ZIPRS2122,11,ne,,ne,javne_finance,javne_finance
+ZIPRS2122,12,ne,,ne,gospodarstvo javne_finance pravosodje_uprava_varnost,gospodarstvo javne_finance pravosodje_uprava_varnost
+ZIPRS2122,13,ne,,ne,,
+ZIPRS2122,14,ne,,ne,,
+ZIPRS2122,15,ne,,ne,,
+ZIPRS2122,16,ne,,ne,,
+ZIPRS2122,17,ne,,ne,,
+ZIPRS2122,18,ne,,ne,,
+ZIPRS2122,19,ne,,ne,,
+ZIPRS2122,20,ne,,ne,,
+ZIPRS2122,21,ne,,ne,davki delo energija_promet javne_finance okolje_prostor_kmetijstvo pravosodje_uprava_varnost zdravstvo,davki delo energija_promet javne_finance okolje_prostor_kmetijstvo pravosodje_uprava_varnost zdravstvo
+ZIPRS2122,22,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS2122,23,ne,,ne,,
+ZIPRS2122,24,ne,,ne,,
+ZIPRS2122,25,ne,,ne,,
+ZIPRS2122,26,ne,,ne,,
+ZIPRS2122,27,ne,,ne,,
+ZIPRS2122,28,ne,,ne,javne_finance,javne_finance
+ZIPRS2122,29,ne,,ne,,
+ZIPRS2122,30,ne,,ne,,
+ZIPRS2122,31,ne,,ne,lokalna_samouprava,lokalna_samouprava
+ZIPRS2122,32,ne,,ne,okolje_prostor_kmetijstvo pravosodje_uprava_varnost,okolje_prostor_kmetijstvo pravosodje_uprava_varnost
+ZIPRS2122,33,ne,,ne,davki javne_finance pravosodje_uprava_varnost,davki javne_finance pravosodje_uprava_varnost
+ZIPRS2122,34,ne,,ne,,
+ZIPRS2122,35,ne,,ne,,
+ZIPRS2122,36,ne,,ne,,
+ZIPRS2122,37,ne,,ne,,
+ZIPRS2122,38,ne,,ne,,
+ZIPRS2122,39,ne,,ne,,
+ZIPRS2122,40,ne,,ne,,
+ZIPRS2122,41,ne,,ne,gospodarstvo javne_finance okolje_prostor_kmetijstvo zdravstvo,gospodarstvo javne_finance okolje_prostor_kmetijstvo zdravstvo
+ZIPRS2122,42,ne,,ne,javne_finance,javne_finance
+ZIPRS2122,43,ne,,ne,,
+ZIPRS2122,44,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS2122,45,ne,,ne,javne_finance,javne_finance
+ZIPRS2122,46,ne,,ne,energija_promet gospodarstvo okolje_prostor_kmetijstvo,energija_promet gospodarstvo okolje_prostor_kmetijstvo
+ZIPRS2122,47,ne,,ne,,
+ZIPRS2122,48,ne,,ne,javne_finance,javne_finance
+ZIPRS2122,49,ne,,ne,,
+ZIPRS2122,50,ne,,ne,gospodarstvo,gospodarstvo
+ZIPRS2122,51,ne,,ne,,
+ZIPRS2122,52,ne,,ne,,
+ZIPRS2122,53,ne,,ne,gospodarstvo,gospodarstvo
+ZIPRS2122,54,ne,,ne,lokalna_samouprava,lokalna_samouprava
+ZIPRS2122,55,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIPRS2122,56,ne,,ne,javne_finance,javne_finance
+ZIPRS2122,57,ne,,ne,,
+ZIPRS2122,58,ne,,ne,,
+ZIPRS2122,59,ne,,ne,,
+ZIPRS2122,60,ne,,ne,javne_finance zdravstvo,javne_finance zdravstvo
+ZIPRS2122,61,ne,,ne,,
+ZIPRS2122,62,ne,,ne,,
+ZIPRS2122,63,ne,,ne,,
+ZIPRS2122,64,ne,,ne,javne_finance,javne_finance
+ZIPRS2122,65,ne,,ne,gospodarstvo socialno_zavarovanje,gospodarstvo socialno_zavarovanje
+ZIPRS2122,66,ne,,ne,javne_finance,javne_finance
+ZIPRS2122,67,ne,,ne,energija_promet gospodarstvo javne_finance,energija_promet gospodarstvo javne_finance
+ZIPRS2122,68,ne,,ne,javne_finance,javne_finance
+ZIPRS2122,69,ne,,ne,,
+ZIPRS2122,70,ne,,ne,,
+ZIPRS2122,71,ne,,ne,javne_finance,javne_finance
+ZIPRS2122,72,ne,,ne,javne_finance,javne_finance
+ZIPRS2122,73,ne,,ne,zdravstvo,zdravstvo
+ZIPRS2122,74,ne,,ne,,
+ZIPRS2122,75,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZIPRS2122,76,ne,,ne,javne_finance,javne_finance
+ZIPRS2122,77,ne,,ne,,
+ZIPRS2122,78,ne,,ne,,
+ZIPRS2122,79,ne,,ne,,
+ZIPRS2122,80,ne,,ne,,
+ZIPRS2122,81,da,neopredeljeno,ne,,
+ZIPRS2122,82,da,gospodarstvo,ne,gospodarstvo,gospodarstvo
+ZIPRS2122,83,da,socialno_varstvo,ne,socialno_varstvo,socialno_varstvo
+ZIPRS2122,84,da,socialno_varstvo,ne,socialno_varstvo,socialno_varstvo
+ZIPRS2122,85,da,interventni_zakoni,ne,,
+ZIPRS2122,86,da,socialno_varstvo,ne,socialno_varstvo,socialno_varstvo
+ZIPRS2122,87,ne,,ne,socialno_varstvo,socialno_varstvo
+ZIPRS2122,88,ne,,ne,socialno_varstvo,socialno_varstvo
+ZIPRS2122,89,da,socialno_varstvo,ne,socialno_varstvo,socialno_varstvo
+ZIPRS2122,90,ne,,ne,socialno_varstvo,socialno_varstvo
+ZIPRS2122,91,ne,,ne,socialno_varstvo,socialno_varstvo
+ZIPRS2122,92,ne,,da,,
+ZIPRS2122,93,ne,,ne,,
+ZIUOPDVE,1,ne,,ne,davki delo energija_promet gospodarstvo izobrazevanje_kultura javne_finance javni_sektor okolje_prostor_kmetijstvo pravosodje_uprava_varnost socialno_varstvo zdravstvo,davki delo energija_promet gospodarstvo izobrazevanje_kultura javne_finance javni_sektor okolje_prostor_kmetijstvo pravosodje_uprava_varnost socialno_varstvo zdravstvo
+ZIUOPDVE,2,da,gospodarstvo,ne,gospodarstvo,gospodarstvo
+ZIUOPDVE,3,da,gospodarstvo,ne,gospodarstvo,gospodarstvo
+ZIUOPDVE,4,da,gospodarstvo,ne,gospodarstvo,gospodarstvo
+ZIUOPDVE,5,da,interventni_zakoni,ne,,
+ZIUOPDVE,6,da,interventni_zakoni,ne,,
+ZIUOPDVE,7,da,interventni_zakoni,ne,,
+ZIUOPDVE,8,da,interventni_zakoni,ne,,
+ZIUOPDVE,9,da,interventni_zakoni,ne,,
+ZIUOPDVE,10,da,interventni_zakoni,ne,,
+ZIUOPDVE,11,da,interventni_zakoni,ne,,
+ZIUOPDVE,12,da,interventni_zakoni,ne,,
+ZIUOPDVE,13,da,interventni_zakoni,ne,,
+ZIUOPDVE,14,da,interventni_zakoni,ne,,
+ZIUOPDVE,15,da,interventni_zakoni,ne,,
+ZIUOPDVE,16,da,interventni_zakoni,ne,,
+ZIUOPDVE,17,da,interventni_zakoni,ne,,
+ZIUOPDVE,18,da,interventni_zakoni,ne,,
+ZIUOPDVE,19,da,interventni_zakoni,ne,,
+ZIUOPDVE,20,da,interventni_zakoni,ne,,delo
+ZIUOPDVE,21,da,interventni_zakoni,ne,,
+ZIUOPDVE,22,da,interventni_zakoni,ne,,delo
+ZIUOPDVE,23,da,interventni_zakoni,ne,,
+ZIUOPDVE,24,da,interventni_zakoni,ne,,pravosodje_uprava_varnost
+ZIUOPDVE,25,da,interventni_zakoni,ne,,
+ZIUOPDVE,26,da,interventni_zakoni,ne,,
+ZIUOPDVE,27,da,interventni_zakoni,ne,,
+ZIUOPDVE,28,da,interventni_zakoni,ne,,
+ZIUOPDVE,29,da,interventni_zakoni,ne,,
+ZIUOPDVE,30,da,interventni_zakoni,ne,,
+ZIUOPDVE,31,da,interventni_zakoni,ne,,
+ZIUOPDVE,32,da,interventni_zakoni,ne,,delo
+ZIUOPDVE,33,da,interventni_zakoni,ne,,
+ZIUOPDVE,34,da,interventni_zakoni,ne,,
+ZIUOPDVE,35,da,interventni_zakoni,ne,,
+ZIUOPDVE,36,da,interventni_zakoni,ne,,
+ZIUOPDVE,37,da,interventni_zakoni,ne,,
+ZIUOPDVE,38,da,interventni_zakoni,ne,,
+ZIUOPDVE,39,da,interventni_zakoni,ne,,
+ZIUOPDVE,40,da,interventni_zakoni,ne,,
+ZIUOPDVE,41,da,interventni_zakoni,ne,,
+ZIUOPDVE,42,da,interventni_zakoni,ne,,
+ZIUOPDVE,43,da,interventni_zakoni,ne,,
+ZIUOPDVE,44,da,interventni_zakoni,ne,,
+ZIUOPDVE,45,da,interventni_zakoni,ne,,
+ZIUOPDVE,46,da,interventni_zakoni,ne,,
+ZIUOPDVE,47,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUOPDVE,48,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUOPDVE,49,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUOPDVE,50,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUOPDVE,51,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUOPDVE,52,da,izobrazevanje_kultura,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZIUOPDVE,53,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIUOPDVE,54,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUOPDVE,55,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIUOPDVE,56,ne,,ne,gospodarstvo,gospodarstvo
+ZIUOPDVE,57,ne,,ne,gospodarstvo,gospodarstvo
+ZIUOPDVE,58,ne,,ne,,
+ZIUOPDVE,59,ne,,ne,delo,delo
+ZIUOPDVE,60,ne,,ne,delo pravosodje_uprava_varnost,delo pravosodje_uprava_varnost
+ZIUOPDVE,61,ne,,ne,delo,delo
+ZIUOPDVE,62,ne,,ne,socialno_varstvo,socialno_varstvo
+ZIUOPDVE,63,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPDVE,64,ne,,ne,socialno_varstvo,socialno_varstvo
+ZIUOPDVE,65,ne,,ne,pravosodje_uprava_varnost socialno_varstvo,pravosodje_uprava_varnost socialno_varstvo
+ZIUOPDVE,66,ne,,ne,davki,davki
+ZIUOPDVE,67,ne,,ne,davki,davki
+ZIUOPDVE,68,ne,,ne,davki,davki
+ZIUOPDVE,69,ne,,ne,davki,davki
+ZIUOPDVE,70,ne,,ne,,
+ZIUOPDVE,71,ne,,ne,gospodarstvo,gospodarstvo
+ZIUOPDVE,72,ne,,ne,gospodarstvo,gospodarstvo
+ZIUOPDVE,73,ne,,ne,gospodarstvo,gospodarstvo
+ZIUOPDVE,74,ne,,ne,gospodarstvo,gospodarstvo
+ZIUOPDVE,75,ne,,ne,gospodarstvo,gospodarstvo
+ZIUOPDVE,76,ne,,ne,gospodarstvo,gospodarstvo
+ZIUOPDVE,77,ne,,ne,gospodarstvo,gospodarstvo
+ZIUOPDVE,78,ne,,ne,,
+ZIUOPDVE,79,ne,,ne,gospodarstvo,gospodarstvo
+ZIUOPDVE,80,ne,,ne,gospodarstvo,gospodarstvo
+ZIUOPDVE,81,ne,,ne,,
+ZIUOPDVE,82,ne,,ne,gospodarstvo,gospodarstvo
+ZIUOPDVE,83,ne,,ne,gospodarstvo,gospodarstvo
+ZIUOPDVE,84,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIUOPDVE,85,ne,,ne,davki javni_sektor,davki javni_sektor
+ZIUOPDVE,86,ne,,ne,,
+ZIUOPDVE,87,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIUOPDVE,88,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIUOPDVE,89,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIUOPDVE,90,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIUOPDVE,91,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPDVE,92,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPDVE,93,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPDVE,94,ne,,ne,javne_finance,javne_finance
+ZIUOPDVE,95,ne,,ne,izobrazevanje_kultura lokalna_samouprava,izobrazevanje_kultura lokalna_samouprava
+ZIUOPDVE,96,ne,,ne,zdravstvo,zdravstvo
+ZIUOPDVE,97,ne,,ne,energija_promet,energija_promet
+ZIUOPDVE,98,ne,,ne,zdravstvo,zdravstvo
+ZIUOPDVE,99,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPDVE,100,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPDVE,101,ne,,ne,gospodarstvo,gospodarstvo
+ZIUOPDVE,102,ne,,ne,delo,delo
+ZIUOPDVE,103,ne,,ne,,
+ZIUOPDVE,104,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZIUOPDVE,105,ne,,ne,,
+ZIUOPDVE,106,ne,,ne,,
+ZIUOPDVE,107,ne,,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZIUOPDVE,108,ne,,ne,,
+ZIUOPDVE,109,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZIUOPDVE,110,ne,,ne,,
+ZIUOPDVE,111,ne,,ne,,
+ZIUOPDVE,112,ne,,ne,davki gospodarstvo,davki gospodarstvo
+ZIUOPDVE,113,ne,,ne,,
+ZIUOPDVE,114,ne,,ne,,
+ZIUOPDVE,115,ne,,ne,,
+ZIUOPDVE,116,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPDVE,117,ne,,ne,,
+ZIUOPDVE,118,ne,,ne,,
+ZIUOPDVE,119,ne,,ne,,
+ZIUOPDVE,120,ne,,ne,,
+ZIUOPDVE,121,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPDVE,122,ne,,ne,,
+ZIUOPDVE,123,ne,,ne,,
+ZIUOPDVE,124,ne,,ne,,
+ZIUOPDVE,125,ne,,ne,javni_sektor,javni_sektor
+ZIUOPDVE,126,ne,,ne,,
+ZIUOPDVE,127,ne,,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZIUOPDVE,128,ne,,ne,,
+ZIUOPDVE,129,ne,,ne,,
+ZIUOPDVE,130,ne,,ne,,
+ZIUOPDVE,131,ne,,ne,,
+ZIUOPDVE,132,ne,,ne,,
+ZIUOPDVE,133,ne,,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZIUOPDVE,134,ne,,ne,,
+ZIUOPDVE,135,ne,,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZIUOPDVE,136,ne,,ne,,
+ZIUOPDVE,137,ne,,ne,,
+ZIUOPDVE,138,ne,,da,,
+ZIUOPDVE,139,ne,,ne,,
+ZIUOPDVE,140,ne,,ne,,
+ZIUOPDVE,141,ne,,ne,,
+ZIUOPDVE,142,ne,,ne,,
+ZNUAPK,1,ne,,ne,,
+ZNUAPK,2,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZNUAPK,3,ne,,ne,,
+ZNUAPK,4,ne,,ne,,
+ZNUAPK,5,ne,,ne,,
+ZNUAPK,6,ne,,ne,,
+ZNUAPK,7,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZNUAPK,8,ne,,ne,,
+ZNUAPK,9,ne,,ne,,
+ZNUAPK,10,ne,,ne,,
+ZNUAPK,11,ne,,ne,,
+ZNUAPK,12,ne,,ne,okolje_prostor_kmetijstvo pravosodje_uprava_varnost,okolje_prostor_kmetijstvo pravosodje_uprava_varnost
+ZNUAPK,13,ne,,ne,,
+ZNUAPK,14,ne,,ne,,
+ZNUAPK,15,ne,,ne,,
+ZNUAPK,16,ne,,ne,,
+ZNUAPK,17,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZNUAPK,18,ne,,ne,,
+ZNUAPK,19,ne,,ne,,
+ZNUAPK,20,ne,,ne,,
+ZNUAPK,21,ne,,ne,,
+ZNUAPK,22,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZNUAPK,23,ne,,ne,,
+ZNUAPK,24,ne,,ne,,
+ZNUAPK,25,ne,,ne,,
+ZNUAPK,26,ne,,ne,,
+ZNUAPK,27,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZNUAPK,28,ne,,ne,,
+ZNUAPK,29,ne,,ne,,
+ZNUAPK,30,ne,,ne,,
+ZNUAPK,31,ne,,ne,,
+ZNUAPK,32,ne,,ne,,
+ZNUAPK,33,ne,,ne,,
+ZNUAPK,34,ne,,ne,,
+ZNUAPK,35,ne,,ne,,
+ZNUAPK,36,ne,,ne,,
+ZNUAPK,37,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZNUAPK,38,ne,,ne,,
+ZNUAPK,39,ne,,da,,
+ZNUAPK,40,ne,,ne,,
+ZNUAPK,41,ne,,ne,,
+ZNUAPK,42,ne,,ne,,
+ZNUAPK,43,ne,,ne,,
+ZNUAPK,44,ne,,ne,,
+ZNUAPK,45,ne,,ne,,
+ZNUAPK,46,ne,,ne,,
+ZNUAPK,47,ne,,ne,,
+ZNUAPK,48,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZNUAPK,49,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZNUAPK,50,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZNUAPK,51,ne,,ne,,
+ZNUAPK,52,ne,,ne,,
+ZNUAPK,53,ne,,ne,,
+ZNUAPK,54,ne,,ne,,
+ZNUAPK,55,ne,,ne,,
+ZNUAPK,56,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZNUAPK,57,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZNUAPK,58,ne,,ne,,
+ZNUAPK,59,ne,,ne,,
+ZNUAPK,60,ne,,ne,,
+ZNUAPK,61,ne,,ne,,
+ZNUAPK,62,ne,,ne,,
+ZNUAPK,63,ne,,ne,,
+ZNUAPK,64,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZNUAPK,65,ne,,ne,,
+ZNUAPK,66,ne,,ne,,
+ZNUAPK,67,ne,,ne,,
+ZNUAPK,68,ne,,ne,,
+ZNUAPK,69,ne,,ne,,
+ZNUAPK,70,ne,,ne,,
+ZNUAPK,71,ne,,ne,,
+ZNUAPK,72,ne,,ne,,
+ZNUAPK,73,ne,,ne,,
+ZNUAPK,74,ne,,da,,
+ZNUAPK,75,ne,,ne,,
+ZIUPOPDVE,1,ne,,ne,davki delo javni_sektor okolje_prostor_kmetijstvo pravosodje_uprava_varnost zdravstvo,davki delo javni_sektor okolje_prostor_kmetijstvo pravosodje_uprava_varnost zdravstvo
+ZIUPOPDVE,2,da,interventni_zakoni,ne,,
+ZIUPOPDVE,3,da,interventni_zakoni,ne,,
+ZIUPOPDVE,4,da,interventni_zakoni,ne,,
+ZIUPOPDVE,5,da,interventni_zakoni,ne,,
+ZIUPOPDVE,6,da,interventni_zakoni,ne,,gospodarstvo
+ZIUPOPDVE,7,da,interventni_zakoni,ne,,
+ZIUPOPDVE,8,da,interventni_zakoni,ne,,socialno_varstvo zdravstvo
+ZIUPOPDVE,9,da,interventni_zakoni,ne,,
+ZIUPOPDVE,10,da,interventni_zakoni,ne,,
+ZIUPOPDVE,11,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUPOPDVE,12,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUPOPDVE,13,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUPOPDVE,14,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUPOPDVE,15,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUPOPDVE,16,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUPOPDVE,17,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUPOPDVE,18,da,davki,ne,davki,davki
+ZIUPOPDVE,19,da,davki,ne,davki,davki
+ZIUPOPDVE,20,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIUPOPDVE,21,da,delo,ne,delo,delo socialno_zavarovanje
+ZIUPOPDVE,22,da,javni_sektor,ne,javni_sektor,delo javni_sektor socialno_zavarovanje
+ZIUPOPDVE,23,ne,,ne,gospodarstvo,gospodarstvo
+ZIUPOPDVE,24,ne,,ne,,
+ZIUPOPDVE,25,ne,,ne,,
+ZIUPOPDVE,26,ne,,ne,,
+ZIUPOPDVE,27,ne,,ne,,
+ZIUPOPDVE,28,ne,,ne,,
+ZIUPOPDVE,29,ne,,ne,,
+ZIUPOPDVE,30,ne,,ne,,
+ZIUPOPDVE,31,ne,,ne,zdravstvo,zdravstvo
+ZIUPOPDVE,32,ne,,ne,delo socialno_varstvo,delo socialno_varstvo
+ZIUPOPDVE,33,ne,,ne,socialno_varstvo,socialno_varstvo
+ZIUPOPDVE,34,ne,,ne,,
+ZIUPOPDVE,35,ne,,ne,,
+ZIUPOPDVE,36,ne,,ne,davki,davki
+ZIUPOPDVE,37,ne,,ne,davki,davki
+ZIUPOPDVE,38,ne,,ne,,
+ZIUPOPDVE,39,ne,,ne,,
+ZIUPOPDVE,40,ne,,ne,,
+ZIUPOPDVE,41,ne,,ne,socialno_varstvo,socialno_varstvo
+ZIUPOPDVE,42,ne,,ne,zdravstvo,zdravstvo
+ZIUPOPDVE,43,ne,,ne,zdravstvo,zdravstvo
+ZIUPOPDVE,44,ne,,ne,zdravstvo,zdravstvo
+ZIUPOPDVE,45,ne,,ne,zdravstvo,zdravstvo
+ZIUPOPDVE,46,ne,,ne,delo socialno_varstvo zdravstvo,delo socialno_varstvo zdravstvo
+ZIUPOPDVE,47,ne,,ne,davki,davki
+ZIUPOPDVE,48,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUPOPDVE,49,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUPOPDVE,50,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUPOPDVE,51,ne,,ne,,
+ZIUPOPDVE,52,ne,,ne,,
+ZIUPOPDVE,53,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZIUPOPDVE,54,ne,,ne,delo,delo
+ZIUPOPDVE,55,ne,,ne,zdravstvo,zdravstvo
+ZIUPOPDVE,56,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIUPOPDVE,57,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIUPOPDVE,58,ne,,ne,davki,davki
+ZIUPOPDVE,59,ne,,ne,davki socialno_varstvo,davki socialno_varstvo
+ZIUPOPDVE,60,ne,,ne,davki,davki
+ZIUPOPDVE,61,ne,,ne,,
+ZIUPOPDVE,62,ne,,ne,,
+ZIUPOPDVE,63,ne,,ne,,
+ZIUPOPDVE,64,ne,,ne,,
+ZIUPOPDVE,65,ne,,ne,,
+ZIUPOPDVE,66,ne,,ne,,
+ZIUPOPDVE,67,ne,,ne,,
+ZIUPOPDVE,68,ne,,ne,,
+ZIUPOPDVE,69,ne,,ne,,
+ZIUPOPDVE,70,ne,,ne,zdravstvo,zdravstvo
+ZIUPOPDVE,71,ne,,ne,zdravstvo,zdravstvo
+ZIUPOPDVE,72,ne,,ne,energija_promet,energija_promet
+ZIUPOPDVE,73,ne,,ne,,
+ZIUPOPDVE,74,ne,,ne,energija_promet,energija_promet
+ZIUPOPDVE,75,ne,,ne,energija_promet,energija_promet
+ZIUPOPDVE,76,ne,,ne,energija_promet,energija_promet
+ZIUPOPDVE,77,ne,,ne,,
+ZIUPOPDVE,78,ne,,ne,,
+ZIUPOPDVE,79,ne,,ne,,
+ZIUPOPDVE,80,ne,,ne,,
+ZIUPOPDVE,81,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUPOPDVE,82,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUPOPDVE,83,ne,,ne,okolje_prostor_kmetijstvo pravosodje_uprava_varnost,okolje_prostor_kmetijstvo pravosodje_uprava_varnost
+ZIUPOPDVE,84,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUPOPDVE,85,ne,,ne,davki delo,davki delo
+ZIUPOPDVE,86,ne,,ne,,
+ZIUPOPDVE,87,ne,,ne,javni_sektor,javni_sektor
+ZIUPOPDVE,88,ne,,ne,,
+ZIUPOPDVE,89,ne,,ne,davki gospodarstvo,davki gospodarstvo
+ZIUPOPDVE,90,ne,,ne,davki delo,davki delo
+ZIUPOPDVE,91,ne,,ne,delo,delo
+ZIUPOPDVE,92,ne,,ne,davki,davki
+ZIUPOPDVE,93,ne,,ne,davki socialno_varstvo,davki socialno_varstvo
+ZIUPOPDVE,94,ne,,ne,socialno_varstvo,socialno_varstvo
+ZIUPOPDVE,95,ne,,ne,davki socialno_zavarovanje,davki socialno_zavarovanje
+ZIUPOPDVE,96,ne,,ne,davki okolje_prostor_kmetijstvo,davki okolje_prostor_kmetijstvo
+ZIUPOPDVE,97,ne,,ne,delo energija_promet pravosodje_uprava_varnost,delo energija_promet pravosodje_uprava_varnost
+ZIUPOPDVE,98,ne,,ne,,
+ZIUPOPDVE,99,ne,,ne,,
+ZIUPOPDVE,100,ne,,ne,socialno_varstvo,socialno_varstvo
+ZIUPOPDVE,101,ne,,ne,davki socialno_varstvo,davki socialno_varstvo
+ZIUPOPDVE,102,ne,,ne,,
+ZIUPOPDVE,103,ne,,ne,javne_finance,javne_finance
+ZIUPOPDVE,104,ne,,ne,,
+ZIUPOPDVE,105,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIUPOPDVE,106,ne,,ne,davki socialno_zavarovanje,davki socialno_zavarovanje
+ZIUPOPDVE,107,ne,,ne,,
+ZIUPOPDVE,108,ne,,ne,,
+ZIUPOPDVE,109,ne,,ne,davki,davki
+ZIUPOPDVE,110,ne,,ne,javni_sektor,javni_sektor
+ZIUPOPDVE,111,ne,,ne,davki izobrazevanje_kultura socialno_zavarovanje,davki izobrazevanje_kultura socialno_zavarovanje
+ZIUPOPDVE,112,ne,,ne,,
+ZIUPOPDVE,113,ne,,ne,,
+ZIUPOPDVE,114,ne,,ne,davki gospodarstvo,davki gospodarstvo
+ZIUPOPDVE,115,ne,,ne,,
+ZIUPOPDVE,116,ne,,ne,gospodarstvo,gospodarstvo
+ZIUPOPDVE,117,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUPOPDVE,118,ne,,ne,,
+ZIUPOPDVE,119,ne,,ne,davki gospodarstvo pravosodje_uprava_varnost,davki gospodarstvo pravosodje_uprava_varnost
+ZIUPOPDVE,120,ne,,ne,davki,davki
+ZIUPOPDVE,121,ne,,ne,gospodarstvo,gospodarstvo
+ZIUPOPDVE,122,ne,,ne,,
+ZIUPOPDVE,123,ne,,ne,,
+ZIUPOPDVE,124,ne,,ne,,
+ZIUPOPDVE,125,ne,,ne,davki,davki
+ZIUPOPDVE,126,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUPOPDVE,127,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUPOPDVE,128,ne,,ne,,
+ZIUPOPDVE,129,ne,,da,,
+ZIUPOPDVE,130,ne,,ne,,
+ZIUPOPDVE,131,ne,,ne,,
+ZIUPOPDVE,132,ne,,ne,,
+ZIUPOPDVE,133,ne,,ne,,
+ZDUOP,1,ne,,ne,delo pravosodje_uprava_varnost socialno_zavarovanje zdravstvo,delo pravosodje_uprava_varnost socialno_zavarovanje zdravstvo
+ZDUOP,2,da,interventni_zakoni,ne,,
+ZDUOP,3,da,interventni_zakoni,ne,,
+ZDUOP,4,da,interventni_zakoni,ne,,
+ZDUOP,5,da,interventni_zakoni,ne,,
+ZDUOP,6,da,interventni_zakoni,ne,,
+ZDUOP,7,da,interventni_zakoni,ne,,
+ZDUOP,8,da,interventni_zakoni,ne,,
+ZDUOP,9,da,interventni_zakoni,ne,,
+ZDUOP,10,da,interventni_zakoni,ne,,
+ZDUOP,11,da,interventni_zakoni,ne,,
+ZDUOP,12,da,interventni_zakoni,ne,,
+ZDUOP,13,da,interventni_zakoni,ne,,
+ZDUOP,14,da,interventni_zakoni,ne,,
+ZDUOP,15,da,neopredeljeno,ne,,
+ZDUOP,16,da,interventni_zakoni,ne,,
+ZDUOP,17,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZDUOP,18,ne,,ne,,
+ZDUOP,19,ne,,ne,davki,davki
+ZDUOP,20,ne,,ne,,
+ZDUOP,21,ne,,ne,davki,davki
+ZDUOP,22,ne,,ne,,
+ZDUOP,23,ne,,ne,socialno_varstvo,socialno_varstvo
+ZDUOP,24,ne,,ne,,
+ZDUOP,25,ne,,ne,delo,delo
+ZDUOP,26,ne,,ne,davki delo,davki delo
+ZDUOP,27,ne,,ne,,
+ZDUOP,28,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZDUOP,29,ne,,ne,davki delo,davki delo
+ZDUOP,30,ne,,ne,,
+ZDUOP,31,ne,,ne,delo zdravstvo,delo zdravstvo
+ZDUOP,32,ne,,ne,zdravstvo,zdravstvo
+ZDUOP,33,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZDUOP,34,ne,,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZDUOP,35,ne,,ne,,
+ZDUOP,36,ne,,ne,davki socialno_varstvo,davki socialno_varstvo
+ZDUOP,37,ne,,ne,davki socialno_zavarovanje,davki socialno_zavarovanje
+ZDUOP,38,ne,,ne,,
+ZDUOP,39,ne,,ne,davki gospodarstvo socialno_varstvo,davki gospodarstvo socialno_varstvo
+ZDUOP,40,ne,,ne,,
+ZDUOP,41,ne,,ne,delo,delo
+ZDUOP,42,ne,,ne,delo,delo
+ZDUOP,43,ne,,ne,,
+ZDUOP,44,ne,,ne,,
+ZDUOP,45,ne,,ne,davki pravosodje_uprava_varnost,davki pravosodje_uprava_varnost
+ZDUOP,46,ne,,ne,,
+ZDUOP,47,ne,,ne,davki gospodarstvo,davki gospodarstvo
+ZDUOP,48,ne,,ne,,
+ZDUOP,49,ne,,ne,,
+ZDUOP,50,ne,,ne,,
+ZDUOP,51,ne,,ne,davki,davki
+ZDUOP,52,ne,,ne,davki,davki
+ZDUOP,53,ne,,ne,davki,davki
+ZDUOP,54,ne,,ne,zdravstvo,zdravstvo
+ZDUOP,55,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZDUOP,56,ne,,ne,,
+ZDUOP,57,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZDUOP,58,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZDUOP,59,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZDUOP,60,ne,,ne,davki delo energija_promet pravosodje_uprava_varnost,davki delo energija_promet pravosodje_uprava_varnost
+ZDUOP,61,ne,,ne,davki socialno_zavarovanje,davki socialno_zavarovanje
+ZDUOP,62,ne,,ne,,
+ZDUOP,63,ne,,ne,,
+ZDUOP,64,ne,,da,,
+ZDUOP,65,ne,,ne,,
+ZDeb,1,ne,,ne,izobrazevanje_kultura okolje_prostor_kmetijstvo pravosodje_uprava_varnost,izobrazevanje_kultura okolje_prostor_kmetijstvo pravosodje_uprava_varnost
+ZDeb,2,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZDeb,3,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZDeb,4,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZDeb,5,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZDeb,6,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZDeb,7,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZDeb,8,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZDeb,9,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZDeb,10,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZDeb,11,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZDeb,12,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,okolje_prostor_kmetijstvo pravosodje_uprava_varnost
+ZDeb,13,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZDeb,14,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZDeb,15,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZDeb,16,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZDeb,17,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZDeb,18,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZDeb,19,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZDeb,20,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZDeb,21,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZDeb,22,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,energija_promet pravosodje_uprava_varnost
+ZDeb,23,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZDeb,24,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZDeb,25,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZDeb,26,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZDeb,27,da,javni_sektor,ne,javni_sektor,javni_sektor
+ZDeb,28,da,javni_sektor,ne,javni_sektor,javni_sektor
+ZDeb,29,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZDeb,30,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZDeb,31,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZDeb,32,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZDeb,33,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZDeb,34,da,izobrazevanje_kultura,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZDeb,35,da,izobrazevanje_kultura,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZDeb,36,da,izobrazevanje_kultura,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZDeb,37,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZDeb,38,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZDeb,39,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZDeb,40,ne,,ne,energija_promet javni_sektor okolje_prostor_kmetijstvo pravosodje_uprava_varnost socialno_zavarovanje,energija_promet javni_sektor okolje_prostor_kmetijstvo pravosodje_uprava_varnost socialno_zavarovanje
+ZDeb,41,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZDeb,42,ne,,ne,davki gospodarstvo okolje_prostor_kmetijstvo socialno_zavarovanje,davki gospodarstvo okolje_prostor_kmetijstvo socialno_zavarovanje
+ZDeb,43,ne,,ne,energija_promet gospodarstvo,energija_promet gospodarstvo
+ZDeb,44,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZDeb,45,ne,,ne,gospodarstvo socialno_varstvo socialno_zavarovanje,gospodarstvo socialno_varstvo socialno_zavarovanje
+ZDeb,46,ne,,ne,zdravstvo,zdravstvo
+ZDeb,47,ne,,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZDeb,48,ne,,ne,gospodarstvo javne_finance okolje_prostor_kmetijstvo,gospodarstvo javne_finance okolje_prostor_kmetijstvo
+ZDeb,49,ne,,ne,gospodarstvo,gospodarstvo
+ZDeb,50,ne,,ne,energija_promet okolje_prostor_kmetijstvo,energija_promet okolje_prostor_kmetijstvo
+ZDeb,51,ne,,ne,energija_promet gospodarstvo izobrazevanje_kultura okolje_prostor_kmetijstvo pravosodje_uprava_varnost,energija_promet gospodarstvo izobrazevanje_kultura okolje_prostor_kmetijstvo pravosodje_uprava_varnost
+ZDeb,52,ne,,ne,,
+ZDeb,53,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZDeb,54,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZDeb,55,ne,,ne,,
+ZNUPZ,1,ne,,ne,delo gospodarstvo javni_sektor zdravstvo,delo gospodarstvo javni_sektor zdravstvo
+ZNUPZ,2,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZNUPZ,3,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZNUPZ,4,da,zdravstvo,ne,zdravstvo,pravosodje_uprava_varnost zdravstvo
+ZNUPZ,5,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZNUPZ,6,da,zdravstvo,ne,zdravstvo,pravosodje_uprava_varnost zdravstvo
+ZNUPZ,7,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZNUPZ,8,da,interventni_zakoni,ne,,
+ZNUPZ,9,da,interventni_zakoni,ne,,
+ZNUPZ,10,da,interventni_zakoni,ne,,
+ZNUPZ,11,da,interventni_zakoni,ne,,
+ZNUPZ,12,ne,,ne,zdravstvo,zdravstvo
+ZNUPZ,13,ne,,ne,zdravstvo,zdravstvo
+ZNUPZ,14,ne,,ne,,
+ZNUPZ,15,ne,,ne,zdravstvo,zdravstvo
+ZNUPZ,16,ne,,ne,zdravstvo,zdravstvo
+ZNUPZ,17,ne,,ne,gospodarstvo,gospodarstvo
+ZNUPZ,18,ne,,ne,javni_sektor,javni_sektor
+ZNUPZ,19,ne,,ne,delo,delo
+ZNUPZ,20,ne,,ne,zdravstvo,zdravstvo
+ZNUPZ,21,ne,,ne,,
+ZNUPZ,22,ne,,ne,zdravstvo,zdravstvo
+ZNUPZ,23,ne,,ne,,
+ZNUPZ,24,ne,,ne,,
+ZNUPZ,25,ne,,ne,delo,delo
+ZNUPZ,26,ne,,ne,,
+ZNUPZ,27,ne,,ne,delo,delo
+ZNUPZ,28,ne,,ne,,
+ZNUPZ,29,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZNUPZ,30,ne,,ne,,
+ZNUPZ,31,ne,,ne,,
+ZNUPZ,32,ne,,ne,,
+ZNUPZ,33,ne,,ne,,
+ZNUPZ,34,ne,,ne,,
+ZNUPZ,35,ne,,ne,,
+ZNUPZ,36,ne,,ne,,
+ZNUPZ,37,ne,,ne,zdravstvo,zdravstvo
+ZNUPZ,38,ne,,ne,zdravstvo,zdravstvo
+ZNUPZ,39,ne,,ne,davki javni_sektor,davki javni_sektor
+ZNUPZ,40,ne,,ne,zdravstvo,zdravstvo
+ZNUPZ,41,ne,,ne,,
+ZNUPZ,42,ne,,ne,javni_sektor,javni_sektor
+ZNUPZ,43,ne,,ne,zdravstvo,zdravstvo
+ZNUPZ,44,ne,,ne,,
+ZNUPZ,45,ne,,ne,zdravstvo,zdravstvo
+ZNUPZ,46,ne,,da,,
+ZNUPZ,47,ne,,ne,,
+ZIUPGT,1,ne,,ne,davki okolje_prostor_kmetijstvo,davki okolje_prostor_kmetijstvo
+ZIUPGT,2,da,interventni_zakoni,ne,,
+ZIUPGT,3,da,interventni_zakoni,ne,,
+ZIUPGT,4,da,interventni_zakoni,ne,,
+ZIUPGT,5,da,interventni_zakoni,ne,,
+ZIUPGT,6,da,interventni_zakoni,ne,,
+ZIUPGT,7,da,davki,ne,davki,davki
+ZIUPGT,8,ne,,ne,,
+ZIUPGT,9,ne,,ne,,
+ZIUPGT,10,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUPGT,11,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUPGT,12,ne,,ne,davki,davki
+ZIUPGT,13,ne,,ne,,
+ZIUPGT,14,ne,,ne,,
+ZIUPGT,15,ne,,ne,,
+ZIUPGT,16,ne,,ne,,
+ZIUPGT,17,ne,,ne,delo,delo
+ZIUPGT,18,ne,,ne,,
+ZIUPGT,19,ne,,ne,davki,davki
+ZIUPGT,20,ne,,ne,,
+ZIUPGT,21,ne,,ne,davki gospodarstvo,davki gospodarstvo
+ZIUPGT,22,ne,,ne,,
+ZIUPGT,23,ne,,ne,,
+ZIUPGT,24,ne,,ne,,
+ZIUPGT,25,ne,,ne,,
+ZIUPGT,26,ne,,ne,,
+ZIUPGT,27,ne,,ne,davki delo socialno_zavarovanje,davki delo socialno_zavarovanje
+ZIUPGT,28,ne,,ne,,
+ZIUPGT,29,ne,,ne,,
+ZIUPGT,30,ne,,ne,davki gospodarstvo,davki gospodarstvo
+ZIUPGT,31,ne,,ne,davki,davki
+ZIUPGT,32,ne,,ne,,
+ZIUPGT,33,ne,,ne,,
+ZIUPGT,34,ne,,ne,davki pravosodje_uprava_varnost,davki pravosodje_uprava_varnost
+ZIUPGT,35,ne,,ne,,
+ZIUPGT,36,ne,,ne,,
+ZIUPGT,37,ne,,ne,,
+ZIUPGT,38,ne,,ne,,
+ZIUPGT,39,ne,,ne,davki pravosodje_uprava_varnost,davki pravosodje_uprava_varnost
+ZIUPGT,40,ne,,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZIUPGT,41,ne,,ne,,
+ZIUPGT,42,ne,,ne,,
+ZIUPGT,43,ne,,ne,davki okolje_prostor_kmetijstvo,davki okolje_prostor_kmetijstvo
+ZIUPGT,44,ne,,ne,,
+ZIUPGT,45,ne,,ne,,
+ZIUPGT,46,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIUPGT,47,ne,,ne,,
+ZIUPGT,48,ne,,ne,gospodarstvo,gospodarstvo
+ZIUPGT,49,ne,,ne,,
+ZIUPGT,50,ne,,ne,,
+ZIUPGT,51,ne,,ne,,
+ZUOPPKP21,1,ne,,ne,,
+ZUOPPKP21,2,ne,,ne,,
+ZUOPPKP21,3,ne,,ne,,
+ZUOPPKP21,4,ne,,ne,,
+ZUOPPKP21,5,ne,,ne,,
+ZUOPPKP21,6,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZUOPPKP21,7,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZUOPPKP21,8,ne,,ne,,
+ZUOPPKP21,9,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUOPPKP21,10,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUOPPKP21,11,ne,,ne,,
+ZUOPPKP21,12,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUOPPKP21,13,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUOPPKP21,14,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUOPPKP21,15,ne,,ne,,
+ZUOPPKP21,16,ne,,ne,,
+ZUOPPKP21,17,ne,,ne,,
+ZUOPPKP21,18,ne,,ne,,
+ZUOPPKP21,19,ne,,ne,,
+ZUOPPKP21,20,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUOPPKP21,21,ne,,ne,,
+ZIPRS2223,1,ne,,ne,lokalna_samouprava,lokalna_samouprava
+ZIPRS2223,2,ne,,ne,javne_finance,javne_finance
+ZIPRS2223,3,ne,,ne,javne_finance,javne_finance
+ZIPRS2223,4,ne,,ne,,
+ZIPRS2223,5,ne,,ne,javne_finance,javne_finance
+ZIPRS2223,6,ne,,ne,,
+ZIPRS2223,7,ne,,ne,,
+ZIPRS2223,8,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS2223,9,ne,,ne,,
+ZIPRS2223,10,ne,,ne,,
+ZIPRS2223,11,ne,,ne,javne_finance,javne_finance
+ZIPRS2223,12,ne,,ne,gospodarstvo javne_finance pravosodje_uprava_varnost,gospodarstvo javne_finance pravosodje_uprava_varnost
+ZIPRS2223,13,ne,,ne,,
+ZIPRS2223,14,ne,,ne,,
+ZIPRS2223,15,ne,,ne,,
+ZIPRS2223,16,ne,,ne,,
+ZIPRS2223,17,ne,,ne,,
+ZIPRS2223,18,ne,,ne,,
+ZIPRS2223,19,ne,,ne,,
+ZIPRS2223,20,ne,,ne,,
+ZIPRS2223,21,ne,,ne,davki delo energija_promet javne_finance okolje_prostor_kmetijstvo pravosodje_uprava_varnost zdravstvo,davki delo energija_promet javne_finance okolje_prostor_kmetijstvo pravosodje_uprava_varnost zdravstvo
+ZIPRS2223,22,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS2223,23,ne,,ne,,
+ZIPRS2223,24,ne,,ne,,
+ZIPRS2223,25,ne,,ne,,
+ZIPRS2223,26,ne,,ne,,
+ZIPRS2223,27,ne,,ne,,
+ZIPRS2223,28,ne,,ne,javne_finance,javne_finance
+ZIPRS2223,29,ne,,ne,,
+ZIPRS2223,30,ne,,ne,pravosodje_uprava_varnost zdravstvo,pravosodje_uprava_varnost zdravstvo
+ZIPRS2223,31,ne,,ne,,
+ZIPRS2223,32,ne,,ne,okolje_prostor_kmetijstvo pravosodje_uprava_varnost,okolje_prostor_kmetijstvo pravosodje_uprava_varnost
+ZIPRS2223,33,ne,,ne,davki javne_finance pravosodje_uprava_varnost,davki javne_finance pravosodje_uprava_varnost
+ZIPRS2223,34,ne,,ne,,
+ZIPRS2223,35,ne,,ne,,
+ZIPRS2223,36,ne,,ne,,
+ZIPRS2223,37,ne,,ne,,
+ZIPRS2223,38,ne,,ne,,
+ZIPRS2223,39,ne,,ne,,
+ZIPRS2223,40,ne,,ne,,
+ZIPRS2223,41,ne,,ne,,
+ZIPRS2223,42,ne,,ne,,
+ZIPRS2223,43,ne,,ne,gospodarstvo javne_finance okolje_prostor_kmetijstvo zdravstvo,gospodarstvo javne_finance okolje_prostor_kmetijstvo zdravstvo
+ZIPRS2223,44,ne,,ne,,
+ZIPRS2223,45,ne,,ne,javne_finance,javne_finance
+ZIPRS2223,46,ne,,ne,,
+ZIPRS2223,47,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS2223,48,ne,,ne,javne_finance,javne_finance
+ZIPRS2223,49,ne,,ne,energija_promet gospodarstvo okolje_prostor_kmetijstvo,energija_promet gospodarstvo okolje_prostor_kmetijstvo
+ZIPRS2223,50,ne,,ne,,
+ZIPRS2223,51,ne,,ne,javne_finance,javne_finance
+ZIPRS2223,52,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIPRS2223,53,ne,,ne,,
+ZIPRS2223,54,ne,,ne,gospodarstvo,gospodarstvo
+ZIPRS2223,55,ne,,ne,,
+ZIPRS2223,56,ne,,ne,,
+ZIPRS2223,57,ne,,ne,gospodarstvo,gospodarstvo
+ZIPRS2223,58,ne,,ne,lokalna_samouprava,lokalna_samouprava
+ZIPRS2223,59,ne,,ne,lokalna_samouprava,lokalna_samouprava
+ZIPRS2223,60,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIPRS2223,61,ne,,ne,javne_finance,javne_finance
+ZIPRS2223,62,ne,,ne,,
+ZIPRS2223,63,ne,,ne,,
+ZIPRS2223,64,ne,,ne,,
+ZIPRS2223,65,ne,,ne,javne_finance javni_sektor zdravstvo,javne_finance javni_sektor zdravstvo
+ZIPRS2223,66,ne,,ne,,
+ZIPRS2223,67,ne,,ne,,
+ZIPRS2223,68,ne,,ne,javne_finance,javne_finance
+ZIPRS2223,69,ne,,ne,gospodarstvo,gospodarstvo
+ZIPRS2223,70,ne,,ne,javne_finance,javne_finance
+ZIPRS2223,71,ne,,ne,energija_promet gospodarstvo javne_finance,energija_promet gospodarstvo javne_finance
+ZIPRS2223,72,ne,,ne,javne_finance,javne_finance
+ZIPRS2223,73,ne,,ne,,
+ZIPRS2223,74,ne,,ne,,
+ZIPRS2223,75,ne,,ne,javne_finance,javne_finance
+ZIPRS2223,76,ne,,ne,javne_finance,javne_finance
+ZIPRS2223,77,ne,,ne,,
+ZIPRS2223,78,ne,,ne,javne_finance,javne_finance
+ZIPRS2223,79,ne,,ne,,
+ZIPRS2223,80,ne,,ne,,
+ZIPRS2223,81,ne,,ne,,
+ZIPRS2223,82,ne,,ne,,
+ZIPRS2223,83,da,interventni_zakoni,ne,,
+ZIPRS2223,84,ne,,da,,
+ZIPRS2223,85,ne,,ne,,
+ZDUPŠOP,1,ne,,ne,davki delo javni_sektor okolje_prostor_kmetijstvo pravosodje_uprava_varnost socialno_varstvo zdravstvo,davki delo javni_sektor okolje_prostor_kmetijstvo pravosodje_uprava_varnost socialno_varstvo zdravstvo
+ZDUPŠOP,2,da,neopredeljeno,ne,,
+ZDUPŠOP,3,da,interventni_zakoni,ne,,
+ZDUPŠOP,4,da,interventni_zakoni,ne,,
+ZDUPŠOP,5,da,interventni_zakoni,ne,,
+ZDUPŠOP,6,da,interventni_zakoni,ne,,
+ZDUPŠOP,7,da,interventni_zakoni,ne,,
+ZDUPŠOP,8,da,interventni_zakoni,ne,,
+ZDUPŠOP,9,da,interventni_zakoni,ne,,
+ZDUPŠOP,10,da,interventni_zakoni,ne,,
+ZDUPŠOP,11,da,interventni_zakoni,ne,,zdravstvo
+ZDUPŠOP,12,da,interventni_zakoni,ne,,
+ZDUPŠOP,13,da,interventni_zakoni,ne,,
+ZDUPŠOP,14,da,interventni_zakoni,ne,,
+ZDUPŠOP,15,da,interventni_zakoni,ne,,
+ZDUPŠOP,16,da,interventni_zakoni,ne,,
+ZDUPŠOP,17,da,interventni_zakoni,ne,,
+ZDUPŠOP,18,da,socialno_varstvo,ne,socialno_varstvo,socialno_varstvo
+ZDUPŠOP,19,da,interventni_zakoni,ne,,
+ZDUPŠOP,20,da,interventni_zakoni,ne,,
+ZDUPŠOP,21,da,interventni_zakoni,ne,,
+ZDUPŠOP,22,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZDUPŠOP,23,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZDUPŠOP,24,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZDUPŠOP,25,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZDUPŠOP,26,da,interventni_zakoni,ne,,
+ZDUPŠOP,27,da,interventni_zakoni,ne,,
+ZDUPŠOP,28,da,interventni_zakoni,ne,,
+ZDUPŠOP,29,da,interventni_zakoni,ne,,
+ZDUPŠOP,30,da,interventni_zakoni,ne,,
+ZDUPŠOP,31,da,neopredeljeno,ne,,
+ZDUPŠOP,32,ne,,ne,davki,davki
+ZDUPŠOP,33,ne,,ne,delo,delo
+ZDUPŠOP,34,ne,,ne,delo,delo
+ZDUPŠOP,35,ne,,ne,delo,delo
+ZDUPŠOP,36,ne,,ne,zdravstvo,zdravstvo
+ZDUPŠOP,37,ne,,ne,zdravstvo,zdravstvo
+ZDUPŠOP,38,ne,,ne,gospodarstvo zdravstvo,gospodarstvo zdravstvo
+ZDUPŠOP,39,ne,,ne,,
+ZDUPŠOP,40,ne,,ne,,
+ZDUPŠOP,41,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZDUPŠOP,42,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZDUPŠOP,43,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZDUPŠOP,44,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZDUPŠOP,45,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZDUPŠOP,46,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZDUPŠOP,47,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZDUPŠOP,48,ne,,ne,javni_sektor,javni_sektor
+ZDUPŠOP,49,ne,,ne,javni_sektor,javni_sektor
+ZDUPŠOP,50,ne,,ne,zdravstvo,zdravstvo
+ZDUPŠOP,51,ne,,ne,,
+ZDUPŠOP,52,ne,,ne,,
+ZDUPŠOP,53,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZDUPŠOP,54,ne,,ne,socialno_varstvo,socialno_varstvo
+ZDUPŠOP,55,ne,,ne,davki,davki
+ZDUPŠOP,56,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZDUPŠOP,57,ne,,ne,,
+ZDUPŠOP,58,ne,,ne,,
+ZDUPŠOP,59,ne,,ne,,
+ZDUPŠOP,60,ne,,ne,,
+ZDUPŠOP,61,ne,,ne,,
+ZDUPŠOP,62,ne,,ne,davki pravosodje_uprava_varnost,davki pravosodje_uprava_varnost
+ZDUPŠOP,63,ne,,ne,,
+ZDUPŠOP,64,ne,,ne,davki okolje_prostor_kmetijstvo,davki okolje_prostor_kmetijstvo
+ZDUPŠOP,65,ne,,ne,javne_finance,javne_finance
+ZDUPŠOP,66,ne,,ne,socialno_varstvo,socialno_varstvo
+ZDUPŠOP,67,ne,,ne,davki,davki
+ZDUPŠOP,68,ne,,ne,davki okolje_prostor_kmetijstvo,davki okolje_prostor_kmetijstvo
+ZDUPŠOP,69,ne,,ne,delo socialno_varstvo,delo socialno_varstvo
+ZDUPŠOP,70,ne,,ne,,
+ZDUPŠOP,71,ne,,ne,,
+ZDUPŠOP,72,ne,,ne,okolje_prostor_kmetijstvo zdravstvo,okolje_prostor_kmetijstvo zdravstvo
+ZDUPŠOP,73,ne,,ne,,
+ZDUPŠOP,74,ne,,ne,,
+ZDUPŠOP,75,ne,,ne,,
+ZDUPŠOP,76,ne,,ne,zdravstvo,zdravstvo
+ZDUPŠOP,77,ne,,ne,,
+ZDUPŠOP,78,ne,,ne,,
+ZDUPŠOP,79,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZDUPŠOP,80,ne,,ne,javni_sektor zdravstvo,javni_sektor zdravstvo
+ZDUPŠOP,81,ne,,ne,zdravstvo,zdravstvo
+ZDUPŠOP,82,ne,,ne,,
+ZDUPŠOP,83,ne,,ne,,
+ZDUPŠOP,84,ne,,ne,zdravstvo,zdravstvo
+ZDUPŠOP,85,ne,,ne,,
+ZUOPDCE,1,ne,,ne,,
+ZUOPDCE,2,ne,,ne,,
+ZUOPDCE,3,ne,,ne,,
+ZUOPDCE,4,ne,,ne,,
+ZUOPDCE,5,ne,,ne,davki gospodarstvo,davki gospodarstvo
+ZUOPDCE,6,ne,,ne,davki gospodarstvo,davki gospodarstvo
+ZUOPDCE,7,ne,,ne,davki,davki
+ZUOPDCE,8,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUOPDCE,9,ne,,ne,,
+ZUOPDCE,10,ne,,ne,,
+ZUOPDCE,11,ne,,ne,gospodarstvo,gospodarstvo
+ZUOPDCE,12,ne,,ne,davki,davki
+ZUOPDCE,13,ne,,ne,davki,davki
+ZUOPDCE,14,ne,,ne,davki,davki
+ZUOPDCE,15,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZUOPDCE,16,ne,,ne,,
+ZUOPDCE,17,ne,,ne,,
+ZUOPDCE,18,da,davki,ne,davki,davki
+ZUOPDCE,19,ne,,ne,,
+ZIUPTD1,1,ne,,ne,delo,delo
+ZIUPTD1,2,ne,,ne,delo,delo
+ZIUPTD1,3,ne,,ne,,
+ZIUPTD1,4,ne,,ne,,
+ZUOPVCE,1,ne,,ne,energija_promet,energija_promet
+ZUOPVCE,2,ne,,ne,davki gospodarstvo pravosodje_uprava_varnost socialno_varstvo,davki gospodarstvo pravosodje_uprava_varnost socialno_varstvo
+ZUOPVCE,3,ne,,ne,energija_promet,energija_promet
+ZUOPVCE,4,ne,,ne,energija_promet,energija_promet
+ZUOPVCE,5,ne,,ne,,
+ZUOPVCE,6,ne,,ne,,
+ZNUZSZS,1,ne,,ne,zdravstvo,zdravstvo
+ZNUZSZS,2,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZNUZSZS,3,da,zdravstvo,ne,zdravstvo,pravosodje_uprava_varnost zdravstvo
+ZNUZSZS,4,da,zdravstvo,ne,zdravstvo,pravosodje_uprava_varnost zdravstvo
+ZNUZSZS,5,da,zdravstvo,ne,zdravstvo,gospodarstvo zdravstvo
+ZNUZSZS,6,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZNUZSZS,7,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZNUZSZS,8,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZNUZSZS,9,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZNUZSZS,10,da,zdravstvo,ne,zdravstvo,javni_sektor pravosodje_uprava_varnost zdravstvo
+ZNUZSZS,11,da,zdravstvo,ne,zdravstvo,okolje_prostor_kmetijstvo zdravstvo
+ZNUZSZS,12,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZNUZSZS,13,ne,,ne,zdravstvo,zdravstvo
+ZNUZSZS,14,ne,,ne,zdravstvo,zdravstvo
+ZNUZSZS,15,ne,,ne,zdravstvo,zdravstvo
+ZNUZSZS,16,ne,,ne,javni_sektor,javni_sektor
+ZNUZSZS,17,ne,,ne,zdravstvo,zdravstvo
+ZNUZSZS,18,ne,,ne,javne_finance zdravstvo,javne_finance zdravstvo
+ZNUZSZS,19,ne,,ne,,
+ZNUZSZS,20,ne,,ne,,
+ZNUZSZS,21,ne,,ne,zdravstvo,zdravstvo
+ZNUZSZS,22,ne,,ne,zdravstvo,zdravstvo
+ZNUZSZS,23,ne,,da,gospodarstvo zdravstvo,gospodarstvo zdravstvo
+ZNUZSZS,24,ne,,ne,zdravstvo,zdravstvo
+ZNUZSZS,25,ne,,ne,,
+ZNUDDVE,1,ne,,ne,davki,davki
+ZNUDDVE,2,ne,,ne,davki gospodarstvo,davki gospodarstvo
+ZNUDDVE,3,ne,,ne,gospodarstvo,gospodarstvo
+ZNUDDVE,4,ne,,ne,,
+ZZUOPD,1,ne,,ne,socialno_varstvo,socialno_varstvo
+ZZUOPD,2,ne,,ne,socialno_varstvo,socialno_varstvo
+ZZUOPD,3,ne,,ne,delo socialno_varstvo,delo socialno_varstvo
+ZZUOPD,4,ne,,ne,davki gospodarstvo pravosodje_uprava_varnost socialno_varstvo,davki gospodarstvo pravosodje_uprava_varnost socialno_varstvo
+ZZUOPD,5,ne,,ne,socialno_varstvo,socialno_varstvo
+ZZUOPD,6,ne,,ne,socialno_varstvo socialno_zavarovanje,socialno_varstvo socialno_zavarovanje
+ZZUOPD,7,ne,,ne,socialno_varstvo,socialno_varstvo
+ZZUOPD,8,ne,,ne,,
+ZUOKPOE,1,ne,,ne,,
+ZUOKPOE,2,ne,,ne,,
+ZUOKPOE,3,ne,,ne,,
+ZUOKPOE,4,ne,,ne,energija_promet okolje_prostor_kmetijstvo,energija_promet okolje_prostor_kmetijstvo
+ZUOKPOE,5,ne,,ne,,
+ZUOKPOE,6,ne,,ne,,
+ZUOKPOE,7,ne,,ne,,
+ZUOKPOE,8,ne,,ne,,
+ZUOKPOE,9,ne,,ne,,
+ZUOKPOE,10,ne,,ne,energija_promet,energija_promet
+ZUOKPOE,11,ne,,ne,,
+ZUOKPOE,12,da,energija_promet,ne,energija_promet,energija_promet
+ZUOKPOE,13,ne,,ne,energija_promet,energija_promet
+ZUOKPOE,14,ne,,ne,,
+ZUOKPOE,15,ne,,ne,,
+ZUOKPOE,16,ne,,ne,energija_promet,energija_promet
+ZUOKPOE,17,ne,,ne,energija_promet,energija_promet
+ZUOKPOE,18,ne,,ne,,
+ZUOKPOE,19,ne,,ne,,
+ZUOKPOE,20,ne,,ne,energija_promet okolje_prostor_kmetijstvo,energija_promet okolje_prostor_kmetijstvo
+ZUOKPOE,21,ne,,ne,energija_promet gospodarstvo,energija_promet gospodarstvo
+ZUOKPOE,22,ne,,ne,,
+ZUOKPOE,23,ne,,ne,energija_promet,energija_promet
+ZUOKPOE,24,ne,,ne,,
+ZUOKPOE,25,ne,,ne,,
+ZUOKPOE,26,ne,,ne,,
+ZUOKPOE,27,ne,,ne,,
+ZUOKPOE,28,ne,,ne,,
+ZUOKPOE,29,ne,,ne,energija_promet,energija_promet
+ZUOKPOE,30,ne,,ne,,
+ZUOKPOE,31,ne,,ne,,
+ZUOKPOE,32,ne,,ne,,
+ZUOKPOE,33,ne,,ne,,
+ZZUODOD,1,ne,,ne,,
+ZZUODOD,2,ne,,da,socialno_varstvo,socialno_varstvo
+ZZUODOD,3,ne,,ne,davki pravosodje_uprava_varnost socialno_varstvo zdravstvo,davki pravosodje_uprava_varnost socialno_varstvo zdravstvo
+ZZUODOD,4,ne,,ne,,
+ZIUVI,1,ne,,ne,,
+ZIUVI,2,ne,,ne,,
+ZIUVI,3,ne,,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZIUVI,4,ne,,ne,,
+ZIUVI,5,ne,,ne,,
+ZIUVI,6,ne,,ne,,
+ZIPRS2324,1,ne,,ne,lokalna_samouprava,lokalna_samouprava
+ZIPRS2324,2,ne,,ne,javne_finance,javne_finance
+ZIPRS2324,3,ne,,ne,javne_finance,javne_finance
+ZIPRS2324,4,ne,,ne,,
+ZIPRS2324,5,ne,,ne,javne_finance,javne_finance
+ZIPRS2324,6,ne,,ne,,
+ZIPRS2324,7,ne,,ne,,
+ZIPRS2324,8,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS2324,9,ne,,ne,,
+ZIPRS2324,10,ne,,ne,,
+ZIPRS2324,11,ne,,ne,javne_finance,javne_finance
+ZIPRS2324,12,ne,,ne,gospodarstvo javne_finance pravosodje_uprava_varnost,gospodarstvo javne_finance pravosodje_uprava_varnost
+ZIPRS2324,13,ne,,ne,,
+ZIPRS2324,14,ne,,ne,,
+ZIPRS2324,15,ne,,ne,,
+ZIPRS2324,16,ne,,ne,,
+ZIPRS2324,17,ne,,ne,,
+ZIPRS2324,18,ne,,ne,,
+ZIPRS2324,19,ne,,ne,,
+ZIPRS2324,20,ne,,ne,,
+ZIPRS2324,21,ne,,ne,davki delo energija_promet javne_finance okolje_prostor_kmetijstvo pravosodje_uprava_varnost zdravstvo,davki delo energija_promet javne_finance okolje_prostor_kmetijstvo pravosodje_uprava_varnost zdravstvo
+ZIPRS2324,22,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS2324,23,ne,,ne,,
+ZIPRS2324,24,ne,,ne,,
+ZIPRS2324,25,ne,,ne,,
+ZIPRS2324,26,ne,,ne,,
+ZIPRS2324,27,ne,,ne,,
+ZIPRS2324,28,ne,,ne,javne_finance,javne_finance
+ZIPRS2324,29,ne,,ne,,
+ZIPRS2324,30,ne,,ne,pravosodje_uprava_varnost zdravstvo,pravosodje_uprava_varnost zdravstvo
+ZIPRS2324,31,ne,,ne,,
+ZIPRS2324,32,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIPRS2324,33,ne,,ne,davki javne_finance pravosodje_uprava_varnost,davki javne_finance pravosodje_uprava_varnost
+ZIPRS2324,34,ne,,ne,,
+ZIPRS2324,35,ne,,ne,,
+ZIPRS2324,36,ne,,ne,,
+ZIPRS2324,37,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZIPRS2324,38,ne,,ne,,
+ZIPRS2324,39,ne,,ne,,
+ZIPRS2324,40,ne,,ne,,
+ZIPRS2324,41,ne,,ne,,
+ZIPRS2324,42,ne,,ne,,
+ZIPRS2324,43,ne,,ne,,
+ZIPRS2324,44,ne,,ne,,
+ZIPRS2324,45,ne,,ne,gospodarstvo javne_finance okolje_prostor_kmetijstvo zdravstvo,gospodarstvo javne_finance okolje_prostor_kmetijstvo zdravstvo
+ZIPRS2324,46,ne,,ne,,
+ZIPRS2324,47,ne,,ne,javne_finance,javne_finance
+ZIPRS2324,48,ne,,ne,,
+ZIPRS2324,49,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS2324,50,ne,,ne,javne_finance,javne_finance
+ZIPRS2324,51,ne,,ne,javne_finance,javne_finance
+ZIPRS2324,52,ne,,ne,,
+ZIPRS2324,53,ne,,ne,gospodarstvo,gospodarstvo
+ZIPRS2324,54,ne,,ne,,
+ZIPRS2324,55,ne,,ne,,
+ZIPRS2324,56,ne,,ne,gospodarstvo,gospodarstvo
+ZIPRS2324,57,ne,,ne,lokalna_samouprava,lokalna_samouprava
+ZIPRS2324,58,ne,,ne,lokalna_samouprava,lokalna_samouprava
+ZIPRS2324,59,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIPRS2324,60,ne,,ne,javne_finance,javne_finance
+ZIPRS2324,61,ne,,ne,,
+ZIPRS2324,62,ne,,ne,,
+ZIPRS2324,63,ne,,ne,,
+ZIPRS2324,64,ne,,ne,javne_finance javni_sektor zdravstvo,javne_finance javni_sektor zdravstvo
+ZIPRS2324,65,ne,,ne,,
+ZIPRS2324,66,ne,,ne,,
+ZIPRS2324,67,ne,,ne,javne_finance,javne_finance
+ZIPRS2324,68,ne,,ne,gospodarstvo,gospodarstvo
+ZIPRS2324,69,ne,,ne,javne_finance,javne_finance
+ZIPRS2324,70,ne,,ne,energija_promet gospodarstvo javne_finance,energija_promet gospodarstvo javne_finance
+ZIPRS2324,71,ne,,ne,,
+ZIPRS2324,72,ne,,ne,,
+ZIPRS2324,73,ne,,ne,,
+ZIPRS2324,74,ne,,ne,javne_finance,javne_finance
+ZIPRS2324,75,ne,,ne,javne_finance,javne_finance
+ZIPRS2324,76,ne,,ne,socialno_varstvo socialno_zavarovanje,socialno_varstvo socialno_zavarovanje
+ZIPRS2324,77,ne,,ne,javne_finance,javne_finance
+ZIPRS2324,78,ne,,ne,javne_finance,javne_finance
+ZIPRS2324,79,ne,,ne,,
+ZIPRS2324,80,ne,,ne,,
+ZIPRS2324,81,ne,,ne,,
+ZIPRS2324,82,ne,,ne,,
+ZIPRS2324,83,ne,,da,,
+ZIPRS2324,84,ne,,ne,,
+ZNUNBZ,1,ne,,ne,delo gospodarstvo zdravstvo,delo gospodarstvo zdravstvo
+ZNUNBZ,2,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZNUNBZ,3,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZNUNBZ,4,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZNUNBZ,5,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZNUNBZ,6,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZNUNBZ,7,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZNUNBZ,8,da,interventni_zakoni,ne,,
+ZNUNBZ,9,da,interventni_zakoni,ne,,
+ZNUNBZ,10,da,interventni_zakoni,ne,,zdravstvo
+ZNUNBZ,11,da,interventni_zakoni,ne,,zdravstvo
+ZNUNBZ,12,da,interventni_zakoni,ne,,zdravstvo
+ZNUNBZ,13,da,interventni_zakoni,ne,,
+ZNUNBZ,14,da,interventni_zakoni,ne,,zdravstvo
+ZNUNBZ,15,da,interventni_zakoni,ne,,
+ZNUNBZ,16,da,interventni_zakoni,ne,delo,delo
+ZNUNBZ,17,ne,,ne,delo zdravstvo,delo zdravstvo
+ZNUNBZ,18,ne,,ne,delo zdravstvo,delo zdravstvo
+ZNUNBZ,19,ne,,ne,zdravstvo,zdravstvo
+ZNUNBZ,20,ne,,ne,zdravstvo,zdravstvo
+ZNUNBZ,21,ne,,ne,zdravstvo,zdravstvo
+ZNUNBZ,22,ne,,ne,zdravstvo,zdravstvo
+ZNUNBZ,23,ne,,ne,gospodarstvo zdravstvo,gospodarstvo zdravstvo
+ZNUNBZ,24,ne,,ne,gospodarstvo,gospodarstvo
+ZNUNBZ,25,ne,,ne,gospodarstvo,gospodarstvo
+ZNUNBZ,26,ne,,ne,zdravstvo,zdravstvo
+ZNUNBZ,27,ne,,ne,,
+ZNUNBZ,28,ne,,ne,,
+ZNUNBZ,29,ne,,ne,zdravstvo,zdravstvo
+ZNUNBZ,30,ne,,ne,zdravstvo,zdravstvo
+ZNUNBZ,31,ne,,ne,,
+ZNUNBZ,32,ne,,ne,,
+ZNUNBZ,33,ne,,ne,delo javni_sektor,delo javni_sektor
+ZNUNBZ,34,ne,,ne,delo,delo
+ZNUNBZ,35,ne,,ne,socialno_varstvo zdravstvo,socialno_varstvo zdravstvo
+ZNUNBZ,36,ne,,ne,javni_sektor socialno_varstvo,javni_sektor socialno_varstvo
+ZNUNBZ,37,ne,,ne,zdravstvo,zdravstvo
+ZNUNBZ,38,ne,,ne,,
+ZNUNBZ,39,ne,,ne,davki,davki
+ZNUNBZ,40,ne,,ne,delo zdravstvo,delo zdravstvo
+ZNUNBZ,41,ne,,ne,zdravstvo,zdravstvo
+ZNUNBZ,42,ne,,ne,,
+ZNUNBZ,43,ne,,da,zdravstvo,zdravstvo
+ZNUNBZ,44,ne,,ne,,
+ZNUNBZ,45,ne,,ne,,
+ZNUPPU,1,ne,,ne,,
+ZNUPPU,2,ne,,ne,socialno_varstvo,socialno_varstvo
+ZNUPPU,3,ne,,ne,socialno_varstvo,socialno_varstvo
+ZNUPPU,4,ne,,ne,,
+ZUVPNB,1,ne,,ne,,
+ZUVPNB,2,ne,,ne,zdravstvo,zdravstvo
+ZUVPNB,3,ne,,ne,,
+ZUVPNB,4,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUVPNB,5,ne,,ne,davki,davki
+ZUVPNB,6,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUVPNB,7,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUVPNB,8,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUVPNB,9,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUVPNB,10,ne,,ne,davki,davki
+ZUVPNB,11,ne,,ne,,
+ZUVPNB,12,ne,,ne,,
+ZUVPNB,13,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUVPNB,14,ne,,ne,,
+ZUVPNB,15,ne,,ne,,
+ZUVPNB,16,ne,,ne,,
+ZUVPNB,17,ne,,ne,,
+ZUVPNB,18,ne,,ne,,
+ZUVPNB,19,ne,,ne,,
+ZUVPNB,20,ne,,ne,,
+ZUVPNB,21,ne,,ne,davki socialno_varstvo,davki socialno_varstvo
+ZUVPNB,22,ne,,ne,,
+ZUVPNB,23,ne,,ne,,
+ZUVPNB,24,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUVPNB,25,ne,,ne,,
+ZUVPNB,26,ne,,ne,,
+ZUVPNB,27,ne,,ne,,
+ZUVPNB,28,ne,,ne,,
+ZIUPRPK,1,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUPRPK,2,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUPRPK,3,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUPRPK,4,ne,,ne,,
+ZNUZNNZ,1,ne,,ne,,
+ZNUZNNZ,2,ne,,ne,zdravstvo,zdravstvo
+ZNUZNNZ,3,ne,,ne,zdravstvo,zdravstvo
+ZNUZNNZ,4,ne,,ne,zdravstvo,zdravstvo
+ZNUZNNZ,5,ne,,ne,,
+ZIUOPZP,1,ne,,ne,davki delo energija_promet gospodarstvo izobrazevanje_kultura javne_finance lokalna_samouprava okolje_prostor_kmetijstvo pravosodje_uprava_varnost socialno_varstvo,davki delo energija_promet gospodarstvo izobrazevanje_kultura javne_finance lokalna_samouprava okolje_prostor_kmetijstvo pravosodje_uprava_varnost socialno_varstvo
+ZIUOPZP,2,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPZP,3,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPZP,4,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPZP,5,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPZP,6,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPZP,7,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPZP,8,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPZP,9,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,izobrazevanje_kultura okolje_prostor_kmetijstvo
+ZIUOPZP,10,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPZP,11,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPZP,12,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPZP,13,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,gospodarstvo okolje_prostor_kmetijstvo
+ZIUOPZP,14,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,gospodarstvo okolje_prostor_kmetijstvo pravosodje_uprava_varnost
+ZIUOPZP,15,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,javne_finance okolje_prostor_kmetijstvo
+ZIUOPZP,16,da,okolje_prostor_kmetijstvo,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPZP,17,ne,,ne,lokalna_samouprava okolje_prostor_kmetijstvo,lokalna_samouprava okolje_prostor_kmetijstvo
+ZIUOPZP,18,ne,,ne,javne_finance lokalna_samouprava,javne_finance lokalna_samouprava
+ZIUOPZP,19,ne,,ne,davki okolje_prostor_kmetijstvo,davki okolje_prostor_kmetijstvo
+ZIUOPZP,20,ne,,ne,davki,davki
+ZIUOPZP,21,ne,,ne,davki,davki
+ZIUOPZP,22,ne,,ne,,
+ZIUOPZP,23,ne,,ne,javne_finance,javne_finance
+ZIUOPZP,24,ne,,ne,javne_finance,javne_finance
+ZIUOPZP,25,ne,,ne,gospodarstvo,gospodarstvo
+ZIUOPZP,26,ne,,ne,gospodarstvo okolje_prostor_kmetijstvo,gospodarstvo okolje_prostor_kmetijstvo
+ZIUOPZP,27,ne,,ne,gospodarstvo,gospodarstvo
+ZIUOPZP,28,ne,,ne,gospodarstvo,gospodarstvo
+ZIUOPZP,29,ne,,ne,gospodarstvo,gospodarstvo
+ZIUOPZP,30,ne,,ne,gospodarstvo okolje_prostor_kmetijstvo pravosodje_uprava_varnost,gospodarstvo okolje_prostor_kmetijstvo pravosodje_uprava_varnost
+ZIUOPZP,31,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIUOPZP,32,ne,,ne,delo,delo
+ZIUOPZP,33,ne,,ne,delo socialno_zavarovanje,delo socialno_zavarovanje
+ZIUOPZP,34,ne,,ne,delo izobrazevanje_kultura socialno_varstvo,delo izobrazevanje_kultura socialno_varstvo
+ZIUOPZP,35,ne,,ne,izobrazevanje_kultura socialno_varstvo,izobrazevanje_kultura socialno_varstvo
+ZIUOPZP,36,ne,,ne,izobrazevanje_kultura socialno_varstvo,izobrazevanje_kultura socialno_varstvo
+ZIUOPZP,37,ne,,ne,socialno_varstvo,socialno_varstvo
+ZIUOPZP,38,ne,,ne,socialno_varstvo,socialno_varstvo
+ZIUOPZP,39,ne,,ne,gospodarstvo okolje_prostor_kmetijstvo,gospodarstvo okolje_prostor_kmetijstvo
+ZIUOPZP,40,ne,,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZIUOPZP,41,ne,,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZIUOPZP,42,ne,,ne,,
+ZIUOPZP,43,ne,,ne,,
+ZIUOPZP,44,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIUOPZP,45,ne,,ne,energija_promet,energija_promet
+ZIUOPZP,46,ne,,ne,energija_promet,energija_promet
+ZIUOPZP,47,ne,,ne,energija_promet,energija_promet
+ZIUOPZP,48,ne,,ne,energija_promet,energija_promet
+ZIUOPZP,49,ne,,ne,,
+ZIUOPZP,50,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPZP,51,ne,,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZIUOPZP,52,ne,,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZIUOPZP,53,ne,,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZIUOPZP,54,ne,,ne,,
+ZIUOPZP,55,ne,,ne,,
+ZIUOPZP,56,ne,,ne,socialno_varstvo,socialno_varstvo
+ZIUOPZP,57,ne,,ne,delo,delo
+ZIUOPZP,58,ne,,ne,delo,delo
+ZIUOPZP,59,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPZP,60,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPZP,61,ne,,ne,davki okolje_prostor_kmetijstvo,davki okolje_prostor_kmetijstvo
+ZIUOPZP,62,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPZP,63,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPZP,64,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPZP,65,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPZP,66,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPZP,67,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPZP,68,ne,,ne,,
+ZIUOPZP,69,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIUOPZP,70,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPZP,71,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPZP,72,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPZP,73,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPZP,74,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPZP,75,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPZP,76,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPZP,77,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPZP,78,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPZP,79,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPZP,80,ne,,ne,,
+ZIUOPZP,81,ne,,ne,,
+ZIUOPZP,82,ne,,ne,socialno_varstvo,socialno_varstvo
+ZIUOPZP,83,ne,,ne,socialno_varstvo,socialno_varstvo
+ZIUOPZP,84,ne,,ne,,
+ZIUOPZP,85,ne,,ne,,
+ZIUOPZP,86,ne,,ne,,
+ZIUOPZP,87,ne,,ne,izobrazevanje_kultura socialno_zavarovanje,izobrazevanje_kultura socialno_zavarovanje
+ZIUOPZP,88,ne,,ne,pravosodje_uprava_varnost socialno_zavarovanje,pravosodje_uprava_varnost socialno_zavarovanje
+ZIUOPZP,89,ne,,ne,delo pravosodje_uprava_varnost,delo pravosodje_uprava_varnost
+ZIUOPZP,90,ne,,ne,,
+ZIUOPZP,91,ne,,ne,delo,delo
+ZIUOPZP,92,ne,,ne,delo,delo
+ZIUOPZP,93,ne,,ne,,
+ZIUOPZP,94,ne,,ne,delo,delo
+ZIUOPZP,95,ne,,ne,davki delo,davki delo
+ZIUOPZP,96,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIUOPZP,97,ne,,ne,,
+ZIUOPZP,98,ne,,ne,gospodarstvo,gospodarstvo
+ZIUOPZP,99,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIUOPZP,100,ne,,ne,,
+ZIUOPZP,101,ne,,ne,davki delo,davki delo
+ZIUOPZP,102,ne,,ne,davki,davki
+ZIUOPZP,103,ne,,ne,delo,delo
+ZIUOPZP,104,ne,,ne,gospodarstvo,gospodarstvo
+ZIUOPZP,105,ne,,ne,energija_promet,energija_promet
+ZIUOPZP,106,ne,,ne,,
+ZIUOPZP,107,ne,,ne,energija_promet okolje_prostor_kmetijstvo,energija_promet okolje_prostor_kmetijstvo
+ZIUOPZP,108,ne,,ne,energija_promet okolje_prostor_kmetijstvo,energija_promet okolje_prostor_kmetijstvo
+ZIUOPZP,109,ne,,ne,,
+ZIUOPZP,110,ne,,ne,,
+ZIUOPZP,111,ne,,ne,,
+ZIUOPZP,112,ne,,ne,,
+ZIUOPZP,113,ne,,ne,energija_promet pravosodje_uprava_varnost,energija_promet pravosodje_uprava_varnost
+ZIUOPZP,114,ne,,ne,energija_promet,energija_promet
+ZIUOPZP,115,ne,,ne,energija_promet okolje_prostor_kmetijstvo,energija_promet okolje_prostor_kmetijstvo
+ZIUOPZP,116,ne,,ne,,
+ZIUOPZP,117,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPZP,118,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPZP,119,ne,,ne,,
+ZIUOPZP,120,ne,,ne,gospodarstvo,gospodarstvo
+ZIUOPZP,121,ne,,ne,davki,davki
+ZIUOPZP,122,ne,,ne,davki,davki
+ZIUOPZP,123,ne,,ne,,
+ZIUOPZP,124,ne,,ne,,
+ZIUOPZP,125,ne,,ne,gospodarstvo,gospodarstvo
+ZIUOPZP,126,ne,,ne,delo socialno_varstvo,delo socialno_varstvo
+ZIUOPZP,127,ne,,ne,,
+ZIUOPZP,128,ne,,ne,,
+ZIUOPZP,129,ne,,ne,,
+ZIUOPZP,130,ne,,ne,,
+ZIUOPZP,131,ne,,ne,javni_sektor,javni_sektor
+ZIUOPZP,132,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPZP,133,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPZP,134,ne,,ne,,
+ZIUOPZP,135,ne,,ne,davki gospodarstvo pravosodje_uprava_varnost,davki gospodarstvo pravosodje_uprava_varnost
+ZIUOPZP,136,ne,,ne,,
+ZIUOPZP,137,ne,,ne,,
+ZIUOPZP,138,ne,,ne,delo,delo
+ZIUOPZP,139,ne,,ne,delo,delo
+ZIUOPZP,140,ne,,ne,delo,delo
+ZIUOPZP,141,ne,,ne,,
+ZIUOPZP,142,ne,,ne,,
+ZIUOPZP,143,ne,,ne,delo,delo
+ZIUOPZP,144,ne,,ne,,
+ZIUOPZP,145,ne,,ne,,
+ZIUOPZP,146,ne,,ne,,
+ZIUOPZP,147,ne,,ne,gospodarstvo,gospodarstvo
+ZIUOPZP,148,ne,,ne,,
+ZIUOPZP,149,ne,,ne,,
+ZIUOPZP,150,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPZP,151,ne,,ne,,
+ZIUOPZP,152,ne,,ne,davki delo gospodarstvo okolje_prostor_kmetijstvo,davki delo gospodarstvo okolje_prostor_kmetijstvo
+ZIUOPZP,153,ne,,ne,,
+ZIUOPZP,154,ne,,ne,,
+ZIUOPZP,155,ne,,ne,,
+ZIUOPZP,156,ne,,ne,,
+ZIUOPZP,157,ne,,ne,,
+ZIUOPZP,158,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPZP,159,ne,,ne,,
+ZIUOPZP,160,ne,,ne,,
+ZIUOPZP,161,ne,,ne,delo,delo
+ZIUOPZP,162,ne,,ne,gospodarstvo,gospodarstvo
+ZIUOPZP,163,ne,,ne,,
+ZIUOPZP,164,ne,,ne,,
+ZIUOPZP,165,ne,,ne,,
+ZIUOPZP,166,ne,,ne,gospodarstvo,gospodarstvo
+ZIUOPZP,167,ne,,ne,gospodarstvo,gospodarstvo
+ZIUOPZP,168,ne,,ne,delo gospodarstvo,delo gospodarstvo
+ZIUOPZP,169,ne,,ne,okolje_prostor_kmetijstvo socialno_varstvo,okolje_prostor_kmetijstvo socialno_varstvo
+ZIUOPZP,170,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIUOPZP,171,ne,,ne,,
+ZIUOPZP,172,ne,,ne,,
+ZIUOPZP,173,ne,,ne,,
+ZIPRS2425,1,ne,,ne,lokalna_samouprava,lokalna_samouprava
+ZIPRS2425,2,ne,,ne,javne_finance,javne_finance
+ZIPRS2425,3,ne,,ne,javne_finance,javne_finance
+ZIPRS2425,4,ne,,ne,,
+ZIPRS2425,5,ne,,ne,javne_finance,javne_finance
+ZIPRS2425,6,ne,,ne,,
+ZIPRS2425,7,ne,,ne,,
+ZIPRS2425,8,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS2425,9,ne,,ne,,
+ZIPRS2425,10,ne,,ne,,
+ZIPRS2425,11,ne,,ne,javne_finance,javne_finance
+ZIPRS2425,12,ne,,ne,gospodarstvo javne_finance pravosodje_uprava_varnost,gospodarstvo javne_finance pravosodje_uprava_varnost
+ZIPRS2425,13,ne,,ne,,
+ZIPRS2425,14,ne,,ne,,
+ZIPRS2425,15,ne,,ne,,
+ZIPRS2425,16,ne,,ne,,
+ZIPRS2425,17,ne,,ne,,
+ZIPRS2425,18,ne,,ne,,
+ZIPRS2425,19,ne,,ne,,
+ZIPRS2425,20,ne,,ne,,
+ZIPRS2425,21,ne,,ne,davki delo energija_promet javne_finance okolje_prostor_kmetijstvo pravosodje_uprava_varnost zdravstvo,davki delo energija_promet javne_finance okolje_prostor_kmetijstvo pravosodje_uprava_varnost zdravstvo
+ZIPRS2425,22,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS2425,23,ne,,ne,,
+ZIPRS2425,24,ne,,ne,,
+ZIPRS2425,25,ne,,ne,,
+ZIPRS2425,26,ne,,ne,,
+ZIPRS2425,27,ne,,ne,,
+ZIPRS2425,28,ne,,ne,javne_finance,javne_finance
+ZIPRS2425,29,ne,,ne,,
+ZIPRS2425,30,ne,,ne,pravosodje_uprava_varnost zdravstvo,pravosodje_uprava_varnost zdravstvo
+ZIPRS2425,31,ne,,ne,,
+ZIPRS2425,32,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIPRS2425,33,ne,,ne,davki javne_finance pravosodje_uprava_varnost,davki javne_finance pravosodje_uprava_varnost
+ZIPRS2425,34,ne,,ne,,
+ZIPRS2425,35,ne,,ne,,
+ZIPRS2425,36,ne,,ne,,
+ZIPRS2425,37,ne,,ne,,
+ZIPRS2425,38,ne,,ne,,
+ZIPRS2425,39,ne,,ne,,
+ZIPRS2425,40,ne,,ne,,
+ZIPRS2425,41,ne,,ne,,
+ZIPRS2425,42,ne,,ne,,
+ZIPRS2425,43,ne,,ne,,
+ZIPRS2425,44,ne,,ne,gospodarstvo javne_finance okolje_prostor_kmetijstvo zdravstvo,gospodarstvo javne_finance okolje_prostor_kmetijstvo zdravstvo
+ZIPRS2425,45,ne,,ne,,
+ZIPRS2425,46,ne,,ne,javne_finance,javne_finance
+ZIPRS2425,47,ne,,ne,,
+ZIPRS2425,48,ne,,ne,javne_finance,javne_finance
+ZIPRS2425,49,ne,,ne,javne_finance,javne_finance
+ZIPRS2425,50,ne,,ne,gospodarstvo,gospodarstvo
+ZIPRS2425,51,ne,,ne,,
+ZIPRS2425,52,ne,,ne,,
+ZIPRS2425,53,ne,,ne,gospodarstvo,gospodarstvo
+ZIPRS2425,54,ne,,ne,lokalna_samouprava,lokalna_samouprava
+ZIPRS2425,55,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIPRS2425,56,ne,,ne,javne_finance,javne_finance
+ZIPRS2425,57,ne,,ne,,
+ZIPRS2425,58,ne,,ne,,
+ZIPRS2425,59,ne,,ne,,
+ZIPRS2425,60,ne,,ne,javne_finance javni_sektor zdravstvo,javne_finance javni_sektor zdravstvo
+ZIPRS2425,61,ne,,ne,,
+ZIPRS2425,62,ne,,ne,,
+ZIPRS2425,63,ne,,ne,javne_finance,javne_finance
+ZIPRS2425,64,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZIPRS2425,65,ne,,ne,gospodarstvo,gospodarstvo
+ZIPRS2425,66,ne,,ne,javne_finance,javne_finance
+ZIPRS2425,67,ne,,ne,energija_promet gospodarstvo javne_finance,energija_promet gospodarstvo javne_finance
+ZIPRS2425,68,ne,,ne,,
+ZIPRS2425,69,ne,,ne,,
+ZIPRS2425,70,ne,,ne,javne_finance,javne_finance
+ZIPRS2425,71,ne,,ne,javne_finance,javne_finance
+ZIPRS2425,72,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZIPRS2425,73,ne,,ne,,
+ZIPRS2425,74,ne,,ne,javne_finance,javne_finance
+ZIPRS2425,75,ne,,ne,javne_finance,javne_finance
+ZIPRS2425,76,ne,,ne,zdravstvo,zdravstvo
+ZIPRS2425,77,ne,,ne,davki,davki
+ZIPRS2425,78,ne,,ne,,
+ZIPRS2425,79,ne,,ne,,
+ZIPRS2425,80,ne,,ne,,
+ZIPRS2425,81,ne,,ne,,
+ZIPRS2425,82,ne,,da,,
+ZIPRS2425,83,ne,,ne,,
+ZORZFS,1,ne,,ne,davki energija_promet gospodarstvo javne_finance okolje_prostor_kmetijstvo pravosodje_uprava_varnost socialno_varstvo,davki energija_promet gospodarstvo javne_finance okolje_prostor_kmetijstvo pravosodje_uprava_varnost socialno_varstvo
+ZORZFS,2,ne,,ne,,
+ZORZFS,3,ne,,ne,,
+ZORZFS,4,ne,,ne,,
+ZORZFS,5,da,davki,ne,davki,davki
+ZORZFS,6,da,davki,ne,davki,davki
+ZORZFS,7,da,davki,ne,davki,davki
+ZORZFS,8,da,davki,ne,davki,davki
+ZORZFS,9,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZORZFS,10,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZORZFS,11,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZORZFS,12,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZORZFS,13,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZORZFS,14,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZORZFS,15,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZORZFS,16,ne,,da,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZORZFS,17,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZORZFS,18,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZORZFS,19,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZORZFS,20,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZORZFS,21,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZORZFS,22,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZORZFS,23,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZORZFS,24,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZORZFS,25,ne,,ne,,
+ZORZFS,26,ne,,ne,,
+ZORZFS,27,ne,,ne,,
+ZORZFS,28,ne,,ne,,
+ZORZFS,29,ne,,ne,,
+ZORZFS,30,ne,,ne,,
+ZORZFS,31,ne,,ne,,
+ZORZFS,32,ne,,ne,,
+ZORZFS,33,ne,,ne,,
+ZORZFS,34,ne,,ne,,
+ZORZFS,35,ne,,ne,,
+ZORZFS,36,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZORZFS,37,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZORZFS,38,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZORZFS,39,ne,,ne,,
+ZORZFS,40,ne,,ne,davki,davki
+ZORZFS,41,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZORZFS,42,ne,,ne,okolje_prostor_kmetijstvo pravosodje_uprava_varnost,okolje_prostor_kmetijstvo pravosodje_uprava_varnost
+ZORZFS,43,ne,,ne,energija_promet,energija_promet
+ZORZFS,44,ne,,ne,energija_promet,energija_promet
+ZORZFS,45,ne,,ne,gospodarstvo,gospodarstvo
+ZORZFS,46,ne,,ne,gospodarstvo,gospodarstvo
+ZORZFS,47,ne,,ne,gospodarstvo,gospodarstvo
+ZORZFS,48,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZORZFS,49,ne,,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZORZFS,50,ne,,ne,izobrazevanje_kultura,izobrazevanje_kultura
+ZORZFS,51,ne,,ne,pravosodje_uprava_varnost socialno_varstvo,pravosodje_uprava_varnost socialno_varstvo
+ZORZFS,52,ne,,ne,socialno_varstvo,socialno_varstvo
+ZORZFS,53,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZORZFS,54,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZORZFS,55,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZORZFS,56,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZORZFS,57,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZORZFS,58,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZORZFS,59,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZORZFS,60,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZORZFS,61,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZORZFS,62,ne,,ne,okolje_prostor_kmetijstvo pravosodje_uprava_varnost,okolje_prostor_kmetijstvo pravosodje_uprava_varnost
+ZORZFS,63,ne,,ne,energija_promet,energija_promet
+ZORZFS,64,ne,,ne,davki,davki
+ZORZFS,65,ne,,ne,,
+ZORZFS,66,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZORZFS,67,ne,,ne,javne_finance lokalna_samouprava okolje_prostor_kmetijstvo,javne_finance lokalna_samouprava okolje_prostor_kmetijstvo
+ZORZFS,68,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZORZFS,69,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZORZFS,70,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZORZFS,71,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZORZFS,72,ne,,ne,,
+ZORZFS,73,ne,,ne,,
+ZORZFS,74,ne,,ne,,
+ZORZFS,75,ne,,ne,lokalna_samouprava,lokalna_samouprava
+ZORZFS,76,ne,,ne,izobrazevanje_kultura lokalna_samouprava,izobrazevanje_kultura lokalna_samouprava
+ZORZFS,77,ne,,ne,socialno_varstvo,socialno_varstvo
+ZORZFS,78,ne,,ne,davki gospodarstvo,davki gospodarstvo
+ZORZFS,79,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZORZFS,80,ne,,ne,energija_promet javne_finance,energija_promet javne_finance
+ZORZFS,81,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZORZFS,82,ne,,ne,davki gospodarstvo pravosodje_uprava_varnost,davki gospodarstvo pravosodje_uprava_varnost
+ZORZFS,83,ne,,ne,,
+ZORZFS,84,ne,,ne,,
+ZORZFS,85,ne,,ne,,
+ZORZFS,86,ne,,ne,,
+ZORZFS,87,ne,,ne,,
+ZORZFS,88,ne,,ne,,
+ZORZFS,89,ne,,ne,,
+ZORZFS,90,ne,,ne,,
+ZORZFS,91,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZORZFS,92,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZORZFS,93,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZORZFS,94,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZORZFS,95,ne,,ne,,
+ZORZFS,96,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZORZFS,97,ne,,ne,,
+ZORZFS,98,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZORZFS,99,ne,,ne,,
+ZORZFS,100,ne,,ne,gospodarstvo,gospodarstvo
+ZORZFS,101,ne,,ne,javne_finance okolje_prostor_kmetijstvo,javne_finance okolje_prostor_kmetijstvo
+ZORZFS,102,ne,,ne,,
+ZORZFS,103,ne,,ne,,
+ZORZFS,104,ne,,ne,,
+ZORZFS,105,ne,,ne,,
+ZORZFS,106,ne,,ne,javne_finance,javne_finance
+ZORZFS,107,ne,,ne,,
+ZORZFS,108,ne,,ne,,
+ZORZFS,109,ne,,ne,davki,davki
+ZORZFS,110,ne,,ne,,
+ZORZFS,111,ne,,ne,,
+ZORZFS,112,ne,,ne,,
+ZORZFS,113,ne,,ne,,
+ZORZFS,114,ne,,ne,,
+ZORZFS,115,ne,,ne,,
+ZORZFS,116,ne,,ne,,
+ZORZFS,117,ne,,ne,,
+ZORZFS,118,ne,,ne,,
+ZORZFS,119,ne,,ne,,
+ZORZFS,120,ne,,ne,javne_finance,javne_finance
+ZORZFS,121,ne,,ne,,
+ZORZFS,122,ne,,ne,,
+ZORZFS,123,ne,,ne,,
+ZORZFS,124,ne,,ne,,
+ZORZFS,125,ne,,ne,,
+ZORZFS,126,ne,,ne,,
+ZORZFS,127,ne,,ne,davki okolje_prostor_kmetijstvo,davki okolje_prostor_kmetijstvo
+ZORZFS,128,ne,,ne,,
+ZORZFS,129,ne,,ne,,
+ZORZFS,130,ne,,ne,,
+ZORZFS,131,ne,,ne,gospodarstvo okolje_prostor_kmetijstvo,gospodarstvo okolje_prostor_kmetijstvo
+ZORZFS,132,ne,,ne,,
+ZORZFS,133,ne,,ne,javne_finance,javne_finance
+ZORZFS,134,ne,,ne,,
+ZORZFS,135,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZORZFS,136,ne,,ne,gospodarstvo,gospodarstvo
+ZORZFS,137,ne,,ne,,
+ZORZFS,138,ne,,ne,,
+ZORZFS,139,ne,,da,,
+ZORZFS,140,ne,,ne,,
+ZORZFS,141,ne,,ne,,
+ZORZFS,142,ne,,ne,,
+ZORZFS,143,ne,,ne,,
+ZORZFS,144,ne,,ne,,
+ZORZFS,145,ne,,ne,,
+ZORZFS,146,ne,,ne,,
+ZORZFS,147,ne,,ne,,
+ZORZFS,148,ne,,ne,,
+ZORZFS,149,ne,,ne,davki,davki
+ZIUZDS,1,ne,,ne,delo socialno_varstvo zdravstvo,delo socialno_varstvo zdravstvo
+ZIUZDS,2,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUZDS,3,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUZDS,4,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUZDS,5,da,zdravstvo,ne,zdravstvo,okolje_prostor_kmetijstvo zdravstvo
+ZIUZDS,6,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUZDS,7,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUZDS,8,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUZDS,9,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUZDS,10,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUZDS,11,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUZDS,12,da,interventni_zakoni,ne,,
+ZIUZDS,13,da,interventni_zakoni,ne,,
+ZIUZDS,14,da,interventni_zakoni,ne,,javni_sektor zdravstvo
+ZIUZDS,15,da,interventni_zakoni,ne,,
+ZIUZDS,16,da,interventni_zakoni,ne,,
+ZIUZDS,17,da,interventni_zakoni,ne,,
+ZIUZDS,18,da,interventni_zakoni,ne,zdravstvo,javni_sektor zdravstvo
+ZIUZDS,19,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUZDS,20,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUZDS,21,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUZDS,22,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUZDS,23,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUZDS,24,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUZDS,25,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUZDS,26,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUZDS,27,da,delo,ne,delo,delo
+ZIUZDS,28,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIUZDS,29,ne,,ne,socialno_varstvo,socialno_varstvo
+ZIUZDS,30,ne,,ne,socialno_varstvo zdravstvo,socialno_varstvo zdravstvo
+ZIUZDS,31,ne,,ne,socialno_varstvo,socialno_varstvo
+ZIUZDS,32,ne,,ne,zdravstvo,zdravstvo
+ZIUZDS,33,ne,,ne,zdravstvo,zdravstvo
+ZIUZDS,34,ne,,ne,zdravstvo,zdravstvo
+ZIUZDS,35,ne,,ne,socialno_varstvo socialno_zavarovanje zdravstvo,socialno_varstvo socialno_zavarovanje zdravstvo
+ZIUZDS,36,ne,,ne,zdravstvo,zdravstvo
+ZIUZDS,37,ne,,ne,socialno_varstvo zdravstvo,socialno_varstvo zdravstvo
+ZIUZDS,38,ne,,ne,gospodarstvo,gospodarstvo
+ZIUZDS,39,ne,,ne,zdravstvo,zdravstvo
+ZIUZDS,40,ne,,ne,zdravstvo,zdravstvo
+ZIUZDS,41,ne,,ne,zdravstvo,zdravstvo
+ZIUZDS,42,ne,,ne,okolje_prostor_kmetijstvo zdravstvo,okolje_prostor_kmetijstvo zdravstvo
+ZIUZDS,43,ne,,ne,zdravstvo,zdravstvo
+ZIUZDS,44,ne,,ne,delo zdravstvo,delo zdravstvo
+ZIUZDS,45,ne,,ne,zdravstvo,zdravstvo
+ZIUZDS,46,ne,,ne,zdravstvo,zdravstvo
+ZIUZDS,47,ne,,ne,okolje_prostor_kmetijstvo zdravstvo,okolje_prostor_kmetijstvo zdravstvo
+ZIUZDS,48,ne,,ne,zdravstvo,zdravstvo
+ZIUZDS,49,ne,,ne,zdravstvo,zdravstvo
+ZIUZDS,50,ne,,ne,pravosodje_uprava_varnost zdravstvo,pravosodje_uprava_varnost zdravstvo
+ZIUZDS,51,ne,,ne,zdravstvo,zdravstvo
+ZIUZDS,52,ne,,ne,zdravstvo,zdravstvo
+ZIUZDS,53,ne,,ne,delo socialno_varstvo,delo socialno_varstvo
+ZIUZDS,54,ne,,ne,zdravstvo,zdravstvo
+ZIUZDS,55,ne,,ne,zdravstvo,zdravstvo
+ZIUZDS,56,ne,,ne,zdravstvo,zdravstvo
+ZIUZDS,57,ne,,ne,delo,delo
+ZIUZDS,58,ne,,ne,,
+ZIUZDS,59,ne,,ne,socialno_varstvo zdravstvo,socialno_varstvo zdravstvo
+ZIUZDS,60,ne,,ne,davki gospodarstvo pravosodje_uprava_varnost,davki gospodarstvo pravosodje_uprava_varnost
+ZIUZDS,61,ne,,ne,,
+ZIUZDS,62,ne,,ne,,
+ZIUZDS,63,ne,,ne,zdravstvo,zdravstvo
+ZIUZDS,64,ne,,ne,zdravstvo,zdravstvo
+ZIUZDS,65,ne,,ne,zdravstvo,zdravstvo
+ZIUZDS,66,ne,,ne,,
+ZIUZDS,67,ne,,ne,,
+ZZUKDPSS,1,ne,,ne,,
+ZZUKDPSS,2,ne,,ne,,
+ZZUKDPSS,3,ne,,ne,,
+ZZUKDPSS,4,ne,,ne,socialno_varstvo socialno_zavarovanje,socialno_varstvo socialno_zavarovanje
+ZZUKDPSS,5,ne,,ne,,
+ZZUKDPSS,6,ne,,ne,delo,delo
+ZZUKDPSS,7,ne,,ne,,
+ZZUKDPSS,8,ne,,ne,,
+ZZUKDPSS,9,ne,,ne,socialno_varstvo socialno_zavarovanje,socialno_varstvo socialno_zavarovanje
+ZZUKDPSS,10,ne,,ne,,
+ZZUKDPSS,11,ne,,ne,,
+ZZUKDPSS,12,ne,,ne,,
+ZZUKDPSS,13,ne,,ne,,
+ZZUKDPSS,14,ne,,ne,,
+ZZUKDPSS,15,ne,,ne,,
+ZZUKDPSS,16,ne,,ne,,
+ZZUKDPSS,17,ne,,ne,,
+ZZUKDPSS,18,ne,,ne,socialno_varstvo socialno_zavarovanje,socialno_varstvo socialno_zavarovanje
+ZZUKDPSS,19,ne,,ne,,
+ZZUKDPSS,20,ne,,ne,,
+ZZUKDPSS,21,ne,,ne,,
+ZZUKDPSS,22,ne,,ne,,
+ZZUKDPSS,23,ne,,ne,,
+ZZUKDPSS,24,ne,,ne,delo,delo
+ZZUKDPSS,25,ne,,ne,,
+ZZUKDPSS,26,ne,,ne,delo,delo
+ZZUKDPSS,27,ne,,ne,,
+ZZUKDPSS,28,ne,,ne,,
+ZZUKDPSS,29,ne,,ne,,
+ZZUKDPSS,30,ne,,ne,,
+ZZUKDPSS,31,ne,,ne,,
+ZZUKDPSS,32,ne,,ne,,
+ZZUKDPSS,33,ne,,ne,,
+ZZUKDPSS,34,ne,,ne,,
+ZZUKDPSS,35,ne,,ne,,
+ZZUKDPSS,36,ne,,ne,javne_finance,javne_finance
+ZZUKDPSS,37,ne,,ne,,
+ZZUKDPSS,38,ne,,ne,,
+ZZUKDPSS,39,ne,,ne,,
+ZZUKDPSS,40,ne,,ne,,
+ZZUKDPSS,41,ne,,ne,,
+ZZUKDPSS,42,ne,,ne,,
+ZZUKDPSS,43,ne,,ne,,
+ZZUKDPSS,44,ne,,ne,,
+ZZUKDPSS,45,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZUOPUE,1,ne,,ne,delo okolje_prostor_kmetijstvo pravosodje_uprava_varnost,delo okolje_prostor_kmetijstvo pravosodje_uprava_varnost
+ZUOPUE,2,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUOPUE,3,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUOPUE,4,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUOPUE,5,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUOPUE,6,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUOPUE,7,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUOPUE,8,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUOPUE,9,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUOPUE,10,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUOPUE,11,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUOPUE,12,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUOPUE,13,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUOPUE,14,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUOPUE,15,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUOPUE,16,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUOPUE,17,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUOPUE,18,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUOPUE,19,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUOPUE,20,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUOPUE,21,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUOPUE,22,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUOPUE,23,da,delo,ne,delo,delo
+ZUOPUE,24,ne,,ne,,
+ZUOPUE,25,ne,,ne,delo pravosodje_uprava_varnost,delo pravosodje_uprava_varnost
+ZUOPUE,26,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZUOPUE,27,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZUOPUE,28,ne,,ne,,
+ZUOPUE,29,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIPRS2526,1,ne,,ne,lokalna_samouprava,lokalna_samouprava
+ZIPRS2526,2,ne,,ne,javne_finance,javne_finance
+ZIPRS2526,3,ne,,ne,javne_finance,javne_finance
+ZIPRS2526,4,ne,,ne,,
+ZIPRS2526,5,ne,,ne,javne_finance,javne_finance
+ZIPRS2526,6,ne,,ne,,
+ZIPRS2526,7,ne,,ne,,
+ZIPRS2526,8,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS2526,9,ne,,ne,,
+ZIPRS2526,10,ne,,ne,,
+ZIPRS2526,11,ne,,ne,javne_finance,javne_finance
+ZIPRS2526,12,ne,,ne,gospodarstvo javne_finance pravosodje_uprava_varnost,gospodarstvo javne_finance pravosodje_uprava_varnost
+ZIPRS2526,13,ne,,ne,,
+ZIPRS2526,14,ne,,ne,,
+ZIPRS2526,15,ne,,ne,,
+ZIPRS2526,16,ne,,ne,,
+ZIPRS2526,17,ne,,ne,,
+ZIPRS2526,18,ne,,ne,,
+ZIPRS2526,19,ne,,ne,,
+ZIPRS2526,20,ne,,ne,,
+ZIPRS2526,21,ne,,ne,davki delo energija_promet gospodarstvo javne_finance okolje_prostor_kmetijstvo pravosodje_uprava_varnost zdravstvo,davki delo energija_promet gospodarstvo javne_finance okolje_prostor_kmetijstvo pravosodje_uprava_varnost zdravstvo
+ZIPRS2526,22,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS2526,23,ne,,ne,,
+ZIPRS2526,24,ne,,ne,,
+ZIPRS2526,25,ne,,ne,,
+ZIPRS2526,26,ne,,ne,,
+ZIPRS2526,27,ne,,ne,,
+ZIPRS2526,28,ne,,ne,javne_finance,javne_finance
+ZIPRS2526,29,ne,,ne,,
+ZIPRS2526,30,ne,,ne,gospodarstvo pravosodje_uprava_varnost zdravstvo,gospodarstvo pravosodje_uprava_varnost zdravstvo
+ZIPRS2526,31,ne,,ne,,
+ZIPRS2526,32,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIPRS2526,33,ne,,ne,davki javne_finance pravosodje_uprava_varnost,davki javne_finance pravosodje_uprava_varnost
+ZIPRS2526,34,ne,,ne,,
+ZIPRS2526,35,ne,,ne,,
+ZIPRS2526,36,ne,,ne,,
+ZIPRS2526,37,ne,,ne,,
+ZIPRS2526,38,ne,,ne,,
+ZIPRS2526,39,ne,,ne,,
+ZIPRS2526,40,ne,,ne,,
+ZIPRS2526,41,ne,,ne,,
+ZIPRS2526,42,ne,,ne,,
+ZIPRS2526,43,ne,,ne,,
+ZIPRS2526,44,ne,,ne,gospodarstvo javne_finance okolje_prostor_kmetijstvo zdravstvo,gospodarstvo javne_finance okolje_prostor_kmetijstvo zdravstvo
+ZIPRS2526,45,ne,,ne,,
+ZIPRS2526,46,ne,,ne,javne_finance,javne_finance
+ZIPRS2526,47,ne,,ne,,
+ZIPRS2526,48,ne,,ne,javne_finance,javne_finance
+ZIPRS2526,49,ne,,ne,javne_finance,javne_finance
+ZIPRS2526,50,ne,,ne,gospodarstvo,gospodarstvo
+ZIPRS2526,51,ne,,ne,,
+ZIPRS2526,52,ne,,ne,,
+ZIPRS2526,53,ne,,ne,gospodarstvo,gospodarstvo
+ZIPRS2526,54,ne,,ne,lokalna_samouprava,lokalna_samouprava
+ZIPRS2526,55,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIPRS2526,56,ne,,ne,javne_finance,javne_finance
+ZIPRS2526,57,ne,,ne,,
+ZIPRS2526,58,ne,,ne,zdravstvo,zdravstvo
+ZIPRS2526,59,ne,,ne,,
+ZIPRS2526,60,ne,,ne,javne_finance javni_sektor zdravstvo,javne_finance javni_sektor zdravstvo
+ZIPRS2526,61,ne,,ne,,
+ZIPRS2526,62,ne,,ne,,
+ZIPRS2526,63,ne,,ne,javne_finance,javne_finance
+ZIPRS2526,64,ne,,ne,,
+ZIPRS2526,65,ne,,ne,javne_finance,javne_finance
+ZIPRS2526,66,ne,,ne,zdravstvo,zdravstvo
+ZIPRS2526,67,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZIPRS2526,68,ne,,ne,davki,davki
+ZIPRS2526,69,ne,,ne,javne_finance,javne_finance
+ZIPRS2526,70,ne,,ne,energija_promet gospodarstvo javne_finance,energija_promet gospodarstvo javne_finance
+ZIPRS2526,71,ne,,ne,javne_finance,javne_finance
+ZIPRS2526,72,ne,,ne,javne_finance,javne_finance
+ZIPRS2526,73,ne,,ne,gospodarstvo,gospodarstvo
+ZIPRS2526,74,ne,,ne,,
+ZIPRS2526,75,ne,,ne,,
+ZIPRS2526,76,ne,,ne,,
+ZIPRS2526,77,ne,,ne,,
+ZIPRS2526,78,ne,,ne,,
+ZIPRS2526,79,ne,,da,,
+ZIPRS2526,80,ne,,ne,,
+ZDIUZDZ,1,ne,,ne,zdravstvo,zdravstvo
+ZDIUZDZ,2,da,interventni_zakoni,ne,,
+ZDIUZDZ,3,da,interventni_zakoni,ne,,
+ZDIUZDZ,4,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZDIUZDZ,5,ne,,ne,socialno_varstvo zdravstvo,socialno_varstvo zdravstvo
+ZDIUZDZ,6,ne,,ne,socialno_varstvo zdravstvo,socialno_varstvo zdravstvo
+ZDIUZDZ,7,ne,,ne,socialno_varstvo zdravstvo,socialno_varstvo zdravstvo
+ZDIUZDZ,8,ne,,ne,zdravstvo,zdravstvo
+ZDIUZDZ,9,ne,,ne,zdravstvo,zdravstvo
+ZDIUZDZ,10,ne,,ne,socialno_varstvo,socialno_varstvo
+ZDIUZDZ,11,ne,,ne,delo javni_sektor zdravstvo,delo javni_sektor zdravstvo
+ZDIUZDZ,12,ne,,ne,zdravstvo,zdravstvo
+ZDIUZDZ,13,ne,,ne,zdravstvo,zdravstvo
+ZDIUZDZ,14,ne,,ne,,
+ZDIUZDZ,15,ne,,ne,,
+ZDIUZDZ,16,ne,,ne,,
+ZDIUZDZ,17,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZDIUZDZ,18,ne,,ne,,
+ZDIUZDZ,19,ne,,ne,,
+ZNUOPOVO,1,ne,,ne,,
+ZNUOPOVO,2,ne,,ne,energija_promet,energija_promet
+ZNUOPOVO,3,ne,,ne,,
+ZNUOPOVO,4,ne,,ne,,
+ZNUOPOVO,5,ne,,ne,,
+ZIPRS2627,1,ne,,ne,lokalna_samouprava,lokalna_samouprava
+ZIPRS2627,2,ne,,ne,javne_finance,javne_finance
+ZIPRS2627,3,ne,,ne,javne_finance,javne_finance
+ZIPRS2627,4,ne,,ne,,
+ZIPRS2627,5,ne,,ne,javne_finance,javne_finance
+ZIPRS2627,6,ne,,ne,,
+ZIPRS2627,7,ne,,ne,,
+ZIPRS2627,8,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS2627,9,ne,,ne,,
+ZIPRS2627,10,ne,,ne,,
+ZIPRS2627,11,ne,,ne,javne_finance,javne_finance
+ZIPRS2627,12,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS2627,13,ne,,ne,,
+ZIPRS2627,14,ne,,ne,,
+ZIPRS2627,15,ne,,ne,,
+ZIPRS2627,16,ne,,ne,,
+ZIPRS2627,17,ne,,ne,,
+ZIPRS2627,18,ne,,ne,,
+ZIPRS2627,19,ne,,ne,,
+ZIPRS2627,20,ne,,ne,,
+ZIPRS2627,21,ne,,ne,davki delo energija_promet gospodarstvo javne_finance okolje_prostor_kmetijstvo pravosodje_uprava_varnost zdravstvo,davki delo energija_promet gospodarstvo javne_finance okolje_prostor_kmetijstvo pravosodje_uprava_varnost zdravstvo
+ZIPRS2627,22,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS2627,23,ne,,ne,,
+ZIPRS2627,24,ne,,ne,,
+ZIPRS2627,25,ne,,ne,,
+ZIPRS2627,26,ne,,ne,,
+ZIPRS2627,27,ne,,ne,,
+ZIPRS2627,28,ne,,ne,javne_finance,javne_finance
+ZIPRS2627,29,ne,,ne,,
+ZIPRS2627,30,ne,,ne,davki pravosodje_uprava_varnost zdravstvo,davki pravosodje_uprava_varnost zdravstvo
+ZIPRS2627,31,ne,,ne,,
+ZIPRS2627,32,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIPRS2627,33,ne,,ne,davki javne_finance pravosodje_uprava_varnost,davki javne_finance pravosodje_uprava_varnost
+ZIPRS2627,34,ne,,ne,,
+ZIPRS2627,35,ne,,ne,,
+ZIPRS2627,36,ne,,ne,,
+ZIPRS2627,37,ne,,ne,,
+ZIPRS2627,38,ne,,ne,,
+ZIPRS2627,39,ne,,ne,,
+ZIPRS2627,40,ne,,ne,,
+ZIPRS2627,41,ne,,ne,,
+ZIPRS2627,42,ne,,ne,,
+ZIPRS2627,43,ne,,ne,,
+ZIPRS2627,44,ne,,ne,,
+ZIPRS2627,45,ne,,ne,davki gospodarstvo javne_finance okolje_prostor_kmetijstvo zdravstvo,davki gospodarstvo javne_finance okolje_prostor_kmetijstvo zdravstvo
+ZIPRS2627,46,ne,,ne,,
+ZIPRS2627,47,ne,,ne,javne_finance,javne_finance
+ZIPRS2627,48,ne,,ne,,
+ZIPRS2627,49,ne,,ne,javne_finance,javne_finance
+ZIPRS2627,50,ne,,ne,javne_finance,javne_finance
+ZIPRS2627,51,ne,,ne,gospodarstvo,gospodarstvo
+ZIPRS2627,52,ne,,ne,,
+ZIPRS2627,53,ne,,ne,,
+ZIPRS2627,54,ne,,ne,gospodarstvo,gospodarstvo
+ZIPRS2627,55,ne,,ne,lokalna_samouprava,lokalna_samouprava
+ZIPRS2627,56,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIPRS2627,57,ne,,ne,javne_finance,javne_finance
+ZIPRS2627,58,ne,,ne,,
+ZIPRS2627,59,ne,,ne,zdravstvo,zdravstvo
+ZIPRS2627,60,ne,,ne,,
+ZIPRS2627,61,ne,,ne,javni_sektor,javni_sektor
+ZIPRS2627,62,ne,,ne,,
+ZIPRS2627,63,ne,,ne,,
+ZIPRS2627,64,ne,,ne,javne_finance,javne_finance
+ZIPRS2627,65,ne,,ne,,
+ZIPRS2627,66,ne,,ne,javne_finance,javne_finance
+ZIPRS2627,67,ne,,ne,zdravstvo,zdravstvo
+ZIPRS2627,68,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZIPRS2627,69,ne,,ne,davki,davki
+ZIPRS2627,70,ne,,ne,energija_promet gospodarstvo javne_finance,energija_promet gospodarstvo javne_finance
+ZIPRS2627,71,ne,,ne,javne_finance,javne_finance
+ZIPRS2627,72,ne,,ne,javne_finance,javne_finance
+ZIPRS2627,73,ne,,ne,javne_finance,javne_finance
+ZIPRS2627,74,ne,,ne,gospodarstvo,gospodarstvo
+ZIPRS2627,75,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZIPRS2627,76,ne,,ne,,
+ZIPRS2627,77,ne,,ne,,
+ZIPRS2627,78,ne,,ne,,
+ZIPRS2627,79,ne,,ne,,
+ZIPRS2627,80,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZIPRS2627,81,ne,,ne,davki javni_sektor pravosodje_uprava_varnost,davki javni_sektor pravosodje_uprava_varnost
+ZIPRS2627,82,ne,,da,,
+ZIPRS2627,83,ne,,ne,,
+ZIUPVLV,1,ne,,ne,energija_promet,energija_promet
+ZIUPVLV,2,ne,,ne,,
+ZIUPVLV,3,ne,,ne,,
+ZIUPVLV,4,ne,,ne,,
+ZZUSTOJU,1,ne,,ne,,
+ZZUSTOJU,2,ne,,ne,,
+ZZUSTOJU,3,ne,,ne,,
+ZZUSTOJU,4,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZZUSTOJU,5,ne,,ne,,
+ZZUSTOJU,6,ne,,ne,,
+ZZUSTOJU,7,ne,,ne,,
+ZZUSTOJU,8,ne,,ne,,
+ZZUSTOJU,9,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZZUSTOJU,10,ne,,ne,,
+ZZUSTOJU,11,ne,,ne,,
+ZZUSTOJU,12,ne,,ne,,
+ZZUSTOJU,13,ne,,ne,,
+ZZUSTOJU,14,ne,,ne,,
+ZZUSTOJU,15,ne,,ne,,
+ZZUSTOJU,16,ne,,ne,,
+ZZUSTOJU,17,ne,,ne,,
+ZZUSTOJU,18,ne,,ne,,
+ZZUSTOJU,19,ne,,ne,,
+ZZUSTOJU,20,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZZUSTOJU,21,ne,,ne,,
+ZUOPCSD,1,ne,,ne,socialno_zavarovanje zdravstvo,socialno_zavarovanje zdravstvo
+ZUOPCSD,2,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZUOPCSD,3,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZUOPCSD,4,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZUOPCSD,5,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZUOPCSD,6,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZUOPCSD,7,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZUOPCSD,8,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZUOPCSD,9,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZUOPCSD,10,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZUOPCSD,11,ne,,ne,socialno_varstvo socialno_zavarovanje,socialno_varstvo socialno_zavarovanje
+ZUOPCSD,12,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZUOPCSD,13,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZUOPCSD,14,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZUOPCSD,15,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZUOPCSD,16,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZUOPCSD,17,ne,,ne,javne_finance,javne_finance
+ZUOPCSD,18,ne,,ne,javne_finance socialno_varstvo,javne_finance socialno_varstvo
+ZUOPCSD,19,ne,,ne,socialno_varstvo socialno_zavarovanje,socialno_varstvo socialno_zavarovanje
+ZUOPCSD,20,ne,,ne,zdravstvo,zdravstvo
+ZUOPCSD,21,ne,,ne,socialno_varstvo socialno_zavarovanje,socialno_varstvo socialno_zavarovanje
+ZUOPCSD,22,ne,,ne,socialno_varstvo socialno_zavarovanje,socialno_varstvo socialno_zavarovanje
+ZUOPCSD,23,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZUOPCSD,24,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZUOPCSD,25,ne,,ne,,
+ZNUZJV,1,ne,,ne,davki lokalna_samouprava pravosodje_uprava_varnost socialno_varstvo,davki lokalna_samouprava pravosodje_uprava_varnost socialno_varstvo
+ZNUZJV,2,da,lokalna_samouprava,ne,lokalna_samouprava,lokalna_samouprava okolje_prostor_kmetijstvo
+ZNUZJV,3,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,energija_promet pravosodje_uprava_varnost
+ZNUZJV,4,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZNUZJV,5,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZNUZJV,6,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZNUZJV,7,da,pravosodje_uprava_varnost,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZNUZJV,8,ne,,ne,davki pravosodje_uprava_varnost socialno_varstvo,davki pravosodje_uprava_varnost socialno_varstvo
+ZNUZJV,9,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZNUZJV,10,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZNUZJV,11,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZNUZJV,12,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZNUZJV,13,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZNUZJV,14,ne,,ne,izobrazevanje_kultura socialno_varstvo,izobrazevanje_kultura socialno_varstvo
+ZNUZJV,15,ne,,ne,izobrazevanje_kultura socialno_varstvo,izobrazevanje_kultura socialno_varstvo
+ZNUZJV,16,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZNUZJV,17,ne,,ne,,
+ZNUZJV,18,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZNUZJV,19,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZNUZJV,20,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZNUZJV,21,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZNUZJV,22,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZNUZJV,23,ne,,ne,davki delo,davki delo
+ZNUZJV,24,ne,,ne,socialno_varstvo,socialno_varstvo
+ZNUZJV,25,ne,,ne,lokalna_samouprava,lokalna_samouprava
+ZNUZJV,26,ne,,ne,,
+ZNUZJV,27,ne,,ne,,
+ZNUZJV,28,ne,,ne,,
+ZNUZJV,29,ne,,ne,,
+ZNUZJV,30,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZNUZJV,31,ne,,ne,,
+ZDIUPZ,1,ne,,ne,zdravstvo,zdravstvo
+ZDIUPZ,2,da,interventni_zakoni,ne,,
+ZDIUPZ,3,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZDIUPZ,4,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZDIUPZ,5,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZDIUPZ,6,ne,,ne,zdravstvo,zdravstvo
+ZDIUPZ,7,ne,,ne,izobrazevanje_kultura zdravstvo,izobrazevanje_kultura zdravstvo
+ZDIUPZ,8,ne,,ne,zdravstvo,zdravstvo
+ZDIUPZ,9,ne,,ne,zdravstvo,zdravstvo
+ZDIUPZ,10,ne,,ne,zdravstvo,zdravstvo
+ZDIUPZ,11,ne,,ne,zdravstvo,zdravstvo
+ZDIUPZ,12,ne,,ne,zdravstvo,zdravstvo
+ZDIUPZ,13,ne,,ne,zdravstvo,zdravstvo
+ZDIUPZ,14,ne,,ne,delo zdravstvo,delo zdravstvo
+ZDIUPZ,15,ne,,ne,zdravstvo,zdravstvo
+ZDIUPZ,16,ne,,ne,pravosodje_uprava_varnost zdravstvo,pravosodje_uprava_varnost zdravstvo
+ZDIUPZ,17,ne,,ne,zdravstvo,zdravstvo
+ZDIUPZ,18,ne,,ne,zdravstvo,zdravstvo
+ZDIUPZ,19,ne,,ne,zdravstvo,zdravstvo
+ZDIUPZ,20,ne,,ne,zdravstvo,zdravstvo
+ZDIUPZ,21,ne,,ne,pravosodje_uprava_varnost zdravstvo,pravosodje_uprava_varnost zdravstvo
+ZDIUPZ,22,ne,,ne,zdravstvo,zdravstvo
+ZDIUPZ,23,ne,,ne,zdravstvo,zdravstvo
+ZDIUPZ,24,ne,,ne,pravosodje_uprava_varnost zdravstvo,pravosodje_uprava_varnost zdravstvo
+ZDIUPZ,25,ne,,ne,javne_finance,javne_finance
+ZDIUPZ,26,ne,,ne,zdravstvo,zdravstvo
+ZDIUPZ,27,ne,,ne,zdravstvo,zdravstvo
+ZDIUPZ,28,ne,,ne,zdravstvo,zdravstvo
+ZDIUPZ,29,ne,,ne,zdravstvo,zdravstvo
+ZDIUPZ,30,ne,,ne,,
+ZDIUPZ,31,ne,,ne,zdravstvo,zdravstvo
+ZDIUPZ,32,ne,,ne,zdravstvo,zdravstvo
+ZDIUPZ,33,ne,,ne,pravosodje_uprava_varnost zdravstvo,pravosodje_uprava_varnost zdravstvo
+ZDIUPZ,34,ne,,ne,,
+ZDIUPZ,35,ne,,ne,zdravstvo,zdravstvo
+ZDIUPZ,36,ne,,ne,zdravstvo,zdravstvo
+ZDIUPZ,37,ne,,ne,pravosodje_uprava_varnost zdravstvo,pravosodje_uprava_varnost zdravstvo
+ZDIUPZ,38,ne,,ne,zdravstvo,zdravstvo
+ZDIUPZ,39,ne,,ne,,
+ZDIUPZ,40,ne,,ne,,
+ZdZEETD,1,ne,,ne,gospodarstvo,gospodarstvo
+ZdZEETD,2,ne,,ne,gospodarstvo,gospodarstvo
+ZdZEETD,3,ne,,ne,,
+ZdZEETD,4,da,gospodarstvo,ne,gospodarstvo,gospodarstvo
+ZdZEETD,5,da,gospodarstvo,ne,gospodarstvo,gospodarstvo
+ZdZEETD,6,da,gospodarstvo,ne,gospodarstvo,gospodarstvo
+ZdZEETD,7,da,gospodarstvo,ne,gospodarstvo,gospodarstvo
+ZdZEETD,8,da,gospodarstvo,ne,gospodarstvo,gospodarstvo pravosodje_uprava_varnost
+ZdZEETD,9,da,gospodarstvo,ne,gospodarstvo,gospodarstvo
+ZdZEETD,10,da,gospodarstvo,ne,gospodarstvo,gospodarstvo
+ZdZEETD,11,da,gospodarstvo,ne,gospodarstvo,gospodarstvo pravosodje_uprava_varnost
+ZdZEETD,12,da,gospodarstvo,ne,gospodarstvo,gospodarstvo
+ZdZEETD,13,da,gospodarstvo,ne,gospodarstvo,gospodarstvo
+ZdZEETD,14,da,gospodarstvo,ne,gospodarstvo,gospodarstvo
+ZdZEETD,15,da,gospodarstvo,ne,gospodarstvo,gospodarstvo
+ZdZEETD,16,da,gospodarstvo,ne,gospodarstvo,gospodarstvo
+ZdZEETD,17,da,gospodarstvo,ne,gospodarstvo,gospodarstvo
+ZdZEETD,18,da,gospodarstvo,ne,gospodarstvo,gospodarstvo
+ZdZEETD,19,da,gospodarstvo,ne,gospodarstvo,gospodarstvo
+ZdZEETD,20,da,gospodarstvo,ne,gospodarstvo,gospodarstvo
+ZdZEETD,21,da,gospodarstvo,ne,gospodarstvo,gospodarstvo
+ZdZEETD,22,da,gospodarstvo,ne,gospodarstvo,gospodarstvo
+ZdZEETD,23,da,gospodarstvo,ne,gospodarstvo,gospodarstvo
+ZdZEETD,24,da,gospodarstvo,ne,gospodarstvo,gospodarstvo
+ZdZEETD,25,da,gospodarstvo,ne,gospodarstvo,gospodarstvo
+ZdZEETD,26,da,gospodarstvo,ne,gospodarstvo,gospodarstvo
+ZdZEETD,27,da,gospodarstvo,ne,gospodarstvo,gospodarstvo
+ZdZEETD,28,da,gospodarstvo,ne,gospodarstvo,gospodarstvo
+ZdZEETD,29,da,gospodarstvo,ne,gospodarstvo,gospodarstvo
+ZdZEETD,30,da,gospodarstvo,ne,gospodarstvo,gospodarstvo
+ZdZEETD,31,da,gospodarstvo,ne,gospodarstvo,gospodarstvo
+ZdZEETD,32,da,gospodarstvo,ne,gospodarstvo,gospodarstvo
+ZdZEETD,33,da,gospodarstvo,ne,gospodarstvo,gospodarstvo
+ZdZEETD,34,da,gospodarstvo,ne,gospodarstvo,gospodarstvo
+ZdZEETD,35,da,gospodarstvo,ne,gospodarstvo,gospodarstvo
+ZdZEETD,36,da,gospodarstvo,ne,gospodarstvo,gospodarstvo
+ZdZEETD,37,da,gospodarstvo,ne,gospodarstvo,gospodarstvo
+ZdZEETD,38,da,gospodarstvo,ne,gospodarstvo,gospodarstvo
+ZdZEETD,39,ne,,ne,,
+ZdZEETD,40,ne,,ne,gospodarstvo,gospodarstvo
+ZdZEETD,41,ne,,ne,,
+ZIURS,1,ne,,ne,davki delo gospodarstvo socialno_zavarovanje zdravstvo,davki delo gospodarstvo socialno_zavarovanje zdravstvo
+ZIURS,2,da,davki,ne,davki,davki socialno_zavarovanje
+ZIURS,3,da,davki,ne,davki,davki socialno_zavarovanje
+ZIURS,4,da,davki,ne,davki,davki
+ZIURS,5,da,davki,ne,davki,davki
+ZIURS,6,da,davki,ne,davki,davki
+ZIURS,7,da,davki,ne,davki,davki
+ZIURS,8,da,davki,ne,davki,davki
+ZIURS,9,da,davki,ne,davki,davki
+ZIURS,10,da,davki,ne,davki,davki
+ZIURS,11,da,davki,ne,davki,davki
+ZIURS,12,da,davki,ne,davki,davki
+ZIURS,13,da,davki,ne,davki,davki
+ZIURS,14,da,socialno_zavarovanje,ne,socialno_zavarovanje,socialno_zavarovanje
+ZIURS,15,da,socialno_zavarovanje,ne,socialno_zavarovanje,socialno_zavarovanje
+ZIURS,16,da,socialno_zavarovanje,ne,socialno_zavarovanje,socialno_zavarovanje
+ZIURS,17,da,socialno_zavarovanje,ne,socialno_zavarovanje,socialno_zavarovanje
+ZIURS,18,da,socialno_zavarovanje,ne,socialno_zavarovanje,socialno_zavarovanje
+ZIURS,19,da,socialno_zavarovanje,ne,socialno_zavarovanje,socialno_zavarovanje
+ZIURS,20,da,socialno_zavarovanje,ne,socialno_zavarovanje,socialno_zavarovanje
+ZIURS,21,da,socialno_zavarovanje,ne,socialno_zavarovanje,socialno_zavarovanje
+ZIURS,22,da,socialno_zavarovanje,ne,socialno_zavarovanje,socialno_zavarovanje
+ZIURS,23,da,socialno_zavarovanje,ne,socialno_zavarovanje,socialno_zavarovanje
+ZIURS,24,da,delo,ne,delo,delo socialno_zavarovanje
+ZIURS,25,da,davki,ne,davki,davki
+ZIURS,26,da,davki,ne,davki,davki
+ZIURS,27,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIURS,28,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIURS,29,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIURS,30,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIURS,31,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIURS,32,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIURS,33,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIURS,34,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIURS,35,da,interventni_zakoni,ne,,
+ZIURS,36,da,interventni_zakoni,ne,,
+ZIURS,37,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIURS,38,da,zdravstvo,ne,zdravstvo,zdravstvo
+ZIURS,39,ne,,ne,davki,davki
+ZIURS,40,ne,,ne,davki gospodarstvo,davki gospodarstvo
+ZIURS,41,ne,,ne,gospodarstvo,gospodarstvo
+ZIURS,42,ne,,ne,gospodarstvo,gospodarstvo
+ZIURS,43,ne,,ne,gospodarstvo,gospodarstvo
+ZIURS,44,ne,,ne,gospodarstvo okolje_prostor_kmetijstvo,gospodarstvo okolje_prostor_kmetijstvo
+ZIURS,45,ne,,ne,gospodarstvo lokalna_samouprava,gospodarstvo lokalna_samouprava
+ZIURS,46,ne,,ne,gospodarstvo,gospodarstvo
+ZIURS,47,ne,,ne,zdravstvo,zdravstvo
+ZIURS,48,ne,,ne,davki,davki
+ZIURS,49,ne,,ne,davki,davki
+ZIURS,50,ne,,ne,davki,davki
+ZIURS,51,ne,,ne,davki,davki
+ZIURS,52,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZIURS,53,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZIURS,54,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZIURS,55,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZIURS,56,ne,,ne,delo socialno_zavarovanje,delo socialno_zavarovanje
+ZIURS,57,ne,,ne,davki,davki
+ZIURS,58,ne,,ne,davki,davki
+ZIURS,59,ne,,ne,davki,davki
+ZIURS,60,ne,,ne,zdravstvo,zdravstvo
+ZIURS,61,ne,,ne,,
+ZIURS,62,ne,,ne,zdravstvo,zdravstvo
+ZIURS,63,ne,,ne,,
+ZZUUIDO,1,ne,,ne,pravosodje_uprava_varnost socialno_zavarovanje,pravosodje_uprava_varnost socialno_zavarovanje
+ZZUUIDO,2,ne,,ne,socialno_varstvo socialno_zavarovanje,socialno_varstvo socialno_zavarovanje
+ZZUUIDO,3,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZZUUIDO,4,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZZUUIDO,5,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZZUUIDO,6,ne,,ne,pravosodje_uprava_varnost socialno_zavarovanje,pravosodje_uprava_varnost socialno_zavarovanje
+ZZUUIDO,7,ne,,ne,pravosodje_uprava_varnost socialno_zavarovanje,pravosodje_uprava_varnost socialno_zavarovanje
+ZZUUIDO,8,ne,,ne,gospodarstvo socialno_zavarovanje,gospodarstvo socialno_zavarovanje
+ZZUUIDO,9,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZZUUIDO,10,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZZUUIDO,11,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZZUUIDO,12,ne,,ne,,
+ZZUUIDO,13,ne,,ne,pravosodje_uprava_varnost socialno_zavarovanje,pravosodje_uprava_varnost socialno_zavarovanje
+ZZUUIDO,14,ne,,ne,socialno_varstvo socialno_zavarovanje,socialno_varstvo socialno_zavarovanje
+ZZUUIDO,15,ne,,ne,socialno_varstvo socialno_zavarovanje,socialno_varstvo socialno_zavarovanje
+ZZUUIDO,16,ne,,ne,socialno_varstvo,socialno_varstvo
+ZZUUIDO,17,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZZUUIDO,18,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZZUUIDO,19,ne,,ne,,
+ZIPRS2728,1,ne,,ne,lokalna_samouprava,lokalna_samouprava
+ZIPRS2728,2,ne,,ne,javne_finance,javne_finance
+ZIPRS2728,3,ne,,ne,javne_finance,javne_finance
+ZIPRS2728,4,ne,,ne,,
+ZIPRS2728,5,ne,,ne,javne_finance,javne_finance
+ZIPRS2728,6,ne,,ne,,
+ZIPRS2728,7,ne,,ne,,
+ZIPRS2728,8,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS2728,9,ne,,ne,,
+ZIPRS2728,10,ne,,ne,,
+ZIPRS2728,11,ne,,ne,javne_finance,javne_finance
+ZIPRS2728,12,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS2728,13,ne,,ne,,
+ZIPRS2728,14,ne,,ne,,
+ZIPRS2728,15,ne,,ne,,
+ZIPRS2728,16,ne,,ne,,
+ZIPRS2728,17,ne,,ne,,
+ZIPRS2728,18,ne,,ne,,
+ZIPRS2728,19,ne,,ne,,
+ZIPRS2728,20,ne,,ne,,
+ZIPRS2728,21,ne,,ne,davki delo energija_promet gospodarstvo javne_finance okolje_prostor_kmetijstvo pravosodje_uprava_varnost zdravstvo,davki delo energija_promet gospodarstvo javne_finance okolje_prostor_kmetijstvo pravosodje_uprava_varnost zdravstvo
+ZIPRS2728,22,ne,,ne,gospodarstvo javne_finance,gospodarstvo javne_finance
+ZIPRS2728,23,ne,,ne,,
+ZIPRS2728,24,ne,,ne,,
+ZIPRS2728,25,ne,,ne,,
+ZIPRS2728,26,ne,,ne,,
+ZIPRS2728,27,ne,,ne,,
+ZIPRS2728,28,ne,,ne,javne_finance,javne_finance
+ZIPRS2728,29,ne,,ne,,
+ZIPRS2728,30,ne,,ne,gospodarstvo zdravstvo,gospodarstvo zdravstvo
+ZIPRS2728,31,ne,,ne,,
+ZIPRS2728,32,ne,,ne,pravosodje_uprava_varnost,pravosodje_uprava_varnost
+ZIPRS2728,33,ne,,ne,davki javne_finance pravosodje_uprava_varnost,davki javne_finance pravosodje_uprava_varnost
+ZIPRS2728,34,ne,,ne,,
+ZIPRS2728,35,ne,,ne,,
+ZIPRS2728,36,ne,,ne,,
+ZIPRS2728,37,ne,,ne,,
+ZIPRS2728,38,ne,,ne,,
+ZIPRS2728,39,ne,,ne,,
+ZIPRS2728,40,ne,,ne,,
+ZIPRS2728,41,ne,,ne,,
+ZIPRS2728,42,ne,,ne,,
+ZIPRS2728,43,ne,,ne,,
+ZIPRS2728,44,ne,,ne,davki gospodarstvo javne_finance okolje_prostor_kmetijstvo zdravstvo,davki gospodarstvo javne_finance okolje_prostor_kmetijstvo zdravstvo
+ZIPRS2728,45,ne,,ne,,
+ZIPRS2728,46,ne,,ne,javne_finance,javne_finance
+ZIPRS2728,47,ne,,ne,,
+ZIPRS2728,48,ne,,ne,javne_finance,javne_finance
+ZIPRS2728,49,ne,,ne,javne_finance,javne_finance
+ZIPRS2728,50,ne,,ne,gospodarstvo,gospodarstvo
+ZIPRS2728,51,ne,,ne,,
+ZIPRS2728,52,ne,,ne,,
+ZIPRS2728,53,ne,,ne,gospodarstvo,gospodarstvo
+ZIPRS2728,54,ne,,ne,lokalna_samouprava,lokalna_samouprava
+ZIPRS2728,55,ne,,ne,okolje_prostor_kmetijstvo,okolje_prostor_kmetijstvo
+ZIPRS2728,56,ne,,ne,javne_finance,javne_finance
+ZIPRS2728,57,ne,,ne,,
+ZIPRS2728,58,ne,,ne,zdravstvo,zdravstvo
+ZIPRS2728,59,ne,,ne,,
+ZIPRS2728,60,ne,,ne,javni_sektor,javni_sektor
+ZIPRS2728,61,ne,,ne,,
+ZIPRS2728,62,ne,,ne,,
+ZIPRS2728,63,ne,,ne,javne_finance,javne_finance
+ZIPRS2728,64,ne,,ne,,
+ZIPRS2728,65,ne,,ne,javne_finance,javne_finance
+ZIPRS2728,66,ne,,ne,zdravstvo,zdravstvo
+ZIPRS2728,67,ne,,ne,davki,davki
+ZIPRS2728,68,ne,,ne,energija_promet gospodarstvo javne_finance,energija_promet gospodarstvo javne_finance
+ZIPRS2728,69,ne,,ne,javne_finance,javne_finance
+ZIPRS2728,70,ne,,ne,gospodarstvo,gospodarstvo
+ZIPRS2728,71,ne,,ne,socialno_zavarovanje,socialno_zavarovanje
+ZIPRS2728,72,ne,,ne,,
+ZIPRS2728,73,ne,,ne,,
+ZIPRS2728,74,ne,,ne,,
+ZIPRS2728,75,ne,,da,,
+ZIPRS2728,76,ne,,ne,,

@@ -14,7 +14,7 @@ for now by a surplus carried into 2027, with no lasting source (H9); under H6, t
 and ZPIZ recovery claims against employers (U-I-181/16; article 191 of ZPIZ-2 unchanged); the ESS's
 official summary of 17 April (H8); an energy VAT distribution scenario and mixed foreign evidence on
 VAT pass-through, which leaves full pass-through as the reference assumption (H9). On 3 December 2026 decision
-U-I-16/21 was added to the open legal questions on article 119.a. On 6 December 2026 the breadth of all 23 adopted intervention laws was measured from their adopted texts (H6, H8): ZIURS is in the upper half by length, and second only to ZUJF in standing acts amended in place. The 5 December primary-source review adds survey comparability, housing, tax, health and fund-execution evidence, with explicit contrary evidence. No verdict category changed.
+U-I-16/21 was added to the open legal questions on article 119.a. On 6 December 2026 breadth, the spread of amendments across policy fields and written ties between fields were measured for 83 adopted intervention, measures and budget laws (H6, H8): ZIURS is 7th by standing acts amended in place, 4th by spread across fields, and below the median in written cross-field ties; non-crisis Government laws under the regular procedure (ZFRO, ZDeb) were as broad, which corrects an earlier statement that ZUJF was the only comparable precedent. The 5 December primary-source review adds survey comparability, housing, tax, health and fund-execution evidence, with explicit contrary evidence. No verdict category changed.
 
 | | verdict |
 | --- | --- |
@@ -26,7 +26,7 @@ U-I-16/21 was added to the open legal questions on article 119.a. On 6 December 
 | **H7** (small-change principles partly transferable) | supported with explicit limits |
 | **H10** (stability and predictability as development factors) | supported by expert assessment, not by causal evidence |
 | **H5** (resembles a political programme) | partly supported, strengthened: the coalition agreement names four of 13 groups of measures explicitly and four more as a direction; the parties' own programmes contain two of the five missing groups (food VAT, ZGos-1) and more detailed parameters for several covered ones (cap floor, lump-sum thresholds, rental rate); 119.a, the ZZZS recovery claims and the energy VAT option have no programme source |
-| **H8** (precedent) | not testable yet; among 28 intervention laws of terms VI to X, ZIURS is the only members' bill adopted, the only one under the regular procedure and the only one with a recorded referendum stage: a new form, not a continuation of a pattern; whether it becomes a precedent depends on future legislators. Measured from the adopted texts, ZIURS is in the upper half by articles and cited acts, not at the top, and second only to ZUJF (2012) in standing acts amended in place: its breadth has one comparable precedent, an urgent Government crisis law |
+| **H8** (precedent) | not testable yet; among 28 intervention laws of terms VI to X, ZIURS is the only members' bill adopted, the only one under the regular procedure and the only one with a recorded referendum stage: a new form, not a continuation of a pattern; whether it becomes a precedent depends on future legislators. Measured from the adopted texts of 83 laws, ZIURS is 7th by standing acts amended in place and 4th by the spread of its amendments across policy fields; broad permanent omnibus laws were adopted before, including non-crisis Government laws under the regular procedure (ZFRO 2020, ZDeb 2021), each with one declared purpose. What is new is the route: a members' bill, the regular procedure and a referendum |
 | **H9** (personal gain is a poor welfare measure) | a conceptual claim that the evidence can illustrate but not settle |
 
 Several findings favour the proposers:
@@ -315,13 +315,14 @@ Pri ZIURS:
 z zabeleženo fazo referenduma. Lastni sklep: ZIURS ni nadaljevanje vzorca, temveč nova oblika; ali bo
 postal precedens, je odvisno od prihodnjih zakonodajalcev.
 
-**Širina** (23 sprejetih zakonov z interventnim naslovom in ZUJF, merjeno iz besedil, poslanih Državnemu svetu;
-[OMB05–OMB11](../evidence/timeline.md)): po številu členov (63) in navedenih predpisov (22) je ZIURS v zgornji polovici,
-ne na vrhu; po odstopih (»ne glede na«) v sredini. Po neposrednem spreminjanju stalnih zakonov je drugi: devet, za
-ZUJF (38), pred ZIUPOPDVE (6); 37 od 63 njegovih členov spreminja druge zakone. Protikoronski in poplavni zakoni so
-bili daljši, a so delovali predvsem z začasnimi odstopi. Lastni sklep: obseg ZIURS ni brez primere, primerljiv precedens
-za trajno spreminjanje sistemskih zakonov pa je v tem izboru le ZUJF, krizni vladni zakon po nujnem postopku. Nova sta
-pot sprejetja in nekrizna utemeljitev. Kategorija H8 ostane nespremenjena, ker hipoteza govori o prihodnjih posledicah.
+**Širina** (83 sprejetih interventnih, ukrepnih in proračunskih zakonov mandatov VI–X, merjeno iz besedil, poslanih
+Državnemu svetu; [OMB05–OMB17](../evidence/timeline.md)): po številu členov (63) in navedenih predpisov (22) je ZIURS v
+zgornji polovici, ne na vrhu. Po neposredno spremenjenih stalnih zakonih (9) je sedmi; več so jih spremenili ZUJF (38),
+ZDeb, ZFRO in ZdZEETD (po 12), ZUUJFO (11) in ZdZPVHVVR (10). Med njimi so nekrizni vladni zakoni po rednem postopku
+(ZdZPVHVVR 2012, ZFRO 2020, ZDeb 2021). Prejšnja trditev, da je bil ZUJF edini primerljivi precedens, je s tem popravljena
+(OMB17). Lastni sklep: obseg ZIURS ima več precedensov, tudi nekriznih; tisti so imeli en deklarirani namen. Nova je pot
+sprejetja: poslanski predlog, redni postopek in referendumska faza. Kategorija H8 ostane nespremenjena, ker hipoteza
+govori o prihodnjih posledicah.
 
 **Negotovost.** Ravnanje prihodnjih vlad še ni opazljivo. Hipoteze zdaj ni mogoče preizkusiti.
 
@@ -384,9 +385,9 @@ ki jih predlaga izvršilna oblast ([`international-assessments.md`](../evidence/
 - Zajeta so dodatna strokovna in kampanjska stališča, vendar izbor ni reprezentativen pregled stroke; podrobne presoje so v registrih komentarjev.
 - Celovita analiza porazdelitve učinkov po gospodinjstvih; narejena sta scenarija za DDV na hrano in na energente, za
   druge ukrepe so potrebni mikropodatki (H9).
-- Primerjava širine je opravljena za 23 sprejetih interventnih zakonov mandatov VI–X ([OMB05–OMB11](../evidence/timeline.md)).
-  Manjka primerjava z omnibus zakoni, ki se ne imenujejo interventni (npr. ZUPPJS17 in drugi interventni ukrepi v zakonih z
-  drugačnim naslovom), ter mera heterogenosti področij in odvisnosti, ki je štetje aktov ne da (H6).
+- Primerjava širine, raznorodnosti področij in zapisanih vezi je opravljena za 83 zakonov ([OMB05–OMB17](../evidence/timeline.md)).
+  Manjka popis vseh sprejetih zakonov (večzakonski predpisi z drugačnim naslovom niso izmerjeni), mera enotnosti namena
+  in vsebinska analiza odvisnosti za druge zakone; besedilna mera vezi ne vidi skupnih blagajn in uprav (H6).
 - Pravna presoja učinka napak v sklicih (H6) in prenosljivosti odločb U-I-146/12 in U-I-16/21 na 119.a ZDR-1.
 - Zapisnik ESS z 17. 4. 2026 (H8); objavljen je le uradni povzetek seje.
 - Kako bo izpad pri dolgotrajni oskrbi pokrit po porabi presežka in ali bo vlada odložila lastno udeležbo
@@ -407,4 +408,6 @@ ostanejo nespremenjene.
 
 **Primarna preverba diplomantov (H4, H10).** Razlika mesečnih median med diplomanti leto in pet let po zaključku izobraževanja primerja različni kohorti. Ne meri rasti istih ljudi. Poročilo vsebuje ločeno časovno primerjavo urnih median; obe ostajata opisni in ne identificirata učinka davkov ali ZIURS ([IR-ARC-23–26](../evidence/razvojnik-2026-review.md)). Kategoriji hipotez ostaneta nespremenjeni.
 
-**Nasprotna evidenca o širini (H6, H8).** ZUJF v 1(1) našteje 39 noveliranih aktov, ZIURS deset. Oba imata še ločene ukrepe. To zavrne morebitno predpostavko, da je ZIURS brez širšega precedensa po golem številu posegov, ne razreši pa kakovosti, odvisnosti ali ustavnosti. Posebnost postopka ostane ločena ugotovitev; kategoriji hipotez ostaneta nespremenjeni ([OMB01–04](../evidence/timeline.md)). Celotna primerjava 23 sprejetih interventnih zakonov (6. 12.) to potrdi in razširi: po številu členov in navedenih predpisov je ZIURS v zgornji polovici, ne na vrhu; po trajnem spreminjanju stalnih zakonov je drugi, za ZUJF ([OMB05–OMB11](../evidence/timeline.md)). Obseg po številu aktov torej ni brez primere; tveganj, ki jih obravnava H6 (heterogenost, odvisnosti, hitrost postopka), ta primerjava ne presoja.
+**Nasprotna evidenca o širini (H6, H8).** ZUJF v 1(1) našteje 39 noveliranih aktov, ZIURS deset. Oba imata še ločene ukrepe. To zavrne morebitno predpostavko, da je ZIURS brez širšega precedensa po golem številu posegov, ne razreši pa kakovosti, odvisnosti ali ustavnosti. Posebnost postopka ostane ločena ugotovitev; kategoriji hipotez ostaneta nespremenjeni ([OMB01–04](../evidence/timeline.md)). Celotna primerjava 23 sprejetih interventnih zakonov (6. 12.) to potrdi in razširi: po številu členov in navedenih predpisov je ZIURS v zgornji polovici, ne na vrhu; razširjena primerjava 83 zakonov pokaže, da so podobno širok trajni poseg naredili tudi nekrizni vladni zakoni po rednem postopku (ZFRO, ZDeb; [OMB12–OMB17](../evidence/timeline.md)). Obseg po številu aktov torej ni brez primere.
+
+**Raznorodnost in vezi (H6).** Noveliranih aktov ZIURS je s štirih področij politik, efektivno 3,09 prek novelirnih členov; več imajo le ZUJF, ZFRO in ZUUJFO. Zapisanih vezi med področji ima malo: 4 od 58 členov, ki imenujejo druge akte, oziroma 7 skupaj z besedilom, ki ga vstavlja v druge zakone; to je pod mediano, v spodnji četrtini oziroma tretjini 49 primerljivih zakonov. Nizki deleži so značilni za pretežno novelirne omnibuse (ZUJF je še nižje), zato mera meri tudi obliko pisanja. Na ZIURS se ujema z ročno pregledano analizo odvisnosti: edina pravna vez med sklopi čez področja je pokojnine–delo ([OMB14–OMB16](../evidence/timeline.md), [odvisnosti](../evidence/dependencies.md)). Za H6 to pomeni: ZIURS združuje raznorodne spremembe, ki so v besedilu večinoma ločljive; tveganja združevanja so torej manj v prepletenosti določb kot v skupnem postopku, času za presojo in referendumski usodi vseh delov hkrati. Kategorija H6 ostane nespremenjena.

@@ -9,7 +9,7 @@ Primarna preverba 5. decembra potrjuje več številčnih navedb o poslovnem okol
 technical background:
 - what the act changes;
 - how fast it was adopted, how it compares with 22 earlier intervention laws (unique in its proposer,
-  procedure and referendum stage; by permanent change to standing acts second only to ZUJF, 2012), and how little of the Government's and interest groups' objections reached
+  procedure and referendum stage, not in breadth, which non-crisis Government laws matched), and how little of the Government's and interest groups' objections reached
   the adopted text;
 - what it costs according to the available estimates;
 - whom the contribution cap reaches, and who gains from the food VAT cut assuming full pass-through,
@@ -70,10 +70,11 @@ imeli isti dan sklicano skupno sejo z vabljenimi deležniki in sta jo zaradi sej
 ([časovnica](../evidence/timeline.md)).
 
 Med 23 sprejetimi interventnimi zakoni od leta 2011 je ZIURS edini, ki so ga predlagali poslanci, edini
-sprejet po rednem postopku in edini z referendumsko fazo. Po dolžini ni izjema: več zakonov iz let 2020 in 2023 je imelo več členov. Po trajnem spreminjanju
-drugih zakonov pa je drugi: spreminja devet stalnih zakonov, več jih je spremenil le ZUJF leta 2012 (38), krizni
-vladni zakon po nujnem postopku. Protikoronski zakoni so delovali predvsem z začasnimi odstopi. Štetje zakonov ne
-pove, kako raznorodni so posegi in kako so med seboj povezani ([primerjava širine](../evidence/timeline.md)).
+sprejet po rednem postopku in edini z referendumsko fazo. Po obsegu ni izjema. Med 83 interventnimi, ukrepnimi in proračunskimi zakoni je po številu trajno spremenjenih
+zakonov sedmi; podobno široke so bile tudi nekrizne vladne novele po rednem postopku, na primer zakon o finančni
+razbremenitvi občin (2020) in zakon o debirokratizaciji (2021), ki pa sta imela vsak en namen. Spremembe ZIURS so
+razpršene med štiri področja (davki, prispevki in pokojnine, delo, zdravstvo), v besedilu pa so med seboj malo
+povezane: večino delov bi bilo mogoče sprejeti ločeno ([primerjava širine](../evidence/timeline.md)).
 
 Sindikati in interesna skupina delojemalcev v Državnem svetu so trdili, da niso imeli priložnosti za
 sodelovanje. Predlagatelji odgovarjajo, da so sindikati razpravo zavrnili na Ekonomsko-socialnem svetu.

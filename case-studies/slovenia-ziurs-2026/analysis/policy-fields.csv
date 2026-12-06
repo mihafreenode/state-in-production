@@ -1,0 +1,15 @@
+field,label_sl,keywords
+interventni_zakoni,drugi interventni in krizni zakoni (zunaj štetja področij),interventn|nujnih ukrepih|nujnem ukrepu|začasnih ukrepih|dodatnih ukrepih|covid|izvrševanju proračun|uravnoteženje javnih financ
+davki,davki in dajatve,dohodnin|davk|dodano vrednost|davčn|trošarin|finančni upravi|dobičk|takse|taksah|vodna plovila|motorna vozila|normiranih odhodkov
+socialno_zavarovanje,pokojninsko in invalidsko zavarovanje; prispevki; dolgotrajna oskrba,prispevk|pokojnin|invalidsk\p{L}* zavarovanj|dolgotrajn|osebni dodatek|starostn
+zdravstvo,zdravstvo in zdravstveno zavarovanje,zdravstv|zdravnišk|zdravil|pacient|nalezljiv|duševn|lekarn|medicin|krvi|bolnišnic|javnem zdravju
+delo,delovna razmerja in trg dela,delovn\p{L}* razmerj|trga dela|trg dela|zaposlovanj|zaposlen|delodajal|minimalni plači|varnosti in zdravju pri delu|štipendir
+socialno_varstvo,socialno varstvo in družinski prejemki,socialn|javnih sredstev|starševsk|družinsk|otrok|vojnih|žrtvah|invalid|veteran|brezdom|draginj|upokojenc|oskrbnin|transferjev
+javni_sektor,javni sektor in plače,javnih uslužbenc|sistemu plač|plač v javnem|javnih agencij|javnih zavod|funkcionar|povračil stroškov|javne uprave|javnem sektorju
+javne_finance,javne finance in proračun,javnih financ|izvrševanju proračun|proračun|fiskaln|javnem dolgu|preglednosti finančnih|javnih skladov|državni pomoč|stvarnem premoženju|državnih pomoč
+lokalna_samouprava,lokalna samouprava in občine,lokaln|občin|financiranju občin
+gospodarstvo,gospodarstvo in finance,gospodarsk|bančn|bank|insolvenc|kreditojemal|likvidnost|javnem naročanj|javnih naročil|turizm|gostinstv|gostinsk|obrt|podjet|zavarovalništv|trg finančnih|trgu finančnih|finančnih instrumentov|finančnih konglomerat|investicijsk\p{L}* sklad|prevzem|revidiranj|kriptosredstev|obveznic|plačil|kapital|odpust dolgov|sodnih izvršb|izvršbi|ceni knjige|razvoj|zadrug|holding|zamudnih obresti|jamstva za vloge|poroštv|koncesijsk|kontrol\p{L}* cen
+okolje_prostor_kmetijstvo,okolje; prostor; kmetijstvo; naravne nesreče,okolj|prostor|graditv|gradn|vod|kmetijsk|gozd|narav|nesreč|požar|gasilstv|zaščit|reševanju ob|odpad|embalaž|divjad|lovstv|ribištv|veterinar|živali|rastlin|zemljišč|kmetij|agrar|podnebn|stanovanj|nepremičnin|vrednotenju|geodet|zemljiški knjig|rudarstv|poplav|plaz|krm|vinu|živinorej|gnojil|gensko|pokop|pogreb
+izobrazevanje_kultura,izobraževanje; znanost; kultura; šport,šol|vrtc|izobražev|visokem šolstv|znanstv|raziskov|kultur|knjig|film|medij|šport|mladin|otrok s posebnimi|verski|študentsk
+pravosodje_uprava_varnost,pravosodje; uprava; varnost,sodišč|sodn|pravdn|postopk|upravn|notariat|prebivališč|prebivalstv|sodnem registru|matičn|policij|tujc|azil|državljanstv|kazensk|kaznivih|prekršk|odvetni|izvršb|inšpekcij|osebnih podatk|varnost|obramb|zaporn|pravniškem|integritet|korupcij|informacij javnega|elektronsk|vojsk|mediacij|sporov|tožb|pravni pomoči|uradnem listu
+energija_promet,energija; promet; infrastruktura,energ|elektr|plin|prevoz|voznik|cest|železni|avtocest|promet|letal|pomorsk|telekomunikac|komunikac|vinjet|pošt|infrastruktur

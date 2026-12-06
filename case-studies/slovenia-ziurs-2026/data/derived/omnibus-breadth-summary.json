@@ -1,399 +1,3006 @@
 {
-  "laws": 23,
-  "measures": {
-    "articles": {
-      "median": 24,
-      "ziurs": 63,
-      "laws_higher_than_ziurs": [
-        "ZUJF",
-        "ZIUZEOP",
-        "ZIUOOPE",
-        "ZIUOPDVE",
-        "ZIUPOPDVE",
-        "ZIUOPZP",
-        "ZIUZDS"
-      ],
-      "laws_equal_to_ziurs": [],
-      "top": [
-        [
+  "all": {
+    "laws": 83,
+    "measures": {
+      "articles": {
+        "laws": 83,
+        "median": 29,
+        "ziurs": 63,
+        "laws_higher_than_ziurs": [
           "ZUJF",
-          251
-        ],
-        [
-          "ZIUOPZP",
-          173
-        ],
-        [
-          "ZIUOPDVE",
-          142
-        ],
-        [
-          "ZIUPOPDVE",
-          133
-        ],
-        [
+          "ZIPRS1314",
+          "ZIPRS1415",
+          "ZIPRS1617",
+          "ZIPRS1718",
+          "ZIPRS1819",
+          "ZIPRS2021",
           "ZIUZEOP",
-          109
-        ],
-        [
           "ZIUOOPE",
-          85
-        ],
-        [
+          "ZZUOOP",
+          "ZIPRS2122",
+          "ZIUOPDVE",
+          "ZNUAPK",
+          "ZIUPOPDVE",
+          "ZDUOP",
+          "ZIPRS2223",
+          "ZDUPŠOP",
+          "ZIPRS2324",
+          "ZIUOPZP",
+          "ZIPRS2425",
+          "ZORZFS",
           "ZIUZDS",
-          67
+          "ZIPRS2526",
+          "ZIPRS2627",
+          "ZIPRS2728"
         ],
-        [
-          "ZIURS",
-          63
+        "laws_equal_to_ziurs": [],
+        "laws_lower_than_ziurs": 57,
+        "top": [
+          [
+            "ZUJF",
+            251
+          ],
+          [
+            "ZIUOPZP",
+            173
+          ],
+          [
+            "ZORZFS",
+            149
+          ],
+          [
+            "ZIUOPDVE",
+            142
+          ],
+          [
+            "ZZUOOP",
+            134
+          ],
+          [
+            "ZIUPOPDVE",
+            133
+          ],
+          [
+            "ZIUZEOP",
+            109
+          ],
+          [
+            "ZIPRS2122",
+            93
+          ]
         ]
-      ]
-    },
-    "cited": {
-      "median": 11,
-      "ziurs": 22,
-      "laws_higher_than_ziurs": [
-        "ZUJF",
-        "ZIUZEOP",
-        "ZIUOOPE",
-        "ZIUOPDVE",
-        "ZIUPOPDVE",
-        "ZIUOPZP"
-      ],
-      "laws_equal_to_ziurs": [],
-      "top": [
-        [
-          "ZIUZEOP",
-          89
-        ],
-        [
+      },
+      "cited": {
+        "laws": 83,
+        "median": 9,
+        "ziurs": 22,
+        "laws_higher_than_ziurs": [
           "ZUJF",
-          68
-        ],
-        [
-          "ZIUPOPDVE",
-          59
-        ],
-        [
-          "ZIUOPZP",
-          58
-        ],
-        [
-          "ZIUOPDVE",
-          43
-        ],
-        [
-          "ZIUOOPE",
-          30
-        ],
-        [
-          "ZIURS",
-          22
-        ],
-        [
-          "ZIUZDS",
-          21
-        ]
-      ]
-    },
-    "generic_refs": {
-      "median": 6,
-      "ziurs": 6,
-      "laws_higher_than_ziurs": [
-        "ZIUPPP",
-        "ZIUZEOP",
-        "ZIUOOPE",
-        "ZIUPOPDVE",
-        "ZIUPGT",
-        "ZIUOPZP",
-        "ZIUZDS",
-        "ZDIUPZ"
-      ],
-      "laws_equal_to_ziurs": [
-        "ZUJF",
-        "ZIUFSZZ",
-        "ZIUPDV",
-        "ZIUOPDVE"
-      ],
-      "top": [
-        [
-          "ZIUOPZP",
-          25
-        ],
-        [
-          "ZIUPOPDVE",
-          20
-        ],
-        [
-          "ZIUOOPE",
-          13
-        ],
-        [
-          "ZDIUPZ",
-          12
-        ],
-        [
+          "ZIPRS1314",
+          "ZIPRS1415",
+          "ZIPRS1617",
+          "ZIPRS1718",
+          "ZIPRS1819",
+          "ZIPRS2021",
           "ZIUZEOP",
-          11
+          "ZIUOOPE",
+          "ZZUOOP",
+          "ZIPRS2122",
+          "ZIUOPDVE",
+          "ZIUPOPDVE",
+          "ZDUOP",
+          "ZDeb",
+          "ZIPRS2223",
+          "ZDUPŠOP",
+          "ZUOKPOE",
+          "ZIPRS2324",
+          "ZIUOPZP",
+          "ZIPRS2425",
+          "ZORZFS",
+          "ZIPRS2526",
+          "ZIPRS2627",
+          "ZIPRS2728"
         ],
-        [
-          "ZIUPGT",
-          10
-        ],
-        [
-          "ZIUZDS",
-          10
-        ],
-        [
+        "laws_equal_to_ziurs": [],
+        "laws_lower_than_ziurs": 57,
+        "top": [
+          [
+            "ZDeb",
+            219
+          ],
+          [
+            "ZIUZEOP",
+            89
+          ],
+          [
+            "ZUJF",
+            68
+          ],
+          [
+            "ZIUPOPDVE",
+            59
+          ],
+          [
+            "ZIUOPZP",
+            58
+          ],
+          [
+            "ZIPRS2627",
+            51
+          ],
+          [
+            "ZIPRS2122",
+            48
+          ],
+          [
+            "ZIPRS2526",
+            48
+          ]
+        ]
+      },
+      "generic_refs": {
+        "laws": 83,
+        "median": 4,
+        "ziurs": 6,
+        "laws_higher_than_ziurs": [
+          "ZUKSB",
+          "ZIPRS1314",
+          "ZIPRS1415",
+          "ZIPRS1819",
           "ZIUPPP",
-          8
-        ]
-      ]
-    },
-    "amended": {
-      "median": 1,
-      "ziurs": 10,
-      "laws_higher_than_ziurs": [
-        "ZUJF"
-      ],
-      "laws_equal_to_ziurs": [
-        "ZIUPOPDVE"
-      ],
-      "top": [
-        [
-          "ZUJF",
-          40
-        ],
-        [
-          "ZIUPOPDVE",
-          10
-        ],
-        [
-          "ZIURS",
-          10
-        ],
-        [
-          "ZIUOPDVE",
-          9
-        ],
-        [
-          "ZIUZDS",
-          8
-        ],
-        [
-          "ZDIUZDZ",
-          3
-        ],
-        [
-          "ZIUOPZP",
-          3
-        ],
-        [
-          "ZIUPGT",
-          3
-        ]
-      ]
-    },
-    "amended_standing": {
-      "median": 1,
-      "ziurs": 9,
-      "laws_higher_than_ziurs": [
-        "ZUJF"
-      ],
-      "laws_equal_to_ziurs": [],
-      "top": [
-        [
-          "ZUJF",
-          38
-        ],
-        [
-          "ZIURS",
-          9
-        ],
-        [
-          "ZIUPOPDVE",
-          6
-        ],
-        [
-          "ZIUZDS",
-          5
-        ],
-        [
-          "ZIUOPDVE",
-          4
-        ],
-        [
-          "ZIUOOPE",
-          2
-        ],
-        [
-          "ZIUOPZP",
-          2
-        ],
-        [
-          "ZDIUPZ",
-          1
-        ]
-      ]
-    },
-    "amending_articles": {
-      "median": 1,
-      "ziurs": 37,
-      "laws_higher_than_ziurs": [
-        "ZUJF",
-        "ZIUOPDVE"
-      ],
-      "laws_equal_to_ziurs": [],
-      "top": [
-        [
-          "ZUJF",
-          128
-        ],
-        [
-          "ZIUOPDVE",
-          54
-        ],
-        [
-          "ZIURS",
-          37
-        ],
-        [
-          "ZIUZDS",
-          27
-        ],
-        [
-          "ZIUPOPDVE",
-          21
-        ],
-        [
           "ZIUZEOP",
-          18
-        ],
-        [
-          "ZIUOPZP",
-          15
-        ],
-        [
-          "ZIUPGT",
-          6
-        ]
-      ]
-    },
-    "derogated": {
-      "median": 3,
-      "ziurs": 4,
-      "laws_higher_than_ziurs": [
-        "ZDIU12",
-        "ZUJF",
-        "ZIUZEOP",
-        "ZIUOOPE",
-        "ZIUPDV",
-        "ZIUOPDVE",
-        "ZIUPOPDVE",
-        "ZIUPGT"
-      ],
-      "laws_equal_to_ziurs": [],
-      "top": [
-        [
-          "ZIUOPDVE",
-          29
-        ],
-        [
-          "ZIUPOPDVE",
-          28
-        ],
-        [
-          "ZIUZEOP",
-          19
-        ],
-        [
-          "ZUJF",
-          15
-        ],
-        [
           "ZIUOOPE",
-          14
-        ],
-        [
-          "ZDIU12",
-          8
-        ],
-        [
+          "ZZUOOP",
+          "ZNUAPK",
+          "ZIUPOPDVE",
+          "ZDUOP",
+          "ZNUPZ",
           "ZIUPGT",
-          7
+          "ZDUPŠOP",
+          "ZZUODOD",
+          "ZIUOPZP",
+          "ZORZFS",
+          "ZIUZDS",
+          "ZZUKDPSS",
+          "ZNUZJV",
+          "ZDIUPZ"
         ],
-        [
+        "laws_equal_to_ziurs": [
+          "ZUJF",
+          "ZIPRS1617",
+          "ZIPRS1718",
+          "ZIUFSZZ",
           "ZIUPDV",
-          5
-        ]
-      ]
-    },
-    "notwithstanding": {
-      "median": 11,
-      "ziurs": 10,
-      "laws_higher_than_ziurs": [
-        "ZDIU12",
-        "ZUJF",
-        "ZIUJP",
-        "ZIUZEOP",
-        "ZIUOOPE",
-        "ZIUPDV",
-        "ZIUOPDVE",
-        "ZIUPOPDVE",
-        "ZIUPGT",
-        "ZIUOPZP",
-        "ZIUZDS",
-        "ZDIUPZ"
-      ],
-      "laws_equal_to_ziurs": [],
-      "top": [
-        [
-          "ZIUOPZP",
-          106
-        ],
-        [
-          "ZIUPOPDVE",
-          81
-        ],
-        [
-          "ZUJF",
-          76
-        ],
-        [
           "ZIUOPDVE",
-          66
+          "ZUVPNB"
         ],
-        [
-          "ZIUZEOP",
-          57
-        ],
-        [
-          "ZIUZDS",
-          48
-        ],
-        [
-          "ZIUOOPE",
-          44
-        ],
-        [
-          "ZDIUPZ",
-          38
+        "laws_lower_than_ziurs": 54,
+        "top": [
+          [
+            "ZIUOPZP",
+            25
+          ],
+          [
+            "ZIUPOPDVE",
+            20
+          ],
+          [
+            "ZORZFS",
+            18
+          ],
+          [
+            "ZNUZJV",
+            17
+          ],
+          [
+            "ZUKSB",
+            17
+          ],
+          [
+            "ZZUOOP",
+            17
+          ],
+          [
+            "ZDUPŠOP",
+            16
+          ],
+          [
+            "ZDUOP",
+            13
+          ]
         ]
-      ]
-    }
+      },
+      "amended": {
+        "laws": 83,
+        "median": 0,
+        "ziurs": 10,
+        "laws_higher_than_ziurs": [
+          "ZUJF",
+          "ZUUJFO",
+          "ZFRO",
+          "ZDeb",
+          "ZDUPŠOP",
+          "ZdZEETD"
+        ],
+        "laws_equal_to_ziurs": [
+          "ZdZPVHVVR",
+          "ZIUPOPDVE"
+        ],
+        "laws_lower_than_ziurs": 74,
+        "top": [
+          [
+            "ZUJF",
+            40
+          ],
+          [
+            "ZDUPŠOP",
+            13
+          ],
+          [
+            "ZFRO",
+            13
+          ],
+          [
+            "ZDeb",
+            12
+          ],
+          [
+            "ZdZEETD",
+            12
+          ],
+          [
+            "ZUUJFO",
+            11
+          ],
+          [
+            "ZdZPVHVVR",
+            10
+          ],
+          [
+            "ZIUPOPDVE",
+            10
+          ]
+        ]
+      },
+      "amended_standing": {
+        "laws": 83,
+        "median": 0,
+        "ziurs": 9,
+        "laws_higher_than_ziurs": [
+          "ZUJF",
+          "ZdZPVHVVR",
+          "ZUUJFO",
+          "ZFRO",
+          "ZDeb",
+          "ZdZEETD"
+        ],
+        "laws_equal_to_ziurs": [],
+        "laws_lower_than_ziurs": 76,
+        "top": [
+          [
+            "ZUJF",
+            38
+          ],
+          [
+            "ZDeb",
+            12
+          ],
+          [
+            "ZdZEETD",
+            12
+          ],
+          [
+            "ZFRO",
+            12
+          ],
+          [
+            "ZUUJFO",
+            11
+          ],
+          [
+            "ZdZPVHVVR",
+            10
+          ],
+          [
+            "ZIURS",
+            9
+          ],
+          [
+            "ZDUPŠOP",
+            6
+          ]
+        ]
+      },
+      "amending_articles": {
+        "laws": 83,
+        "median": 0,
+        "ziurs": 37,
+        "laws_higher_than_ziurs": [
+          "ZUJF",
+          "ZdZPVHVVR",
+          "ZIUOPDVE",
+          "ZDeb"
+        ],
+        "laws_equal_to_ziurs": [],
+        "laws_lower_than_ziurs": 78,
+        "top": [
+          [
+            "ZUJF",
+            128
+          ],
+          [
+            "ZIUOPDVE",
+            54
+          ],
+          [
+            "ZdZPVHVVR",
+            42
+          ],
+          [
+            "ZDeb",
+            38
+          ],
+          [
+            "ZIURS",
+            37
+          ],
+          [
+            "ZdZEETD",
+            35
+          ],
+          [
+            "ZDUPŠOP",
+            30
+          ],
+          [
+            "ZFRO",
+            30
+          ]
+        ]
+      },
+      "derogated": {
+        "laws": 83,
+        "median": 2,
+        "ziurs": 4,
+        "laws_higher_than_ziurs": [
+          "ZDIU12",
+          "ZUJF",
+          "ZIPRS1314",
+          "ZIPRS1415",
+          "ZUOPŽ",
+          "ZIPRS1617",
+          "ZIUZEOP",
+          "ZIUOOPE",
+          "ZIUPDV",
+          "ZZUOOP",
+          "ZIUOPDVE",
+          "ZIUPOPDVE",
+          "ZDUOP",
+          "ZNUPZ",
+          "ZIUPGT",
+          "ZDUPŠOP"
+        ],
+        "laws_equal_to_ziurs": [
+          "ZUPPJS15",
+          "ZUPPJS16",
+          "ZIPRS1718",
+          "ZUPPJS17",
+          "ZUOKPOE",
+          "ZNUNBZ",
+          "ZIPRS2627"
+        ],
+        "laws_lower_than_ziurs": 59,
+        "top": [
+          [
+            "ZIUOPDVE",
+            29
+          ],
+          [
+            "ZIUPOPDVE",
+            28
+          ],
+          [
+            "ZDUPŠOP",
+            20
+          ],
+          [
+            "ZIUZEOP",
+            19
+          ],
+          [
+            "ZUJF",
+            15
+          ],
+          [
+            "ZIUOOPE",
+            14
+          ],
+          [
+            "ZZUOOP",
+            13
+          ],
+          [
+            "ZDUOP",
+            12
+          ]
+        ]
+      },
+      "notwithstanding": {
+        "laws": 83,
+        "median": 9,
+        "ziurs": 10,
+        "laws_higher_than_ziurs": [
+          "ZDIU12",
+          "ZUJF",
+          "ZIPRS1314",
+          "ZIPRS1415",
+          "ZUOPŽ",
+          "ZIPRS1617",
+          "ZIPRS1718",
+          "ZIPRS1819",
+          "ZIPRS2021",
+          "ZIUJP",
+          "ZIUZEOP",
+          "ZIUOOPE",
+          "ZIUPDV",
+          "ZZUOOP",
+          "ZIPRS2122",
+          "ZIUOPDVE",
+          "ZNUAPK",
+          "ZIUPOPDVE",
+          "ZDUOP",
+          "ZNUPZ",
+          "ZIUPGT",
+          "ZIPRS2223",
+          "ZDUPŠOP",
+          "ZUOKPOE",
+          "ZIPRS2324",
+          "ZNUNBZ",
+          "ZIUOPZP",
+          "ZIPRS2425",
+          "ZORZFS",
+          "ZIUZDS",
+          "ZIPRS2526",
+          "ZIPRS2627",
+          "ZUOPCSD",
+          "ZDIUPZ",
+          "ZZUUIDO",
+          "ZIPRS2728"
+        ],
+        "laws_equal_to_ziurs": [
+          "ZUKSB",
+          "ZUPPJS15",
+          "ZUPPJS16",
+          "ZUPPJS17"
+        ],
+        "laws_lower_than_ziurs": 42,
+        "top": [
+          [
+            "ZIUOPZP",
+            106
+          ],
+          [
+            "ZORZFS",
+            90
+          ],
+          [
+            "ZIUPOPDVE",
+            81
+          ],
+          [
+            "ZUJF",
+            76
+          ],
+          [
+            "ZIPRS2223",
+            72
+          ],
+          [
+            "ZIPRS2425",
+            72
+          ],
+          [
+            "ZIPRS2122",
+            70
+          ],
+          [
+            "ZIPRS2324",
+            70
+          ]
+        ]
+      },
+      "fields_named": {
+        "laws": 83,
+        "median": 5,
+        "ziurs": 7,
+        "laws_higher_than_ziurs": [
+          "ZUJF",
+          "ZIPRS1314",
+          "ZIPRS1415",
+          "ZUOPŽ",
+          "ZIPRS1617",
+          "ZIPRS1718",
+          "ZIPRS1819",
+          "ZIPRS2021",
+          "ZFRO",
+          "ZIUZEOP",
+          "ZIUOOPE",
+          "ZZUOOP",
+          "ZIPRS2122",
+          "ZIUOPDVE",
+          "ZIUPOPDVE",
+          "ZDUOP",
+          "ZDeb",
+          "ZIPRS2223",
+          "ZDUPŠOP",
+          "ZIPRS2324",
+          "ZIUOPZP",
+          "ZIPRS2425",
+          "ZORZFS",
+          "ZIUZDS",
+          "ZIPRS2526",
+          "ZIPRS2627",
+          "ZIPRS2728"
+        ],
+        "laws_equal_to_ziurs": [
+          "ZDIU12",
+          "ZIUPDV",
+          "ZIUPGT"
+        ],
+        "laws_lower_than_ziurs": 52,
+        "top": [
+          [
+            "ZIUOPDVE",
+            13
+          ],
+          [
+            "ZIUZEOP",
+            13
+          ],
+          [
+            "ZIPRS1415",
+            12
+          ],
+          [
+            "ZIPRS2324",
+            12
+          ],
+          [
+            "ZIUOPZP",
+            12
+          ],
+          [
+            "ZIUPOPDVE",
+            12
+          ],
+          [
+            "ZUJF",
+            12
+          ],
+          [
+            "ZZUOOP",
+            12
+          ]
+        ]
+      },
+      "fields_amended": {
+        "laws": 83,
+        "median": 0,
+        "ziurs": 4,
+        "laws_higher_than_ziurs": [
+          "ZUJF",
+          "ZUUJFO",
+          "ZFRO",
+          "ZIUPOPDVE"
+        ],
+        "laws_equal_to_ziurs": [
+          "ZIUOPDVE",
+          "ZDeb"
+        ],
+        "laws_lower_than_ziurs": 76,
+        "top": [
+          [
+            "ZUJF",
+            11
+          ],
+          [
+            "ZFRO",
+            8
+          ],
+          [
+            "ZUUJFO",
+            6
+          ],
+          [
+            "ZIUPOPDVE",
+            5
+          ],
+          [
+            "ZDeb",
+            4
+          ],
+          [
+            "ZIUOPDVE",
+            4
+          ],
+          [
+            "ZIURS",
+            4
+          ],
+          [
+            "ZdZEETD",
+            3
+          ]
+        ]
+      },
+      "eff_fields_amending": {
+        "laws": 83,
+        "median": 0,
+        "ziurs": 3.09,
+        "laws_higher_than_ziurs": [
+          "ZUJF",
+          "ZUUJFO",
+          "ZFRO"
+        ],
+        "laws_equal_to_ziurs": [],
+        "laws_lower_than_ziurs": 79,
+        "top": [
+          [
+            "ZUJF",
+            6.68
+          ],
+          [
+            "ZFRO",
+            4.89
+          ],
+          [
+            "ZUUJFO",
+            3.33
+          ],
+          [
+            "ZIURS",
+            3.09
+          ],
+          [
+            "ZIUOPDVE",
+            2.88
+          ],
+          [
+            "ZIUPOPDVE",
+            2.57
+          ],
+          [
+            "ZZUOOP",
+            1.6
+          ],
+          [
+            "ZDeb",
+            1.57
+          ]
+        ]
+      },
+      "bridge_articles": {
+        "laws": 83,
+        "median": 2,
+        "ziurs": 4,
+        "laws_higher_than_ziurs": [
+          "ZUJF",
+          "ZIPRS1415",
+          "ZIPRS1617",
+          "ZIPRS1718",
+          "ZIPRS1819",
+          "ZIPRS2021",
+          "ZIUZEOP",
+          "ZIUOOPE",
+          "ZZUOOP",
+          "ZIPRS2122",
+          "ZIUOPDVE",
+          "ZIUPOPDVE",
+          "ZDUOP",
+          "ZDeb",
+          "ZIUPGT",
+          "ZIPRS2223",
+          "ZDUPŠOP",
+          "ZIPRS2324",
+          "ZNUNBZ",
+          "ZIUOPZP",
+          "ZIPRS2425",
+          "ZORZFS",
+          "ZIUZDS",
+          "ZIPRS2526",
+          "ZIPRS2627",
+          "ZUOPCSD",
+          "ZDIUPZ",
+          "ZZUUIDO",
+          "ZIPRS2728"
+        ],
+        "laws_equal_to_ziurs": [
+          "ZUKSB",
+          "ZIPRS1314",
+          "ZUOPŽ",
+          "ZDIUZDZ",
+          "ZNUZJV"
+        ],
+        "laws_lower_than_ziurs": 48,
+        "top": [
+          [
+            "ZIUOPZP",
+            25
+          ],
+          [
+            "ZIUPOPDVE",
+            17
+          ],
+          [
+            "ZIPRS2021",
+            12
+          ],
+          [
+            "ZIPRS2122",
+            12
+          ],
+          [
+            "ZIPRS2223",
+            12
+          ],
+          [
+            "ZIPRS1718",
+            11
+          ],
+          [
+            "ZIPRS2324",
+            11
+          ],
+          [
+            "ZORZFS",
+            11
+          ]
+        ]
+      },
+      "field_pairs": {
+        "laws": 83,
+        "median": 3,
+        "ziurs": 4,
+        "laws_higher_than_ziurs": [
+          "ZUJF",
+          "ZIPRS1314",
+          "ZIUPTDSV",
+          "ZIPRS1415",
+          "ZUOPŽ",
+          "ZIUPTD",
+          "ZIPRS1617",
+          "ZIPRS1718",
+          "ZIPRS1819",
+          "ZIPRS2021",
+          "ZIUPPP",
+          "ZIUZEOP",
+          "ZIUOOPE",
+          "ZZUOOP",
+          "ZIPRS2122",
+          "ZIUOPDVE",
+          "ZIUPOPDVE",
+          "ZDUOP",
+          "ZDeb",
+          "ZIUPGT",
+          "ZIPRS2223",
+          "ZDUPŠOP",
+          "ZUOPVCE",
+          "ZZUOPD",
+          "ZZUODOD",
+          "ZIPRS2324",
+          "ZNUNBZ",
+          "ZIUOPZP",
+          "ZIPRS2425",
+          "ZORZFS",
+          "ZIUZDS",
+          "ZIPRS2526",
+          "ZIPRS2627",
+          "ZNUZJV",
+          "ZIPRS2728"
+        ],
+        "laws_equal_to_ziurs": [
+          "ZDIU12",
+          "ZUKSB",
+          "ZDIUZDZ"
+        ],
+        "laws_lower_than_ziurs": 44,
+        "top": [
+          [
+            "ZIPRS2526",
+            30
+          ],
+          [
+            "ZIPRS2627",
+            30
+          ],
+          [
+            "ZIPRS2324",
+            29
+          ],
+          [
+            "ZIPRS2021",
+            28
+          ],
+          [
+            "ZIPRS2223",
+            28
+          ],
+          [
+            "ZIPRS2425",
+            28
+          ],
+          [
+            "ZIPRS2728",
+            28
+          ],
+          [
+            "ZIPRS1819",
+            27
+          ]
+        ]
+      },
+      "bridge_share": {
+        "laws": 49,
+        "median": 0.182,
+        "ziurs": 0.069,
+        "laws_higher_than_ziurs": [
+          "ZUKSB",
+          "ZIPRS1314",
+          "ZIPRS1415",
+          "ZUOPŽ",
+          "ZIPRS1617",
+          "ZIPRS1718",
+          "ZIPRS1819",
+          "ZIPRS2021",
+          "ZFRO",
+          "ZIUPPP",
+          "ZIUZEOP",
+          "ZIUOOPE",
+          "ZIUPDV",
+          "ZZUOOP",
+          "ZIPRS2122",
+          "ZIUOPDVE",
+          "ZNUAPK",
+          "ZIUPOPDVE",
+          "ZDUOP",
+          "ZDeb",
+          "ZIUPGT",
+          "ZIPRS2223",
+          "ZDUPŠOP",
+          "ZUOPDCE",
+          "ZUOKPOE",
+          "ZIPRS2324",
+          "ZNUNBZ",
+          "ZUVPNB",
+          "ZIUOPZP",
+          "ZIPRS2425",
+          "ZORZFS",
+          "ZIUZDS",
+          "ZIPRS2526",
+          "ZDIUZDZ",
+          "ZIPRS2627",
+          "ZUOPCSD",
+          "ZNUZJV",
+          "ZDIUPZ",
+          "ZZUUIDO",
+          "ZIPRS2728"
+        ],
+        "laws_equal_to_ziurs": [],
+        "laws_lower_than_ziurs": 8,
+        "top": [
+          [
+            "ZIPRS2021",
+            0.444
+          ],
+          [
+            "ZZUUIDO",
+            0.438
+          ],
+          [
+            "ZIUPGT",
+            0.375
+          ],
+          [
+            "ZIPRS1718",
+            0.367
+          ],
+          [
+            "ZDIUZDZ",
+            0.364
+          ],
+          [
+            "ZIPRS2223",
+            0.353
+          ],
+          [
+            "ZDUOP",
+            0.345
+          ],
+          [
+            "ZIPRS1617",
+            0.345
+          ]
+        ]
+      },
+      "bridge_share_full": {
+        "laws": 49,
+        "median": 0.211,
+        "ziurs": 0.121,
+        "laws_higher_than_ziurs": [
+          "ZUKSB",
+          "ZIPRS1314",
+          "ZIPRS1415",
+          "ZUOPŽ",
+          "ZIPRS1617",
+          "ZIPRS1718",
+          "ZIPRS1819",
+          "ZIPRS2021",
+          "ZFRO",
+          "ZIUZEOP",
+          "ZZUOOP",
+          "ZIPRS2122",
+          "ZIUPOPDVE",
+          "ZDUOP",
+          "ZDeb",
+          "ZIUPGT",
+          "ZIPRS2223",
+          "ZDUPŠOP",
+          "ZUOPDCE",
+          "ZNUZSZS",
+          "ZUOKPOE",
+          "ZIPRS2324",
+          "ZNUNBZ",
+          "ZIUOPZP",
+          "ZIPRS2425",
+          "ZORZFS",
+          "ZIUZDS",
+          "ZIPRS2526",
+          "ZDIUZDZ",
+          "ZIPRS2627",
+          "ZUOPCSD",
+          "ZNUZJV",
+          "ZDIUPZ",
+          "ZZUUIDO",
+          "ZIPRS2728"
+        ],
+        "laws_equal_to_ziurs": [],
+        "laws_lower_than_ziurs": 13,
+        "top": [
+          [
+            "ZIPRS2021",
+            0.444
+          ],
+          [
+            "ZZUUIDO",
+            0.438
+          ],
+          [
+            "ZIUPGT",
+            0.375
+          ],
+          [
+            "ZIPRS1718",
+            0.367
+          ],
+          [
+            "ZDIUZDZ",
+            0.364
+          ],
+          [
+            "ZIPRS2223",
+            0.353
+          ],
+          [
+            "ZDUOP",
+            0.345
+          ],
+          [
+            "ZIPRS1617",
+            0.345
+          ]
+        ]
+      },
+      "bridge_share_non_amending": {
+        "laws": 40,
+        "median": 0.254,
+        "ziurs": 0.174,
+        "laws_higher_than_ziurs": [
+          "ZUKSB",
+          "ZUOPŽ",
+          "ZIPRS1617",
+          "ZIPRS1718",
+          "ZIPRS1819",
+          "ZIPRS2021",
+          "ZIUZEOP",
+          "ZIPRS2122",
+          "ZIUPOPDVE",
+          "ZDUOP",
+          "ZDeb",
+          "ZIUPGT",
+          "ZIPRS2223",
+          "ZDUPŠOP",
+          "ZIPRS2324",
+          "ZNUNBZ",
+          "ZIUOPZP",
+          "ZIPRS2425",
+          "ZIUZDS",
+          "ZIPRS2526",
+          "ZDIUZDZ",
+          "ZIPRS2627",
+          "ZUOPCSD",
+          "ZNUZJV",
+          "ZDIUPZ",
+          "ZZUUIDO",
+          "ZIPRS2728"
+        ],
+        "laws_equal_to_ziurs": [],
+        "laws_lower_than_ziurs": 12,
+        "top": [
+          [
+            "ZDeb",
+            0.5
+          ],
+          [
+            "ZIPRS2021",
+            0.444
+          ],
+          [
+            "ZZUUIDO",
+            0.438
+          ],
+          [
+            "ZDIUZDZ",
+            0.4
+          ],
+          [
+            "ZIUPGT",
+            0.4
+          ],
+          [
+            "ZIPRS1718",
+            0.367
+          ],
+          [
+            "ZDUOP",
+            0.357
+          ],
+          [
+            "ZIPRS2223",
+            0.353
+          ]
+        ]
+      }
+    },
+    "laws_amending_at_least_one_act": [
+      "ZUJF",
+      "ZdZPVHVVR",
+      "ZUUJFO",
+      "ZdZPZD",
+      "ZIURKOE",
+      "ZFRO",
+      "ZIUZEOP",
+      "ZIUOOPE",
+      "ZZUOOP",
+      "ZIPRS2122",
+      "ZIUOPDVE",
+      "ZIUPOPDVE",
+      "ZDUOP",
+      "ZDeb",
+      "ZNUPZ",
+      "ZIUPGT",
+      "ZIPRS2223",
+      "ZDUPŠOP",
+      "ZUOPDCE",
+      "ZNUZSZS",
+      "ZUOKPOE",
+      "ZNUNBZ",
+      "ZIUOPZP",
+      "ZORZFS",
+      "ZIUZDS",
+      "ZUOPUE",
+      "ZDIUZDZ",
+      "ZUOPCSD",
+      "ZNUZJV",
+      "ZDIUPZ",
+      "ZdZEETD",
+      "ZIURS"
+    ]
   },
-  "laws_amending_at_least_one_act": [
-    "ZUJF",
-    "ZIURKOE",
-    "ZIUZEOP",
-    "ZIUOOPE",
-    "ZIUOPDVE",
-    "ZIUPOPDVE",
-    "ZIUPGT",
-    "ZIUOPZP",
-    "ZIUZDS",
-    "ZDIUZDZ",
-    "ZDIUPZ",
-    "ZIURS"
-  ]
+  "title_only": {
+    "laws": 77,
+    "measures": {
+      "articles": {
+        "laws": 77,
+        "median": 25,
+        "ziurs": 63,
+        "laws_higher_than_ziurs": [
+          "ZUJF",
+          "ZIPRS1314",
+          "ZIPRS1415",
+          "ZIPRS1617",
+          "ZIPRS1718",
+          "ZIPRS1819",
+          "ZIPRS2021",
+          "ZIUZEOP",
+          "ZIUOOPE",
+          "ZZUOOP",
+          "ZIPRS2122",
+          "ZIUOPDVE",
+          "ZNUAPK",
+          "ZIUPOPDVE",
+          "ZDUOP",
+          "ZIPRS2223",
+          "ZDUPŠOP",
+          "ZIPRS2324",
+          "ZIUOPZP",
+          "ZIPRS2425",
+          "ZIUZDS",
+          "ZIPRS2526",
+          "ZIPRS2627",
+          "ZIPRS2728"
+        ],
+        "laws_equal_to_ziurs": [],
+        "laws_lower_than_ziurs": 52,
+        "top": [
+          [
+            "ZUJF",
+            251
+          ],
+          [
+            "ZIUOPZP",
+            173
+          ],
+          [
+            "ZIUOPDVE",
+            142
+          ],
+          [
+            "ZZUOOP",
+            134
+          ],
+          [
+            "ZIUPOPDVE",
+            133
+          ],
+          [
+            "ZIUZEOP",
+            109
+          ],
+          [
+            "ZIPRS2122",
+            93
+          ],
+          [
+            "ZDUPŠOP",
+            85
+          ]
+        ]
+      },
+      "cited": {
+        "laws": 77,
+        "median": 8,
+        "ziurs": 22,
+        "laws_higher_than_ziurs": [
+          "ZUJF",
+          "ZIPRS1314",
+          "ZIPRS1415",
+          "ZIPRS1617",
+          "ZIPRS1718",
+          "ZIPRS1819",
+          "ZIPRS2021",
+          "ZIUZEOP",
+          "ZIUOOPE",
+          "ZZUOOP",
+          "ZIPRS2122",
+          "ZIUOPDVE",
+          "ZIUPOPDVE",
+          "ZDUOP",
+          "ZIPRS2223",
+          "ZDUPŠOP",
+          "ZUOKPOE",
+          "ZIPRS2324",
+          "ZIUOPZP",
+          "ZIPRS2425",
+          "ZIPRS2526",
+          "ZIPRS2627",
+          "ZIPRS2728"
+        ],
+        "laws_equal_to_ziurs": [],
+        "laws_lower_than_ziurs": 53,
+        "top": [
+          [
+            "ZIUZEOP",
+            89
+          ],
+          [
+            "ZUJF",
+            68
+          ],
+          [
+            "ZIUPOPDVE",
+            59
+          ],
+          [
+            "ZIUOPZP",
+            58
+          ],
+          [
+            "ZIPRS2627",
+            51
+          ],
+          [
+            "ZIPRS2122",
+            48
+          ],
+          [
+            "ZIPRS2526",
+            48
+          ],
+          [
+            "ZIPRS2223",
+            47
+          ]
+        ]
+      },
+      "generic_refs": {
+        "laws": 77,
+        "median": 4,
+        "ziurs": 6,
+        "laws_higher_than_ziurs": [
+          "ZUKSB",
+          "ZIPRS1314",
+          "ZIPRS1415",
+          "ZIPRS1819",
+          "ZIUPPP",
+          "ZIUZEOP",
+          "ZIUOOPE",
+          "ZZUOOP",
+          "ZNUAPK",
+          "ZIUPOPDVE",
+          "ZDUOP",
+          "ZNUPZ",
+          "ZIUPGT",
+          "ZDUPŠOP",
+          "ZZUODOD",
+          "ZIUOPZP",
+          "ZIUZDS",
+          "ZZUKDPSS",
+          "ZNUZJV",
+          "ZDIUPZ"
+        ],
+        "laws_equal_to_ziurs": [
+          "ZUJF",
+          "ZIPRS1617",
+          "ZIPRS1718",
+          "ZIUFSZZ",
+          "ZIUPDV",
+          "ZIUOPDVE",
+          "ZUVPNB"
+        ],
+        "laws_lower_than_ziurs": 49,
+        "top": [
+          [
+            "ZIUOPZP",
+            25
+          ],
+          [
+            "ZIUPOPDVE",
+            20
+          ],
+          [
+            "ZNUZJV",
+            17
+          ],
+          [
+            "ZUKSB",
+            17
+          ],
+          [
+            "ZZUOOP",
+            17
+          ],
+          [
+            "ZDUPŠOP",
+            16
+          ],
+          [
+            "ZDUOP",
+            13
+          ],
+          [
+            "ZIUOOPE",
+            13
+          ]
+        ]
+      },
+      "amended": {
+        "laws": 77,
+        "median": 0,
+        "ziurs": 10,
+        "laws_higher_than_ziurs": [
+          "ZUJF",
+          "ZUUJFO",
+          "ZDUPŠOP"
+        ],
+        "laws_equal_to_ziurs": [
+          "ZIUPOPDVE"
+        ],
+        "laws_lower_than_ziurs": 72,
+        "top": [
+          [
+            "ZUJF",
+            40
+          ],
+          [
+            "ZDUPŠOP",
+            13
+          ],
+          [
+            "ZUUJFO",
+            11
+          ],
+          [
+            "ZIUPOPDVE",
+            10
+          ],
+          [
+            "ZIURS",
+            10
+          ],
+          [
+            "ZIUOPDVE",
+            9
+          ],
+          [
+            "ZIUZDS",
+            8
+          ],
+          [
+            "ZDUOP",
+            7
+          ]
+        ]
+      },
+      "amended_standing": {
+        "laws": 77,
+        "median": 0,
+        "ziurs": 9,
+        "laws_higher_than_ziurs": [
+          "ZUJF",
+          "ZUUJFO"
+        ],
+        "laws_equal_to_ziurs": [],
+        "laws_lower_than_ziurs": 74,
+        "top": [
+          [
+            "ZUJF",
+            38
+          ],
+          [
+            "ZUUJFO",
+            11
+          ],
+          [
+            "ZIURS",
+            9
+          ],
+          [
+            "ZDUPŠOP",
+            6
+          ],
+          [
+            "ZIPRS2122",
+            6
+          ],
+          [
+            "ZIUPOPDVE",
+            6
+          ],
+          [
+            "ZIUZDS",
+            5
+          ],
+          [
+            "ZIUOPDVE",
+            4
+          ]
+        ]
+      },
+      "amending_articles": {
+        "laws": 77,
+        "median": 0,
+        "ziurs": 37,
+        "laws_higher_than_ziurs": [
+          "ZUJF",
+          "ZIUOPDVE"
+        ],
+        "laws_equal_to_ziurs": [],
+        "laws_lower_than_ziurs": 74,
+        "top": [
+          [
+            "ZUJF",
+            128
+          ],
+          [
+            "ZIUOPDVE",
+            54
+          ],
+          [
+            "ZIURS",
+            37
+          ],
+          [
+            "ZDUPŠOP",
+            30
+          ],
+          [
+            "ZIUZDS",
+            27
+          ],
+          [
+            "ZUUJFO",
+            24
+          ],
+          [
+            "ZUOPUE",
+            22
+          ],
+          [
+            "ZIUPOPDVE",
+            21
+          ]
+        ]
+      },
+      "derogated": {
+        "laws": 77,
+        "median": 2,
+        "ziurs": 4,
+        "laws_higher_than_ziurs": [
+          "ZDIU12",
+          "ZUJF",
+          "ZIPRS1314",
+          "ZIPRS1415",
+          "ZUOPŽ",
+          "ZIPRS1617",
+          "ZIUZEOP",
+          "ZIUOOPE",
+          "ZIUPDV",
+          "ZZUOOP",
+          "ZIUOPDVE",
+          "ZIUPOPDVE",
+          "ZDUOP",
+          "ZNUPZ",
+          "ZIUPGT",
+          "ZDUPŠOP"
+        ],
+        "laws_equal_to_ziurs": [
+          "ZUPPJS15",
+          "ZUPPJS16",
+          "ZIPRS1718",
+          "ZUPPJS17",
+          "ZUOKPOE",
+          "ZNUNBZ",
+          "ZIPRS2627"
+        ],
+        "laws_lower_than_ziurs": 53,
+        "top": [
+          [
+            "ZIUOPDVE",
+            29
+          ],
+          [
+            "ZIUPOPDVE",
+            28
+          ],
+          [
+            "ZDUPŠOP",
+            20
+          ],
+          [
+            "ZIUZEOP",
+            19
+          ],
+          [
+            "ZUJF",
+            15
+          ],
+          [
+            "ZIUOOPE",
+            14
+          ],
+          [
+            "ZZUOOP",
+            13
+          ],
+          [
+            "ZDUOP",
+            12
+          ]
+        ]
+      },
+      "notwithstanding": {
+        "laws": 77,
+        "median": 10,
+        "ziurs": 10,
+        "laws_higher_than_ziurs": [
+          "ZDIU12",
+          "ZUJF",
+          "ZIPRS1314",
+          "ZIPRS1415",
+          "ZUOPŽ",
+          "ZIPRS1617",
+          "ZIPRS1718",
+          "ZIPRS1819",
+          "ZIPRS2021",
+          "ZIUJP",
+          "ZIUZEOP",
+          "ZIUOOPE",
+          "ZIUPDV",
+          "ZZUOOP",
+          "ZIPRS2122",
+          "ZIUOPDVE",
+          "ZNUAPK",
+          "ZIUPOPDVE",
+          "ZDUOP",
+          "ZNUPZ",
+          "ZIUPGT",
+          "ZIPRS2223",
+          "ZDUPŠOP",
+          "ZUOKPOE",
+          "ZIPRS2324",
+          "ZNUNBZ",
+          "ZIUOPZP",
+          "ZIPRS2425",
+          "ZIUZDS",
+          "ZIPRS2526",
+          "ZIPRS2627",
+          "ZUOPCSD",
+          "ZDIUPZ",
+          "ZZUUIDO",
+          "ZIPRS2728"
+        ],
+        "laws_equal_to_ziurs": [
+          "ZUKSB",
+          "ZUPPJS15",
+          "ZUPPJS16",
+          "ZUPPJS17"
+        ],
+        "laws_lower_than_ziurs": 37,
+        "top": [
+          [
+            "ZIUOPZP",
+            106
+          ],
+          [
+            "ZIUPOPDVE",
+            81
+          ],
+          [
+            "ZUJF",
+            76
+          ],
+          [
+            "ZIPRS2223",
+            72
+          ],
+          [
+            "ZIPRS2425",
+            72
+          ],
+          [
+            "ZIPRS2122",
+            70
+          ],
+          [
+            "ZIPRS2324",
+            70
+          ],
+          [
+            "ZIPRS2627",
+            70
+          ]
+        ]
+      },
+      "fields_named": {
+        "laws": 77,
+        "median": 5,
+        "ziurs": 7,
+        "laws_higher_than_ziurs": [
+          "ZUJF",
+          "ZIPRS1314",
+          "ZIPRS1415",
+          "ZUOPŽ",
+          "ZIPRS1617",
+          "ZIPRS1718",
+          "ZIPRS1819",
+          "ZIPRS2021",
+          "ZIUZEOP",
+          "ZIUOOPE",
+          "ZZUOOP",
+          "ZIPRS2122",
+          "ZIUOPDVE",
+          "ZIUPOPDVE",
+          "ZDUOP",
+          "ZIPRS2223",
+          "ZDUPŠOP",
+          "ZIPRS2324",
+          "ZIUOPZP",
+          "ZIPRS2425",
+          "ZIUZDS",
+          "ZIPRS2526",
+          "ZIPRS2627",
+          "ZIPRS2728"
+        ],
+        "laws_equal_to_ziurs": [
+          "ZDIU12",
+          "ZIUPDV",
+          "ZIUPGT"
+        ],
+        "laws_lower_than_ziurs": 49,
+        "top": [
+          [
+            "ZIUOPDVE",
+            13
+          ],
+          [
+            "ZIUZEOP",
+            13
+          ],
+          [
+            "ZIPRS1415",
+            12
+          ],
+          [
+            "ZIPRS2324",
+            12
+          ],
+          [
+            "ZIUOPZP",
+            12
+          ],
+          [
+            "ZIUPOPDVE",
+            12
+          ],
+          [
+            "ZUJF",
+            12
+          ],
+          [
+            "ZZUOOP",
+            12
+          ]
+        ]
+      },
+      "fields_amended": {
+        "laws": 77,
+        "median": 0,
+        "ziurs": 4,
+        "laws_higher_than_ziurs": [
+          "ZUJF",
+          "ZUUJFO",
+          "ZIUPOPDVE"
+        ],
+        "laws_equal_to_ziurs": [
+          "ZIUOPDVE"
+        ],
+        "laws_lower_than_ziurs": 72,
+        "top": [
+          [
+            "ZUJF",
+            11
+          ],
+          [
+            "ZUUJFO",
+            6
+          ],
+          [
+            "ZIUPOPDVE",
+            5
+          ],
+          [
+            "ZIUOPDVE",
+            4
+          ],
+          [
+            "ZIURS",
+            4
+          ],
+          [
+            "ZDUPŠOP",
+            2
+          ],
+          [
+            "ZIPRS2122",
+            2
+          ],
+          [
+            "ZIUZDS",
+            2
+          ]
+        ]
+      },
+      "eff_fields_amending": {
+        "laws": 77,
+        "median": 0,
+        "ziurs": 3.09,
+        "laws_higher_than_ziurs": [
+          "ZUJF",
+          "ZUUJFO"
+        ],
+        "laws_equal_to_ziurs": [],
+        "laws_lower_than_ziurs": 74,
+        "top": [
+          [
+            "ZUJF",
+            6.68
+          ],
+          [
+            "ZUUJFO",
+            3.33
+          ],
+          [
+            "ZIURS",
+            3.09
+          ],
+          [
+            "ZIUOPDVE",
+            2.88
+          ],
+          [
+            "ZIUPOPDVE",
+            2.57
+          ],
+          [
+            "ZZUOOP",
+            1.6
+          ],
+          [
+            "ZDUPŠOP",
+            1.47
+          ],
+          [
+            "ZIPRS2122",
+            1.47
+          ]
+        ]
+      },
+      "bridge_articles": {
+        "laws": 77,
+        "median": 2,
+        "ziurs": 4,
+        "laws_higher_than_ziurs": [
+          "ZUJF",
+          "ZIPRS1415",
+          "ZIPRS1617",
+          "ZIPRS1718",
+          "ZIPRS1819",
+          "ZIPRS2021",
+          "ZIUZEOP",
+          "ZIUOOPE",
+          "ZZUOOP",
+          "ZIPRS2122",
+          "ZIUOPDVE",
+          "ZIUPOPDVE",
+          "ZDUOP",
+          "ZIUPGT",
+          "ZIPRS2223",
+          "ZDUPŠOP",
+          "ZIPRS2324",
+          "ZNUNBZ",
+          "ZIUOPZP",
+          "ZIPRS2425",
+          "ZIUZDS",
+          "ZIPRS2526",
+          "ZIPRS2627",
+          "ZUOPCSD",
+          "ZDIUPZ",
+          "ZZUUIDO",
+          "ZIPRS2728"
+        ],
+        "laws_equal_to_ziurs": [
+          "ZUKSB",
+          "ZIPRS1314",
+          "ZUOPŽ",
+          "ZDIUZDZ",
+          "ZNUZJV"
+        ],
+        "laws_lower_than_ziurs": 44,
+        "top": [
+          [
+            "ZIUOPZP",
+            25
+          ],
+          [
+            "ZIUPOPDVE",
+            17
+          ],
+          [
+            "ZIPRS2021",
+            12
+          ],
+          [
+            "ZIPRS2122",
+            12
+          ],
+          [
+            "ZIPRS2223",
+            12
+          ],
+          [
+            "ZIPRS1718",
+            11
+          ],
+          [
+            "ZIPRS2324",
+            11
+          ],
+          [
+            "ZDUOP",
+            10
+          ]
+        ]
+      },
+      "field_pairs": {
+        "laws": 77,
+        "median": 3,
+        "ziurs": 4,
+        "laws_higher_than_ziurs": [
+          "ZUJF",
+          "ZIPRS1314",
+          "ZIUPTDSV",
+          "ZIPRS1415",
+          "ZUOPŽ",
+          "ZIUPTD",
+          "ZIPRS1617",
+          "ZIPRS1718",
+          "ZIPRS1819",
+          "ZIPRS2021",
+          "ZIUPPP",
+          "ZIUZEOP",
+          "ZIUOOPE",
+          "ZZUOOP",
+          "ZIPRS2122",
+          "ZIUOPDVE",
+          "ZIUPOPDVE",
+          "ZDUOP",
+          "ZIUPGT",
+          "ZIPRS2223",
+          "ZDUPŠOP",
+          "ZUOPVCE",
+          "ZZUOPD",
+          "ZZUODOD",
+          "ZIPRS2324",
+          "ZNUNBZ",
+          "ZIUOPZP",
+          "ZIPRS2425",
+          "ZIUZDS",
+          "ZIPRS2526",
+          "ZIPRS2627",
+          "ZNUZJV",
+          "ZIPRS2728"
+        ],
+        "laws_equal_to_ziurs": [
+          "ZDIU12",
+          "ZUKSB",
+          "ZDIUZDZ"
+        ],
+        "laws_lower_than_ziurs": 40,
+        "top": [
+          [
+            "ZIPRS2526",
+            30
+          ],
+          [
+            "ZIPRS2627",
+            30
+          ],
+          [
+            "ZIPRS2324",
+            29
+          ],
+          [
+            "ZIPRS2021",
+            28
+          ],
+          [
+            "ZIPRS2223",
+            28
+          ],
+          [
+            "ZIPRS2425",
+            28
+          ],
+          [
+            "ZIPRS2728",
+            28
+          ],
+          [
+            "ZIPRS1819",
+            27
+          ]
+        ]
+      },
+      "bridge_share": {
+        "laws": 43,
+        "median": 0.21,
+        "ziurs": 0.069,
+        "laws_higher_than_ziurs": [
+          "ZUKSB",
+          "ZIPRS1314",
+          "ZIPRS1415",
+          "ZUOPŽ",
+          "ZIPRS1617",
+          "ZIPRS1718",
+          "ZIPRS1819",
+          "ZIPRS2021",
+          "ZIUPPP",
+          "ZIUZEOP",
+          "ZIUOOPE",
+          "ZIUPDV",
+          "ZZUOOP",
+          "ZIPRS2122",
+          "ZIUOPDVE",
+          "ZNUAPK",
+          "ZIUPOPDVE",
+          "ZDUOP",
+          "ZIUPGT",
+          "ZIPRS2223",
+          "ZDUPŠOP",
+          "ZUOPDCE",
+          "ZUOKPOE",
+          "ZIPRS2324",
+          "ZNUNBZ",
+          "ZUVPNB",
+          "ZIUOPZP",
+          "ZIPRS2425",
+          "ZIUZDS",
+          "ZIPRS2526",
+          "ZDIUZDZ",
+          "ZIPRS2627",
+          "ZUOPCSD",
+          "ZNUZJV",
+          "ZDIUPZ",
+          "ZZUUIDO",
+          "ZIPRS2728"
+        ],
+        "laws_equal_to_ziurs": [],
+        "laws_lower_than_ziurs": 5,
+        "top": [
+          [
+            "ZIPRS2021",
+            0.444
+          ],
+          [
+            "ZZUUIDO",
+            0.438
+          ],
+          [
+            "ZIUPGT",
+            0.375
+          ],
+          [
+            "ZIPRS1718",
+            0.367
+          ],
+          [
+            "ZDIUZDZ",
+            0.364
+          ],
+          [
+            "ZIPRS2223",
+            0.353
+          ],
+          [
+            "ZDUOP",
+            0.345
+          ],
+          [
+            "ZIPRS1617",
+            0.345
+          ]
+        ]
+      },
+      "bridge_share_full": {
+        "laws": 43,
+        "median": 0.232,
+        "ziurs": 0.121,
+        "laws_higher_than_ziurs": [
+          "ZUKSB",
+          "ZIPRS1314",
+          "ZIPRS1415",
+          "ZUOPŽ",
+          "ZIPRS1617",
+          "ZIPRS1718",
+          "ZIPRS1819",
+          "ZIPRS2021",
+          "ZIUZEOP",
+          "ZZUOOP",
+          "ZIPRS2122",
+          "ZIUPOPDVE",
+          "ZDUOP",
+          "ZIUPGT",
+          "ZIPRS2223",
+          "ZDUPŠOP",
+          "ZUOPDCE",
+          "ZNUZSZS",
+          "ZUOKPOE",
+          "ZIPRS2324",
+          "ZNUNBZ",
+          "ZIUOPZP",
+          "ZIPRS2425",
+          "ZIUZDS",
+          "ZIPRS2526",
+          "ZDIUZDZ",
+          "ZIPRS2627",
+          "ZUOPCSD",
+          "ZNUZJV",
+          "ZDIUPZ",
+          "ZZUUIDO",
+          "ZIPRS2728"
+        ],
+        "laws_equal_to_ziurs": [],
+        "laws_lower_than_ziurs": 10,
+        "top": [
+          [
+            "ZIPRS2021",
+            0.444
+          ],
+          [
+            "ZZUUIDO",
+            0.438
+          ],
+          [
+            "ZIUPGT",
+            0.375
+          ],
+          [
+            "ZIPRS1718",
+            0.367
+          ],
+          [
+            "ZDIUZDZ",
+            0.364
+          ],
+          [
+            "ZIPRS2223",
+            0.353
+          ],
+          [
+            "ZDUOP",
+            0.345
+          ],
+          [
+            "ZIPRS1617",
+            0.345
+          ]
+        ]
+      },
+      "bridge_share_non_amending": {
+        "laws": 38,
+        "median": 0.254,
+        "ziurs": 0.174,
+        "laws_higher_than_ziurs": [
+          "ZUKSB",
+          "ZUOPŽ",
+          "ZIPRS1617",
+          "ZIPRS1718",
+          "ZIPRS1819",
+          "ZIPRS2021",
+          "ZIUZEOP",
+          "ZIPRS2122",
+          "ZIUPOPDVE",
+          "ZDUOP",
+          "ZIUPGT",
+          "ZIPRS2223",
+          "ZDUPŠOP",
+          "ZIPRS2324",
+          "ZNUNBZ",
+          "ZIUOPZP",
+          "ZIPRS2425",
+          "ZIUZDS",
+          "ZIPRS2526",
+          "ZDIUZDZ",
+          "ZIPRS2627",
+          "ZUOPCSD",
+          "ZNUZJV",
+          "ZDIUPZ",
+          "ZZUUIDO",
+          "ZIPRS2728"
+        ],
+        "laws_equal_to_ziurs": [],
+        "laws_lower_than_ziurs": 11,
+        "top": [
+          [
+            "ZIPRS2021",
+            0.444
+          ],
+          [
+            "ZZUUIDO",
+            0.438
+          ],
+          [
+            "ZDIUZDZ",
+            0.4
+          ],
+          [
+            "ZIUPGT",
+            0.4
+          ],
+          [
+            "ZIPRS1718",
+            0.367
+          ],
+          [
+            "ZDUOP",
+            0.357
+          ],
+          [
+            "ZIPRS2223",
+            0.353
+          ],
+          [
+            "ZNUNBZ",
+            0.35
+          ]
+        ]
+      }
+    },
+    "laws_amending_at_least_one_act": [
+      "ZUJF",
+      "ZUUJFO",
+      "ZIURKOE",
+      "ZIUZEOP",
+      "ZIUOOPE",
+      "ZZUOOP",
+      "ZIPRS2122",
+      "ZIUOPDVE",
+      "ZIUPOPDVE",
+      "ZDUOP",
+      "ZNUPZ",
+      "ZIUPGT",
+      "ZIPRS2223",
+      "ZDUPŠOP",
+      "ZUOPDCE",
+      "ZNUZSZS",
+      "ZUOKPOE",
+      "ZNUNBZ",
+      "ZIUOPZP",
+      "ZIUZDS",
+      "ZUOPUE",
+      "ZDIUZDZ",
+      "ZUOPCSD",
+      "ZNUZJV",
+      "ZDIUPZ",
+      "ZIURS"
+    ]
+  },
+  "set23": {
+    "laws": 23,
+    "measures": {
+      "articles": {
+        "laws": 23,
+        "median": 24,
+        "ziurs": 63,
+        "laws_higher_than_ziurs": [
+          "ZUJF",
+          "ZIUZEOP",
+          "ZIUOOPE",
+          "ZIUOPDVE",
+          "ZIUPOPDVE",
+          "ZIUOPZP",
+          "ZIUZDS"
+        ],
+        "laws_equal_to_ziurs": [],
+        "laws_lower_than_ziurs": 15,
+        "top": [
+          [
+            "ZUJF",
+            251
+          ],
+          [
+            "ZIUOPZP",
+            173
+          ],
+          [
+            "ZIUOPDVE",
+            142
+          ],
+          [
+            "ZIUPOPDVE",
+            133
+          ],
+          [
+            "ZIUZEOP",
+            109
+          ],
+          [
+            "ZIUOOPE",
+            85
+          ],
+          [
+            "ZIUZDS",
+            67
+          ],
+          [
+            "ZIURS",
+            63
+          ]
+        ]
+      },
+      "cited": {
+        "laws": 23,
+        "median": 11,
+        "ziurs": 22,
+        "laws_higher_than_ziurs": [
+          "ZUJF",
+          "ZIUZEOP",
+          "ZIUOOPE",
+          "ZIUOPDVE",
+          "ZIUPOPDVE",
+          "ZIUOPZP"
+        ],
+        "laws_equal_to_ziurs": [],
+        "laws_lower_than_ziurs": 16,
+        "top": [
+          [
+            "ZIUZEOP",
+            89
+          ],
+          [
+            "ZUJF",
+            68
+          ],
+          [
+            "ZIUPOPDVE",
+            59
+          ],
+          [
+            "ZIUOPZP",
+            58
+          ],
+          [
+            "ZIUOPDVE",
+            43
+          ],
+          [
+            "ZIUOOPE",
+            30
+          ],
+          [
+            "ZIURS",
+            22
+          ],
+          [
+            "ZIUZDS",
+            21
+          ]
+        ]
+      },
+      "generic_refs": {
+        "laws": 23,
+        "median": 6,
+        "ziurs": 6,
+        "laws_higher_than_ziurs": [
+          "ZIUPPP",
+          "ZIUZEOP",
+          "ZIUOOPE",
+          "ZIUPOPDVE",
+          "ZIUPGT",
+          "ZIUOPZP",
+          "ZIUZDS",
+          "ZDIUPZ"
+        ],
+        "laws_equal_to_ziurs": [
+          "ZUJF",
+          "ZIUFSZZ",
+          "ZIUPDV",
+          "ZIUOPDVE"
+        ],
+        "laws_lower_than_ziurs": 10,
+        "top": [
+          [
+            "ZIUOPZP",
+            25
+          ],
+          [
+            "ZIUPOPDVE",
+            20
+          ],
+          [
+            "ZIUOOPE",
+            13
+          ],
+          [
+            "ZDIUPZ",
+            12
+          ],
+          [
+            "ZIUZEOP",
+            11
+          ],
+          [
+            "ZIUPGT",
+            10
+          ],
+          [
+            "ZIUZDS",
+            10
+          ],
+          [
+            "ZIUPPP",
+            8
+          ]
+        ]
+      },
+      "amended": {
+        "laws": 23,
+        "median": 1,
+        "ziurs": 10,
+        "laws_higher_than_ziurs": [
+          "ZUJF"
+        ],
+        "laws_equal_to_ziurs": [
+          "ZIUPOPDVE"
+        ],
+        "laws_lower_than_ziurs": 20,
+        "top": [
+          [
+            "ZUJF",
+            40
+          ],
+          [
+            "ZIUPOPDVE",
+            10
+          ],
+          [
+            "ZIURS",
+            10
+          ],
+          [
+            "ZIUOPDVE",
+            9
+          ],
+          [
+            "ZIUZDS",
+            8
+          ],
+          [
+            "ZDIUZDZ",
+            3
+          ],
+          [
+            "ZIUOPZP",
+            3
+          ],
+          [
+            "ZIUPGT",
+            3
+          ]
+        ]
+      },
+      "amended_standing": {
+        "laws": 23,
+        "median": 1,
+        "ziurs": 9,
+        "laws_higher_than_ziurs": [
+          "ZUJF"
+        ],
+        "laws_equal_to_ziurs": [],
+        "laws_lower_than_ziurs": 21,
+        "top": [
+          [
+            "ZUJF",
+            38
+          ],
+          [
+            "ZIURS",
+            9
+          ],
+          [
+            "ZIUPOPDVE",
+            6
+          ],
+          [
+            "ZIUZDS",
+            5
+          ],
+          [
+            "ZIUOPDVE",
+            4
+          ],
+          [
+            "ZIUOOPE",
+            2
+          ],
+          [
+            "ZIUOPZP",
+            2
+          ],
+          [
+            "ZDIUPZ",
+            1
+          ]
+        ]
+      },
+      "amending_articles": {
+        "laws": 23,
+        "median": 1,
+        "ziurs": 37,
+        "laws_higher_than_ziurs": [
+          "ZUJF",
+          "ZIUOPDVE"
+        ],
+        "laws_equal_to_ziurs": [],
+        "laws_lower_than_ziurs": 20,
+        "top": [
+          [
+            "ZUJF",
+            128
+          ],
+          [
+            "ZIUOPDVE",
+            54
+          ],
+          [
+            "ZIURS",
+            37
+          ],
+          [
+            "ZIUZDS",
+            27
+          ],
+          [
+            "ZIUPOPDVE",
+            21
+          ],
+          [
+            "ZIUZEOP",
+            18
+          ],
+          [
+            "ZIUOPZP",
+            15
+          ],
+          [
+            "ZIUPGT",
+            6
+          ]
+        ]
+      },
+      "derogated": {
+        "laws": 23,
+        "median": 3,
+        "ziurs": 4,
+        "laws_higher_than_ziurs": [
+          "ZDIU12",
+          "ZUJF",
+          "ZIUZEOP",
+          "ZIUOOPE",
+          "ZIUPDV",
+          "ZIUOPDVE",
+          "ZIUPOPDVE",
+          "ZIUPGT"
+        ],
+        "laws_equal_to_ziurs": [],
+        "laws_lower_than_ziurs": 14,
+        "top": [
+          [
+            "ZIUOPDVE",
+            29
+          ],
+          [
+            "ZIUPOPDVE",
+            28
+          ],
+          [
+            "ZIUZEOP",
+            19
+          ],
+          [
+            "ZUJF",
+            15
+          ],
+          [
+            "ZIUOOPE",
+            14
+          ],
+          [
+            "ZDIU12",
+            8
+          ],
+          [
+            "ZIUPGT",
+            7
+          ],
+          [
+            "ZIUPDV",
+            5
+          ]
+        ]
+      },
+      "notwithstanding": {
+        "laws": 23,
+        "median": 11,
+        "ziurs": 10,
+        "laws_higher_than_ziurs": [
+          "ZDIU12",
+          "ZUJF",
+          "ZIUJP",
+          "ZIUZEOP",
+          "ZIUOOPE",
+          "ZIUPDV",
+          "ZIUOPDVE",
+          "ZIUPOPDVE",
+          "ZIUPGT",
+          "ZIUOPZP",
+          "ZIUZDS",
+          "ZDIUPZ"
+        ],
+        "laws_equal_to_ziurs": [],
+        "laws_lower_than_ziurs": 10,
+        "top": [
+          [
+            "ZIUOPZP",
+            106
+          ],
+          [
+            "ZIUPOPDVE",
+            81
+          ],
+          [
+            "ZUJF",
+            76
+          ],
+          [
+            "ZIUOPDVE",
+            66
+          ],
+          [
+            "ZIUZEOP",
+            57
+          ],
+          [
+            "ZIUZDS",
+            48
+          ],
+          [
+            "ZIUOOPE",
+            44
+          ],
+          [
+            "ZDIUPZ",
+            38
+          ]
+        ]
+      },
+      "fields_named": {
+        "laws": 23,
+        "median": 6,
+        "ziurs": 7,
+        "laws_higher_than_ziurs": [
+          "ZUJF",
+          "ZIUZEOP",
+          "ZIUOOPE",
+          "ZIUOPDVE",
+          "ZIUPOPDVE",
+          "ZIUOPZP",
+          "ZIUZDS"
+        ],
+        "laws_equal_to_ziurs": [
+          "ZDIU12",
+          "ZIUPDV",
+          "ZIUPGT"
+        ],
+        "laws_lower_than_ziurs": 12,
+        "top": [
+          [
+            "ZIUOPDVE",
+            13
+          ],
+          [
+            "ZIUZEOP",
+            13
+          ],
+          [
+            "ZIUOPZP",
+            12
+          ],
+          [
+            "ZIUPOPDVE",
+            12
+          ],
+          [
+            "ZUJF",
+            12
+          ],
+          [
+            "ZIUOOPE",
+            11
+          ],
+          [
+            "ZIUZDS",
+            8
+          ],
+          [
+            "ZDIU12",
+            7
+          ]
+        ]
+      },
+      "fields_amended": {
+        "laws": 23,
+        "median": 1,
+        "ziurs": 4,
+        "laws_higher_than_ziurs": [
+          "ZUJF",
+          "ZIUPOPDVE"
+        ],
+        "laws_equal_to_ziurs": [
+          "ZIUOPDVE"
+        ],
+        "laws_lower_than_ziurs": 19,
+        "top": [
+          [
+            "ZUJF",
+            11
+          ],
+          [
+            "ZIUPOPDVE",
+            5
+          ],
+          [
+            "ZIUOPDVE",
+            4
+          ],
+          [
+            "ZIURS",
+            4
+          ],
+          [
+            "ZIUZDS",
+            2
+          ],
+          [
+            "ZDIUPZ",
+            1
+          ],
+          [
+            "ZDIUZDZ",
+            1
+          ],
+          [
+            "ZIUOOPE",
+            1
+          ]
+        ]
+      },
+      "eff_fields_amending": {
+        "laws": 23,
+        "median": 1,
+        "ziurs": 3.09,
+        "laws_higher_than_ziurs": [
+          "ZUJF"
+        ],
+        "laws_equal_to_ziurs": [],
+        "laws_lower_than_ziurs": 21,
+        "top": [
+          [
+            "ZUJF",
+            6.68
+          ],
+          [
+            "ZIURS",
+            3.09
+          ],
+          [
+            "ZIUOPDVE",
+            2.88
+          ],
+          [
+            "ZIUPOPDVE",
+            2.57
+          ],
+          [
+            "ZIUZDS",
+            1.1
+          ],
+          [
+            "ZDIUPZ",
+            1
+          ],
+          [
+            "ZDIUZDZ",
+            1
+          ],
+          [
+            "ZIUOOPE",
+            1
+          ]
+        ]
+      },
+      "bridge_articles": {
+        "laws": 23,
+        "median": 2,
+        "ziurs": 4,
+        "laws_higher_than_ziurs": [
+          "ZUJF",
+          "ZIUZEOP",
+          "ZIUOOPE",
+          "ZIUOPDVE",
+          "ZIUPOPDVE",
+          "ZIUPGT",
+          "ZIUOPZP",
+          "ZIUZDS",
+          "ZDIUPZ"
+        ],
+        "laws_equal_to_ziurs": [
+          "ZDIUZDZ"
+        ],
+        "laws_lower_than_ziurs": 12,
+        "top": [
+          [
+            "ZIUOPZP",
+            25
+          ],
+          [
+            "ZIUPOPDVE",
+            17
+          ],
+          [
+            "ZIUZDS",
+            10
+          ],
+          [
+            "ZIUZEOP",
+            10
+          ],
+          [
+            "ZDIUPZ",
+            7
+          ],
+          [
+            "ZIUPGT",
+            6
+          ],
+          [
+            "ZIUOOPE",
+            5
+          ],
+          [
+            "ZIUOPDVE",
+            5
+          ]
+        ]
+      },
+      "field_pairs": {
+        "laws": 23,
+        "median": 4,
+        "ziurs": 4,
+        "laws_higher_than_ziurs": [
+          "ZUJF",
+          "ZIUPTDSV",
+          "ZIUPPP",
+          "ZIUZEOP",
+          "ZIUOOPE",
+          "ZIUOPDVE",
+          "ZIUPOPDVE",
+          "ZIUPGT",
+          "ZIUOPZP",
+          "ZIUZDS"
+        ],
+        "laws_equal_to_ziurs": [
+          "ZDIU12",
+          "ZDIUZDZ"
+        ],
+        "laws_lower_than_ziurs": 10,
+        "top": [
+          [
+            "ZIUOPZP",
+            21
+          ],
+          [
+            "ZIUPOPDVE",
+            17
+          ],
+          [
+            "ZIUZEOP",
+            13
+          ],
+          [
+            "ZIUPTDSV",
+            10
+          ],
+          [
+            "ZIUZDS",
+            10
+          ],
+          [
+            "ZIUOOPE",
+            7
+          ],
+          [
+            "ZIUPGT",
+            6
+          ],
+          [
+            "ZIUPPP",
+            6
+          ]
+        ]
+      },
+      "bridge_share": {
+        "laws": 13,
+        "median": 0.152,
+        "ziurs": 0.069,
+        "laws_higher_than_ziurs": [
+          "ZIUPPP",
+          "ZIUZEOP",
+          "ZIUOOPE",
+          "ZIUPDV",
+          "ZIUOPDVE",
+          "ZIUPOPDVE",
+          "ZIUPGT",
+          "ZIUOPZP",
+          "ZIUZDS",
+          "ZDIUZDZ",
+          "ZDIUPZ"
+        ],
+        "laws_equal_to_ziurs": [],
+        "laws_lower_than_ziurs": 1,
+        "top": [
+          [
+            "ZIUPGT",
+            0.375
+          ],
+          [
+            "ZDIUZDZ",
+            0.364
+          ],
+          [
+            "ZIUPOPDVE",
+            0.23
+          ],
+          [
+            "ZIUOPZP",
+            0.21
+          ],
+          [
+            "ZDIUPZ",
+            0.206
+          ],
+          [
+            "ZIUZDS",
+            0.182
+          ],
+          [
+            "ZIUZEOP",
+            0.152
+          ],
+          [
+            "ZIUOOPE",
+            0.116
+          ]
+        ]
+      },
+      "bridge_share_full": {
+        "laws": 13,
+        "median": 0.164,
+        "ziurs": 0.121,
+        "laws_higher_than_ziurs": [
+          "ZIUZEOP",
+          "ZIUPOPDVE",
+          "ZIUPGT",
+          "ZIUOPZP",
+          "ZIUZDS",
+          "ZDIUZDZ",
+          "ZDIUPZ"
+        ],
+        "laws_equal_to_ziurs": [],
+        "laws_lower_than_ziurs": 5,
+        "top": [
+          [
+            "ZIUPGT",
+            0.375
+          ],
+          [
+            "ZDIUZDZ",
+            0.364
+          ],
+          [
+            "ZIUPOPDVE",
+            0.263
+          ],
+          [
+            "ZIUOPZP",
+            0.244
+          ],
+          [
+            "ZIUZDS",
+            0.232
+          ],
+          [
+            "ZDIUPZ",
+            0.206
+          ],
+          [
+            "ZIUZEOP",
+            0.164
+          ],
+          [
+            "ZIURS",
+            0.121
+          ]
+        ]
+      },
+      "bridge_share_non_amending": {
+        "laws": 13,
+        "median": 0.196,
+        "ziurs": 0.174,
+        "laws_higher_than_ziurs": [
+          "ZIUZEOP",
+          "ZIUPOPDVE",
+          "ZIUPGT",
+          "ZIUOPZP",
+          "ZIUZDS",
+          "ZDIUZDZ",
+          "ZDIUPZ"
+        ],
+        "laws_equal_to_ziurs": [],
+        "laws_lower_than_ziurs": 5,
+        "top": [
+          [
+            "ZDIUZDZ",
+            0.4
+          ],
+          [
+            "ZIUPGT",
+            0.4
+          ],
+          [
+            "ZIUZDS",
+            0.294
+          ],
+          [
+            "ZIUPOPDVE",
+            0.274
+          ],
+          [
+            "ZIUOPZP",
+            0.24
+          ],
+          [
+            "ZDIUPZ",
+            0.226
+          ],
+          [
+            "ZIUZEOP",
+            0.196
+          ],
+          [
+            "ZIURS",
+            0.174
+          ]
+        ]
+      }
+    },
+    "laws_amending_at_least_one_act": [
+      "ZUJF",
+      "ZIURKOE",
+      "ZIUZEOP",
+      "ZIUOOPE",
+      "ZIUOPDVE",
+      "ZIUPOPDVE",
+      "ZIUPGT",
+      "ZIUOPZP",
+      "ZIUZDS",
+      "ZDIUZDZ",
+      "ZDIUPZ",
+      "ZIURS"
+    ]
+  },
+  "names": {
+    "seen": 2960,
+    "unassigned": 281
+  }
 }

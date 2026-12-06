@@ -137,4 +137,4 @@ selitvene populacije, plačni prelom in gospodinjske fiskalne koncepte. Razširi
 `razvojnik-2026-review.md` vsebuje letni API popis in ciljne vsebinske preverbe;
 `trust-primary-check.md` zdaj vključuje tudi IMD povprečja in OECD korelacije.
 
-Omejena primerjava širine ZUJF–ZIURS: [OMB01–04](timeline.md), ponovljiv izračun iz uvodnih seznamov zakonov. Celotna primerjava 23 sprejetih interventnih zakonov mandatov VI–X: [OMB05–OMB11](timeline.md) (`analysis/omnibus-breadth.mjs`); ne zajema omnibus zakonov z drugačnim naslovom.
+Omejena primerjava širine ZUJF–ZIURS: [OMB01–04](timeline.md), ponovljiv izračun iz uvodnih seznamov zakonov. Celotna primerjava 23 sprejetih interventnih zakonov mandatov VI–X: [OMB05–OMB11](timeline.md); razširjena na 83 zakonov z raznorodnostjo področij in zapisanimi vezmi med področji: [OMB12–OMB17](timeline.md), ki popravi OMB10–OMB11 (`analysis/omnibus-laws.mjs`, `analysis/omnibus-breadth.mjs`, `analysis/policy-fields.csv`; [pregled](reviews/2026-12-06-heterogeneity-review.md)). Ni popis vseh zakonov.
