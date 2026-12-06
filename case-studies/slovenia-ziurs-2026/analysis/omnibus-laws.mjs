@@ -14,11 +14,15 @@
  *                    and contains "ukrep", "interventn", "uravnote" or "izvrševanju proračun";
  *   group "keyword": three laws that amend several acts but carry none of those words, found by a search
  *                    of titles for "debirokrat|razbremen|obnov… razvoj": ZDeb (1759-VIII), ZFRO (0953-VIII),
- *                    ZORZFS (1188-IX). This group is a recorded hand addition.
+ *                    ZORZFS (1188-IX). This group is a recorded hand addition, chosen knowing they
+ *                    amend several acts; the analysis reports ranks with and without it.
+ *   group "multi":   an amending law whose title says it amends several acts ("določenih zakonov",
+ *                    "nekaterih zakonov"): ZdZPVHVVR, ZdZPZD, ZdZEETD (added 6 December after review).
  * The adopted text is the document "Besedilo zakona poslano Državnemu svetu" (its "- NOVO" version when
  * there is one); a law without one is listed with an empty url.
  * Limits: a title search, not a census of all adopted laws. A multi-act law titled otherwise (other than
- * the three) is missed; many selected laws are single-subject, which the measures then show.
+ * the three and the "multi" titles) is missed, e.g. energy and COVID-19 aid laws without the title words
+ * (ZDLGPE, ZPGVCEP, ZNPOVCE, ZPGOPEK, ZSKREP), ZPZR, and amending acts of intervention laws (ZIUZEOP-A, ZIUOPZP-A/B); many selected laws are single-subject, which the measures then show.
  */
 
 import { readFileSync, writeFileSync } from "node:fs";
@@ -27,6 +31,7 @@ const FILES = [["VI", "pz6-20261202"], ["VII", "pz7-20261202"], ["VIII", "pz8-20
 const TITLE = /^(?:(?:Zakon (?:o|za) )(?!spremembah|spremembi|dopolnitvi|dopolnitvah|ratifikaciji)|Interventni zakon)/;
 const WORDS = /ukrep|interventn|uravnote|izvrševanju proračun/i;
 const KEYWORD = new Set(["1759-VIII", "0953-VIII", "1188-IX"]);
+const MULTI = /določenih zakonov|nekaterih zakonov/;
 const g = (b, t) => (b.match(new RegExp(`<${t}>([^<]*)</${t}>`)) ?? [])[1] ?? "";
 const csv = (v) => { const t = String(v ?? ""); return /[",\r\n]/.test(t) ? `"${t.replaceAll('"', '""')}"` : t; };
 
@@ -40,7 +45,7 @@ for (const [term, f] of FILES) {
     // ZIURS is always included: its phase in the open data records the referendum stage.
     if (g(c, "KARTICA_VRSTA") !== "Predlog zakona-MAPA" || (g(c, "KARTICA_FAZA_POSTOPKA") !== "sprejet predlog" && epa !== "0015-X")) continue;
     if (!epa.endsWith(`-${term}`)) continue;
-    const group = KEYWORD.has(epa) ? "keyword" : TITLE.test(naziv) && WORDS.test(naziv) ? "title" : null;
+    const group = KEYWORD.has(epa) ? "keyword" : TITLE.test(naziv) && WORDS.test(naziv) ? "title" : MULTI.test(naziv) ? "multi" : null;
     if (!group) continue;
     laws.set(epa, { term, epa, kratica: g(c, "KARTICA_KRATICA"), group, postopek: g(c, "KARTICA_POSTOPEK"), predlagatelj: g(c, "KARTICA_PREDLAGATELJ"), naziv, document: "", date: "", url: "" });
   }
