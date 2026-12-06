@@ -35,7 +35,9 @@ for (const [term, f] of FILES) {
   for (const m of xml.matchAll(/<PREDPIS>([\s\S]*?)<\/PREDPIS>/g)) {
     const c = m[1].split("<PODDOKUMENTI>")[0];
     const epa = g(c, "KARTICA_EPA");
-    if (g(c, "KARTICA_VRSTA") !== "Predlog zakona-MAPA" || !epa.endsWith(`-${term}`)) continue;
+    // A bill carried over from the previous term keeps its EPA suffix (e.g. 2707-VIII in the IX file); it is
+    // included where its adopted text was sent (corrected after independent review v8, Fable N1).
+    if (g(c, "KARTICA_VRSTA") !== "Predlog zakona-MAPA") continue;
     const postopek = g(c, "KARTICA_POSTOPEK");
     if (postopek === "ratifikacija") continue;
     const kratica = g(c, "KARTICA_KRATICA");
@@ -54,7 +56,20 @@ for (const [term, f] of FILES) {
   // Population: every law the National Assembly adopted, i.e. whose adopted text it sent to the National
   // Council, whatever happened next (phase "sprejet predlog"; "konec postopka" after a failed re-vote on a veto
   // or a rejection at referendum; a referendum stage, like ZIURS and ZPPre-B).
-  rows.push(...[...laws.values()].filter((l) => l.url));
+  // A carried-over folder whose text was sent before the first text of this term's own bills was adopted in the
+  // previous term (its file moved on because of a veto or a referendum): it is assigned to that term, or left
+  // out if that term is before VI (the Family Code, 0817-V, sent in June 2011).
+  const own = [...laws.values()].filter((l) => l.url && l.epa.endsWith(`-${term}`)).map((l) => l.date).sort()[0];
+  const prev = FILES[FILES.findIndex(([t]) => t === term) - 1]?.[0];
+  for (const l of laws.values()) {
+    if (!l.url) continue;
+    if (!l.epa.endsWith(`-${term}`) && l.date < own) {
+      if (!prev) { console.log(`outside terms VI-X: ${l.epa} ${l.kratica}, text sent ${l.date}`); continue; }
+      l.term = prev;
+    }
+    if (rows.some((r) => r.epa === l.epa)) throw new Error(`${l.epa}: adopted text in two terms`);
+    rows.push(l);
+  }
 }
 for (const r of rows) {
   const old = `dz-adopted-${r.epa.toLowerCase()}-${ascii(r.kratica)}`;

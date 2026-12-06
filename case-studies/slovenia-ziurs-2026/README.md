@@ -50,8 +50,9 @@
 >
 > 5. in 6. 12.: primarne preverbe navedb Razvojnika, RTV, Dela in drugih (stanovanja, selitve, IMD, AHK,
 > zaupanje, ZZZS, ZPIZ, odločbi U-I-79/25 in U-I-158/24); belgijski nacionalni vir popravi štetje držav s kapico
-> na 19 od 27. Popis vseh 1.395 zakonov, sprejetih v mandatih VI–X: deset jih spremeni devet ali več drugih
-> stalnih zakonov, ZIURS je deseti in edini nevladni med njimi ([OMB18–OMB22](evidence/timeline.md)).
+> na 19 od 27. Popis vseh 1.399 zakonov, sprejetih v mandatih VI–X: enajst jih spremeni devet ali več drugih
+> stalnih zakonov, ZIURS je enajsti in edini poslanski med njimi; en nevladni precedens je predlog volivcev ZZNŠPP (2022)
+> ([OMB18–OMB22](evidence/timeline.md); popravljeno po osmem pregledu).
 > Ocene hipotez se niso spremenile.
 
 ## Za kaj gre
@@ -109,14 +110,14 @@ politične odločitve. Celotna naloga je shranjena dobesedno:
 | [Razvojna izhodišča (UMAR)](evidence/development-baseline.md) | ključni strukturni izzivi po Poročilu o razvoju 2026 in kje so ukrepi ZIURS v smeri UMAR-jevih priporočil in kje ne |
 | [ZIURS in koalicijska pogodba](evidence/coalition-agreement.md) | od 13 skupin ukrepov so štiri v pogodbi izrecno, štiri kot smer, pet jih ni; strankarski programi vsebujejo dve od manjkajočih (DDV na živila, ZGos-1) in podrobnejše parametre več zajetih; 119.a ZDR-1, regresni zahtevki in DDV na energente nimajo programskega vira |
 | [Porazdelitev učinkov](evidence/distribution.md) | scenarija za nižji DDV na hrano in energente: v evrih več za premožnejše, glede na porabo več za revnejše; popoln prenos v cene je referenčna predpostavka, tuji dokazi so neenotni (Hrvaška 2022, IMF, Nemčija 2020); stopnje DDV na živila pri sosedah (TEDB) |
-| [Časovnica postopka](evidence/timeline.md) | od vložitve do sprejetja 31 dni, od splošne razprave do sprejetja 12; seja ESS 17. 4. brez razprave (obe strani); skupna seja komisij DS 7. 5. odpovedana zaradi seje odbora DZ; časovne omejitve na seji odbora; Državni svet veta ni sprejel (14 : 21); Ustavno sodišče je odpravilo sklep o nedopustnosti referenduma; referendum 6. 12. 2026; med 28 interventnimi zakoni mandatov VI–X edini sprejeti poslanski, edini po rednem postopku in edini z zabeleženo fazo referenduma; med 83 interventnimi, ukrepnimi in proračunskimi zakoni po trajno spremenjenih zakonih sedmi, po razpršenosti med področji četrti, z malo zapisanimi vezmi med področji; podobno široki so bili tudi nekrizni vladni zakoni (OMB05–OMB17); v popisu vseh 1.395 sprejetih zakonov edini nevladni med desetimi, ki spremenijo devet ali več drugih zakonov (OMB18–OMB22) |
+| [Časovnica postopka](evidence/timeline.md) | od vložitve do sprejetja 31 dni, od splošne razprave do sprejetja 12; seja ESS 17. 4. brez razprave (obe strani); skupna seja komisij DS 7. 5. odpovedana zaradi seje odbora DZ; časovne omejitve na seji odbora; Državni svet veta ni sprejel (14 : 21); Ustavno sodišče je odpravilo sklep o nedopustnosti referenduma; referendum 6. 12. 2026; med 28 interventnimi zakoni mandatov VI–X edini sprejeti poslanski, edini po rednem postopku in edini z zabeleženo fazo referenduma; med 83 interventnimi, ukrepnimi in proračunskimi zakoni po trajno spremenjenih zakonih sedmi, po razpršenosti med področji četrti, z malo zapisanimi vezmi med področji; podobno široki so bili tudi vladni zakoni brez krize, po rednem postopku (OMB05–OMB17); v popisu vseh 1.399 sprejetih zakonov edini poslanski med enajstimi, ki spremenijo devet ali več drugih stalnih zakonov; med njimi je tudi predlog volivcev ZZNŠPP (OMB18–OMB22) |
 | [Pripombe ZZZS in Sveta ZPIZ](evidence/participants-objections.md) | upoštevana sta dva predloga ZZZS (ustavitev pokojnine ob daljši bolniški, podatki ZPIZ delodajalcu); ZZZS je po amandmaju o dolgotrajni oskrbi opozoril na izpad, ki ga ocenjuje na 74 milijonov evrov letno, decembra pa po poročanju MMC skupni izpad v blagajni za DO na 98 milijonov, kratkoročno pokrit s presežkom; trajnega vira ni; vsi trije ukrepi, ki jim je nasprotoval Svet ZPIZ, so v zakonu |
 | [Amandmaji v odboru, strojno](evidence/amendment-provenance.md) | 92 amandmajev, vloženih 6. in 7. maja 2026 |
 | [Strukturna celovitost besedila](evidence/structural-integrity.md) | strojno preverjeni sklici in navodila za spremembe drugih zakonov; potrjene redakcijske napake (sklic v 41. členu, 4. člen ZPZR, 56. člen ZDOsk-1, 88. člen ZZDej) in neusklajeni sklici v ZZDej in ZPIZ-2 |
 | [Domači precedens za 119.a člen ZDR-1](evidence/zujf-precedent.md) | ZUJF (2012) in ZUPPJS17 (2016) sta pogodbo ob izpolnitvi pogojev za pokojnino prav tako končala po zakonu, a z izrecno odpravnino; odločba U-I-146/12 (6 : 3) in ločena mnenja; U-I-16/21 (2021) je razveljavila odpoved brez utemeljenega razloga zaradi izpolnjenih pogojev za pokojnino in jo ločila od prenehanja po zakonu |
 | [Mednarodne ocene](evidence/international-assessments.md) | OECD, Evropska komisija, IMF, Banka Slovenije in ministrstvo za finance o fiskalnih tveganjih; Komisija ZIURS ocenjuje na okoli 1,2 % BDP; javne ocene IMF po ZIURS iskanje ni našlo |
 | Gradivo kampanj: [zagovorniki](evidence/supporters-material.md), [nasprotniki](evidence/opponents-material.md), [referendumski klepeti](evidence/campaign-chats.md), [razprava v DZ 2. 12. 2026](evidence/dz-debate.md), [primerjava](evidence/campaign-claims.md) | trditve obeh strani, preverjene po istih pravilih: 347 vrstic zagovornikov, 380 nasprotnikov, 880 iz klepetov, 309 iz razprave v DZ (4 v nasprotju: 2 koalicije in Vlade, 2 opozicije), 41 iz sklepnega soočenja na TV (2 v nasprotju, oba zagovornikov) |
-| [Zbrani viri](sources/README.md) | 1.941 zajetih virov (282 javnih; 1.312 besedil popisa zakonov lokalno), še devet neuspešnih pridobivanj, med njimi celoten zakonodajni spis Državnega zbora, sejna zapisa odbora in seje DZ ter zakoni, ki jih ZIURS spreminja |
+| [Zbrani viri](sources/README.md) | 1.946 zajetih virov (282 javnih; 1.317 besedil popisa zakonov lokalno), še devet neuspešnih pridobivanj, med njimi celoten zakonodajni spis Državnega zbora, sejna zapisa odbora in seje DZ ter zakoni, ki jih ZIURS spreminja |
 
 Popis pove, kaj v zakonu piše. Učinke ocenjujejo ločeni dokumenti; vsak navede, na čem temelji in česa ne ve.
 
@@ -144,7 +145,7 @@ voters and for future governments. Ten starting hypotheses are tested, not assum
 (the first three by Codex and Gemini, the fourth to seventh by Codex only, each with a response table). A report, an executive summary, an essay, a
 change manifest of all 63 articles, a dependency analysis, fiscal estimates, a study of the
 contribution cap, a hypothesis review and claim-by-claim checks of both referendum campaigns
-are published; 1,941 sources are captured (282 public; the 1,312 census texts are kept locally); nine further retrievals are recorded as unavailable. None of it is legal advice, and no lawyer or
+are published; 1,946 sources are captured (282 public; the 1,317 census texts are kept locally); nine further retrievals are recorded as unavailable. None of it is legal advice, and no lawyer or
 economist has reviewed it. The referendum is on 6 December 2026; its result is not yet
 included.
 
@@ -195,12 +196,15 @@ Nadaljnja primarna preverba: [junijska odločba o presežkih koncesionarjev](evi
 
 ### Dopolnitev 6. decembra / Update on 6 December
 
-Popis vseh 1.395 zakonov, ki jih je DZ sprejel v mandatih VI–X (brez ratifikacij), pokaže deset zakonov, ki spremenijo
-devet ali več drugih stalnih zakonov; devet je vladnih, ZIURS je deseti in edini poslanski. Po razpršenosti sprememb
-med področja je šesti od 856. DVK navaja tri sprejete zakone, zavrnjene na referendumu (ZDPIDU, ZPPKŽ, ZPPre-B)
+Popis vseh 1.399 zakonov, ki jih je DZ sprejel v mandatih VI–X (brez ratifikacij), pokaže enajst zakonov, ki spremenijo
+devet ali več drugih stalnih zakonov; devet je vladnih, eden je predlog volivcev (ZZNŠPP, 2022, enajst zakonov), ZIURS je
+enajsti in edini poslanski. Po razpršenosti sprememb med področja je sedmi od 857, kar je odvisno od ročne razdelitve
+področij. Osmi neodvisni pregled je našel štiri izpuščene zakone, med njimi ZZNŠPP; popravljeno. DVK navaja tri sprejete zakone, zavrnjene na referendumu (ZDPIDU, ZPPKŽ, ZPPre-B)
 ([OMB18–OMB22](evidence/timeline.md), [pregled](evidence/reviews/2026-12-06-census-review.md)).
 
-A census of all 1,395 laws adopted in terms VI–X (ratifications excluded) finds ten that amend nine or more other
-standing acts; nine are Government laws, and ZIURS is 10th and the only members' bill among them. It is 6th of 856 by
-the spread of its amendments across policy fields. The detection is mechanical, with checked but not complete accuracy.
+A census of all 1,399 laws adopted in terms VI–X (ratifications excluded) finds eleven that amend nine or more other
+standing acts; nine are Government laws, one is a voters' initiative (ZZNŠPP, 2022, eleven acts), and ZIURS is 11th and the
+only members' bill among them. It is 7th of 857 by the spread of its amendments across policy fields, a rank that depends
+on the hand-made field table. The eighth independent review found four laws missing from the first census, ZZNŠPP among
+them; this is corrected. The detection is mechanical, with checked but not complete accuracy.
 No hypothesis verdict changed.

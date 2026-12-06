@@ -44,7 +44,8 @@ for (const [term, f] of FILES) {
     const epa = g(c, "KARTICA_EPA"), naziv = g(c, "KARTICA_NAZIV");
     // ZIURS is always included: its phase in the open data records the referendum stage.
     if (g(c, "KARTICA_VRSTA") !== "Predlog zakona-MAPA" || (g(c, "KARTICA_FAZA_POSTOPKA") !== "sprejet predlog" && epa !== "0015-X")) continue;
-    if (!epa.endsWith(`-${term}`)) continue;
+    // A bill carried over from the previous term keeps its EPA suffix; it is counted in the term that adopted it
+    // (corrected after independent review v8, Fable N1).
     const group = KEYWORD.has(epa) ? "keyword" : TITLE.test(naziv) && WORDS.test(naziv) ? "title" : MULTI.test(naziv) ? "multi" : null;
     if (!group) continue;
     laws.set(epa, { term, epa, kratica: g(c, "KARTICA_KRATICA"), group, postopek: g(c, "KARTICA_POSTOPEK"), predlagatelj: g(c, "KARTICA_PREDLAGATELJ"), naziv, document: "", date: "", url: "" });
@@ -58,7 +59,10 @@ for (const [term, f] of FILES) {
     const url = (c.match(/<PRIPONKA_KLIC>([^<]*)/) ?? [])[1] ?? "";
     Object.assign(law, { document: g(c, "UNID"), date: g(c, "KARTICA_DATUM"), url: url.replace(/&amp;/g, "&").replace(/^http:/, "https:") });
   }
-  rows.push(...laws.values());
+  for (const l of laws.values()) {
+    if (rows.some((r) => r.epa === l.epa)) throw new Error(`${l.epa}: adopted in two terms`);
+    rows.push(l);
+  }
 }
 const cols = ["term", "epa", "kratica", "group", "postopek", "predlagatelj", "naziv", "document", "date", "url"];
 writeFileSync("data/derived/omnibus-laws.csv", [cols.join(","), ...rows.map((r) => cols.map((c) => csv(r[c])).join(","))].join("\n") + "\n");

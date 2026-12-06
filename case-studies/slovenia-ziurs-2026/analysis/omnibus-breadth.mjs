@@ -412,10 +412,10 @@ for (const law of laws) {
     derogated: list.filter((a) => a.derogated).length, notwithstanding, amending_articles: amendingArticles,
     // Amended acts that are not themselves intervention, urgent or temporary measures laws (nor amending
     // acts): a rough line between amending standing legislation and adjusting earlier crisis laws.
-    amended_standing: [...amendedNames.keys()].filter((k) => !/novela:|interventn|nujnih ukrepih|začasnih ukrepih|covid/i.test(k)).length,
+    amended_standing: [...amendedNames.keys()].filter((k) => !/novela:|interventn|nujnih ukrepih|začasnih ukrepih|ukrepih za odpravo posledic|covid/i.test(k)).length,
     // The same without an amending law's own base act ("Zakon o spremembah … Zakona o X" amends X by
     // definition): standing acts changed beyond the act the law is named after.
-    amended_standing_other: [...amendedNames.keys()].filter((k) => !/novela:|interventn|nujnih ukrepih|začasnih ukrepih|covid/i.test(k) && k !== baseKey).length, repealed: list.filter((a) => a.repealed).length,
+    amended_standing_other: [...amendedNames.keys()].filter((k) => !/novela:|interventn|nujnih ukrepih|začasnih ukrepih|ukrepih za odpravo posledic|covid/i.test(k) && k !== baseKey).length, repealed: list.filter((a) => a.repealed).length,
   });
 }
 

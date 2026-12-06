@@ -9,7 +9,7 @@ Primarna preverba 5. decembra potrjuje več številčnih navedb o poslovnem okol
 technical background:
 - what the act changes;
 - how fast it was adopted, how it compares with 22 earlier intervention laws (unique in its proposer,
-  procedure and referendum stage, not in breadth: in a census of all 1,395 laws adopted since 2011, nine Government laws were as broad or broader, but no other members' bill), and how little of the Government's and interest groups' objections reached
+  procedure and referendum stage, not in breadth: in a census of all 1,399 laws adopted since 2011, nine Government laws and one voters' initiative amended as many other standing acts or more, but no other members' bill), and how little of the Government's and interest groups' objections reached
   the adopted text;
 - what it costs according to the available estimates;
 - whom the contribution cap reaches, and who gains from the food VAT cut assuming full pass-through,
@@ -70,10 +70,11 @@ imeli isti dan sklicano skupno sejo z vabljenimi deležniki in sta jo zaradi sej
 ([časovnica](../evidence/timeline.md)).
 
 Med 23 sprejetimi interventnimi zakoni od leta 2011 je ZIURS edini, ki so ga predlagali poslanci, edini
-sprejet po rednem postopku in edini z referendumsko fazo. Po obsegu ni izjema: med vsemi 1.395 zakoni, sprejetimi od leta 2011, jih devet ali več drugih zakonov spremeni deset,
-ZIURS je deseti. Drugih devet je vladnih, nekateri brez krize in po rednem postopku, na primer zakon o finančni
-razbremenitvi občin (2020) in zakon o debirokratizaciji (2021), ki sta imela vsak en namen. Nov je predlagatelj:
-noben drug poslanski zakon ni spremenil več kot šest zakonov. Spremembe ZIURS so
+sprejet po rednem postopku in edini z referendumsko fazo. Po obsegu ni izjema: med vsemi 1.399 zakoni, sprejetimi od leta 2011, jih devet ali več drugih stalnih zakonov spremeni
+enajst, ZIURS je enajsti (mehansko šteto, delne razveljavitve niso štete). Devet je vladnih, nekateri po rednem postopku,
+ne kot krizni, na primer zakon o finančni razbremenitvi občin (2020) in zakon o debirokratizaciji (2021), ki sta imela po
+naši presoji vsak en namen; eden je predlog volivcev iz leta 2022 (ZZNŠPP, enajst zakonov). Nov je predlagatelj:
+noben drug poslanski zakon ni spremenil več kot šest stalnih zakonov. Spremembe ZIURS so
 razpršene med štiri področja (davki, prispevki in pokojnine, delo, zdravstvo), v besedilu pa so med seboj malo
 povezane: večino delov bi bilo mogoče sprejeti ločeno ([primerjava širine](../evidence/timeline.md)).
 

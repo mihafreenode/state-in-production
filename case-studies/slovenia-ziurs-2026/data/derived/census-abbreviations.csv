@@ -322,6 +322,8 @@ ZIPRS2122-A,ZDavP-2,davki
 ZINDPP,ZPIZ-2,socialno_zavarovanje
 ZINDPP,ZPIZ-1,socialno_zavarovanje
 ZOFVI-L,ZOFVI,izobrazevanje_kultura
+ZIUGDT,ZZelP,energija_promet
+ZIUGDT,ZCestn,okolje_prostor_kmetijstvo
 ZOEE,ZUP,pravosodje_uprava_varnost
 ZOEE,EZ-1,energija_promet
 ZOKIPOSR,ZFPPod,gospodarstvo
@@ -388,6 +390,7 @@ ZDUPŠOP,ZIPRS2122,interventni_zakoni
 ZDUPŠOP,ZDoh-2,davki
 ZDUPŠOP,ZPIZ-2,socialno_zavarovanje
 ZAgrS-A,ZPVAS,okolje_prostor_kmetijstvo
+ZNPosr-1,ZNPosr,pravosodje_uprava_varnost
 ZUOPDCE,ZPOMZO-1,gospodarstvo
 ZUOPDCE,ZDavP-2,davki
 ZIUPTD1,ZUTD,delo

@@ -1,9 +1,9 @@
 {
   "all": {
-    "laws": 1395,
+    "laws": 1399,
     "measures": {
       "articles": {
-        "laws": 1395,
+        "laws": 1399,
         "median": 14,
         "ziurs": 63,
         "laws_higher_than_ziurs": [
@@ -180,6 +180,7 @@
           "ZPJS",
           "ZDavP-2P",
           "ZIPRS2627",
+          "ZCes-2",
           "ZSROVE-1",
           "ZKOM",
           "ZPPJUFT",
@@ -190,7 +191,7 @@
           "ZSJV",
           "ZICZEU"
         ],
-        "laws_lower_than_ziurs": 1214,
+        "laws_lower_than_ziurs": 1217,
         "top": [
           [
             "ZZavar-1",
@@ -227,7 +228,7 @@
         ]
       },
       "cited": {
-        "laws": 1395,
+        "laws": 1399,
         "median": 1,
         "ziurs": 22,
         "laws_higher_than_ziurs": [
@@ -297,12 +298,13 @@
           "ZHra",
           "ZKme-2",
           "ZIPRS2627",
+          "ZCes-2",
           "ZSROVE-1",
           "ZBan-4",
           "ZIPRS2728"
         ],
         "laws_equal_to_ziurs": [],
-        "laws_lower_than_ziurs": 1325,
+        "laws_lower_than_ziurs": 1328,
         "top": [
           [
             "ZDeb",
@@ -339,7 +341,7 @@
         ]
       },
       "generic_refs": {
-        "laws": 1395,
+        "laws": 1399,
         "median": 0,
         "ziurs": 6,
         "laws_higher_than_ziurs": [
@@ -435,6 +437,7 @@
           "ZRPPB-1",
           "ZBan-3",
           "ZSROVE",
+          "ZIUGDT",
           "ZOEE",
           "ZOKIPOSR",
           "ZUreP-3",
@@ -514,6 +517,7 @@
           "ZIUDHPUI",
           "ZCKR-1",
           "ZJRM-2",
+          "ZCes-2",
           "ZSROVE-1",
           "ZPZR",
           "ZNUZJV",
@@ -555,7 +559,7 @@
           "ZFSGJNS",
           "ZMPDMA"
         ],
-        "laws_lower_than_ziurs": 1185,
+        "laws_lower_than_ziurs": 1187,
         "top": [
           [
             "ZZavar-1",
@@ -592,7 +596,7 @@
         ]
       },
       "amended": {
-        "laws": 1395,
+        "laws": 1399,
         "median": 1,
         "ziurs": 10,
         "laws_higher_than_ziurs": [
@@ -604,13 +608,14 @@
           "ZDUPŠOP",
           "ZDU-1O",
           "ZS-1",
-          "ZdZEETD"
+          "ZdZEETD",
+          "ZZNŠPP"
         ],
         "laws_equal_to_ziurs": [
           "ZdZPVHVVR",
           "ZIUPOPDVE"
         ],
-        "laws_lower_than_ziurs": 1383,
+        "laws_lower_than_ziurs": 1386,
         "top": [
           [
             "ZUJF",
@@ -647,7 +652,7 @@
         ]
       },
       "amended_standing": {
-        "laws": 1395,
+        "laws": 1399,
         "median": 1,
         "ziurs": 9,
         "laws_higher_than_ziurs": [
@@ -659,64 +664,13 @@
           "ZDeb",
           "ZDU-1O",
           "ZS-1",
-          "ZdZEETD"
+          "ZdZEETD",
+          "ZZNŠPP"
         ],
         "laws_equal_to_ziurs": [
           "ZDU-1M"
         ],
-        "laws_lower_than_ziurs": 1384,
-        "top": [
-          [
-            "ZUJF",
-            38
-          ],
-          [
-            "ZDU-1O",
-            36
-          ],
-          [
-            "ZNOrg",
-            20
-          ],
-          [
-            "ZDeb",
-            12
-          ],
-          [
-            "ZdZEETD",
-            12
-          ],
-          [
-            "ZFRO",
-            12
-          ],
-          [
-            "ZS-1",
-            12
-          ],
-          [
-            "ZUUJFO",
-            11
-          ]
-        ]
-      },
-      "amended_standing_other": {
-        "laws": 1395,
-        "median": 0,
-        "ziurs": 9,
-        "laws_higher_than_ziurs": [
-          "ZUJF",
-          "ZdZPVHVVR",
-          "ZUUJFO",
-          "ZNOrg",
-          "ZFRO",
-          "ZDeb",
-          "ZDU-1O",
-          "ZS-1",
-          "ZdZEETD"
-        ],
-        "laws_equal_to_ziurs": [],
-        "laws_lower_than_ziurs": 1385,
+        "laws_lower_than_ziurs": 1387,
         "top": [
           [
             "ZUJF",
@@ -747,13 +701,66 @@
             12
           ],
           [
-            "ZUUJFO",
+            "ZZNŠPP",
+            11
+          ]
+        ]
+      },
+      "amended_standing_other": {
+        "laws": 1399,
+        "median": 0,
+        "ziurs": 9,
+        "laws_higher_than_ziurs": [
+          "ZUJF",
+          "ZdZPVHVVR",
+          "ZUUJFO",
+          "ZNOrg",
+          "ZFRO",
+          "ZDeb",
+          "ZDU-1O",
+          "ZS-1",
+          "ZdZEETD",
+          "ZZNŠPP"
+        ],
+        "laws_equal_to_ziurs": [],
+        "laws_lower_than_ziurs": 1388,
+        "top": [
+          [
+            "ZUJF",
+            38
+          ],
+          [
+            "ZDU-1O",
+            34
+          ],
+          [
+            "ZNOrg",
+            20
+          ],
+          [
+            "ZDeb",
+            12
+          ],
+          [
+            "ZdZEETD",
+            12
+          ],
+          [
+            "ZFRO",
+            12
+          ],
+          [
+            "ZS-1",
+            12
+          ],
+          [
+            "ZZNŠPP",
             11
           ]
         ]
       },
       "amending_articles": {
-        "laws": 1395,
+        "laws": 1399,
         "median": 4,
         "ziurs": 37,
         "laws_higher_than_ziurs": [
@@ -872,7 +879,7 @@
           "ZPlaSSIED-B",
           "ZDCOPMD-I"
         ],
-        "laws_lower_than_ziurs": 1282,
+        "laws_lower_than_ziurs": 1286,
         "top": [
           [
             "ZPIZ-2O",
@@ -909,7 +916,7 @@
         ]
       },
       "derogated": {
-        "laws": 1395,
+        "laws": 1399,
         "median": 0,
         "ziurs": 4,
         "laws_higher_than_ziurs": [
@@ -944,7 +951,7 @@
           "ZNPOVCE",
           "ZIPRS2627"
         ],
-        "laws_lower_than_ziurs": 1366,
+        "laws_lower_than_ziurs": 1370,
         "top": [
           [
             "ZIUOPDVE",
@@ -981,7 +988,7 @@
         ]
       },
       "notwithstanding": {
-        "laws": 1395,
+        "laws": 1399,
         "median": 0,
         "ziurs": 10,
         "laws_higher_than_ziurs": [
@@ -1113,6 +1120,7 @@
           "ZKme-2",
           "ZLZD",
           "ZIPRS2627",
+          "ZCes-2",
           "ZSROVE-1",
           "ZUOPCSD",
           "ZPZR",
@@ -1131,10 +1139,11 @@
           "ZUPPJS16",
           "ZLD-1",
           "ZUPPJS17",
+          "ZIUGDT",
           "ZZDej-N",
           "ZZdrŽiv"
         ],
-        "laws_lower_than_ziurs": 1248,
+        "laws_lower_than_ziurs": 1250,
         "top": [
           [
             "ZPIZ-2",
@@ -1171,7 +1180,7 @@
         ]
       },
       "fields_named": {
-        "laws": 1395,
+        "laws": 1399,
         "median": 1,
         "ziurs": 7,
         "laws_higher_than_ziurs": [
@@ -1242,6 +1251,7 @@
           "ZVHK",
           "ZDigZ",
           "ZPJS",
+          "ZCes-2",
           "ZSROVE-1",
           "ZPZR",
           "ZKOM",
@@ -1249,7 +1259,7 @@
           "ZPPJUFT",
           "ZBan-4"
         ],
-        "laws_lower_than_ziurs": 1323,
+        "laws_lower_than_ziurs": 1326,
         "top": [
           [
             "ZIUOPDVE",
@@ -1286,7 +1296,7 @@
         ]
       },
       "fields_amended": {
-        "laws": 1395,
+        "laws": 1399,
         "median": 1,
         "ziurs": 4,
         "laws_higher_than_ziurs": [
@@ -1295,7 +1305,8 @@
           "ZNOrg",
           "ZFRO",
           "ZIUPOPDVE",
-          "ZDU-1O"
+          "ZDU-1O",
+          "ZZNŠPP"
         ],
         "laws_equal_to_ziurs": [
           "ZDU-1I",
@@ -1304,7 +1315,7 @@
           "ZDeb",
           "ZOUL"
         ],
-        "laws_lower_than_ziurs": 1383,
+        "laws_lower_than_ziurs": 1386,
         "top": [
           [
             "ZUJF",
@@ -1331,17 +1342,17 @@
             5
           ],
           [
-            "ZDeb",
-            4
+            "ZZNŠPP",
+            5
           ],
           [
-            "ZDU-1I",
+            "ZDeb",
             4
           ]
         ]
       },
       "eff_fields_amending": {
-        "laws": 1395,
+        "laws": 1399,
         "median": 1,
         "ziurs": 3.09,
         "laws_higher_than_ziurs": [
@@ -1349,10 +1360,11 @@
           "ZUUJFO",
           "ZUPŠ",
           "ZFRO",
-          "ZDU-1O"
+          "ZDU-1O",
+          "ZZNŠPP"
         ],
         "laws_equal_to_ziurs": [],
-        "laws_lower_than_ziurs": 1389,
+        "laws_lower_than_ziurs": 1392,
         "top": [
           [
             "ZUJF",
@@ -1371,6 +1383,10 @@
             3.33
           ],
           [
+            "ZZNŠPP",
+            3.33
+          ],
+          [
             "ZUPŠ",
             3.27
           ],
@@ -1381,15 +1397,11 @@
           [
             "ZORR",
             3
-          ],
-          [
-            "ZOUL",
-            3
           ]
         ]
       },
       "bridge_articles": {
-        "laws": 1395,
+        "laws": 1399,
         "median": 0,
         "ziurs": 4,
         "laws_higher_than_ziurs": [
@@ -1421,6 +1433,7 @@
           "ZBan-3",
           "ZDeb",
           "ZSROVE",
+          "ZIUGDT",
           "GZ-1",
           "ZIUPGT",
           "ZIPRS2223",
@@ -1446,6 +1459,7 @@
           "ZPRS-2",
           "ZCKR-1",
           "ZIPRS2627",
+          "ZCes-2",
           "ZSROVE-1",
           "ZUOPCSD",
           "ZKOM",
@@ -1485,7 +1499,7 @@
           "ZNUZJV",
           "ZBan-4"
         ],
-        "laws_lower_than_ziurs": 1305,
+        "laws_lower_than_ziurs": 1307,
         "top": [
           [
             "ZIUOPZP",
@@ -1522,7 +1536,7 @@
         ]
       },
       "field_pairs": {
-        "laws": 1395,
+        "laws": 1399,
         "median": 0,
         "ziurs": 4,
         "laws_higher_than_ziurs": [
@@ -1567,6 +1581,7 @@
           "ZDeb",
           "ZINDPP",
           "ZSROVE",
+          "ZIUGDT",
           "ZUreP-3",
           "GZ-1",
           "ZDOsk",
@@ -1636,9 +1651,10 @@
           "ZZDej-N",
           "ZViS-1",
           "ZS-1",
+          "ZCes-2",
           "ZBan-4"
         ],
-        "laws_lower_than_ziurs": 1285,
+        "laws_lower_than_ziurs": 1287,
         "top": [
           [
             "ZIPRS2526",
@@ -1675,7 +1691,7 @@
         ]
       },
       "bridge_share": {
-        "laws": 528,
+        "laws": 531,
         "median": 0,
         "ziurs": 0.069,
         "laws_higher_than_ziurs": [
@@ -1749,6 +1765,7 @@
           "ZBan-3",
           "ZDeb",
           "ZSROVE",
+          "ZIUGDT",
           "ZOEE",
           "ZUreP-3",
           "GZ-1",
@@ -1819,6 +1836,7 @@
           "ZIUDHPUI",
           "ZCKR-1",
           "ZIPRS2627",
+          "ZCes-2",
           "ZSROVE-1",
           "ZUOPCSD",
           "ZPZR",
@@ -1836,7 +1854,7 @@
           "ZIPRS2728"
         ],
         "laws_equal_to_ziurs": [],
-        "laws_lower_than_ziurs": 372,
+        "laws_lower_than_ziurs": 373,
         "top": [
           [
             "ZIPRS2021",
@@ -1873,7 +1891,7 @@
         ]
       },
       "bridge_share_full": {
-        "laws": 528,
+        "laws": 531,
         "median": 0.086,
         "ziurs": 0.121,
         "laws_higher_than_ziurs": [
@@ -1972,6 +1990,7 @@
           "ZSSloV-A",
           "ZSROVE",
           "ZJN-3B",
+          "ZIUGDT",
           "GZ-1",
           "ZDOsk",
           "ZIUPGT",
@@ -2054,6 +2073,7 @@
           "ZON-F",
           "ZCKR-1",
           "ZIPRS2627",
+          "ZCes-2",
           "ZSROVE-1",
           "ZUOPCSD",
           "ZPZR",
@@ -2071,7 +2091,7 @@
         "laws_equal_to_ziurs": [
           "ZGD-1M"
         ],
-        "laws_lower_than_ziurs": 336,
+        "laws_lower_than_ziurs": 337,
         "top": [
           [
             "ZDoh-2M",
@@ -2108,8 +2128,8 @@
         ]
       },
       "bridge_share_non_amending": {
-        "laws": 177,
-        "median": 0.143,
+        "laws": 179,
+        "median": 0.147,
         "ziurs": 0.174,
         "laws_higher_than_ziurs": [
           "ZSDH",
@@ -2141,6 +2161,7 @@
           "ZDUOP",
           "ZDeb",
           "ZSROVE",
+          "ZIUGDT",
           "GZ-1",
           "ZIUPGT",
           "ZIPRS2223",
@@ -2191,7 +2212,7 @@
         "laws_equal_to_ziurs": [
           "ZZSDT"
         ],
-        "laws_lower_than_ziurs": 100,
+        "laws_lower_than_ziurs": 101,
         "top": [
           [
             "ZDeb",
@@ -3304,6 +3325,7 @@
       "ZINUNPS",
       "ZSRR-2C",
       "ZODPol-J",
+      "ZZNŠPP",
       "ZUreP-3D",
       "ZOJed-1A",
       "ZCestn-1A",
@@ -3324,10 +3346,10 @@
     ]
   },
   "new_laws": {
-    "laws": 383,
+    "laws": 387,
     "measures": {
       "articles": {
-        "laws": 383,
+        "laws": 387,
         "median": 39,
         "ziurs": 63,
         "laws_higher_than_ziurs": [
@@ -3453,6 +3475,7 @@
           "ZKme-2",
           "ZPJS",
           "ZIPRS2627",
+          "ZCes-2",
           "ZSROVE-1",
           "ZKOM",
           "ZPPJUFT",
@@ -3463,7 +3486,7 @@
           "ZSJV",
           "ZICZEU"
         ],
-        "laws_lower_than_ziurs": 253,
+        "laws_lower_than_ziurs": 256,
         "top": [
           [
             "ZZavar-1",
@@ -3500,7 +3523,7 @@
         ]
       },
       "cited": {
-        "laws": 383,
+        "laws": 387,
         "median": 4,
         "ziurs": 22,
         "laws_higher_than_ziurs": [
@@ -3564,12 +3587,13 @@
           "ZHra",
           "ZKme-2",
           "ZIPRS2627",
+          "ZCes-2",
           "ZSROVE-1",
           "ZBan-4",
           "ZIPRS2728"
         ],
         "laws_equal_to_ziurs": [],
-        "laws_lower_than_ziurs": 319,
+        "laws_lower_than_ziurs": 322,
         "top": [
           [
             "ZDeb",
@@ -3606,7 +3630,7 @@
         ]
       },
       "generic_refs": {
-        "laws": 383,
+        "laws": 387,
         "median": 6,
         "ziurs": 6,
         "laws_higher_than_ziurs": [
@@ -3701,6 +3725,7 @@
           "ZRPPB-1",
           "ZBan-3",
           "ZSROVE",
+          "ZIUGDT",
           "ZOEE",
           "ZOKIPOSR",
           "ZUreP-3",
@@ -3778,6 +3803,7 @@
           "ZIUDHPUI",
           "ZCKR-1",
           "ZJRM-2",
+          "ZCes-2",
           "ZSROVE-1",
           "ZPZR",
           "ZNUZJV",
@@ -3815,7 +3841,7 @@
           "ZFSGJNS",
           "ZMPDMA"
         ],
-        "laws_lower_than_ziurs": 180,
+        "laws_lower_than_ziurs": 182,
         "top": [
           [
             "ZZavar-1",
@@ -3852,7 +3878,7 @@
         ]
       },
       "amended": {
-        "laws": 383,
+        "laws": 387,
         "median": 0,
         "ziurs": 10,
         "laws_higher_than_ziurs": [
@@ -3862,12 +3888,13 @@
           "ZFRO",
           "ZDeb",
           "ZDUPŠOP",
-          "ZS-1"
+          "ZS-1",
+          "ZZNŠPP"
         ],
         "laws_equal_to_ziurs": [
           "ZIUPOPDVE"
         ],
-        "laws_lower_than_ziurs": 374,
+        "laws_lower_than_ziurs": 377,
         "top": [
           [
             "ZUJF",
@@ -3898,13 +3925,13 @@
             11
           ],
           [
-            "ZIUPOPDVE",
-            10
+            "ZZNŠPP",
+            11
           ]
         ]
       },
       "amended_standing": {
-        "laws": 383,
+        "laws": 387,
         "median": 0,
         "ziurs": 9,
         "laws_higher_than_ziurs": [
@@ -3913,10 +3940,11 @@
           "ZNOrg",
           "ZFRO",
           "ZDeb",
-          "ZS-1"
+          "ZS-1",
+          "ZZNŠPP"
         ],
         "laws_equal_to_ziurs": [],
-        "laws_lower_than_ziurs": 376,
+        "laws_lower_than_ziurs": 379,
         "top": [
           [
             "ZUJF",
@@ -3939,21 +3967,21 @@
             12
           ],
           [
-            "ZUUJFO",
+            "ZZNŠPP",
             11
+          ],
+          [
+            "ZUUJFO",
+            10
           ],
           [
             "ZIURS",
             9
-          ],
-          [
-            "ZOUL",
-            8
           ]
         ]
       },
       "amended_standing_other": {
-        "laws": 383,
+        "laws": 387,
         "median": 0,
         "ziurs": 9,
         "laws_higher_than_ziurs": [
@@ -3962,10 +3990,11 @@
           "ZNOrg",
           "ZFRO",
           "ZDeb",
-          "ZS-1"
+          "ZS-1",
+          "ZZNŠPP"
         ],
         "laws_equal_to_ziurs": [],
-        "laws_lower_than_ziurs": 376,
+        "laws_lower_than_ziurs": 379,
         "top": [
           [
             "ZUJF",
@@ -3988,21 +4017,21 @@
             12
           ],
           [
-            "ZUUJFO",
+            "ZZNŠPP",
             11
+          ],
+          [
+            "ZUUJFO",
+            10
           ],
           [
             "ZIURS",
             9
-          ],
-          [
-            "ZOUL",
-            8
           ]
         ]
       },
       "amending_articles": {
-        "laws": 383,
+        "laws": 387,
         "median": 0,
         "ziurs": 37,
         "laws_higher_than_ziurs": [
@@ -4012,7 +4041,7 @@
           "ZOAIS"
         ],
         "laws_equal_to_ziurs": [],
-        "laws_lower_than_ziurs": 378,
+        "laws_lower_than_ziurs": 382,
         "top": [
           [
             "ZUJF",
@@ -4049,7 +4078,7 @@
         ]
       },
       "derogated": {
-        "laws": 383,
+        "laws": 387,
         "median": 0,
         "ziurs": 4,
         "laws_higher_than_ziurs": [
@@ -4083,7 +4112,7 @@
           "ZNPOVCE",
           "ZIPRS2627"
         ],
-        "laws_lower_than_ziurs": 355,
+        "laws_lower_than_ziurs": 359,
         "top": [
           [
             "ZIUOPDVE",
@@ -4120,7 +4149,7 @@
         ]
       },
       "notwithstanding": {
-        "laws": 383,
+        "laws": 387,
         "median": 5,
         "ziurs": 10,
         "laws_higher_than_ziurs": [
@@ -4249,6 +4278,7 @@
           "ZKme-2",
           "ZLZD",
           "ZIPRS2627",
+          "ZCes-2",
           "ZSROVE-1",
           "ZUOPCSD",
           "ZPZR",
@@ -4267,9 +4297,10 @@
           "ZUPPJS16",
           "ZLD-1",
           "ZUPPJS17",
+          "ZIUGDT",
           "ZZdrŽiv"
         ],
-        "laws_lower_than_ziurs": 240,
+        "laws_lower_than_ziurs": 242,
         "top": [
           [
             "ZPIZ-2",
@@ -4306,7 +4337,7 @@
         ]
       },
       "fields_named": {
-        "laws": 383,
+        "laws": 387,
         "median": 4,
         "ziurs": 7,
         "laws_higher_than_ziurs": [
@@ -4375,13 +4406,14 @@
           "ZVHK",
           "ZDigZ",
           "ZPJS",
+          "ZCes-2",
           "ZSROVE-1",
           "ZPZR",
           "ZKOM",
           "ZPPJUFT",
           "ZBan-4"
         ],
-        "laws_lower_than_ziurs": 314,
+        "laws_lower_than_ziurs": 317,
         "top": [
           [
             "ZIUOPDVE",
@@ -4418,7 +4450,7 @@
         ]
       },
       "fields_amended": {
-        "laws": 383,
+        "laws": 387,
         "median": 0,
         "ziurs": 4,
         "laws_higher_than_ziurs": [
@@ -4426,7 +4458,8 @@
           "ZUUJFO",
           "ZNOrg",
           "ZFRO",
-          "ZIUPOPDVE"
+          "ZIUPOPDVE",
+          "ZZNŠPP"
         ],
         "laws_equal_to_ziurs": [
           "ZUPŠ",
@@ -4434,7 +4467,7 @@
           "ZDeb",
           "ZOUL"
         ],
-        "laws_lower_than_ziurs": 373,
+        "laws_lower_than_ziurs": 376,
         "top": [
           [
             "ZUJF",
@@ -4457,31 +4490,32 @@
             5
           ],
           [
+            "ZZNŠPP",
+            5
+          ],
+          [
             "ZDeb",
             4
           ],
           [
             "ZIUOPDVE",
             4
-          ],
-          [
-            "ZIURS",
-            4
           ]
         ]
       },
       "eff_fields_amending": {
-        "laws": 383,
+        "laws": 387,
         "median": 0,
         "ziurs": 3.09,
         "laws_higher_than_ziurs": [
           "ZUJF",
           "ZUUJFO",
           "ZUPŠ",
-          "ZFRO"
+          "ZFRO",
+          "ZZNŠPP"
         ],
         "laws_equal_to_ziurs": [],
-        "laws_lower_than_ziurs": 378,
+        "laws_lower_than_ziurs": 381,
         "top": [
           [
             "ZUJF",
@@ -4493,6 +4527,10 @@
           ],
           [
             "ZUUJFO",
+            3.33
+          ],
+          [
+            "ZZNŠPP",
             3.33
           ],
           [
@@ -4510,15 +4548,11 @@
           [
             "ZOUL",
             3
-          ],
-          [
-            "ZZZRO-1",
-            3
           ]
         ]
       },
       "bridge_articles": {
-        "laws": 383,
+        "laws": 387,
         "median": 1,
         "ziurs": 4,
         "laws_higher_than_ziurs": [
@@ -4550,6 +4584,7 @@
           "ZBan-3",
           "ZDeb",
           "ZSROVE",
+          "ZIUGDT",
           "GZ-1",
           "ZIUPGT",
           "ZIPRS2223",
@@ -4574,6 +4609,7 @@
           "ZPRS-2",
           "ZCKR-1",
           "ZIPRS2627",
+          "ZCes-2",
           "ZSROVE-1",
           "ZUOPCSD",
           "ZKOM",
@@ -4612,7 +4648,7 @@
           "ZNUZJV",
           "ZBan-4"
         ],
-        "laws_lower_than_ziurs": 295,
+        "laws_lower_than_ziurs": 297,
         "top": [
           [
             "ZIUOPZP",
@@ -4649,7 +4685,7 @@
         ]
       },
       "field_pairs": {
-        "laws": 383,
+        "laws": 387,
         "median": 1,
         "ziurs": 4,
         "laws_higher_than_ziurs": [
@@ -4692,6 +4728,7 @@
           "ZDeb",
           "ZINDPP",
           "ZSROVE",
+          "ZIUGDT",
           "ZUreP-3",
           "GZ-1",
           "ZDOsk",
@@ -4751,9 +4788,10 @@
           "ZDIUZDZ",
           "ZViS-1",
           "ZS-1",
+          "ZCes-2",
           "ZBan-4"
         ],
-        "laws_lower_than_ziurs": 285,
+        "laws_lower_than_ziurs": 287,
         "top": [
           [
             "ZIPRS2526",
@@ -4790,8 +4828,8 @@
         ]
       },
       "bridge_share": {
-        "laws": 187,
-        "median": 0.13,
+        "laws": 190,
+        "median": 0.1315,
         "ziurs": 0.069,
         "laws_higher_than_ziurs": [
           "ZSDH",
@@ -4858,6 +4896,7 @@
           "ZBan-3",
           "ZDeb",
           "ZSROVE",
+          "ZIUGDT",
           "ZOEE",
           "ZUreP-3",
           "GZ-1",
@@ -4924,6 +4963,7 @@
           "ZIUDHPUI",
           "ZCKR-1",
           "ZIPRS2627",
+          "ZCes-2",
           "ZSROVE-1",
           "ZUOPCSD",
           "ZPZR",
@@ -4940,7 +4980,7 @@
           "ZIPRS2728"
         ],
         "laws_equal_to_ziurs": [],
-        "laws_lower_than_ziurs": 42,
+        "laws_lower_than_ziurs": 43,
         "top": [
           [
             "ZIPRS2021",
@@ -4977,7 +5017,7 @@
         ]
       },
       "bridge_share_full": {
-        "laws": 187,
+        "laws": 190,
         "median": 0.143,
         "ziurs": 0.121,
         "laws_higher_than_ziurs": [
@@ -5028,6 +5068,7 @@
           "ZBan-3",
           "ZDeb",
           "ZSROVE",
+          "ZIUGDT",
           "GZ-1",
           "ZDOsk",
           "ZIUPGT",
@@ -5078,6 +5119,7 @@
           "ZIUDHPUI",
           "ZCKR-1",
           "ZIPRS2627",
+          "ZCes-2",
           "ZSROVE-1",
           "ZUOPCSD",
           "ZPZR",
@@ -5091,7 +5133,7 @@
           "ZIPRS2728"
         ],
         "laws_equal_to_ziurs": [],
-        "laws_lower_than_ziurs": 78,
+        "laws_lower_than_ziurs": 79,
         "top": [
           [
             "ZIPRS2021",
@@ -5128,7 +5170,7 @@
         ]
       },
       "bridge_share_non_amending": {
-        "laws": 175,
+        "laws": 177,
         "median": 0.143,
         "ziurs": 0.174,
         "laws_higher_than_ziurs": [
@@ -5161,6 +5203,7 @@
           "ZDUOP",
           "ZDeb",
           "ZSROVE",
+          "ZIUGDT",
           "GZ-1",
           "ZIUPGT",
           "ZIPRS2223",
@@ -5209,7 +5252,7 @@
         "laws_equal_to_ziurs": [
           "ZZSDT"
         ],
-        "laws_lower_than_ziurs": 100,
+        "laws_lower_than_ziurs": 101,
         "top": [
           [
             "ZDeb",
@@ -5329,6 +5372,7 @@
       "ZPPJUFT",
       "ZBan-4",
       "ZINUNPS",
+      "ZZNŠPP",
       "ZMPDMA",
       "ZIURS"
     ]
@@ -5628,11 +5672,11 @@
             12
           ],
           [
-            "ZUUJFO",
-            11
+            "ZdZPVHVVR",
+            10
           ],
           [
-            "ZdZPVHVVR",
+            "ZUUJFO",
             10
           ],
           [
@@ -5677,11 +5721,11 @@
             12
           ],
           [
-            "ZUUJFO",
-            11
+            "ZdZPVHVVR",
+            10
           ],
           [
-            "ZdZPVHVVR",
+            "ZUUJFO",
             10
           ],
           [
@@ -6491,14 +6535,15 @@
   },
   "thresholds": {
     "2": {
-      "laws": 66,
+      "laws": 67,
       "by_proposer": {
         "Vlada": 58,
-        "poslanci": 8
+        "poslanci": 8,
+        "volivci": 1
       },
       "by_procedure": {
         "nujni": 27,
-        "redni": 35,
+        "redni": 36,
         "skrajšani": 4
       },
       "not_government": [
@@ -6550,6 +6595,13 @@
           "poslanci",
           "redni",
           3
+        ],
+        [
+          "2707-VIII",
+          "ZZNŠPP",
+          "volivci",
+          "redni",
+          11
         ],
         [
           "0015-X",
@@ -6765,6 +6817,12 @@
           3
         ],
         [
+          "2707-VIII",
+          "ZZNŠPP",
+          "volivci",
+          11
+        ],
+        [
           "0015-X",
           "ZIURS",
           "poslanci",
@@ -6826,7 +6884,7 @@
           "ZUUJFO",
           "Vlada",
           "nujni",
-          11
+          10
         ],
         [
           "0426-VII",
@@ -7043,7 +7101,7 @@
           "ZDU-1O",
           "Vlada",
           "nujni",
-          35
+          34
         ],
         [
           "0650-IX",
@@ -7228,6 +7286,13 @@
           3
         ],
         [
+          "2707-VIII",
+          "ZZNŠPP",
+          "volivci",
+          "redni",
+          11
+        ],
+        [
           "0015-X",
           "ZIURS",
           "poslanci",
@@ -7237,14 +7302,15 @@
       ]
     },
     "5": {
-      "laws": 22,
+      "laws": 23,
       "by_proposer": {
         "Vlada": 19,
-        "poslanci": 3
+        "poslanci": 3,
+        "volivci": 1
       },
       "by_procedure": {
         "nujni": 9,
-        "redni": 12,
+        "redni": 13,
         "skrajšani": 1
       },
       "not_government": [
@@ -7261,6 +7327,13 @@
           "poslanci",
           "redni",
           6
+        ],
+        [
+          "2707-VIII",
+          "ZZNŠPP",
+          "volivci",
+          "redni",
+          11
         ],
         [
           "0015-X",
@@ -7338,6 +7411,12 @@
           12
         ],
         [
+          "2707-VIII",
+          "ZZNŠPP",
+          "volivci",
+          11
+        ],
+        [
           "0015-X",
           "ZIURS",
           "poslanci",
@@ -7371,7 +7450,7 @@
           "ZUUJFO",
           "Vlada",
           "nujni",
-          11
+          10
         ],
         [
           "2020-VII",
@@ -7448,7 +7527,7 @@
           "ZDU-1O",
           "Vlada",
           "nujni",
-          35
+          34
         ],
         [
           "0654-IX",
@@ -7493,6 +7572,13 @@
           12
         ],
         [
+          "2707-VIII",
+          "ZZNŠPP",
+          "volivci",
+          "redni",
+          11
+        ],
+        [
           "0015-X",
           "ZIURS",
           "poslanci",
@@ -7502,16 +7588,24 @@
       ]
     },
     "9": {
-      "laws": 10,
+      "laws": 11,
       "by_proposer": {
         "Vlada": 9,
+        "volivci": 1,
         "poslanci": 1
       },
       "by_procedure": {
         "nujni": 4,
-        "redni": 6
+        "redni": 7
       },
       "not_government": [
+        [
+          "2707-VIII",
+          "ZZNŠPP",
+          "volivci",
+          "redni",
+          11
+        ],
         [
           "0015-X",
           "ZIURS",
@@ -7552,6 +7646,12 @@
           12
         ],
         [
+          "2707-VIII",
+          "ZZNŠPP",
+          "volivci",
+          11
+        ],
+        [
           "0015-X",
           "ZIURS",
           "poslanci",
@@ -7578,7 +7678,7 @@
           "ZUUJFO",
           "Vlada",
           "nujni",
-          11
+          10
         ],
         [
           "2300-VII",
@@ -7606,7 +7706,7 @@
           "ZDU-1O",
           "Vlada",
           "nujni",
-          35
+          34
         ],
         [
           "2133-IX",
@@ -7623,6 +7723,13 @@
           12
         ],
         [
+          "2707-VIII",
+          "ZZNŠPP",
+          "volivci",
+          "redni",
+          11
+        ],
+        [
           "0015-X",
           "ZIURS",
           "poslanci",
@@ -7632,13 +7739,13 @@
       ]
     }
   },
-  "population": 1395,
-  "measured": 1395,
+  "population": 1399,
+  "measured": 1399,
   "unread": [],
-  "list_checks": 31,
+  "list_checks": 32,
   "list_mismatches": [],
   "names": {
-    "seen": 17039,
-    "unassigned": 3425
+    "seen": 17218,
+    "unassigned": 3476
   }
 }

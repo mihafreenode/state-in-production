@@ -2,7 +2,7 @@
 
 *Kaj nas programsko inženirstvo lahko nauči o kakovosti zakonodaje*
 
-Osnutek javnega eseja (rezultat I), 1. 12. 2026. Esej ne priporoča, kako glasovati na referendumu.
+Osnutek javnega eseja (rezultat I), 1. 12. 2026, dopolnjen do 6. 12. 2026. Esej ne priporoča, kako glasovati na referendumu.
 Vsaka dejstvena trditev ima vir v [raziskovalnem poročilu](../report/report.md) in dokumentih v
 `evidence/`.
 
@@ -15,10 +15,11 @@ lesson holds:
 
 It reports the drafting defects that remained in the act (references broken by renumbering, one of which
 the Government had warned about, and dates overtaken by the referendum), and notes that it is not shown
-that size and speed caused them. Its breadth is not new: ZUJF (2012) and non-crisis Government laws
-(municipal finance 2020, debureaucratisation 2021) changed as many standing acts; the two non-crisis laws each served one purpose. ZIURS's
-parts serve different purposes and are barely tied together in the text. Of all 1,395 laws adopted since 2011, ten
-changed nine or more other acts, nine of them Government laws. What is new is that such a package came from members
+that size and speed caused them. Its breadth is not new: ZUJF (2012) and Government laws adopted without a crisis procedure
+(municipal finance 2020, debureaucratisation 2021) changed as many standing acts; in our reading those two each served one purpose. ZIURS's
+parts serve different purposes and are barely tied together in the text. Of all 1,399 laws adopted since 2011, eleven
+changed nine or more other standing acts: nine Government laws, a voters' initiative of 2022 and ZIURS (counted mechanically;
+partial repeals and purpose are not measured). What is new is that such a package came from members
 of parliament and went through the regular procedure to a referendum.
 
 It is explicit about where the comparison breaks:
@@ -83,10 +84,11 @@ postopek bi prišli v poštev kvečjemu nekateri ukrepi, na primer začasno zni�
 izkazalo, da odlog povzroči škodo. Ali je bil res nujen, raziskava ni presodila.
 
 Po obsegu ZIURS ni izjema. Devet sistemskih zakonov naenkrat so trajno spremenili že drugi: ZUJF leta 2012 v
-finančni krizi, pa tudi vladna zakona o finančni razbremenitvi občin in o debirokratizaciji, sprejeta brez krize
-po rednem postopku. Tista sta imela vsak en namen. ZIURS spreminja davke, pokojnine, delo in zdravstvo z različnimi
-nameni, in ti deli so v besedilu skoraj ločeni. Med vsemi 1.395 zakoni, sprejetimi od leta 2011, jih je devet ali več
-drugih zakonov spremenilo deset, in devet od teh je predlagala vlada. Novo je, da je tak paket predlagala skupina
+finančni krizi, pa tudi vladna zakona o finančni razbremenitvi občin in o debirokratizaciji, sprejeta po rednem
+postopku, ne kot krizna. Po naši presoji sta imela vsak en namen. ZIURS spreminja davke, pokojnine, delo in zdravstvo z različnimi
+nameni, in ti deli so v besedilu skoraj ločeni. Med vsemi 1.399 zakoni, sprejetimi od leta 2011, jih je devet ali več
+drugih stalnih zakonov spremenilo enajst: devet vladnih, predlog volivcev iz leta 2022 in ZIURS (mehansko šteto, brez
+delnih razveljavitev in brez presoje namena). Novo je, da je tak paket predlagala skupina
 poslancev in da je šel po rednem postopku do referenduma.
 
 Hitrost sama po sebi ni napaka. Večina v Državnem zboru ima pravico hitro uresničiti svoj program. Vprašanje je, ali je hitrost potrebna za vse, kar je v zakonu, ali le za del.

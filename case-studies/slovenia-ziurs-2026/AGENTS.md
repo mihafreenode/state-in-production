@@ -65,7 +65,7 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
 
 ## Status (from 30 November 2026, last updated 6 December 2026)
 
-- Current corpus: 1,941 captures and nine historical unavailable-source records (6 December 2026, including 1,312 local census texts; 543 captures on 5 December, 285 on 30 November), 282 public captures: the complete National Assembly file (EPA 15-X), Official Gazette
+- Current corpus: 1,946 captures and nine historical unavailable-source records (6 December 2026, including 1,317 local census texts; 543 captures on 5 December, 285 on 30 November), 282 public captures: the complete National Assembly file (EPA 15-X), Official Gazette
   items (including the official consolidated ZPIZ-2 and ZPIZ-2O), the Constitutional Court decision, Fiscal Council analyses. `sources/README.md`
   lists what is still missing.
 - The adopted text is indexed article by article in `evidence/`. Its README lists five

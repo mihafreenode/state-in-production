@@ -42,3 +42,11 @@ Pregledovalec: agent s svežim kontekstom, brez pravice do pisanja v repozitorij
 
 - Delne razveljavitve in zadržanje uporabe celih zakonov niso šteti.
 - Namen zakona (enoten ali sestavljen) ni merjen.
+
+## Popravek po osmem neodvisnem pregledu (6. 12. 2026)
+
+Preverba »populacija se ujema z odprtimi podatki« ni zdržala. Izbor je izpustil štiri zakone, katerih mapa je zaradi veta ali
+referenduma prešla v izvoz naslednjega mandata s staro oznako EPA (ZIUGDT, ZNPosr-1, ZCes-2, ZZNŠPP). Popis ima zdaj 1.399
+zakonov; ZZNŠPP (2022, predlog volivcev) spremeni enajst drugih stalnih zakonov, zato ZIURS ni edini nevladni zakon med
+tistimi z vsaj devetimi, ostaja pa edini poslanski ([timeline.md](../timeline.md), OMB18–OMB21;
+[pregled v8](../../../../docs/reviews/ziurs-research-v8/fable/README.md), N1).

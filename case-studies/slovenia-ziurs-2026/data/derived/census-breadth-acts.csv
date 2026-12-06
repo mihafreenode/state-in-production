@@ -4596,6 +4596,13 @@ ZZZiv-E,dz-census-1867-viii-zzziv-e,citation,38/13 o zaščiti živali,true,true
 ZZZiv-E,dz-census-1867-viii-zzziv-e,amending-clause,o zaščiti živali,true,false,false,Zakonu o zaščiti živali
 ZPIZ-2L,dz-census-1875-viii-zpiz-2l,citation,96/12 o pokojninskem in invalidskem zavarovanju,true,false,false,ALIDSKEM ZAVAROVANJU (ZPIZ-2L) 1. člen V Zakonu o pokojninskem in invalidskem zavarovanju
 ZPIZ-2L,dz-census-1875-viii-zpiz-2l,amending-clause,o pokojninskem in invalidskem zavarovanju,true,false,false,Zakonu o pokojninskem in invalidskem zavarovanju
+ZIUGDT,dz-census-1878-vii-ziugdt,citation,99/15 o železniškem prometu,false,false,false,nega paketa storitev dostopa iz tretjega odstavka 15.d člena Zakona o železniškem prometu
+ZIUGDT,dz-census-1878-vii-ziugdt,citation,"44/16 o dodeljevanju vlakovnih poti, uporabnini in režimu učinkovitosti na javni železniški infrastrukturi",false,false,false,"nju vlakovnih poti, uporabnini in režimu učinkovitosti na javni železniški infrastrukturi"
+ZIUGDT,dz-census-1878-vii-ziugdt,citation,102/04 o graditvi objektov,false,false,false,statusa grajenega javnega dobra iz drugega odstavka 21. člena Zakona o graditvi objektov
+ZIUGDT,dz-census-1878-vii-ziugdt,citation,86/10 o stvarnem premoženju države in samoupravnih lokalnih skupnosti,false,false,false,ice po tem členu se Zakon o stvarnem premoženju države in samoupravnih lokalnih skupnosti
+ZIUGDT,dz-census-1878-vii-ziugdt,citation,127/06 o javno-zasebnem partnerstvu,false,false,false,gi tir ni javno-zasebno partnerstvo v smislu 2. člena Zakona o javno-zasebnem partnerstvu
+ZIUGDT,dz-census-1878-vii-ziugdt,citation,24/15 o cestninjenju,false,false,false,"tira se na določenih odsekih cestninskih cest, kot so opredeljene v Zakonu o cestninjenju"
+ZIUGDT,dz-census-1878-vii-ziugdt,citation,25/14 o slovenskem državnem holdingu,false,false,false,"užba za razvoj projekta, d.o.o., preneha uporabljati Zakon o Slovenskem državnem holdingu"
 ZZVZZ-R,dz-census-1885-viii-zzvzz-r,citation,72/06 o zdravstvenem varstvu in zdravstvenem zavarovanju,true,false,false,ZAVAROVANJU (ZZVZZ-R) 1. člen V Zakonu o zdravstvenem varstvu in zdravstvenem zavarovanju
 ZZVZZ-R,dz-census-1885-viii-zzvzz-r,amending-clause,o zdravstvenem varstvu in zdravstvenem zavarovanju,true,false,false,Zakonu o zdravstvenem varstvu in zdravstvenem zavarovanju
 ZDR-1C,dz-census-1886-viii-zdr-1c,citation,21/13 o delovnih razmerjih,true,false,false,N O SPREMEMBAH ZAKONA O DELOVNIH RAZMERJIH (ZDR-1C) 1. člen V Zakonu o delovnih razmerjih
@@ -5320,6 +5327,10 @@ ZKme-1G,dz-census-2451-viii-zkme-1g,citation,45/08 o kmetijstvu,true,true,false,
 ZKme-1G,dz-census-2451-viii-zkme-1g,amending-clause,o kmetijstvu,true,false,false,Zakonu o kmetijstvu
 ZNDM-2G,dz-census-2454-viii-zndm-2g,citation,35/10 o nadzoru državne meje,true,false,false,OPOLNITVI ZAKONA O NADZORU DRŽAVNE MEJE (ZNDM-2G) 1. člen V Zakonu o nadzoru državne meje
 ZNDM-2G,dz-census-2454-viii-zndm-2g,amending-clause,o nadzoru državne meje,true,false,false,Zakonu o nadzoru državne meje
+ZNPosr-1,dz-census-2462-vii-znposr-1,citation,72/06 o nepremičninskem posredovanju,false,false,false,"d uveljavitvijo tega zakona, se končajo v skladu z Zakonom o nepremičninskem posredovanju"
+ZNPosr-1,dz-census-2462-vii-znposr-1,citation,"14/04 se prenesejo vsi podatki nepremičninskih posrednikov, ki so bili vpisani v imenik v skladu s pravilnikom o strokovnem izpitu, licencah in vodenju imenika nepremičninskih posrednikov",false,false,false,"Pravilnikom o strokovnem izpitu, licencah in vodenju imenika nepremičninskih posrednikov"
+ZNPosr-1,dz-census-2462-vii-znposr-1,citation,42/03 o nepremičninskem posredovanju,false,false,true,) (1) Z dnem uveljavitve tega zakona preneha veljati Zakon o nepremičninskem posredovanju
+ZNPosr-1,dz-census-2462-vii-znposr-1,citation,"14/04 preneha veljati pravilnik o strokovnem izpitu, licencah in vodenju imenika nepremičninskih posrednikov",false,false,true,"ti Pravilnik o strokovnem izpitu, licencah in vodenju imenika nepremičninskih posrednikov"
 ZUOPDCE,dz-adopted-2482-viii-zuopdce,citation,11/07 o predpisani obrestni meri zamudnih obresti,false,false,false,"plačila, se plačajo zamudne obresti po Zakonu o predpisani obrestni meri zamudnih obresti"
 ZUOPDCE,dz-adopted-2482-viii-zuopdce,citation,45/08 o kmetijstvu,false,false,false,a kmetijsko pridelavo je nosilec kmetijskega gospodarstva v skladu z Zakonom o kmetijstvu
 ZUOPDCE,dz-adopted-2482-viii-zuopdce,citation,13/11 o davčnem postopku,false,true,false,je davčnega obračuna) (1) Ne glede na drugi odstavek 297. člena Zakona o davčnem postopku
@@ -7896,6 +7907,34 @@ ZSSloV-C,dz-census-2416-ix-zsslov-c,citation,103/04 o obrambi,true,false,false,O
 ZSSloV-C,dz-census-2416-ix-zsslov-c,citation,84/09 z njim uskladi pravila službe v slovenski vojski,false,false,false,estih mesecih od uveljavitve tega zakona z njim uskladi Pravila službe v Slovenski vojski
 ZSSloV-C,dz-census-2416-ix-zsslov-c,amending-clause,o službi v slovenski vojski,true,false,false,Zakonu o službi v Slovenski vojski
 ZSSloV-C,dz-census-2416-ix-zsslov-c,amending-clause,o obrambi,true,false,false,Zakonu o obrambi
+ZCes-2,dz-census-2446-viii-zces-2,citation,92/05 novela:o javnih cestah,false,true,false,toječe javne ceste iz 19. člena Zakona o spremembah in dopolnitvah Zakona o javnih cestah
+ZCes-2,dz-census-2446-viii-zces-2,citation,109/10 o cestah,false,false,true,"bori, ki jih je direkcija imenovala na podlagi drugega odstavka 10. člena Zakona o cestah"
+ZCes-2,dz-census-2446-viii-zces-2,citation,116/21 o načinu izvajanja gospodarske javne službe vzdrževanja državnih cest,false,false,false,− Uredba o načinu izvajanja gospodarske javne službe vzdrževanja državnih cest
+ZCes-2,dz-census-2446-viii-zces-2,citation,102/12 o kategorizaciji državnih cest,false,false,false,− Uredba o kategorizaciji državnih cest
+ZCes-2,dz-census-2446-viii-zces-2,citation,99/15 o prometni signalizaciji in prometni opremi na cestah,false,false,false,− Pravilnik o prometni signalizaciji in prometni opremi na cestah
+ZCes-2,dz-census-2446-viii-zces-2,citation,4/16 o zaporah na cestah,false,false,false,− Pravilnik o zaporah na cestah
+ZCes-2,dz-census-2446-viii-zces-2,citation,38/16 o rednem vzdrževanju javnih cest,false,false,false,− Pravilnik o rednem vzdrževanju javnih cest
+ZCes-2,dz-census-2446-viii-zces-2,citation,29/18 o kolesarskih povezavah,false,false,false,− Pravilnik o kolesarskih povezavah
+ZCes-2,dz-census-2446-viii-zces-2,citation,36/18 o kolesarskih površinah,false,false,false,− Pravilnik o kolesarskih površinah
+ZCes-2,dz-census-2446-viii-zces-2,citation,48/18 o pripravi in izdajanju tehničnih specifikacij za cestno in železniško infrastrukturo,false,false,false,nik o pripravi in izdajanju tehničnih specifikacij za cestno in železniško infrastrukturo
+ZCes-2,dz-census-2446-viii-zces-2,citation,50/11 o preverjanju varnosti cestne infrastrukture in usposabljanju presojevalcev varnosti cest,false,false,false,o preverjanju varnosti cestne infrastrukture in usposabljanju presojevalcev varnosti cest
+ZCes-2,dz-census-2446-viii-zces-2,citation,29/18 o usposabljanju za spremljevalce izrednih prevozov,false,false,false,− Pravilnik o usposabljanju za spremljevalce izrednih prevozov
+ZCes-2,dz-census-2446-viii-zces-2,citation,"79/11 o obliki, pogojih in načinu uporabe posebnih svetlobnih znakov vozil za izredne prevoze",false,false,false,"k o obliki, pogojih in načinu uporabe posebnih svetlobnih znakov vozil za izredne prevoze"
+ZCes-2,dz-census-2446-viii-zces-2,citation,106/11 o avtobusnih postajališčih,false,false,false,− Pravilnik o avtobusnih postajališčih
+ZCes-2,dz-census-2446-viii-zces-2,citation,7/12 o metodologiji za določitev potrebnih ukrepov in delitev stroškov zaradi prekomerne prometne obremenitve javnih cest s tovornimi vozili,false,false,false,in delitev stroškov zaradi prekomerne prometne obremenitve javnih cest s tovornimi vozili
+ZCes-2,dz-census-2446-viii-zces-2,citation,7/12 za izvedbo investicijskih vzdrževalnih del in vzdrževalnih del v javno korist na javnih cestah,false,false,false,vedbo investicijskih vzdrževalnih del in vzdrževalnih del v javno korist na javnih cestah
+ZCes-2,dz-census-2446-viii-zces-2,citation,8/12 ?,false,false,false,− Odredba o seznamu potrjenih tehničnih specifikacij za javne ceste
+ZCes-2,dz-census-2446-viii-zces-2,citation,48/06 o tehničnih normativih in pogojih za projektiranje cestnih predorov v republiki sloveniji,false,false,false,o tehničnih normativih in pogojih za projektiranje cestnih predorov v Republiki Sloveniji
+ZCes-2,dz-census-2446-viii-zces-2,citation,89/08 o povračilu za izredne cestne prevoze,false,false,false,− Uredba o povračilu za izredne cestne prevoze
+ZCes-2,dz-census-2446-viii-zces-2,citation,49/97 o merilih za kategorizacijo javnih cest,false,false,false,− Uredba o merilih za kategorizacijo javnih cest
+ZCes-2,dz-census-2446-viii-zces-2,citation,91/05 o projektiranju cest,false,false,false,− Pravilnik o projektiranju cest
+ZCes-2,dz-census-2446-viii-zces-2,citation,86/09 o cestnih priključkih na javne ceste,false,false,false,− Pravilnik o cestnih priključkih na javne ceste
+ZCes-2,dz-census-2446-viii-zces-2,citation,4/08 o pogojih in načinu opravljanja izrednih prevozov po javnih cestah ter o tranzitnih smereh za izredne prevoze v republiki sloveniji,false,false,false,revozov po javnih cestah ter o tranzitnih smereh za izredne prevoze v Republiki Sloveniji
+ZCes-2,dz-census-2446-viii-zces-2,citation,49/97 o načinu označevanja javnih cest in o evidencah o javnih cestah in objektih na njih,false,false,false,ilnik o načinu označevanja javnih cest in o evidencah o javnih cestah in objektih na njih
+ZCes-2,dz-census-2446-viii-zces-2,citation,"102/06 o omejitvi uporabe državnih cest za promet tovornih vozil, katerih največja dovoljena masa presega 7,5 ton",false,false,false,"e državnih cest za promet tovornih vozil, katerih največja dovoljena masa presega 7,5 ton"
+ZCes-2,dz-census-2446-viii-zces-2,citation,118/00 ?,false,false,false,"specifikacije za javne ceste, ki določa naprave in ukrepe za umirjanje prometa na cestah"
+ZCes-2,dz-census-2446-viii-zces-2,citation,"91/09 o označitvi in zavarovanju vozil, ustavljenih na avtocestah in hitrih cestah ob izločanju",false,false,false,"o označitvi in zavarovanju vozil, ustavljenih na avtocestah in hitrih cestah ob izločanju"
+ZCes-2,dz-census-2446-viii-zces-2,citation,"84/07 se preneha uporabljati pravilnik o omejitvah uporabe državnih cest, katerih trajanje je daljše od enega leta",false,false,false,"ati Pravilnik o omejitvah uporabe državnih cest, katerih trajanje je daljše od enega leta"
 ZIUPVLV,dz-adopted-2452-ix-ziupvlv,citation,102/24 o cestninjenju,false,false,false,"razi, uporabljeni v prejšnjem odstavku, pomenijo enako kot izrazi v Zakonu o cestninjenju"
 ZIUPVLV,dz-adopted-2452-ix-ziupvlv,citation,46/25 o cestninskih cestah in cestnini,false,false,false,in Uredbi o cestninskih cestah in cestnini
 ZSROVE-1,dz-census-2453-ix-zsrove-1,citation,27/07 zakon:energe,false,false,false,ergije in v soproizvodnji z visokim izkoristkom na podlagi 64.n člena Energetskega zakona
@@ -8187,6 +8226,32 @@ ZSRR-2C,dz-census-2693-ix-zsrr-2c,amending-clause,o celostnem prometnem načrtov
 ZODPol-J,dz-census-2694-ix-zodpol-j,citation,15/13 o organiziranosti in delu v policiji,true,false,false,NOSTI IN DELU V POLICIJI (ZODPol-J) 1. člen V Zakonu o organiziranosti in delu v policiji
 ZODPol-J,dz-census-2694-ix-zodpol-j,citation,85/25 novela:o organiziranosti in delu v policiji,false,true,false,40. člena Zakona o spremembah in dopolnitvah Zakona o organiziranosti in delu v policiji
 ZODPol-J,dz-census-2694-ix-zodpol-j,amending-clause,o organiziranosti in delu v policiji,true,false,false,Zakonu o organiziranosti in delu v policiji
+ZZNŠPP,dz-census-2707-viii-zznspp,citation,16/07 o organizaciji in financiranju vzgoje in izobraževanja,true,false,false,Zakona o organizaciji in financiranju vzgoje in izobraževanja
+ZZNŠPP,dz-census-2707-viii-zznspp,citation,50/12 zakon:kazens,true,false,false,Kazenskega zakonika
+ZZNŠPP,dz-census-2707-viii-zznspp,citation,117/06 o davku od dohodkov pravnih oseb,true,false,false,Zakona o davku od dohodkov pravnih oseb
+ZZNŠPP,dz-census-2707-viii-zznspp,citation,58/11 o državnem tožilstvu,true,false,false,Zakona o državnem tožilstvu
+ZZNŠPP,dz-census-2707-viii-zznspp,citation,96/04 o ohranjanju narave,true,false,false,Zakona o ohranjanju narave
+ZZNŠPP,dz-census-2707-viii-zznspp,citation,23/05 o orožju,true,false,false,Zakona o orožju
+ZZNŠPP,dz-census-2707-viii-zznspp,citation,15/13 o organiziranosti in delu v policiji,true,false,false,Zakona o organiziranosti in delu v policiji
+ZZNŠPP,dz-census-2707-viii-zznspp,citation,91/21 o tujcih,true,false,false,Zakona o tujcih
+ZZNŠPP,dz-census-2707-viii-zznspp,citation,77/07 o uresničevanju javnega interesa za kulturo,true,false,false,Zakona o uresničevanju javnega interesa za kulturo
+ZZNŠPP,dz-census-2707-viii-zznspp,citation,6/16 o prevozih v cestnem prometu,true,false,false,Zakona o prevozih v cestnem prometu
+ZZNŠPP,dz-census-2707-viii-zznspp,citation,199/21 zakon:gradbe,true,true,false,Gradbenega zakona
+ZZNŠPP,dz-census-2707-viii-zznspp,citation,207/21 novela:o organizaciji in financiranju vzgoje in izobraževanja,false,false,false,o spremembah in dopolnitvah Zakona o organizaciji in financiranju vzgoje in izobraževanja
+ZZNŠPP,dz-census-2707-viii-zznspp,citation,50/07 preneha veljati drugi stavek prvega odstavka 218. člena pravilnika o postopkih za izvrševanje proračuna republike slovenije,false,false,true,a odstavka 218. člena Pravilnika o postopkih za izvrševanje proračuna Republike Slovenije
+ZZNŠPP,dz-census-2707-viii-zznspp,citation,125/21 novela:o orožju,false,false,false,i 7. točke kategorije A po uveljavitvi Zakona o spremembah in dopolnitvah Zakona o orožju
+ZZNŠPP,dz-census-2707-viii-zznspp,citation,172/21 novela:o organiziranosti in delu v policiji,false,false,false,42. člena Zakona o spremembah in dopolnitvah Zakona o organiziranosti in delu v policiji
+ZZNŠPP,dz-census-2707-viii-zznspp,amending-clause,o organizaciji in financiranju vzgoje in izobraževanja,true,false,false,Zakonu o organizaciji in financiranju vzgoje in izobraževanja
+ZZNŠPP,dz-census-2707-viii-zznspp,amending-clause,zakon:kazens,true,false,false,Kazenskem zakoniku
+ZZNŠPP,dz-census-2707-viii-zznspp,amending-clause,o davku od dohodkov pravnih oseb,true,false,false,Zakonu o davku od dohodkov pravnih oseb
+ZZNŠPP,dz-census-2707-viii-zznspp,amending-clause,o državnem tožilstvu,true,false,false,Zakonu o državnem tožilstvu
+ZZNŠPP,dz-census-2707-viii-zznspp,amending-clause,o ohranjanju narave,true,false,false,Zakonu o ohranjanju narave
+ZZNŠPP,dz-census-2707-viii-zznspp,amending-clause,o orožju,true,false,false,Zakonu o orožju
+ZZNŠPP,dz-census-2707-viii-zznspp,amending-clause,o organiziranosti in delu v policiji,true,false,false,Zakonu o organiziranosti in delu v policiji
+ZZNŠPP,dz-census-2707-viii-zznspp,amending-clause,o tujcih,true,false,false,Zakonu o tujcih
+ZZNŠPP,dz-census-2707-viii-zznspp,amending-clause,o uresničevanju javnega interesa za kulturo,true,false,false,Zakonu o uresničevanju javnega interesa za kulturo
+ZZNŠPP,dz-census-2707-viii-zznspp,amending-clause,o prevozih v cestnem prometu,true,false,false,Zakonu o prevozih v cestnem prometu
+ZZNŠPP,dz-census-2707-viii-zznspp,amending-clause,zakon:gradbe,true,false,false,Gradbenem zakonu
 ZUreP-3D,dz-census-2712-ix-zurep-3d,citation,199/21 o urejanju prostora,true,false,false,IN DOPOLNITVAH ZAKONA O UREJANJU PROSTORA (ZUreP-3D) 1. člen V Zakonu o urejanju prostora
 ZUreP-3D,dz-census-2712-ix-zurep-3d,amending-clause,o urejanju prostora,true,false,false,Zakonu o urejanju prostora
 ZOJed-1A,dz-census-2713-ix-zojed-1a,citation,77/10 o odgovornosti za jedrsko škodo,true,false,false,ODGOVORNOSTI ZA JEDRSKO ŠKODO (ZOJed-1A) 1. člen V Zakonu o odgovornosti za jedrsko škodo

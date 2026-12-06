@@ -45,8 +45,11 @@ for (const [term, file] of FILES) {
     const card = m[1].split("<PODDOKUMENTI>")[0];
     if (first(card, "KARTICA_VRSTA") !== "Predlog zakona-MAPA") continue;
     const epa = first(card, "KARTICA_EPA");
-    if (!epa.endsWith(suffix)) continue;
     const naziv = first(card, "KARTICA_NAZIV");
+    // A bill carried over from the previous term keeps its EPA suffix. None of the selected titles is carried
+    // over in these files; the check keeps it so (independent review v8, Fable N1).
+    if (!epa.endsWith(suffix) && SELECT.test(naziv)) throw new Error(`${epa}: carried-over intervention law`);
+    if (!epa.endsWith(suffix)) continue;
     if (!SELECT.test(naziv)) continue;
     folders.set(epa, { term, epa, kratica: first(card, "KARTICA_KRATICA"), naziv, filed: first(card, "KARTICA_DATUM"), postopek: first(card, "KARTICA_POSTOPEK"), predlagatelj: first(card, "KARTICA_PREDLAGATELJ") });
   }
