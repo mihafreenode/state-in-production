@@ -522,3 +522,11 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   (35 discrepancies, 34 corrected) and the rights rows of the four DVK pages were added. Which reviewers run
   it is the owner's decision. The owner chose Claude Fable only on 6 December 2026 (quotas); it writes only to
   `docs/reviews/ziurs-research-v8/fable/`.
+- Claude Fable reviewed v8 (no reviewer besides it; recommendation: require corrections; the v7 corrections held; one P1,
+  four P2 and seven P3 findings, all held, two in part). Corrected in commits 1d17385, d7b14d7 and 2601ded with a response
+  table in `docs/reviews/ziurs-research-v8/response.md`. The census missed four adopted laws whose files moved to the next
+  term's export (1,399 now); ZZNSPP (2022, voters' initiative) amends 11 other standing acts, so ZIURS is 11th and the only
+  members' bill, not the only non-Government law, among the eleven with nine or more. Rule 4 on partly/contradicted
+  sharpened: contradicted on campaign pages 2 v 2, debate 2 v 1. No hypothesis verdict changed. Open: terms of several
+  class 3 sources, a single vocabulary of record kinds, partial repeals (upper bound only), U-I-371/22 on ZZNSPP; the chat
+  nicknames remain in earlier git history (owner's decision).
