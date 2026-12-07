@@ -338,6 +338,26 @@ recorded as the result by the owner's decision): 343,544 for (41.29 %), 488,395 
 against were 28.77 % of all 1,697,757 voters, above the one-fifth rejection quorum, so on these figures ZIURS is rejected.
 The official report and its publication in the Official Gazette are not captured.
 
+**Poročanje medijev o izidu (6. in 7. 12.).** Zajeti so poročilo MMC o izidu (`news-rtv-802408-20261207`) in štiri
+sorodne novice (odzivi Janše in koalicije, opozicije, sindikatov in nevladnih organizacij ter štetje glasov po pošti),
+Delovo poročilo (`news-delo-2026-12-06-pobudniki-zmaga`) in sprotno poročanje 24ur (`news-24ur-2026-12-06-slovenija-odloca`);
+vsi zasebno. Njihovih 43 dejanskih trditev je v `commentary-claims.csv` (11 podprtih, 19 deloma, 1 v nasprotju, 12 ni
+obravnavano; `analysis/referendum-coverage-check.mjs`). Izid, pravilo zavrnitve, večina proti v vseh osmih volilnih enotah
+in skrajne vrednosti udeležbe po okrajih se ujemajo s podatki DVK (`data/derived/referendum-units.csv`). Mediji navajajo
+različne meje kvoruma: RTV 339.525 (petina volivcev v imeniku brez dodanih za glasovanje po pošti), 24ur 339.750 (osnova
+ni navedena in se ne ujema z nobeno), Delo okoli 340.000; po številu volivcev v izidih DVK je meja 339.551,4. Na izid to
+ne vpliva. V nasprotju je navedba v novici o štetju po pošti, da je za zakon glasovalo 49,15 % (ponovljena udeležba;
+DVK 41,29 %). Pravni učinek zavrnitve (enoletna vezanost DZ, tudi za davčne določbe) politiki in Kaučič razlagajo
+različno; vprašanje ostaja odprto ([`constitutional-court.md`](constitutional-court.md)). Odzivi strank in organizacij
+so stališča, ne dejstva o vzrokih izida.
+
+**English update (7 December, coverage).** The RTV report on the result and four related RTV items, Delo's report and
+24ur's live coverage are captured privately; their 43 factual claims are in `commentary-claims.csv` (11 supported, 19
+partly, 1 contradicted, 12 not addressed). The result, the rejection rule, the majority against in all eight electoral
+units and the district turnout extremes agree with DVK's data. Outlets give different quorum thresholds (339,525,
+339,750, about 340,000); on DVK's electorate it is 339,551.4, which does not change the outcome. One RTV item says 49.15 %
+voted for (it repeats the turnout; DVK gives 41.29 %). The legal reach of the one-year bar after rejection remains open.
+
 ## Odprta postopkovna vprašanja
 
 | vprašanje | kdo ali kaj odgovori |

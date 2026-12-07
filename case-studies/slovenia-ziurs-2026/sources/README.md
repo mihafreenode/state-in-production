@@ -7,7 +7,7 @@ natančno to, kar je vrnil strežnik, in se ne urejajo.
 Captured primary sources. Each has a row in `manifest.csv`. Files under `files/` are the
 bytes the server returned and are never edited.
 
-**Stanje 6. 12. 2026.** 1.955 zapisov virov: 1.946 zajemov in devet zgodovinsko neuspešnih pridobivanj; 1.317 zajemov so besedila popisa sprejetih zakonov (`dz-census-*`, glej spodaj). Posodobljeno po osmem neodvisnem pregledu (Fable N5). Ta stran jih razvršča po tem, kako jih imenuje izdajatelj, in ne
+**Stanje 7. 12. 2026.** 1.963 zapisov virov: 1.954 zajemov in devet zgodovinsko neuspešnih pridobivanj; 1.317 zajemov so besedila popisa sprejetih zakonov (`dz-census-*`, glej spodaj). Posodobljeno po osmem neodvisnem pregledu (Fable N5); 7. 12. dodani začasni izidi DVK (javno) ter sedem zasebnih poročil RTV, Dela in 24ur o izidu referenduma. Ta stran jih razvršča po tem, kako jih imenuje izdajatelj, in ne
 povzema, kaj pravijo; to je v registru dokazov ([`../evidence/`](../evidence/)). (Prva različica te
 strani je opisovala stanje ob prvem zajemu, ko vsebina še ni bila prebrana; posodobljeno po neodvisnem
 pregledu Gemini, P2-6.)
@@ -15,7 +15,7 @@ pregledu Gemini, P2-6.)
 ## Javni in zasebni korpus
 
 V repozitoriju (`files/`) so samo viri, za katere je pravica do nadaljnje objave
-ugotovljena z razumno gotovostjo in ki niso zasebni zaradi odločitve o hrambi: 282 od 1.946 zajetih (6. 12. 2026). Preostali (med njimi stališča tretjih
+ugotovljena z razumno gotovostjo in ki niso zasebni zaradi odločitve o hrambi: 283 od 1.954 zajetih (7. 12. 2026). Preostali (med njimi stališča tretjih
 oseb v spisu DZ, gradiva in strani Državnega sveta, druge spletne strani, neuradna prečiščena besedila iz
 PISRS, Nomotehnične smernice, koalicijska pogodba, novinarska poročila, gradiva Ministrstva za finance in
 Banke Slovenije, dokumenti IMF, delovni dokument CESifo, analiza hrvaške Porezne uprave, gradiva strank in

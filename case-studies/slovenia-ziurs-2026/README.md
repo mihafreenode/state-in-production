@@ -222,3 +222,8 @@ In the referendum of 6 December 2026 ZIURS was rejected on DVK's provisional res
 counted): 343,544 for (41.29 %), 488,395 against (58.71 %), turnout 49.15 %; votes against were 28.77 % of all voters, above
 the one-fifth quorum. By the owner's decision the provisional results are recorded as the result; DVK's final report and the
 Official Gazette publication are not captured. No hypothesis verdict changed.
+
+Poročanje RTV (poročilo o izidu in štiri sorodne novice), Dela in 24ur je zajeto in njegovih 43 dejanskih trditev
+preverjenih ob podatkih DVK in registru (11 podprtih, 19 deloma, 1 v nasprotju, 12 ni obravnavano). Mediji navajajo različne
+meje kvoruma (339.525, 339.750, okoli 340.000), kar na izid ne vpliva ([časovnica](evidence/timeline.md)). / Coverage by RTV,
+Delo and 24ur is captured and its 43 factual claims checked against DVK's data and the register.

@@ -18,3 +18,14 @@ against_above_quorum,148843,votes against minus the smallest whole number reachi
 majority_of_valid_against,true,
 rejection_quorum_reached,true,
 rejected_on_these_figures,true,both conditions; not the official proclamation
+electorate_register_only,1697623,DVK udel.upr_red
+rejection_quorum_register_only,339524.6,upr_red / 5
+turnout_16h_participants,547143,DVK udel_16.gl in this refresh
+turnout_16h_pct,32.23,
+units_with_more_against_than_for,8,of 8
+unit_highest_turnout,VE 3000 - LJUBLJANA CENTER,
+unit_lowest_turnout,VE 8000 - PTUJ,
+district_highest_turnout,VO 1009 - ŠKOFJA LOKA 2,of 88
+district_lowest_turnout,VO 8001 - LENDAVA,
+district_highest_turnout_16h,VO 1009 - ŠKOFJA LOKA 2,
+district_lowest_turnout_16h,VO 7008 - MARIBOR 4,

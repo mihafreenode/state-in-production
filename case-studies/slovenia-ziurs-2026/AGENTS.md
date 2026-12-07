@@ -540,3 +540,10 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
   49.15 %, so ZIURS is rejected on these figures. README, report, summary, hypothesis review, essay and the evidence and
   sources READMEs updated; no hypothesis verdict changed. DVK's final report and the Gazette publication are not captured
   and need not be awaited.
+- Referendum coverage, 7 December 2026 (owner's links): RTV's result report and its four related items, Delo's report and
+  24ur's live coverage captured privately (corpus 1,963 rows, 1,954 captures, 283 public). 43 factual claims in
+  `evidence/commentary-claims.csv` (11 supported, 19 partly, 1 contradicted, 12 not addressed; commentary total 345),
+  checked by `analysis/referendum-coverage-check.mjs`; `analysis/referendum-result.mjs` now also writes results by
+  electoral unit and district turnout extremes (`data/derived/referendum-units.csv`). Outlets' quorum thresholds differ
+  (339,525 on the register alone; 339,750 unexplained); the outcome does not. Timeline: section after VOTE-RES. Not
+  captured: DVK's organiser register (58), signature count, October 2026 turnout, the final result.
