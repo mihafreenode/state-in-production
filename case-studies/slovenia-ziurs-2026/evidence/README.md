@@ -38,7 +38,7 @@ ZPIZ, decisions U-I-79/25 and U-I-158/24) and, in the timeline (OMB01–OMB22), 
 | [`bill-vs-adopted.md`](bill-vs-adopted.md) | strukturna primerjava predloga in sprejetega besedila | dejstva o obeh besedilih; lastni sklepi so označeni |
 | [`change-manifest.md`](change-manifest.md) (+ `.csv`) | popis vseh 63 členov: prejšnja ureditev, namen, učinki, odvisnosti, izvedba, povratnost (rezultat C) | dejstva iz besedil; presoje so analitične |
 | [`dependencies.md`](dependencies.md) | sklopi pravno povezanih členov in pregled vseh parov sklopov (rezultat F) | lasten analitični sklep; pregledani so pari sklopov, ne vsi pari členov |
-| [`timeline.md`](timeline.md) | potek postopka od vložitve do referenduma, Poslovnik DZ, primerjava z interventnimi zakoni mandatov VI–X | dejstva iz spisa; trajanje izračunano |
+| [`timeline.md`](timeline.md) | potek postopka od vložitve do referenduma in njegov izid (začasni izidi DVK), Poslovnik DZ, primerjava z interventnimi zakoni mandatov VI–X | dejstva iz spisa; trajanje izračunano |
 | [`fiscal-estimates.md`](fiscal-estimates.md) | ocene predlagateljev, odhajajoče vlade, Fiskalnega sveta, Ministrstva za finance nove vlade in Komisije | navedbe virov in rezultati modelov |
 | [`constitutional-court.md`](constitutional-court.md) | odločba U-I-106/26, vsa štiri ločena mnenja in mnenja pravnikov o obsegu enoletne prepovedi | dejstva o odločbi; pravne interpretacije označene |
 | [`zujf-precedent.md`](zujf-precedent.md) | ZUJF (2012) kot domači precedens za 119.a ZDR-1: besedili, U-I-146/12, sodna praksa o odpravnini; U-I-16/21 (2021) o odpovedi zaradi izpolnjenih pogojev za pokojnino | dejstva o besedilih in odločbah; lastni sklepi in odprta pravna vprašanja označeni |
@@ -128,7 +128,8 @@ primerjano z drugimi dokumenti, zato so zapisana kot odprta vprašanja, ne kot u
    (63. člen), več določb pa je vezanih na datume v letu 2026: uporaba 6.a člena ZPSV in
    145.a člena ZPIZ-2 od 1. 7. 2026 (52. in 54. člen), rok 30. 6. 2026 z nadomestnim rokom
    30 dni po uveljavitvi (49. člen), neuporaba ZGos-1 do 31. 12. 2026 (42. in 46. člen),
-   pogoj »do 31. 12. 2026« (56. člen). Referendum je razpisan za 6. 12. 2026. Kakšen
+   pogoj »do 31. 12. 2026« (56. člen). Na referendumu 6. 12. 2026 je bil zakon po začasnih izidih DVK
+   zavrnjen ([VOTE-RES-01–03](timeline.md)). Kakšen
    pravni učinek imajo datumi, ki minejo pred uveljavitvijo, je pravno vprašanje, na
    katero ta register ne odgovarja.
 3. **Uporaba za davčno leto 2026.** Spremenjeni členi ZDoh-2 in ZPZR se uporabljajo za

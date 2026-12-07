@@ -320,6 +320,24 @@ notice. These are not referendum results or forecasts. The ministry's captured n
 confirms the announced campaign-silence interval and its interpretation of campaign
 activity; it does not adjudicate individual conduct.
 
+## Izid referenduma 6. decembra 2026 (začasni izidi DVK)
+
+Vir je aplikacija z izidi DVK, osvežitev ob 22.10, ko je bilo preštetih 99,96 % glasovnic. DVK izidov ni označila
+za končne (začasni izidi). Do polnoči se niso več spremenili. Lastnik je odločil, da se ta stanja zapišejo kot izid
+(`prompts/2026-12-07-referendum-provisional-result.md`): po njegovi navedbi bo 100 % preštetih v tednu ali desetih dneh. Kaj
+sestavlja manjkajoči del, ni preverjeno. Številke so iz `analysis/referendum-result.mjs` (`data/derived/referendum-result.csv`).
+
+| ID | Vrsta | Vir in lokator | Kaj dokazuje | Meja |
+| --- | --- | --- | --- | --- |
+| VOTE-RES-01 | verified fact | `dvk-referendum-ziurs-results-2210`, `slovenija.rez` | Za 343.544 (41,29 % veljavnih), proti 488.395 (58,71 %); 831.939 veljavnih in 2.100 neveljavnih, 834.039 oddanih glasovnic. | Začasni izidi pri 99,96 % preštetih glasovnic; končni izid in poročilo v Uradnem listu lahko številke malenkostno spremenita. |
+| VOTE-RES-02 | verified fact | isti vir, `slovenija.udel` | Volivcev 1.697.757, glasovalo 834.391, udeležba 49,15 %. | Kot zgoraj; število volivcev v izidih je za 134 večje od števila iz obvestila DVK 4. 12. (VOTE-EARLY-06). |
+| VOTE-RES-03 | own analytical conclusion | VOTE-RES-01–02; pravilo o zavrnitvi iz 90. člena Ustave in ZRLI, kot ga povzema poročilo A (razdelek o postopku) | Proti je glasovala večina veljavnih glasov in 28,77 % vseh volivcev, kar presega petino (339.551,4) za 148.843 glasov. Po teh številkah je zakon na referendumu zavrnjen. | Uradno ugotovitev da poročilo DVK o izidu; razglasitev in morebitne pritožbe niso zajete. Izid ne pove, ali so volivci zavrnili vsebino, postopek ali vlado. |
+
+**English update (7 December).** DVK's provisional results (refresh 22:10, 99.96 % of ballots counted, not marked final;
+recorded as the result by the owner's decision): 343,544 for (41.29 %), 488,395 against (58.71 %), turnout 49.15 %. Votes
+against were 28.77 % of all 1,697,757 voters, above the one-fifth rejection quorum, so on these figures ZIURS is rejected.
+The official report and its publication in the Official Gazette are not captured.
+
 ## Odprta postopkovna vprašanja
 
 | vprašanje | kdo ali kaj odgovori |

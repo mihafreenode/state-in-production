@@ -1,0 +1,20 @@
+measure,value,note
+dvk_refresh,2026-12-06T22:10:00,DVK field datum; local time despite the Z suffix
+dvk_is_final,false,DVK flag; provisional results (zacasni izidi)
+share_of_ballots_counted_pct,99.96,DVK prestetih_glasov
+votes_for,343544,
+votes_against,488395,
+valid_votes,831939,
+invalid_ballots,2100,
+ballots_cast,834039,
+for_pct_of_valid,41.29,
+against_pct_of_valid,58.71,
+electorate,1697757,DVK udel.upr (register plus postal)
+participants,834391,DVK udel.gl
+turnout_pct,49.15,
+against_pct_of_electorate,28.77,
+rejection_quorum_one_fifth,339551.4,electorate / 5
+against_above_quorum,148843,votes against minus the smallest whole number reaching one fifth
+majority_of_valid_against,true,
+rejection_quorum_reached,true,
+rejected_on_these_figures,true,both conditions; not the official proclamation

@@ -63,7 +63,7 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/governme
 node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/participants-inquiry.json --as markdown > ../case-studies/slovenia-ziurs-2026/data/derived/participants-inquiry.md
 ```
 
-## Status (from 30 November 2026, last updated 6 December 2026)
+## Status (from 30 November 2026, last updated 7 December 2026)
 
 - Current corpus: 1,946 captures and nine historical unavailable-source records (6 December 2026, including 1,317 local census texts; 543 captures on 5 December, 285 on 30 November), 282 public captures: the complete National Assembly file (EPA 15-X), Official Gazette
   items (including the official consolidated ZPIZ-2 and ZPIZ-2O), the Constitutional Court decision, Fiscal Council analyses. `sources/README.md`
@@ -533,6 +533,10 @@ node tools/inquiry.mjs render ../case-studies/slovenia-ziurs-2026/model/particip
 - Referendum night, 6 December 2026: DVK's provisional results (začasni izidi) captured from its results application
   (`dvk-referendum-ziurs-results-2210`, refresh 22:10, 99.96 % of ballots counted, `is_final` false; the site is behind a
   Cloudflare browser check, bytes taken in a browser and checked by sha256). They had not changed by 00:00 on 7 December.
-  Not yet in the evidence register or deliverables: by the owner's instruction the timeline entry, the rejection-quorum
-  check and the deliverable updates wait for DVK's final (or unofficial final) results. Next: check DVK again (postal
-  votes) and capture the final data; the official result will also appear in the Official Gazette.
+  On 7 December 2026 the owner decided that these provisional results are the result to record
+  (`prompts/2026-12-07-referendum-provisional-result.md`; in the owner's words 100 % follows in a week or ten days; what the remainder consists of is not verified).
+  `analysis/referendum-result.mjs` derives the figures (`data/derived/referendum-result.csv`); timeline VOTE-RES-01 to 03:
+  343,544 for, 488,395 against (58.71 % of valid votes, 28.77 % of all voters, above the one-fifth quorum), turnout
+  49.15 %, so ZIURS is rejected on these figures. README, report, summary, hypothesis review, essay and the evidence and
+  sources READMEs updated; no hypothesis verdict changed. DVK's final report and the Gazette publication are not captured
+  and need not be awaited.

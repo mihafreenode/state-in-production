@@ -1,6 +1,6 @@
 # Država ni development branch: ZIURS in upravljanje sprememb v delujočem sistemu
 
-Raziskovalno poročilo (rezultat A), različica 1, 30. 11. 2026, dopolnjena do 6. 12. 2026. Delovno gradivo.
+Raziskovalno poročilo (rezultat A), različica 1, 30. 11. 2026, dopolnjena do 7. 12. 2026. Delovno gradivo.
 
 ## Kaj spremeni primarna preverba 5. decembra
 
@@ -18,7 +18,7 @@ To so kvalificirane dopolnitve argumentov za in proti, ne nove vzročne ugotovit
 
 **English abstract.** Slovenia's Act on Intervention Measures for the Development of Slovenia (ZIURS) was
 adopted on 11 May 2026, 31 days after it was filed as a bill by a group of MPs while the outgoing
-government acted in a caretaker capacity. A referendum is called for 6 December 2026.
+government acted in a caretaker capacity. In the referendum of 6 December 2026 it was rejected on DVK's provisional results (99.96 % of ballots counted): 58.71 % of valid votes and 28.77 % of all voters were against.
 
 The 5 December primary-source update confirms the IMD indicator rank and narrows AHK survey-comparability gaps. Housing, tax, health-accounting and fund-execution records strengthen the diagnosis while preserving population and causal limits. A temporary long-term-care surplus is not evidence of permanent replacement funding; the health judgment allows other justified arrangements. These additions do not change the hypothesis verdict categories.
 
@@ -237,6 +237,11 @@ Ustavno sodišče je to odločitev odpravilo, referendum je 6. 12. 2026. Do konc
 zakon ni objavljen. Po ZRLI je zavrnjen, če proti glasuje večina veljavnih glasov in najmanj petina
 vseh volivcev. Odločitev se razglasi po dvajsetih dneh od objave izida, ob tožbi pozneje; zakon, ki ni
 zavrnjen, gre nato v razglasitev. Po zavrnitvi velja enoletna omejitev (10. poglavje).
+
+Po začasnih izidih DVK (osvežitev 6. 12. ob 22.10, preštetih 99,96 % glasovnic) je za zakon glasovalo 343.544
+volivcev (41,29 % veljavnih glasov), proti 488.395 (58,71 %); udeležba je bila 49,15 %. Glasovi proti so 28,77 % vseh
+volivcev, kar presega petino. Po teh številkah sta izpolnjena oba pogoja in zakon je zavrnjen; uradno ugotovitev da
+poročilo DVK ([VOTE-RES-01–03](../evidence/timeline.md), `analysis/referendum-result.mjs`).
 
 ## 4. Pravni in ustavni vidik
 
@@ -535,7 +540,7 @@ hrano in nasprotuje prenehanju pogodbe po samem zakonu, mora izbrati eno odloči
 stališč kaže, da imajo tudi organizirani interesi takšne večdimenzionalne preference.
 
 V parlamentu so amandmaji mogoči člen za členom, na referendumu ne. Zato je izguba granularnosti
-predvsem problem končne odločitve in referenduma. Iz izida referenduma ne bo mogoče razbrati, ali so
+predvsem problem končne odločitve in referenduma. Iz izida referenduma (zavrnitev) ni mogoče razbrati, ali so
 volivci zavrnili vsebino, postopek ali vlado.
 
 Precedens: Ustavno sodišče je postavilo merilo, da mora biti omnibus utemeljena izjema. UMAR navaja,

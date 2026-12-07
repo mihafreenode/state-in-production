@@ -73,6 +73,7 @@ Tabela razvršča prvih 127 virov; poznejši so našteti po skupinah v odstavku 
 | Državni svet | 9 | `ds-2026-*` | novica o seji (dva zajema; ob drugem je izdajatelj stregel druge bajte), stran in gradiva 25. izredne seje (predlog veta, poročilo komisije, predlog zahteve, stališče delodajalcev, glasovanje), poziv Združenja sobodajalcev |
 | Služba Vlade za zakonodajo | 1 | `svz-nomotehnicne-smernice-2018` | Nomotehnične smernice; zasebno, pogoji uporabe niso prebrani |
 | Državna volilna komisija | 1 | `dvk-referendum-ziurs` | živa stran, vsebina se bo še spreminjala |
+| Državna volilna komisija, aplikacija z izidi (6. 12. 2026) | 1 | `dvk-referendum-ziurs-results-2210` | začasni izidi referenduma o ZIURS, osvežitev 22.10, 99,96 % preštetih; zajeto v brskalniku (stran za preverbo Cloudflare), bajti preverjeni s sha256; javno |
 | Kopije pri tretjih | 2 | `iusinfo-*`, `ozs-*` | glej »Dvojniki« |
 | Dokazi za pregled pravic (dodano pozneje) | 9 | `terms-*`, `pisrs-zasp-*`, `pisrs-zdijz-*` | pogoji uporabe izdajateljev (od 30. 11. 2026 tudi PISRS) ter besedili ZASP in ZDIJZ; glej [`rights.csv`](rights.csv) in [`docs/licensing-policy.md`](../../../docs/licensing-policy.md) |
 

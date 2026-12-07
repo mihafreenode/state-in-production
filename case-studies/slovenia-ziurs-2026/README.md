@@ -2,10 +2,10 @@
 
 **Slovenija, ZIURS 2026.** Prva študija primera projekta [State in Production](../../README.md).
 
-> **Stanje 6. 12. 2026: delo v teku, po sedmih krogih neodvisnega pregleda.** Rezultati so
-> šli skozi sedem krogov pregleda (prvi trije Codex in Gemini, četrti do sedmi le Codex), vsakemu sledi tabela odzivov:
+> **Stanje 7. 12. 2026: delo v teku, po osmih krogih neodvisnega pregleda.** Rezultati so
+> šli skozi osem krogov pregleda (prvi trije Codex in Gemini, četrti do sedmi le Codex, osmi le Claude Fable), vsakemu sledi tabela odzivov:
 > [v1](../../docs/reviews/ziurs-research-v1/response.md), [v2](../../docs/reviews/ziurs-research-v2/response.md),
-> [v3](../../docs/reviews/ziurs-research-v3/response.md), [v4](../../docs/reviews/ziurs-research-v4/response.md), [v5](../../docs/reviews/ziurs-research-v5/response.md), [v6](../../docs/reviews/ziurs-research-v6/response.md), [v7](../../docs/reviews/ziurs-research-v7/response.md). Rezultati obsegajo popis sprememb, analizo
+> [v3](../../docs/reviews/ziurs-research-v3/response.md), [v4](../../docs/reviews/ziurs-research-v4/response.md), [v5](../../docs/reviews/ziurs-research-v5/response.md), [v6](../../docs/reviews/ziurs-research-v6/response.md), [v7](../../docs/reviews/ziurs-research-v7/response.md), [v8](../../docs/reviews/ziurs-research-v8/response.md). Rezultati obsegajo popis sprememb, analizo
 > odvisnosti, javnofinančne ocene, študijo kapice, pregled hipotez, poročilo, povzetek in esej. Niso
 > pravno mnenje. Pravnik ali ekonomist jih ni pregledal. Poročilo, povzetek, pregled hipotez, alternativna
 > arhitektura in esej so 1. 12. 2026 usklajeni z dokazi tistega dne, s kritičnim pregledom
@@ -21,8 +21,9 @@
 > prispevkov v vseh 27 članicah EU (OECD, TEDB, MISSOC), dejanske trditve dveh komentatorjev in razprave v DZ
 > 2. 12. 2026, preverjene po pravilih kampanj; ocene hipotez se niso spremenile. Sedmi pregled (kandidat
 > `86e6ad5`) je našel devet novih napak brez P1, večinoma v primerjavi zgornjih mej v EU; vse so popravljene,
-> ocene hipotez se niso spremenile. Referendum bo 6. 12. 2026;
-> njegov izid še ni vključen.
+> ocene hipotez se niso spremenile. Na referendumu 6. 12. 2026 je bil
+> zakon po začasnih izidih DVK (99,96 % preštetih glasovnic) zavrnjen: proti 58,71 % veljavnih glasov in 28,77 % vseh
+> volivcev ([VOTE-RES-01–03](evidence/timeline.md)).
 >
 > Dopolnitev 4. 12.: letno poročilo ZZZS ne razčleni ožjih zneskov regresnih zahtevkov iz poročanja
 > 24ur; razlika med besedilom in tabelo ostaja zabeležena in nepojasnjena
@@ -60,8 +61,9 @@
 Državni zbor je 11. maja 2026 sprejel Zakon o interventnih ukrepih za razvoj Slovenije
 (ZIURS). En zakon spreminja deset drugih: dohodnino, socialne prispevke, pokojnine,
 dolgotrajno oskrbo, delovna razmerja, DDV in zdravstvo, ob tem pa začasno posega še v
-gostinstvo in cene energentov. O zakonu bo referendum 6. decembra 2026. Do konca referendumskega
-postopka zakon ni razglašen ([ZRLI, 9. in 24.a člen](evidence/constitutional-court.md)).
+gostinstvo in cene energentov. Na referendumu 6. decembra 2026 so ga volivci po začasnih izidih DVK
+zavrnili (proti 58,71 % veljavnih glasov in 28,77 % vseh volivcev, več od zahtevane petine;
+[VOTE-RES-01–03](evidence/timeline.md)). Do konca referendumskega postopka zakon ni razglašen ([ZRLI, 9. in 24.a člen](evidence/constitutional-court.md)).
 
 Večina razprave se vrti okoli vprašanja, ali so posamezni ukrepi dobri ali slabi. Ta
 raziskava sprašuje še nekaj drugega:
@@ -208,3 +210,15 @@ only members' bill among them. It is 7th of 857 by the spread of its amendments 
 on the hand-made field table. The eighth independent review found four laws missing from the first census, ZZNŠPP among
 them; this is corrected. The detection is mechanical, with checked but not complete accuracy.
 No hypothesis verdict changed.
+
+### Dopolnitev 7. decembra / Update on 7 December
+
+Na referendumu 6. decembra 2026 je bil ZIURS po začasnih izidih DVK (osvežitev ob 22.10, preštetih 99,96 % glasovnic)
+zavrnjen: za 343.544 (41,29 %), proti 488.395 (58,71 %), udeležba 49,15 %; glasovi proti so 28,77 % vseh volivcev, več od
+petine. Po odločitvi lastnika so začasni izidi zapisani kot izid; končnega poročila DVK in objave v Uradnem listu nismo
+zajeli ([VOTE-RES-01–03](evidence/timeline.md), `analysis/referendum-result.mjs`). Ocene hipotez se niso spremenile.
+
+In the referendum of 6 December 2026 ZIURS was rejected on DVK's provisional results (refresh 22:10, 99.96 % of ballots
+counted): 343,544 for (41.29 %), 488,395 against (58.71 %), turnout 49.15 %; votes against were 28.77 % of all voters, above
+the one-fifth quorum. By the owner's decision the provisional results are recorded as the result; DVK's final report and the
+Official Gazette publication are not captured. No hypothesis verdict changed.

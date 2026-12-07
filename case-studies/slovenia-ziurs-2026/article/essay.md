@@ -2,7 +2,7 @@
 
 *Kaj nas programsko inženirstvo lahko nauči o kakovosti zakonodaje*
 
-Osnutek javnega eseja (rezultat I), 1. 12. 2026, dopolnjen do 6. 12. 2026. Esej ne priporoča, kako glasovati na referendumu.
+Osnutek javnega eseja (rezultat I), 1. 12. 2026, dopolnjen do 7. 12. 2026. Esej ne priporoča, kako glasovati na referendumu.
 Vsaka dejstvena trditev ima vir v [raziskovalnem poročilu](../report/report.md) in dokumentih v
 `evidence/`.
 
@@ -28,7 +28,7 @@ It is explicit about where the comparison breaks:
 - a package can be the price of a democratic compromise.
 
 It proposes rules that would apply equally to any government. It takes no position on the measures
-themselves or on the referendum.
+themselves or on the referendum, which rejected the act on 6 December 2026 (DVK's provisional results).
 
 ---
 
@@ -41,7 +41,8 @@ nihče ne more pregledati do konca.
 Maja 2026 je Državni zbor sprejel Zakon o interventnih ukrepih za razvoj Slovenije, ZIURS. En zakon
 spreminja deset drugih: davke samostojnih podjetnikov, prispevke za visoke plače, pokojnine in
 delovna razmerja starejših, dolgotrajno oskrbo, DDV na hrano in energente, zdravstvo in gostinstvo.
-Od vložitve do sprejetja je minilo 31 dni. O njem bomo 6. decembra odločali na referendumu.
+Od vložitve do sprejetja je minilo 31 dni. Na referendumu 6. decembra so ga volivci po začasnih izidih zavrnili:
+proti je glasovalo 58,71 % veljavnih glasov.
 
 O tem, ali so ukrepi dobri, se razpravlja veliko. Ta esej sprašuje nekaj drugega: kako naj država, ki
 se med spremembami ne sme ustaviti, te spremembe izvaja.
@@ -57,7 +58,7 @@ Zakaj je to pomembno? V parlamentu se lahko o vsakem členu glasuje posebej in v
 spremeni z amandmajem. Na koncu pa poslanec glasuje o vsem hkrati. Na referendumu je tako od začetka:
 po zakonu se lahko odloča le o celotnem besedilu. Kdor podpira nižji DDV na osnovna živila in
 nasprotuje temu, da delavcu pogodba o zaposlitvi preneha po samem zakonu, ko izpolni pogoje za
-pokojnino, mora izbrati eno samo odločitev. Iz izida ne bo mogoče razbrati, kaj so ljudje zavrnili ali
+pokojnino, mora izbrati eno samo odločitev. Iz izida ni mogoče razbrati, kaj so ljudje zavrnili ali
 podprli: vsebino, način ali vlado.
 
 Ustavno sodišče je o tem povedalo dvoje. Prvič: spreminjanje več zakonov z enim mora biti izjema, ki jo

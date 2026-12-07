@@ -14,7 +14,7 @@ for now by a surplus carried into 2027, with no lasting source (H9); under H6, t
 and ZPIZ recovery claims against employers (U-I-181/16; article 191 of ZPIZ-2 unchanged); the ESS's
 official summary of 17 April (H8); an energy VAT distribution scenario and mixed foreign evidence on
 VAT pass-through, which leaves full pass-through as the reference assumption (H9). On 3 December 2026 decision
-U-I-16/21 was added to the open legal questions on article 119.a. On 6 December 2026 a census of all laws adopted in terms VI to X (1,399 after a correction from the eighth independent review) found eleven that amend nine or more other standing acts; ZIURS is the only members' bill among them, and one voters' initiative (ZZNŠPP, 2022) is the other non-Government law (H8). Breadth, the spread of amendments across policy fields and written ties between fields were also measured for 83 adopted intervention, measures and budget laws (H6, H8): ZIURS is 7th by standing acts amended in place, 4th by spread across fields, and below the median in written cross-field ties; non-crisis Government laws under the regular procedure (ZFRO, ZDeb) were as broad, which corrects an earlier statement that ZUJF was the only comparable precedent. The 5 December primary-source review adds survey comparability, housing, tax, health and fund-execution evidence, with explicit contrary evidence. No verdict category changed.
+U-I-16/21 was added to the open legal questions on article 119.a. On 6 December 2026 a census of all laws adopted in terms VI to X (1,399 after a correction from the eighth independent review) found eleven that amend nine or more other standing acts; ZIURS is the only members' bill among them, and one voters' initiative (ZZNŠPP, 2022) is the other non-Government law (H8). Breadth, the spread of amendments across policy fields and written ties between fields were also measured for 83 adopted intervention, measures and budget laws (H6, H8): ZIURS is 7th by standing acts amended in place, 4th by spread across fields, and below the median in written cross-field ties; non-crisis Government laws under the regular procedure (ZFRO, ZDeb) were as broad, which corrects an earlier statement that ZUJF was the only comparable precedent. The 5 December primary-source review adds survey comparability, housing, tax, health and fund-execution evidence, with explicit contrary evidence. No verdict category changed. On 7 December 2026 the referendum result was added (DVK's provisional results: the act was rejected); it does not tell what voters rejected, so no verdict changed.
 
 | | verdict |
 | --- | --- |
@@ -38,7 +38,7 @@ Several findings favour the proposers:
 - the Constitutional Court accepts that the choice of legislative technique is within the
   legislature's discretion.
 
-Stanje: dopolnjeno tudi 5. in 6. 12. 2026 s spodaj označenimi primarnimi preveritvami; začetna različica 30. 11. 2026, dopolnjeno 1. 12. 2026 z ugotovitvami registra z istega dne (napake v sklicih,
+Stanje: dopolnjeno tudi 5., 6. in 7. 12. 2026 s spodaj označenimi primarnimi preveritvami; začetna različica 30. 11. 2026, dopolnjeno 1. 12. 2026 z ugotovitvami registra z istega dne (napake v sklicih,
 precedens ZUJF, ESS, izpad pri dolgotrajni oskrbi, ločena mnenja U-I-106/26) in 2. 12. 2026 (programi
 koalicijskih strank za H5, primerjava z interventnimi zakoni za H8, uradni povzetek ESS, kritje izpada pri
 dolgotrajni oskrbi, scenarij za DDV na energente) ter 3. 12. 2026 (U-I-16/21 med odprtimi pravnimi vprašanji); kategorije ocen hipotez se niso spremenile. Ta pregled je sinteza. Vsaka trditev se sklicuje na dokument v `evidence/`, kjer
@@ -330,6 +330,10 @@ ZDeb, ZFRO in ZdZEETD (po 12), ZUUJFO in ZdZPVHVVR (po 10). Med njimi so nekrizn
 (OMB17). Lastni sklep: obseg ZIURS ima več precedensov, tudi nekriznih; tisti so imeli en deklarirani namen. Nova je pot
 sprejetja: poslanski predlog, redni postopek in referendumska faza. Kategorija H8 ostane nespremenjena, ker hipoteza
 govori o prihodnjih posledicah.
+
+**Izid referenduma.** Volivci so zakon 6. 12. 2026 po začasnih izidih DVK zavrnili (proti 58,71 % veljavnih glasov in
+28,77 % vseh volivcev; [VOTE-RES-01–03](../evidence/timeline.md)). Izid ne pove, ali je bila zavrnjena vsebina, pot ali
+vlada, zato kategorije H8 ne spremeni.
 
 **Negotovost.** Ravnanje prihodnjih vlad še ni opazljivo. Hipoteze zdaj ni mogoče preizkusiti.
 

@@ -1,6 +1,6 @@
 # ZIURS na kratko: kaj zakon spreminja in kaj nas uči o spreminjanju države
 
-Povzetek raziskave (rezultat B), 30. 11. 2026, dopolnjen do 6. 12. 2026. Delovno gradivo. Podrobnosti in viri so v
+Povzetek raziskave (rezultat B), 30. 11. 2026, dopolnjen do 7. 12. 2026. Delovno gradivo. Podrobnosti in viri so v
 [raziskovalnem poročilu](report.md).
 
 Primarna preverba 5. decembra potrjuje več številčnih navedb o poslovnem okolju, vendar ankete ne merijo učinka ZIURS. Stanovanjske potrebe so pomemben del razvojne diagnoze, ocene praznega fonda pa niso ponudba takoj uporabnih stanovanj. Podatki o obremenitvi višjih dohodkov podpirajo preizkus razbremenitve, ne dokazujejo samofinanciranja kapice. Vmesni presežek dolgotrajne oskrbe lahko začasno blaži izpad; trajno kritje še ni izkazano. Junijska zdravstvena odločba dopušča tudi druge utemeljene ureditve, zato sama ne odloči o ustavnosti odprave omejitve presežkov. [Posodobljeni pregled hipotez](hypothesis-review.md) ohranja dosedanje kategorije ocen in izrecno dodaja nasprotno evidenco.
@@ -20,7 +20,7 @@ technical background:
   and how it will be covered afterwards is not known;
 - that only Government bills must include an impact assessment, so any majority can bypass it through a
   members' bill;
-- why the Constitutional Court allowed a referendum, and what a rejection would mean;
+- why the Constitutional Court allowed a referendum, and what a rejection would mean; on DVK's provisional results (99.96 % counted) the act was rejected on 6 December 2026, with 58.71 % of valid votes and 28.77 % of all voters against;
 - which drafting defects, and which possible gaps, the adopted text contains;
 - what software engineering can and cannot teach about changing a state that must keep running.
 
@@ -156,8 +156,10 @@ znano ([pripombe ZZZS in drugih](../evidence/participants-objections.md)).
 Državni zbor je referendum razglasil za nedopusten, ker zakon vsebuje davke, o katerih referendum ni
 dovoljen. Ustavno sodišče je to odločitev odpravilo s sedmimi glasovi proti enemu. Ugotovilo je, da
 zakon poleg davkov vsebuje pomembne vsebine o pokojninah, delovnih razmerjih in zdravstvu, o katerih
-referendum je dovoljen. Ločitev v dva zakona bi bila po njegovi oceni preprosta. Referendum bo 6.
-decembra 2026, glasuje se o celotnem zakonu. Do konca referendumskega postopka zakon ni objavljen.
+referendum je dovoljen. Ločitev v dva zakona bi bila po njegovi oceni preprosta. Referendum je bil 6.
+decembra 2026, glasovalo se je o celotnem zakonu. Po začasnih izidih DVK (99,96 % preštetih glasovnic) je
+proti glasovalo 58,71 % veljavnih glasov in 28,77 % vseh volivcev, zato je zakon zavrnjen
+([VOTE-RES-01–03](../evidence/timeline.md)). Do konca referendumskega postopka zakon ni objavljen.
 Zavrnjen je, če proti glasuje večina veljavnih glasov in najmanj petina vseh volivcev
 ([časovnica](../evidence/timeline.md)). Po zavrnitvi DZ eno leto ne sme sprejeti vsebinsko nasprotnega
 zakona. Kako daleč ta prepoved seže, sodišče ni presojalo; dva sodnika v ločenih mnenjih odgovarjata
